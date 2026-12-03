@@ -6,7 +6,7 @@ link, duração e miniatura de cada vídeo.
 import json, os, sys
 import requests
 
-SHOWCASES = ["9674661", "4952892", "9685062", "9329224"]
+SHOWCASES = ["9674661", "4952892", "9685062", "9329224", "8232348"]
 VIDEOS = ["1052229239", "275803520"]
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
 ROOT = os.path.dirname(os.path.abspath(__file__))
