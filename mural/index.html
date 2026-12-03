@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Mural</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#f3efe8;--paper:#fbf9f5;--ink:#1d1a16;--fg:#1d1a16;--muted:#756d62;--line:#e0d9cc;--soft:#ebe5da;--accent:#b4491f;--gold:#a87b1e;--green:#4d6b3c;--onacc:#fff;--disp:"Bricolage Grotesque","Inter",system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#12100e;--paper:#1b1815;--ink:#f2ece2;--fg:#f2ece2;--muted:#a39a8c;--line:#302b25;--soft:#26221d;--accent:#e58a54;--gold:#d9b05a;--green:#9bb37f;--onacc:#12100e;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{padding:clamp(20px,4vw,48px) max(16px,env(safe-area-inset-right,0px)) 140px max(16px,env(safe-area-inset-left,0px));max-width:1800px;margin:0 auto}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.k{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--disp);font-size:clamp(48px,9vw,120px);font-weight:800;letter-spacing:-.045em;line-height:.9;margin:4px 0 0}
+.meta{font-size:14px;color:var(--muted);text-align:right}
+.meta a{color:var(--fg);font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;position:sticky;top:0;z-index:5;padding:10px 0;background:linear-gradient(var(--bg) 70%,transparent)}
+button{font:600 14px var(--sans);color:var(--fg);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer}
+button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+button.pri{background:var(--accent);border-color:var(--accent);color:var(--onacc)}
+.mur{columns:6 240px;column-gap:14px}
+.pin{position:relative;display:block;width:100%;break-inside:avoid;margin:0 0 14px;padding:0;border-radius:18px;overflow:hidden;background:var(--soft);border:1px solid var(--line);text-align:left;cursor:zoom-in;min-height:150px}
+.pin img{display:block;width:100%;height:auto;min-height:150px;object-fit:cover;background:var(--soft)}
+.pin.noimg{aspect-ratio:4/5}
+.pin.noimg .pv{position:absolute;inset:0;padding:40px 14px;font-family:var(--disp);font-weight:800;font-size:30px;line-height:1;letter-spacing:-.03em;text-transform:lowercase;color:var(--fg);opacity:.2;overflow-wrap:anywhere}
+.pin .tag{position:absolute;left:10px;top:10px;font-size:10.5px;font-weight:700;letter-spacing:.04em;color:#fff;border-radius:999px;padding:3px 9px}
+.pin .cap{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 12px;background:linear-gradient(to top,rgba(12,10,8,.88) 45%,transparent);color:#fff;opacity:0;transition:opacity .15s}
+.pin:hover .cap,.pin:focus-visible .cap,.pin.noimg .cap{opacity:1}
+.pin.noimg .cap{background:linear-gradient(to top,var(--paper) 60%,transparent);color:var(--fg)}
+.cap b{display:block;font-family:var(--disp);font-size:17px;line-height:1.15;font-weight:700}
+.cap span{font-size:12px;opacity:.8}
+.pin .mk{position:absolute;right:10px;top:10px;font-size:13px;background:rgba(12,10,8,.7);color:#fff;border-radius:999px;padding:2px 8px}
+@media (hover:none){.pin .cap{opacity:1}}
+.empty{border:1px dashed var(--line);border-radius:18px;padding:28px;color:var(--muted);text-align:center}
+#lb{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(12,10,8,.72);backdrop-filter:blur(8px)}
+#lb[hidden]{display:none}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:26px;max-width:1100px;width:100%;max-height:100%;overflow:auto;display:grid;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){.card{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+.card .im{background:var(--soft);min-height:220px;display:flex;align-items:center;justify-content:center}
+.card .im img{display:block;width:100%;height:100%;max-height:82vh;object-fit:contain}
+.card .tx{padding:clamp(18px,3vw,32px);display:flex;flex-direction:column;gap:12px}
+.card h2{font-family:var(--disp);font-size:clamp(24px,3vw,36px);line-height:1.05;letter-spacing:-.03em;margin:0}
+.card p{margin:0}
+.card .src{font-size:13px;color:var(--muted)}
+.card .onde{background:var(--soft);border-radius:14px;padding:10px 14px;font-size:14.5px}
+.card .onde b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.row a{font:600 14px var(--sans);color:var(--onacc);background:var(--accent);border-radius:999px;padding:10px 18px;text-decoration:none}
+#bar{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:10;display:flex;gap:12px;align-items:center;background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 10px 10px 20px;box-shadow:0 18px 50px -18px rgba(0,0,0,.6);font-weight:600;font-size:14px;max-width:calc(100% - 32px)}
+#bar[hidden]{display:none}
+#bar a{background:var(--accent);color:var(--onacc);border-radius:999px;padding:10px 18px;text-decoration:none;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div><div class="k">Cult · Ref · Sprezzatura</div><h1>Mural</h1></div><div class="meta"><div id="upd"></div><a href="https://claude.ai/artifact/CgTFwEhbvLmPzEKKzsg35p" target="maviDash" rel="noopener">Voltar ao dashboard</a></div></header>
+  <div class="chips" id="chips"></div>
+  <div id="grid" class="mur"></div>
+</div>
+<div id="lb" hidden></div>
+<div id="bar" hidden></div>
+<script>
+(function(){
+"use strict";
+var DASH="https://claude.ai/artifact/CgTFwEhbvLmPzEKKzsg35p",AG={cultura:["Cult","#8a6d1a"],cinema:["Ref","#3b3b98"],moda:["Sprezzatura","#5d6b2f"]};
+var items=[],flt="todos",rx={},pend=[];
+try{rx=JSON.parse(localStorage.getItem("mural-rx")||"{}");pend=JSON.parse(localStorage.getItem("mural-pend")||"[]")}catch(e){}
+function save(){try{localStorage.setItem("mural-rx",JSON.stringify(rx));localStorage.setItem("mural-pend",JSON.stringify(pend))}catch(e){}}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function ok(u){return/^https:\/\//i.test(String(u||""))?String(u):""}
+function st(f){var o=rx[f.id]||{};return{r:o.r!==undefined?o.r:(f.r||0),s:o.s!==undefined?o.s:!!f.saved}}
+function srcs(f){var u=ok(f.url),l=[],m;if(ok(f.img))l.push(f.img);if(!u)return l;
+  if((m=u.match(/vimeo\.com\/(?:.*\/)?(\d{6,})/)))l.push("https://vumbnail.com/"+m[1]+".jpg");
+  if((m=u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})/)))l.push("https://i.ytimg.com/vi/"+m[1]+"/hqdefault.jpg");
+  var e=encodeURIComponent(u);l.push("https://v1.opengraph.11ty.dev/"+e+"/opengraph/");l.push("https://v1.screenshot.11ty.dev/"+e+"/opengraph/");return l}
+function imgTag(f,cls){var l=srcs(f);if(!l.length)return"";return'<img class="'+(cls||"")+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-i="0" data-id="'+esc(f.id)+'" src="'+esc(l[0])+'">'}
+function chips(){var n=function(k){return items.filter(function(f){return vis(f,k)}).length};
+  document.getElementById("chips").innerHTML=[["todos","Tudo"],["cultura","Cult"],["cinema","Ref"],["moda","Sprezzatura"],["gostei","Gostei"],["salvos","Salvos"]].map(function(c){return'<button data-f="'+c[0]+'" class="'+(flt===c[0]?"on":"")+'">'+c[1]+" · "+n(c[0])+'</button>'}).join("")}
+function vis(f,k){var s=st(f);if(s.r===-1)return false;if(k==="todos")return true;if(k==="gostei")return s.r===1;if(k==="salvos")return s.s;return f.ch===k}
+function draw(){chips();var l=items.filter(function(f){return vis(f,flt)}),g=document.getElementById("grid");
+  if(!l.length){g.className="";g.innerHTML='<div class="empty">Nada por aqui ainda.</div>';return}
+  g.className="mur";g.innerHTML=l.map(function(f){var a=AG[f.ch]||["",""],s=st(f),has=srcs(f).length>0;
+    return'<button class="pin'+(has?"":" noimg")+'" data-open="'+esc(f.id)+'" aria-label="'+esc(f.title)+'">'+(has?imgTag(f):"")+'<span class="pv" '+(has?"hidden":"")+'>'+esc((f.tags&&f.tags[0])||f.src||"")+'</span><span class="tag" style="background:'+a[1]+'">'+esc(a[0])+(f.tipo==="achado"?" · achado":"")+'</span>'+(s.r===1||s.s?'<span class="mk">'+(s.r===1?"♥":"")+(s.s?" salvo":"")+'</span>':"")+'<span class="cap"><b>'+esc(f.title)+'</b><span>'+esc(f.src||"")+'</span></span></button>'}).join("")}
+function bar(){var b=document.getElementById("bar");if(!pend.length){b.hidden=true;return}
+  var part=pend.slice(0,12),h="fb-"+part.map(function(p){return p.op+"-"+p.id}).join("--");
+  b.innerHTML='<span>'+pend.length+(pend.length===1?" reação para enviar":" reações para enviar")+'</span><a href="'+DASH+"#"+h+'" target="maviDash" rel="noopener" data-sent="'+part.length+'">Enviar ao dashboard</a>';b.hidden=false}
+function react(id,op){pend=pend.filter(function(p){return!(p.id===id&&((op==="s"||op==="u")===(p.op==="s"||p.op==="u")))});pend.push({id:id,op:op});var o=rx[id]||{};if(op==="l")o.r=1;else if(op==="n")o.r=-1;else if(op==="z")o.r=0;else if(op==="s")o.s=true;else if(op==="u")o.s=false;rx[id]=o;save();bar();draw()}
+function open(id){var f=null;items.forEach(function(x){if(x.id===id)f=x});if(!f)return;var s=st(f),u=ok(f.url),lb=document.getElementById("lb");
+  lb.innerHTML='<div class="card" role="dialog" aria-modal="true" aria-label="'+esc(f.title)+'"><div class="im">'+imgTag(f,"big")+'</div><div class="tx"><span class="src">'+esc((AG[f.ch]||[""])[0])+" · "+esc(f.src||"")+'</span><h2>'+esc(f.title)+'</h2>'+(f.sum?'<p>'+esc(f.sum)+'</p>':"")+(f.onde?'<p class="onde"><b>Onde ver</b>'+esc(f.onde)+'</p>':"")+'<div class="row">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Abrir</a>':"")+'<button data-rx="'+(s.r===1?"z":"l")+'" data-id="'+esc(id)+'" class="'+(s.r===1?"on":"")+'">'+(s.r===1?"Gostei ♥":"Gostei")+'</button><button data-rx="'+(s.s?"u":"s")+'" data-id="'+esc(id)+'" class="'+(s.s?"on":"")+'">'+(s.s?"Salvo":"Salvar")+'</button><button data-rx="n" data-id="'+esc(id)+'">Não é pra mim</button><button data-close>Fechar</button></div></div></div>';lb.hidden=false}
+document.addEventListener("error",function(e){var t=e.target;if(!t||t.tagName!=="IMG"||!t.dataset.id)return;var f=null;items.forEach(function(x){if(x.id===t.dataset.id)f=x});var l=f?srcs(f):[],i=Number(t.dataset.i)+1;
+  if(i<l.length){t.dataset.i=i;t.src=l[i]}else{var p=t.closest(".pin");if(p){p.classList.add("noimg");var v=p.querySelector(".pv");if(v)v.hidden=false}t.remove()}},true);
+document.addEventListener("click",function(e){var t=e.target,b;
+  if((b=t.closest("[data-f]"))){flt=b.dataset.f;draw();return}
+  if((b=t.closest("[data-rx]"))){react(b.dataset.id,b.dataset.rx);if(b.dataset.rx==="n")document.getElementById("lb").hidden=true;else open(b.dataset.id);return}
+  if(t.closest("[data-close]")||t.id==="lb"){document.getElementById("lb").hidden=true;return}
+  if((b=t.closest("[data-sent]"))){var n=Number(b.dataset.sent);setTimeout(function(){pend=pend.slice(n);save();bar()},400);return}
+  if((b=t.closest("[data-open]")))open(b.dataset.open)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")document.getElementById("lb").hidden=true});
+fetch("feed.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){items=(d.items||[]).sort(function(a,b){return(b.ts||0)-(a.ts||0)});
+  items.forEach(function(f){var o=rx[f.id];if(o&&!pend.some(function(p){return p.id===f.id})&&(o.r===undefined||o.r===(f.r||0))&&(o.s===undefined||o.s===!!f.saved))delete rx[f.id]});save();
+  document.getElementById("upd").textContent=d.updated?"Atualizado em "+d.updated:"";draw();bar()}).catch(function(){document.getElementById("grid").className="";document.getElementById("grid").innerHTML='<div class="empty">Não consegui carregar o mural agora.</div>'});
+})();
+</script>
+</body>
+</html>
