@@ -1,6 +1,215 @@
 {
-"updated": "03/12 13:04",
+"updated": "03/12 16:31",
 "items": [
+{
+"id": "garimpo-estrella-damm-amor-a-primera-vista-1203",
+"title": "Estrella Damm, Amor a primera vista, Ian Pons Jewell",
+"url": "https://onepointfour.co/entries/ian-pons-jewell-estrella-damm-amor-a-primera-vista-2",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Ian Pons Jewell",
+"Estrella Damm",
+"teatro",
+"Mediterrâneo"
+],
+"sum": "Filme encenado como homenagem ao teatro para falar da ameaça ecológica ao Mediterrâneo.",
+"onde": "",
+"ts": 1796326202926,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/11/6f63a3da-6815-ec11-aaaa-06685e255467.jpeg"
+},
+{
+"id": "garimpo-truth-or-dare-1203",
+"title": "Truth or Dare, 21 Performances, Jonas Lindstroem",
+"url": "https://vimeo.com/204082662",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Jonas Lindstroem",
+"instalação",
+"performance"
+],
+"sum": "Vinte e uma performances curtas, cada uma vista por um personagem de uma geração global, condensadas da instalação mostrada na galeria Johann König em Berlim.",
+"onde": "",
+"ts": 1796326202925,
+"img": "https://i.vimeocdn.com/video/629926915-6618ccddd28bef45c7032199f6c19f3fbbc3e31fb06cbf410bf8a89a3eac58b2-d?f=webp&region=us"
+},
+{
+"id": "garimpo-luis-benz-1203",
+"title": "Luis Benz: Happiness is Achieved With Very Simple Things, Santiago Carrasquilla e Danaé Gosset",
+"url": "https://vimeo.com/948463218",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Santiago Carrasquilla",
+"letreiro",
+"Argentina",
+"trabalho manual"
+],
+"sum": "Um pintor de letreiros argentino pinta à mão palavras como Umbral e Nexo, em casa e na oficina, numa cor de aspecto analógico.",
+"onde": "",
+"ts": 1796326202924
+},
+{
+"id": "garimpo-the-workshop-1203",
+"title": "The Workshop, Brendan Leahy",
+"url": "https://aeon.co/videos/from-carving-the-wood-to-the-final-varnish-hand-crafting-a-violin-has-a-musicality-all-its-own",
+"src": "Aeon",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Brendan Leahy",
+"violino",
+"trabalho manual"
+],
+"sum": "Oficina na penumbra de uma escola de luteria em Chicago, onde mãos com ferramentas manuais levam meses para entalhar e envernizar um violino.",
+"onde": "",
+"ts": 1796326202923,
+"img": "https://images.aeonmedia.co/images/94123a6e-9e79-4680-94af-3ce9651b3bdd/the-workshop.jpg?width=1200&quality=75&format=jpeg"
+},
+{
+"id": "garimpo-swim-hunt-run-1203",
+"title": "Swim Hunt Run, Camille Summers-Valli",
+"url": "https://onepointfour.co/2020/11/08/nurtured-by-nature",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Camille Summers-Valli",
+"35mm",
+"Alasca",
+"instalação"
+],
+"sum": "Díptico em 35mm rodado no Alasca: de um lado uma ursa polar em cativeiro mergulha numa piscina, do outro um caçador ergue a arma para atirar.",
+"onde": "",
+"ts": 1796326202922,
+"img": "https://www.onepointfour.co/wp-content/uploads/2020/11/Swim-Hunt.jpg"
+},
+{
+"id": "garimpo-un-ifad-still-i-rise-1203",
+"title": "UN IFAD, Still I Rise, Camille Summers-Valli",
+"url": "https://www.onepointfour.co/entries/camille-summers-valli-un-ifad-still-i-rise/",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Camille Summers-Valli",
+"ONU",
+"Maya Angelou",
+"campo"
+],
+"sum": "Retrato próximo de mulheres que trabalham na lavoura em vários países, conduzido pela voz de Maya Angelou.",
+"onde": "",
+"ts": 1796326202921,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/01/7e3651d7-6709-eb11-aa80-0686039f5a82.jpg"
+},
+{
+"id": "garimpo-nada-de-todo-esto-1203",
+"title": "Nada de todo esto, Pantera",
+"url": "https://www.festival-cannes.com/en/f/nada-de-todo-esto/",
+"src": "Festival de Cannes",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Pantera",
+"Samanta Schweblin",
+"Cannes"
+],
+"sum": "Mãe e filha cruzam de carro um subúrbio rico até a mãe invadir o canteiro de flores de uma mansão e se fixar na casa e na dona.",
+"onde": "",
+"ts": 1796326202920
+},
+{
+"id": "garimpo-yeah-the-boys-1203",
+"title": "Yeah The Boys, Stefan Hunt",
+"url": "https://shortoftheweek.com/2024/10/16/yeah-the-boys",
+"src": "Short of the Week",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Stefan Hunt",
+"The Avalanches",
+"plano longo",
+"dança"
+],
+"sum": "Seis rapazes bebem da tarde à noite sem diálogo, em quatro planos longos de steadicam colada nos corpos que se empurram, caem e são erguidos.",
+"onde": "",
+"ts": 1796326202919,
+"img": "https://www.shortoftheweek.com/wp-content/uploads/2024/10/Yeah-The-Boys-Short-film-01.jpg"
+},
+{
+"id": "garimpo-fka-twigs-sad-day-1203",
+"title": "FKA twigs, Sad Day, Hiro Murai",
+"url": "https://onepointfour.co/entries/hiro-murai-sad-day",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Hiro Murai",
+"FKA twigs",
+"Larkin Seiple",
+"wushu"
+],
+"sum": "Luta de espadas em wushu que sai de um café quente de madrugada, cruza a rua em ciano e verde e termina num apartamento de luz quente, com fotografia de Larkin Seiple.",
+"onde": "",
+"ts": 1796326202918,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/01/244b8873-01f3-ea11-aa80-0686039f5a82.jpg"
+},
+{
+"id": "garimpo-leon-bridges-river-1203",
+"title": "Leon Bridges, River, Miles Jay",
+"url": "https://www.youtube.com/watch?v=0Hegd4xNfRo",
+"src": "YouTube",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Miles Jay",
+"Leon Bridges",
+"Baltimore",
+"vigília"
+],
+"sum": "Filmado em Baltimore, tem uma longa vigília à luz de velas e imagens da revolta de 2015 vistas numa tela de TV.",
+"onde": "",
+"ts": 1796326202917
+},
+{
+"id": "garimpo-hermes-objects-for-interior-life-1203",
+"title": "Hermès, Objects for Interior Life, Christopher Anderson",
+"url": "https://vimeo.com/461350333",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Christopher Anderson",
+"Hermès",
+"Bretanha"
+],
+"sum": "Objetos da coleção de casa da Hermès, desenhados por artistas, filmados na Bretanha com o olhar de fotógrafo de Christopher Anderson.",
+"onde": "",
+"ts": 1796326202916,
+"img": "https://i.vimeocdn.com/video/963227882-be66e2509cce95ed7490a489cf16cfb965652cd295350f6324ed864655ae7b54-d?f=webp&region=us"
+},
+{
+"id": "garimpo-ralph-lauren-outside-of-time-1203",
+"title": "Ralph Lauren, Outside of Time, Diana Kunst",
+"url": "https://onepointfour.co/entries/diana-kunst-ralph-lauren-outside-of-time",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Diana Kunst",
+"Ralph Lauren",
+"Robert Elswit",
+"Texas"
+],
+"sum": "Paisagem do Texas onde céu e terreno áspero se encontram, fotografada por Robert Elswit.",
+"onde": "",
+"ts": 1796326202915,
+"img": "https://www.onepointfour.co/wp-content/uploads/2024/03/aa6553ad-4bc5-ee11-ac6f-0606526c02ab.jpg"
+},
 {
 "id": "ocupacao-babenco-itau-cultural-2026-12-03",
 "title": "Ocupação Hector Babenco no Itaú Cultural",
