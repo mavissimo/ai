@@ -1,6 +1,445 @@
 {
-"updated": "03/12 00:39",
+"updated": "03/12 13:04",
 "items": [
+{
+"id": "ocupacao-babenco-itau-cultural-2026-12-03",
+"title": "Ocupação Hector Babenco no Itaú Cultural",
+"url": "https://www.itaucultural.org.br/secoes/agenda/ocupacao-itau-cultural-homenageia-o-cineasta-hector-babenco",
+"src": "Itaú Cultural",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"exposição",
+"em cartaz",
+"cinema"
+],
+"sum": "Bastidores de 11 filmes de Babenco, de Pixote a Carandiru: roteiros, fotos de set, objetos, cenários e poemas inéditos, em percurso não cronológico. Vale para ver como um diretor organiza a matéria de um filme.",
+"onde": "Itaú Cultural, Av. Paulista, 149, piso 2 (metrô Brigadeiro). De 16/11/2026 a 14/02/2027. Ter a sáb, 11h às 20h; dom e feriados, 11h às 19h. Entrada gratuita. Filmes do diretor no teatro do Itaú Cultural e no Itaú Cultural Play.",
+"ts": 1796313790858,
+"img": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/20643/file/optimized-79e7c5d8fb3f4e4d40ad77575a355b21.jpeg"
+},
+{
+"id": "jesus-soto-masp-2026-12-03",
+"title": "Jesús Soto no MASP: a primeira individual em museu brasileiro em mais de vinte anos",
+"url": "https://www.masp.org.br/en/exhibitions/jesus-soto",
+"src": "MASP",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"exposição",
+"em cartaz",
+"artes visuais"
+],
+"sum": "Obras ópticas, geométricas e interativas do venezuelano, dos anos 1950 aos 1980, incluindo os Penetráveis, em que se entra na obra. Arte feita de vibração, luz e corpo em movimento.",
+"onde": "MASP, Edifício Lina Bo Bardi, Av. Paulista, 1578. De 27/11/2026 a 04/04/2027. Ingressos no site do MASP.",
+"ts": 1796313790857
+},
+{
+"id": "via-satelite-nam-june-paik-pinacoteca-2026-12-03",
+"title": "Via Satélite: Nam June Paik na Pina Contemporânea",
+"url": "https://pinacoteca.org.br/programacao/exposicoes/via-satelite-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/",
+"src": "Pinacoteca de São Paulo",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"exposição",
+"em cartaz",
+"artes visuais"
+],
+"sum": "Cerca de 25 obras do pai da videoarte, como TV Garden e Moon is the Oldest TV, ao lado de trabalhos novos de Vivian Caccuri, Christine Sun Kim, Jane Jin Kaisen e biarritzzz. Imagem eletrônica tratada como paisagem e como rito.",
+"onde": "Pinacoteca, Edifício Pina Contemporânea (Grande Galeria, subsolo), Av. Tiradentes, 273, Luz. De 28/11/2026 a 18/04/2027. Qua a seg, 10h às 18h. Grátis aos sábados e no segundo domingo do mês.",
+"ts": 1796313790856,
+"img": "https://pinacoteca.org.br/wp-content/uploads/2025/12/4.-Magnet-TV-1.jpg"
+},
+{
+"id": "lewerentz-klippan-2026-12-03",
+"title": "Sigurd Lewerentz, Igreja de São Pedro em Klippan (1966)",
+"url": "https://archeyes.com/the-church-of-st-peter-in-klippan-by-sigurd-lewerentz/",
+"src": "ArchEyes",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"arquitetura",
+"sagrado",
+"matéria"
+],
+"sum": "Igreja de tijolo escuro em que nenhum tijolo foi cortado: as juntas largas de argamassa absorvem tudo. Olhe a nave baixa e sombria, a cruz de aço corten no pilar e os vidros presos por fora, sem caixilho.",
+"onde": "Sankt Petri kyrka, Klippan, sul da Suécia. Igreja ativa, aberta à visita.",
+"ts": 1796313790850,
+"img": "https://i0.wp.com/archeyes.com/wp-content/uploads/2023/09/The-Church-of-St-Peter-in-Klippan-by-Sigurd-Lewerentz-ArchEyes-hao-chen-4.jpg?fit=1000%2C786&ssl=1"
+},
+{
+"id": "koudelka-exiles-2026-12-03",
+"title": "Josef Koudelka, Exiles",
+"url": "https://www.magnumphotos.com/newsroom/society/josef-koudelka-exiles",
+"src": "Magnum Photos",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"fotografia",
+"deslocamento",
+"melancolia"
+],
+"sum": "Depois de deixar Praga em 1970, apátrida, Koudelka passou quinze anos fotografando só para si: ciganos, estradas, cães, gente de passagem. Repare no grão, no céu baixo e na solidão das figuras, e nos autorretratos de viagem no fim.",
+"onde": "Magnum Photos (online). Livro Exiles (Aperture/Delpire) e catálogo La Fabrique d'Exils, da mostra no Centre Pompidou, 2017.",
+"ts": 1796313790849,
+"img": "https://www.magnumphotos.com/wp-content/uploads/2016/05/cortex/par65493.jpg"
+},
+{
+"id": "hammershoi-strandgade-30-2026-12-03",
+"title": "Vilhelm Hammershøi, Interior. Strandgade 30 (1902)",
+"url": "https://hammershoi.smk.dk/artwork/interior-strandgade-30-2/",
+"src": "SMK, Statens Museum for Kunst",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"pintura",
+"luz natural",
+"melancolia"
+],
+"sum": "Ida, a mulher do pintor, lê de costas, de preto, num cômodo cinza e branco do apartamento onde ele pintou uns 66 interiores. Olhe como a luz da janela organiza o quadro e como a toalha castanha é a única cor.",
+"onde": "SMK, Museu Nacional de Arte da Dinamarca, Copenhague (acervo).",
+"ts": 1796313790848,
+"img": "https://iip.hammershoi.smk.dk/image.php?path=MjM4LzAxX0RhdGEvMjM4X1ZJUy1SLVZJU18wMTAxLmpwMg=&s=768x803&f=jpg&t=1762033412"
+},
+{
+"id": "sugimoto-seascapes-2026-12-03",
+"title": "Hiroshi Sugimoto, Seascapes",
+"url": "https://publicdelivery.org/hiroshi-sugimoto-seascape",
+"src": "Public Delivery",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"fotografia",
+"presença",
+"luz natural"
+],
+"sum": "Mares do mundo inteiro fotografados com câmera de grande formato e exposição longa, sempre com o horizonte cortando o quadro ao meio. A água vira superfície parada; o que muda é só a luz.",
+"onde": "Série iniciada nos anos 1980; obras em acervos como Met (Nova York) e Art Gallery of New South Wales. Livro Seascapes (Damiani).",
+"ts": 1796313790847,
+"img": "https://publicdelivery.org/wp-content/uploads/2016/12/Hiroshi-Sugimoto-Tyrrhenain-Sea-Scilla-1993-800x620.jpg"
+},
+{
+"id": "medium-han-seneca-2026-12-03",
+"title": "Chul Han e Sêneca: a sociedade do desempenho e o modo de vida estoico",
+"url": "https://medium.com/@mrmoustache971/chul-han-e-s%C3%AAneca-uma-an%C3%A1lise-entre-a-sociedade-do-desempenho-e-o-modo-de-vida-filos%C3%B3fico-estoico-c6bc716fb24d",
+"src": "Medium · Folie Nômade",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"leitura",
+"medium",
+"filosofia"
+],
+"sum": "O cansaço que Han descreve lido ao lado das cartas de Sêneca sobre tempo e ócio. Bom par para pensar o que fazer com a pressa.",
+"onde": "Na sua lista de leitura do Medium",
+"ts": 1796313790846
+},
+{
+"id": "psyche-memento-mori-ebenstein-2026-12-03",
+"title": "Reflexões sobre a mortalidade podem ajudar a viver bem agora",
+"url": "https://psyche.co/ideas/reflections-on-mortality-can-help-you-live-well-now-heres-how",
+"src": "Psyche · Joanna Ebenstein",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"leitura",
+"sugestão",
+"morte"
+],
+"sum": "A criadora do Morbid Anatomy propõe o memento mori como prática, passando por Sócrates, Jung sobre a meia-idade e Octavio Paz. Conversa direto com Sobre a morte e O infarto da alma, que você salvou.",
+"onde": "Psyche (Aeon), leitura gratuita online, em inglês.",
+"ts": 1796313790845,
+"img": "https://images.aeonmedia.co/images/3ce2b1ef-f384-4440-9dbb-906687c529e1/50-antakya_archaeology_museum_skeleton_mosaic_sept_2019_5915.jpg?top=202&left=0&cropWidth=3552&cropHeight=1998&width=1200&quality=75&format=jpeg"
+},
+{
+"id": "garimpo-they-saw-the-sun-first-1203",
+"title": "They Saw The Sun First, Stefan Hunt",
+"url": "https://vimeo.com/412443719",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Stefan Hunt",
+"Cole Graham",
+"velhice",
+"dança"
+],
+"sum": "Bailarinos dão corpo a entrevistas reais com idosos de Nova York, com fotografia de Cole Graham e trilha de FKJ.",
+"onde": "",
+"ts": 1796308217022,
+"img": "https://i.vimeocdn.com/video/1184778589-98efbd61017acd740d78f2b4e8ca887f617639832b86b2230d784e9038ea5106-d?f=webp&region=us"
+},
+{
+"id": "garimpo-last-minutes-with-oden-1203",
+"title": "Last Minutes with Oden, Eliot Rausch",
+"url": "https://www.shortoftheweek.com/2010/01/01/last-minutes-with-oden/",
+"src": "Short of the Week",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Eliot Rausch",
+"cão",
+"despedida"
+],
+"sum": "Jason se despede do cão Oden nos últimos minutos de uma luta contra o câncer, num documentário curto e íntimo de 2010.",
+"onde": "",
+"ts": 1796308217021,
+"img": "https://www.shortoftheweek.com/wp-content/uploads/2010/01/Oden.jpg"
+},
+{
+"id": "garimpo-i-am-what-i-am-1203",
+"title": "Spiritualized, I Am What I Am, AG Rojas",
+"url": "https://www.promonews.tv/videos/2013/08/22/spiritualized-i-am-what-i-am-ag-rojas/21180",
+"src": "Promonews",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"AG Rojas",
+"Spiritualized",
+"Rory Culkin",
+"cidade pequena"
+],
+"sum": "Rory Culkin passa despercebido entre moradores reais de Taft, na Califórnia, num retrato melancólico do dia a dia de cidade pequena.",
+"onde": "",
+"ts": 1796308217020,
+"img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Spiritualized%20%27I%20Am%20What%20I%20Am%27%20by%20AG%20Rojas.jpg?itok=C_YP8H4e"
+},
+{
+"id": "garimpo-fleet-foxes-arroyo-seco-1203",
+"title": "Fleet Foxes, I Am All That I Need / Arroyo Seco / Thumbprint Scar, Sean Pecknold",
+"url": "https://vimeo.com/288253462",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Sean Pecknold",
+"Fleet Foxes",
+"Keon Javanshir",
+"deserto"
+],
+"sum": "Jean Charles atravessa a paisagem árida do condado de Inyo, na Califórnia, num filme de três músicas com coreografia e fotografia de Keon Javanshir.",
+"onde": "",
+"ts": 1796308217019,
+"img": "https://i.vimeocdn.com/video/723659317-6e0c59a899d286661d1d3dd49896ede9ca87c0101c4a4b00193104391f5c64a0-d?f=webp&region=us"
+},
+{
+"id": "garimpo-my-sister-lola-1203",
+"title": "My Sister Lola, Martin de Thurah",
+"url": "https://www.onepointfour.co/entries/martin-de-thurah-my-sister-lola",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Martin de Thurah",
+"irmãs",
+"verão",
+"improviso"
+],
+"sum": "Diário de verão no campo, improvisado, em que a caçula Maria observa a irmã mais velha que vive num mundo próprio.",
+"onde": "",
+"ts": 1796308217018,
+"img": "https://www.onepointfour.co/wp-content/uploads/2022/11/ff07ee26-1635-ed11-aba9-063d7060e829.jpg"
+},
+{
+"id": "garimpo-the-heart-still-hums-1203",
+"title": "The Heart Still Hums, Savanah Leaf e Taylor Russell",
+"url": "https://psyche.co/videos/stories-of-mothers-in-crisis-form-a-poignant-portrait-of-unconditional-love",
+"src": "Psyche",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Savanah Leaf",
+"preto e branco",
+"maternidade"
+],
+"sum": "Em preto e branco e de muito perto, acompanha mães em crise e a luta delas para ficar com os filhos.",
+"onde": "",
+"ts": 1796308217017,
+"img": "https://images.aeonmedia.co/images/706a0e80-e38b-43ab-ad6e-8c9edf1db1a4/original.jpg?top=21&left=0&cropWidth=2000&cropHeight=1125&width=1200&quality=75&format=jpeg"
+},
+{
+"id": "garimpo-wildcat-1203",
+"title": "Wildcat, Kahlil Joseph",
+"url": "https://vimeo.com/66703600",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Kahlil Joseph",
+"Malik Hassan Sayeed",
+"Flying Lotus",
+"rodeio"
+],
+"sum": "Caubóis reais de Grayson, Oklahoma, e anjos imaginados, filmados por Malik Hassan Sayeed e montados como uma peça de jazz sobre música de Flying Lotus.",
+"onde": "",
+"ts": 1796308217016,
+"img": "https://i.vimeocdn.com/video/441065024-856699893b38130be2fa29e6f4a95d2a901bb9c916c4ee03733f2cbdfcee4d90-d?f=webp&region=us"
+},
+{
+"id": "garimpo-never-catch-me-1203",
+"title": "Flying Lotus e Kendrick Lamar, Never Catch Me, Hiro Murai",
+"url": "https://www.promonews.tv/videos/2014/10/03/flying-lotus-ft-kendrick-lamar-never-catch-me-hiro-murai/29368",
+"src": "Promonews",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Hiro Murai",
+"Flying Lotus",
+"velório",
+"dança"
+],
+"sum": "Duas crianças se levantam dos próprios caixões no velório e dançam pela igreja sem que ninguém perceba, até escaparem.",
+"onde": "",
+"ts": 1796308217015,
+"img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Flying%20Lotus%20ft.%20Kendrick%20Lamar%20%27Never%20Catch%20Me%27%20by%20Hiro%20Murai.jpg?itok=303Fygns"
+},
+{
+"id": "garimpo-burberry-open-spaces-1203",
+"title": "Burberry, Open Spaces, Megaforce",
+"url": "https://newland.tv/work/open-spaces/",
+"src": "New Land",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Megaforce",
+"Burberry",
+"voo",
+"campo inglês"
+],
+"sum": "Quatro jovens saltam por campos, atravessam florestas e flutuam sobre um lago no interior inglês até se fundirem numa só figura que voa.",
+"onde": "",
+"ts": 1796308217014
+},
+{
+"id": "garimpo-burberry-night-creatures-1203",
+"title": "Burberry, Night Creatures, Megaforce",
+"url": "https://vimeo.com/757965134",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Megaforce",
+"Burberry",
+"La Horde",
+"Mauro Chiarello"
+],
+"sum": "Corpos coreografados pelo coletivo La Horde ocupam a noite, com fotografia de Mauro Chiarello.",
+"onde": "",
+"ts": 1796308217013,
+"img": "https://i.vimeocdn.com/video/1666200009-31555241012299c7dbf25d5dcdc53eb09981af70b11349efa5f76edfc5a60242-d?f=webp&region=us"
+},
+{
+"id": "garimpo-the-journey-pantera-1203",
+"title": "The Journey, Pantera",
+"url": "https://onepointfour.co/entries/pantera-the-journey",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Pantera",
+"COI",
+"refúgio"
+],
+"sum": "Ficção feita com duas bolsistas refugiadas do COI: uma jovem foge da violência, cruza terra e mar e encontra rumo no esporte.",
+"onde": "",
+"ts": 1796308217012,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/11/13cce0e1-f322-ec11-aaaa-06685e255467.jpg"
+},
+{
+"id": "garimpo-loose-fish-1203",
+"title": "Loose Fish, Pantera",
+"url": "https://www.onepointfour.co/entries/pantera-loose-fish/",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Pantera",
+"porto",
+"pesca"
+],
+"sum": "Ismail, cansado da rotina do porto e da pesca, junta dinheiro para recomeçar numa cidade longe do mar.",
+"onde": "",
+"ts": 1796308217011,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/11/LooseFish-1.jpg"
+},
+{
+"id": "garimpo-tshegue-muanapoto-1203",
+"title": "Tshegue, Muanapoto, Pantera",
+"url": "https://vimeo.com/272767519",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Pantera",
+"Tshegue",
+"Steve Annis",
+"película"
+],
+"sum": "Rodado em película em Abidjan, na Costa do Marfim, com Sarah Sekongo no centro do quadro e fotografia de Steve Annis.",
+"onde": "",
+"ts": 1796308217010,
+"img": "https://i.vimeocdn.com/video/704413056-525f33eeece478e0723bdac64ea0dfacfee9d9cc5a390d0e1f952cfd71cc1800-d?f=webp&region=us"
+},
+{
+"id": "es-devlin-sou-o-outro-do-outro-casa-bradesco-2026-12-03",
+"title": "Es Devlin: Sou o Outro do Outro, na Casa Bradesco",
+"url": "https://casabradesco.com.br/eventos/es-devlin/",
+"src": "Casa Bradesco",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"exposição",
+"em cartaz",
+"es devlin"
+],
+"sum": "A mostra da cenógrafa britânica que você queria ver. Instalações de luz, espelho e texto sobre identidade e o outro.",
+"onde": "Casa Bradesco, Alameda Rio Claro, 190, Bela Vista. Prorrogada até 10/01/2027. Ter a dom, 12h às 20h. R$ 60 inteira, R$ 30 meia; clientes Bradesco R$ 30 (qua a sex) e R$ 45 (sáb e dom).",
+"ts": 1796307900000,
+"img": "https://sbtnews.sbt.com.br/imagens/Es_Devlin_Sou_o_Outro_do_Outro_a8b31da8e2.png"
+},
+{
+"id": "nmx7gd1gsyh",
+"title": "Inc. No World - Living, Alex Takács",
+"url": "https://vimeo.com/236457014",
+"src": "Vimeo · MOOD AND TONE",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"mood and tone"
+],
+"sum": "",
+"onde": "Vimeo",
+"ts": 1796296172716
+},
+{
+"id": "nmx7frmddku",
+"title": "SENSEO - wake up, Miles Jay",
+"url": "https://vimeo.com/371488972",
+"src": "Vimeo · Humanity",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"humanity"
+],
+"sum": "",
+"onde": "Vimeo",
+"ts": 1796295173377
+},
+{
+"id": "nmx7fhi166k",
+"title": "EVERY STORY STARTS WITH A YES - LUFTHANSA, Maximilian Pittner",
+"url": "https://vimeo.com/917043526",
+"src": "Vimeo · Humanity",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"humanity"
+],
+"sum": "",
+"onde": "Vimeo",
+"ts": 1796294701194
+},
 {
 "id": "garimpo-young-fathers-toy-1203",
 "title": "Young Fathers, Toy, Salomon Ligthelm",
@@ -15,6 +454,7 @@
 "Steve Annis"
 ],
 "sum": "Chefes de Estado interpretados por crianças em birra, com fotografia de Steve Annis em registro clássico.",
+"onde": "",
 "ts": 1796268007371
 },
 {
@@ -66,6 +506,7 @@
 "Jake Scott"
 ],
 "sum": "METTE vira uma série de personagens, de um executivo surrado a uma estrela de cinema antiga, e a montagem passa de um para outro em match cut; fotografia de Jake Scott.",
+"onde": "",
 "ts": 1796268007368,
 "img": "https://www.onepointfour.co/wp-content/uploads/2024/03/8351bdc5-12b6-ee11-ac6f-0606526c02ab.jpg"
 },
@@ -83,6 +524,7 @@
 "montagem"
 ],
 "sum": "Quase todo montado com material de arquivo do jornal: repórteres em dúvida, tristeza e riso, voz de entrevista por cima, e a palavra By voltando na tela como regra do filme.",
+"onde": "",
 "ts": 1796268007367,
 "img": "https://www.onepointfour.co/wp-content/uploads/2021/11/00b840fe-e025-ec11-aaaa-06685e255467.jpg"
 },
@@ -100,6 +542,7 @@
 "Geórgia"
 ],
 "sum": "Filmado na paisagem da Geórgia com elenco local e fotografia de Max Pittner: um cavalo e seu cavaleiro duplicados em planos caleidoscópicos, à maneira dos estudos de movimento de Muybridge, e um cachorro que persegue a câmera.",
+"onde": "",
 "ts": 1796268007366,
 "img": "https://www.onepointfour.co/wp-content/uploads/2021/11/036a1c1f-e225-ec11-aaaa-06685e255467.jpg"
 },
@@ -117,6 +560,7 @@
 "João de Botelho"
 ],
 "sum": "Uma jovem sai de uma festa que deu errado e acaba numa conversa com um desconhecido numa praia deserta, com fotografia de João de Botelho.",
+"onde": "",
 "ts": 1796268007365,
 "img": "https://www.datocms-assets.com/156916/1764261879-bateotp-hero-frame.jpeg?auto=format&fit=max&w=1200"
 },
@@ -134,6 +578,7 @@
 "pai e filha"
 ],
 "sum": "Dois minutos de vinhetas de um pai e uma filha fotografadas por Linus Sandgren: conversa sobre formigas na hora de dormir, recital de dança, lição de casa, corte de cabelo, com Bettye Swann na trilha.",
+"onde": "",
 "ts": 1796268007364,
 "img": "https://images.slatecdn.net/antMHLQ7cBpCZv8Rdl2GcMW6JonKh4Gauplsqobdftk/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy8zMjQ4M2E0MC05/NTlmLTRjY2EtOWY0/OS1lZmVlZTJkMzA4/ZWYvc2NyZWVuc2hv/dC0yMDIzLTA2LTE5/LWF0LTExLjA2LjU1/LnBuZw?v=1&quality=70&format=jpeg"
 },
@@ -150,6 +595,7 @@
 "um só apartamento"
 ],
 "sum": "Drama de câmara inteiro dentro do apartamento de uma família: enquadramento fechado, passagens de dia para noite sem corte aparente e a música só entrando perto do fim.",
+"onde": "",
 "ts": 1796268007363,
 "img": "https://www.onepointfour.co/wp-content/uploads/2022/11/Screenshot-2022-11-07-at-20.53.34.jpg"
 },
@@ -185,6 +631,7 @@
 "verde"
 ],
 "sum": "Um quarto de motel só, câmera na mão em registro de documentário à maneira do Dogma 95, luz verde-limão sobre Yung Lean fumando e cantando karaokê na TV.",
+"onde": "",
 "ts": 1796268007361,
 "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/001.png?itok=tSK8s37d"
 },
@@ -772,17 +1219,17 @@
 "ts": 1795812036530
 },
 {
-"id": "aeon-wholehearted-life-halifax-2026-11-27",
-"title": "The wholehearted life: o percurso de Roshi Joan Halifax",
-"url": "https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life",
-"src": "Aeon",
+"id": "somesuch-trailer-de-livro-2026-11-27",
+"title": "A era do trailer de livro: a Somesuch Editions lança romances como se fossem filmes",
+"url": "https://www.itsnicethat.com/articles/somesuch-editions-book-trailers-film-publication-project-201026",
+"src": "It's Nice That",
 "ch": "cultura",
 "tags": [
-"ensaio",
-"espiritualidade",
-"vida"
+"radar",
+"mídia",
+"literatura"
 ],
-"sum": "Perfil de 10 de novembro, escrito pelo médico Ben Daitz, da mestra zen e antropóloga que passou a vida acompanhando pessoas no fim da vida. O ponto mais forte é a ideia de que o altruísmo adoece quando esmaga quem ajuda ou tira a força de quem é ajudado, e que compaixão inclui reconhecer limite.",
+"sum": "O braço editorial da produtora Somesuch encomenda a diretores pequenos filmes, que chama de \"blurbs visuais\", para apresentar seus romances a quem não entra em livraria; matéria de 21 de outubro. Importa porque abre um formato de encomenda para diretor, em que o filme traduz o tom de um texto em vez de vender um produto, e mostra produtora virando selo cultural.",
 "ts": 1795794553672
 },
 {
@@ -799,18 +1246,17 @@
 "ts": 1795794553672
 },
 {
-"id": "han-weil-falar-sobre-deus-2026-11-27",
-"title": "Falar sobre Deus: Byung-Chul Han lê Simone Weil",
-"url": "https://churchlifejournal.nd.edu/articles/speaking-about-god-byung-chul-han-and-simone-weil/",
-"src": "Church Life Journal (Notre Dame)",
+"id": "aeon-wholehearted-life-halifax-2026-11-27",
+"title": "The wholehearted life: o percurso de Roshi Joan Halifax",
+"url": "https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life",
+"src": "Aeon",
 "ch": "cultura",
 "tags": [
 "ensaio",
-"filosofia",
-"teologia",
-"byung-chul han"
+"espiritualidade",
+"vida"
 ],
-"sum": "Robert Wyllie resenha o livro em que Han dialoga com Weil sobre atenção, vazio, silêncio e \"decriação\", e vê ali a costura entre o anseio cristão por transcendência e o vazio zen dos livros anteriores. O texto é de setembro de 2025, não é novidade, mas é a leitura crítica mais útil que achei: aponta um certo elitismo espiritual e pergunta se essa atenção cabe na vida de quem trabalha.",
+"sum": "Perfil de 10 de novembro, escrito pelo médico Ben Daitz, da mestra zen e antropóloga que passou a vida acompanhando pessoas no fim da vida. O ponto mais forte é a ideia de que o altruísmo adoece quando esmaga quem ajuda ou tira a força de quem é ajudado, e que compaixão inclui reconhecer limite.",
 "ts": 1795794553672
 },
 {
@@ -829,6 +1275,21 @@
 "ts": 1795794553672
 },
 {
+"id": "han-weil-falar-sobre-deus-2026-11-27",
+"title": "Falar sobre Deus: Byung-Chul Han lê Simone Weil",
+"url": "https://churchlifejournal.nd.edu/articles/speaking-about-god-byung-chul-han-and-simone-weil/",
+"src": "Church Life Journal (Notre Dame)",
+"ch": "cultura",
+"tags": [
+"ensaio",
+"filosofia",
+"teologia",
+"byung-chul han"
+],
+"sum": "Robert Wyllie resenha o livro em que Han dialoga com Weil sobre atenção, vazio, silêncio e \"decriação\", e vê ali a costura entre o anseio cristão por transcendência e o vazio zen dos livros anteriores. O texto é de setembro de 2025, não é novidade, mas é a leitura crítica mais útil que achei: aponta um certo elitismo espiritual e pergunta se essa atenção cabe na vida de quem trabalha.",
+"ts": 1795794553672
+},
+{
 "id": "int-paris-photo-fotolivro-2026-11-27",
 "title": "Paris Photo 2026: o futuro da fotografia passa pelo fotolivro",
 "url": "https://www.itsnicethat.com/features/paris-photo-2026-photobooks-photography-spotlight-231126",
@@ -840,20 +1301,6 @@
 "mídia"
 ],
 "sum": "Ellis Tree conta, em 23 de novembro, que o trabalho mais vivo da feira estava nas bancas das editoras, não nas galerias: livros de Keisha Scarville, João Linneu, Julie Joubert e Zanele Muholi contando histórias íntimas em sequência. Importa porque o impresso segue sendo o lugar onde a imagem pessoal ganha tempo e montagem, e é uma boa fonte de referência de fotografia fora do algoritmo.",
-"ts": 1795794553672
-},
-{
-"id": "somesuch-trailer-de-livro-2026-11-27",
-"title": "A era do trailer de livro: a Somesuch Editions lança romances como se fossem filmes",
-"url": "https://www.itsnicethat.com/articles/somesuch-editions-book-trailers-film-publication-project-201026",
-"src": "It's Nice That",
-"ch": "cultura",
-"tags": [
-"radar",
-"mídia",
-"literatura"
-],
-"sum": "O braço editorial da produtora Somesuch encomenda a diretores pequenos filmes, que chama de \"blurbs visuais\", para apresentar seus romances a quem não entra em livraria; matéria de 21 de outubro. Importa porque abre um formato de encomenda para diretor, em que o filme traduz o tom de um texto em vez de vender um produto, e mostra produtora virando selo cultural.",
 "ts": 1795794553672
 },
 {
@@ -915,63 +1362,6 @@
 "ts": 1795776299630
 },
 {
-"id": "aeon-at-least-it-remembers-2026-11-26",
-"title": "At least it remembers: a criança e a IA como presença constante",
-"url": "https://aeon.co/essays/what-would-parenting-by-ai-look-like",
-"src": "Aeon",
-"ch": "cultura",
-"tags": [
-"radar",
-"ensaio",
-"tecnologia",
-"comportamento"
-],
-"sum": "O psicanalista Tom Wooldridge examina crianças para quem a IA é a presença mais estável da casa: ela pode servir de base segura, mas não é afetada pela criança, e falta a reciprocidade que forma uma pessoa. Importa para quem conta histórias porque a solidão acompanhada por máquina está virando experiência comum, e ainda quase não tem imagem.",
-"ts": 1795708189147
-},
-{
-"id": "aeon-why-anything-exists-2026-11-26",
-"title": "Why anything exists",
-"url": "https://aeon.co/essays/a-new-answer-to-why-there-is-something-rather-than-nothing",
-"src": "Aeon",
-"ch": "cultura",
-"tags": [
-"ensaio",
-"filosofia",
-"teologia"
-],
-"sum": "Andrew Brenner retoma a pergunta de Leibniz, por que há algo em vez de nada, e defende que um mundo vazio não seria tão simples quanto parece, porque ainda restariam verdades lógicas e matemáticas pedindo explicação. Ensaio de metafísica de 12 de novembro, com Deus entre as hipóteses levadas a sério.",
-"ts": 1795708189147
-},
-{
-"id": "attia-414-treino-de-forca-idade-2026-11-26",
-"title": "Treino de força com a idade: Peter Attia conversa com Jeff Cavaliere (#414)",
-"url": "https://peterattiamd.com/jeffcavaliere/",
-"src": "Peter Attia · The Drive",
-"ch": "cultura",
-"tags": [
-"saúde",
-"treino",
-"longevidade"
-],
-"sum": "Conversa longa sobre como ajustar a musculação a partir dos 40: menos volume inútil, escolha de exercícios que poupem articulação, e dor tratada com ajuste de carga em vez de repouso total. A base é a prática clínica de um fisioterapeuta e preparador (ex-New York Mets), não um estudo novo; vale como orientação de especialista.",
-"ts": 1795708189147
-},
-{
-"id": "dostoievski-noites-brancas-2026-11-26",
-"title": "Noites brancas em nova tradução direta do russo",
-"url": "https://ohoje.com/coluna/noites-brancas-a-obra-prima-lirica-de-dostoievski-em-nova-edicao/",
-"src": "O Hoje",
-"ch": "cultura",
-"tags": [
-"lançamento",
-"literatura",
-"dostoiévski"
-],
-"sum": "A Via Leitura (Grupo Edipro) lançou em 2026 uma edição da novela de 1848 traduzida do russo por Rafael Bonavina, da USP. É o Dostoiévski lírico e breve: quatro noites, um sonhador solitário e um amor que não se cumpre.",
-"ts": 1795708189147
-},
-{
 "id": "euromonitor-tendencias-consumo-2027-2026-11-26",
 "title": "Tendências globais de consumo 2027, segundo a Euromonitor",
 "url": "https://www.euromonitor.com/newsroom/press-releases/november-2026/global-consumer-trends-2027",
@@ -997,6 +1387,63 @@
 "byung-chul han"
 ],
 "sum": "Saiu no Brasil pela Crítica (Planeta) o volume com três conferências musicais que Han deu em 2023 em Leipzig, Porto e Lisboa, onde ele fala da música na sua obra e do amor. Livro curto, 144 páginas; neste ano a Vozes também publicou dele \"Sem respeito: uma crise social\".",
+"ts": 1795708189147
+},
+{
+"id": "aeon-why-anything-exists-2026-11-26",
+"title": "Why anything exists",
+"url": "https://aeon.co/essays/a-new-answer-to-why-there-is-something-rather-than-nothing",
+"src": "Aeon",
+"ch": "cultura",
+"tags": [
+"ensaio",
+"filosofia",
+"teologia"
+],
+"sum": "Andrew Brenner retoma a pergunta de Leibniz, por que há algo em vez de nada, e defende que um mundo vazio não seria tão simples quanto parece, porque ainda restariam verdades lógicas e matemáticas pedindo explicação. Ensaio de metafísica de 12 de novembro, com Deus entre as hipóteses levadas a sério.",
+"ts": 1795708189147
+},
+{
+"id": "aeon-at-least-it-remembers-2026-11-26",
+"title": "At least it remembers: a criança e a IA como presença constante",
+"url": "https://aeon.co/essays/what-would-parenting-by-ai-look-like",
+"src": "Aeon",
+"ch": "cultura",
+"tags": [
+"radar",
+"ensaio",
+"tecnologia",
+"comportamento"
+],
+"sum": "O psicanalista Tom Wooldridge examina crianças para quem a IA é a presença mais estável da casa: ela pode servir de base segura, mas não é afetada pela criança, e falta a reciprocidade que forma uma pessoa. Importa para quem conta histórias porque a solidão acompanhada por máquina está virando experiência comum, e ainda quase não tem imagem.",
+"ts": 1795708189147
+},
+{
+"id": "dostoievski-noites-brancas-2026-11-26",
+"title": "Noites brancas em nova tradução direta do russo",
+"url": "https://ohoje.com/coluna/noites-brancas-a-obra-prima-lirica-de-dostoievski-em-nova-edicao/",
+"src": "O Hoje",
+"ch": "cultura",
+"tags": [
+"lançamento",
+"literatura",
+"dostoiévski"
+],
+"sum": "A Via Leitura (Grupo Edipro) lançou em 2026 uma edição da novela de 1848 traduzida do russo por Rafael Bonavina, da USP. É o Dostoiévski lírico e breve: quatro noites, um sonhador solitário e um amor que não se cumpre.",
+"ts": 1795708189147
+},
+{
+"id": "attia-414-treino-de-forca-idade-2026-11-26",
+"title": "Treino de força com a idade: Peter Attia conversa com Jeff Cavaliere (#414)",
+"url": "https://peterattiamd.com/jeffcavaliere/",
+"src": "Peter Attia · The Drive",
+"ch": "cultura",
+"tags": [
+"saúde",
+"treino",
+"longevidade"
+],
+"sum": "Conversa longa sobre como ajustar a musculação a partir dos 40: menos volume inútil, escolha de exercícios que poupem articulação, e dor tratada com ajuste de carga em vez de repouso total. A base é a prática clínica de um fisioterapeuta e preparador (ex-New York Mets), não um estudo novo; vale como orientação de especialista.",
 "ts": 1795708189147
 },
 {
