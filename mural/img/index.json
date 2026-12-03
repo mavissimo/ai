@@ -5,7 +5,7 @@
 },
 "34-letras-n8-2026-11-29": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "aeon-at-least-it-remembers-2026-11-26": {
 "ok": true,
@@ -121,7 +121,79 @@
 },
 "euromonitor-tendencias-consumo-2027-2026-11-26": {
 "ok": false,
-"tries": 2
+"tries": 3
+},
+"fila-v1031580651": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1952354615-a88c04e86bbe5c88d44b5c97943f633f652ab50c5c85bc7e315c4e8e5b18312f-d?region=us"
+},
+"fila-v1045250198": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1968793558-57bc2bc2130a62ae2dc3144d5ae8a2a1a2744e968bf61d8c733aad04d50cc7c0-d?region=us"
+},
+"fila-v1137833782": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/2090380325-8fd9bf3caa4dff67c3c7b29b43462a042ae31e487b3ca28c6fd256a24f942573-d?region=us"
+},
+"fila-v172382028": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/578165080-ac316c08b742c5747a6343641b5046a0a589181e94c8bd14bde8eb521cace036-d?region=us"
+},
+"fila-v236457014": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/658603796-dd3be1f70555482adece8e8315b3dd8a0513375b60a85d5fdacba19985b8fc0b-d?region=us"
+},
+"fila-v272767519": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/704413056-525f33eeece478e0723bdac64ea0dfacfee9d9cc5a390d0e1f952cfd71cc1800-d?region=us"
+},
+"fila-v286400489": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/721300183-a92064fac4d4950fab13eb14277f4c2613dd3d568a4d52ab440389514af96c5b-d?region=us"
+},
+"fila-v286528534": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/849541952-4ed6b0e7f0f06591bc54d0d60ffd2c7d442864ca4b6039ae8cd7f9cc3b27b7d4-d?region=us"
+},
+"fila-v291658385": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/782418183-d07afbe56c1dc85882ba640961d8b7163263d5ca48ccf11b9afbee6961ede781-d?region=us"
+},
+"fila-v316559698": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/773789464-b19b390efc58657196dee751b8c073961865d6fa1041d251e2ea70074f93c734-d?region=us"
+},
+"fila-v323806831": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/767027821-7b7e111073926f1e5261002f15c260f6f27753064508c9fab536b79e4de7e044-d?region=us"
+},
+"fila-v371488972": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/833611136-56dcf61befdfdf2109bd0c7324a6f1decab28ebfce27fb8be41f9e8d9ace98ca-d?region=us"
+},
+"fila-v375615713": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/834438622-4eb21702f201a77faac656ce9248255d08c77db4a06822239ca702fb804f6400-d?region=us"
+},
+"fila-v427801778": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/906914613-2d99dff575502bc77f00ac8d1114fa275922b3cf5d9240c6dcb3738205835693-d?region=us"
+},
+"fila-v439737384": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/954132033-64cf180bd1c424878e8e4b6eba30aa695f4f85c81b8fceb1357c7af6c9cfaeff-d?region=us"
+},
+"fila-v460180629": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/963503083-a091607a18f87b649d6bd7b06194e12324686ce548e39b32eb6eddfed0884b8f-d?region=us"
+},
+"fila-v463696774": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/967246196-42a2f1590e86013bbd191f7d060973d7522fc41a574a5b17745fbfed0eb52313-d?region=us"
+},
+"fila-v917043526": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1811630512-34bb3b4f35a12fd6cce8f66b9cdea0d596990d195f5a05648e816243d8ea32f4-d?region=us"
 },
 "garimpo-ayia-easy-1203": {
 "ok": true,
@@ -169,15 +241,15 @@
 },
 "garimpo-young-fathers-toy-1203": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "goethe-anos-de-viagem-wilhelm-meister-2026-11-29": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "goethe-metamorfose-das-plantas-2026-11-30": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "han-tonalidade-pensamento-2026-11-26": {
 "ok": true,
@@ -213,7 +285,7 @@
 },
 "moretti-um-pais-distante-2026-11-30": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "nowness-even-if-you-dont-root-for-me-1127": {
 "ok": true,
@@ -289,6 +361,6 @@
 },
 "youtube-em-busca-do-mainstream-2026-11-30": {
 "ok": false,
-"tries": 2
+"tries": 3
 }
 }
