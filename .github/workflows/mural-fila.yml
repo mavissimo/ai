@@ -1,0 +1,31 @@
+name: Mural — fila do Vimeo
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["mural/fetch_fila.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  fila:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - run: python mural/fetch_fila.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mural/fila.json
+          if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+          git commit -m "Mural: fila dos showcases do Vimeo"
+          git pull --rebase
+          git push
