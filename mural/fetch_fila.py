@@ -61,8 +61,24 @@ try:
         locs = re.findall(r"<loc>([^<]+)</loc>", r.text)
         for l in locs:
             (queue if l.endswith(".xml") else urls).append(l.strip())
-    open(os.path.join(ROOT, "dl_urls.txt"), "w").write("\n".join(urls))
     print("dl urls", len(urls))
+    # filmes: entradas dos video-sitemaps, com data e imagem
+    films = []
+    for sm in [x for x in seen if "video-sitemap" in x]:
+        r = s.get(sm, timeout=30)
+        for blk in re.findall(r"<url>(.*?)</url>", r.text, re.S):
+            loc = re.search(r"<loc>([^<]+)</loc>", blk)
+            if not loc:
+                continue
+            lm = re.search(r"<lastmod>([^<]+)</lastmod>", blk)
+            img = re.search(r"<image:loc>([^<]+)</image:loc>", blk)
+            films.append((lm.group(1) if lm else "", loc.group(1).strip(), img.group(1).strip() if img else ""))
+    films.sort(reverse=True)
+    print("dl films", len(films))
+    for lm, loc, img in films[:600]:
+        slug = loc.rstrip("/").split("/")[-1]
+        t = re.sub(r"-+", " ", slug).strip().title()
+        out.append({"sc": "Directors' Library", "t": t, "u": "", "l": loc, "d": 0, "p": img})
 except Exception as e:
     print("dl erro", e)
 json.dump(out, open(os.path.join(ROOT, "fila.json"), "w"), ensure_ascii=False, indent=0)
