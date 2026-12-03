@@ -76,7 +76,7 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){retur
 function ok(u){return/^https:\/\//i.test(String(u||""))?String(u):""}
 function st(f){var o=rx[f.id]||{};return{r:o.r!==undefined?o.r:(f.r||0),s:o.s!==undefined?o.s:!!f.saved}}
 var best={};
-function srcs(f){var u=ok(f.url),l=[],m;if(best[f.id])l.push(best[f.id]);if(ok(f.img))l.push(f.img);if(!u)return l;
+function srcs(f){var u=ok(f.url),l=[],m;if(best[f.id])l.push(best[f.id]);if(/^[a-z0-9][a-z0-9-]*$/.test(String(f.id)))l.push("img/"+f.id+".jpg");if(ok(f.img))l.push(f.img);if(!u)return l;
   if((m=u.match(/vimeo\.com\/(?:.*\/)?(\d{6,})/)))l.push("https://vumbnail.com/"+m[1]+".jpg");
   if((m=u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})/)))l.push("https://i.ytimg.com/vi/"+m[1]+"/hqdefault.jpg");
   var e=encodeURIComponent(u);l.push("https://v1.opengraph.11ty.dev/"+e+"/opengraph/");l.push("https://api.microlink.io/?url="+e+"&embed=image.url");l.push("https://v1.screenshot.11ty.dev/"+e+"/opengraph/");l.push("https://image.thum.io/get/width/800/"+u);return l}
