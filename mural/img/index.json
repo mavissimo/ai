@@ -123,6 +123,46 @@
 "ok": false,
 "tries": 3
 },
+"fila-dl13e9469153": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2017-05-25-at-14.34.33.jpg"
+},
+"fila-dl1b6815c24e": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/01/Screen-Shot-2017-03-02-at-21.05.05.png"
+},
+"fila-dl3deded3cec": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/01/Screen-Shot-2016-12-16-at-14.47.59.jpg"
+},
+"fila-dl5324ed058d": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/01/Screen-Shot-2017-03-24-at-18.56.08.png"
+},
+"fila-dl8ecb632673": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/01/Screen-Shot-2017-01-31-at-18.32.06.jpg"
+},
+"fila-dl8f5f2bba64": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2017-05-26-at-15.28.27.jpg"
+},
+"fila-dla56319e59c": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/01/Screen-Shot-2017-04-08-at-13.25.39.png"
+},
+"fila-dlb2854c0e56": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2017-04-28-at-18.09.47.jpg"
+},
+"fila-dlbf75ad9595": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2017-05-30-at-22.32.33.jpg"
+},
+"fila-dlca8dc1e4f6": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/01/Screen-Shot-2017-04-13-at-16.31.12.png"
+},
 "fila-v1031580651": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/1952354615-a88c04e86bbe5c88d44b5c97943f633f652ab50c5c85bc7e315c4e8e5b18312f-d?region=us"
@@ -131,13 +171,25 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/1968793558-57bc2bc2130a62ae2dc3144d5ae8a2a1a2744e968bf61d8c733aad04d50cc7c0-d?region=us"
 },
+"fila-v1052229239": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1977184398-e813e7f57748e3876d5e9a93bdda536be2e0588502c695562dd25d782519fbbb-d?region=us"
+},
 "fila-v1137833782": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/2090380325-8fd9bf3caa4dff67c3c7b29b43462a042ae31e487b3ca28c6fd256a24f942573-d?region=us"
 },
+"fila-v1232179270": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/2207531881-0d71b99fa75168b54d3362f81ac220d0d19796e8e71b4199cb688c584b9279e0-d?region=us"
+},
 "fila-v172382028": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/578165080-ac316c08b742c5747a6343641b5046a0a589181e94c8bd14bde8eb521cace036-d?region=us"
+},
+"fila-v196180927": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/608585607-399596d69895185100479633a2dd02de2eddd9b9c1b81eccdc516e2b1e67da98-d?region=us"
 },
 "fila-v236457014": {
 "ok": true,
@@ -159,6 +211,10 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/782418183-d07afbe56c1dc85882ba640961d8b7163263d5ca48ccf11b9afbee6961ede781-d?region=us"
 },
+"fila-v315291660": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/757028332-ee29e57c482f5f3a3ea5727c4dce950373a3fd0cf565747d90af7708c035010e-d?region=us"
+},
 "fila-v316559698": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/773789464-b19b390efc58657196dee751b8c073961865d6fa1041d251e2ea70074f93c734-d?region=us"
@@ -179,6 +235,10 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/906914613-2d99dff575502bc77f00ac8d1114fa275922b3cf5d9240c6dcb3738205835693-d?region=us"
 },
+"fila-v438379368": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/924706585-e8276972ba70d966ad4190295e2fff4dbda61c0bd48ba9f85709de95dece543d-d?region=us"
+},
 "fila-v439737384": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/954132033-64cf180bd1c424878e8e4b6eba30aa695f4f85c81b8fceb1357c7af6c9cfaeff-d?region=us"
@@ -191,9 +251,37 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/967246196-42a2f1590e86013bbd191f7d060973d7522fc41a574a5b17745fbfed0eb52313-d?region=us"
 },
+"fila-v471006130": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/980089499-57ef07437d6eeb0335cff4a2f986d120acde43dd05dd47a8cf295f036c6db31d-d?region=us"
+},
+"fila-v521750894": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1080673273-a469070807250bea0e0816ca94d4a78cb1e66c5e7a27970ff9590c6764a60bfc-d?region=us"
+},
+"fila-v59edbec970": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/2214028871-7c37f0cb4ca8a530827dd9db0d259d6f256358995f2342e1c877158e4d6b58d0-d?region=us"
+},
+"fila-v723594658": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1584610460-6572643538792167e59445796933a27afeafe21e9025f8025b17697819c18bf4-d?region=us"
+},
+"fila-v741834838": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1492766203-3c82c0e51668bc3e30a65fe16424c5a5a9f6cefad38e69ad342d1b4f450f148c-d?region=us"
+},
+"fila-v760277770": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1526901660-b5fcdf3265afc999d90436da2596e55ec5f308379b1d87f7166a53e43aa7410a-d?region=us"
+},
 "fila-v917043526": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/1811630512-34bb3b4f35a12fd6cce8f66b9cdea0d596990d195f5a05648e816243d8ea32f4-d?region=us"
+},
+"fila-ve9a896d30b": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1184417711-09b67e20ee56f893d5eb3b20c147c177c7469110ebafbf85aadd15fec88ef94d-d?region=us"
 },
 "garimpo-ayia-easy-1203": {
 "ok": true,
@@ -241,7 +329,7 @@
 },
 "garimpo-young-fathers-toy-1203": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "goethe-anos-de-viagem-wilhelm-meister-2026-11-29": {
 "ok": false,
