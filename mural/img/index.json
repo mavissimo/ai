@@ -5,7 +5,7 @@
 },
 "34-letras-n8-2026-11-29": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "aeon-at-least-it-remembers-2026-11-26": {
 "ok": true,
@@ -121,15 +121,63 @@
 },
 "euromonitor-tendencias-consumo-2027-2026-11-26": {
 "ok": false,
+"tries": 2
+},
+"garimpo-ayia-easy-1203": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1709943387-c3b8fd2c616408fce487a72588ce4529a082c53072bdc09c392aa422d23872a8-d?f=webp&region=us"
+},
+"garimpo-beach-at-the-end-of-the-party-1203": {
+"ok": true,
+"src": "https://www.datocms-assets.com/156916/1764261879-bateotp-hero-frame.jpeg?auto=format&fit=max&w=1200"
+},
+"garimpo-beside-april-1203": {
+"ok": true,
+"src": "https://www.onepointfour.co/wp-content/uploads/2021/11/036a1c1f-e225-ec11-aaaa-06685e255467.jpg"
+},
+"garimpo-fardosa-1203": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1151437822-f5386343eebe65d476a0e39de62820a4868fab738b3f2f59d7a4f1229d431a7b-d?f=webp&region=us"
+},
+"garimpo-hard-rain-1203": {
+"ok": true,
+"src": "https://tv.booooooom.com/wp-content/uploads/2018/05/li.jpg"
+},
+"garimpo-mette-van-gogh-1203": {
+"ok": true,
+"src": "https://www.onepointfour.co/wp-content/uploads/2024/03/8351bdc5-12b6-ee11-ac6f-0606526c02ab.jpg"
+},
+"garimpo-mr-martyr-1203": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/635122664-2d25aed84a47f2772138ed83ba46f5a48ab291d3c90962bca788304bca3a9f78-d?f=webp&region=us"
+},
+"garimpo-outta-my-head-1203": {
+"ok": true,
+"src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/001.png?itok=tSK8s37d"
+},
+"garimpo-penny-the-wish-1203": {
+"ok": true,
+"src": "https://www.onepointfour.co/wp-content/uploads/2022/11/Screenshot-2022-11-07-at-20.53.34.jpg"
+},
+"garimpo-truth-takes-a-journalist-1203": {
+"ok": true,
+"src": "https://www.onepointfour.co/wp-content/uploads/2021/11/00b840fe-e025-ec11-aaaa-06685e255467.jpg"
+},
+"garimpo-volvo-little-things-1203": {
+"ok": true,
+"src": "https://images.slatecdn.net/antMHLQ7cBpCZv8Rdl2GcMW6JonKh4Gauplsqobdftk/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy8zMjQ4M2E0MC05/NTlmLTRjY2EtOWY0/OS1lZmVlZTJkMzA4/ZWYvc2NyZWVuc2hv/dC0yMDIzLTA2LTE5/LWF0LTExLjA2LjU1/LnBuZw?v=1&quality=70&format=jpeg"
+},
+"garimpo-young-fathers-toy-1203": {
+"ok": false,
 "tries": 1
 },
 "goethe-anos-de-viagem-wilhelm-meister-2026-11-29": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "goethe-metamorfose-das-plantas-2026-11-30": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "han-tonalidade-pensamento-2026-11-26": {
 "ok": true,
@@ -165,7 +213,7 @@
 },
 "moretti-um-pais-distante-2026-11-30": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "nowness-even-if-you-dont-root-for-me-1127": {
 "ok": true,
@@ -241,6 +289,6 @@
 },
 "youtube-em-busca-do-mainstream-2026-11-30": {
 "ok": false,
-"tries": 1
+"tries": 2
 }
 }
