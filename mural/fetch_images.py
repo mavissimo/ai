@@ -82,6 +82,9 @@ def fetch(src, dest):
 def main():
     os.makedirs(IMG, exist_ok=True)
     feed = json.load(open(os.path.join(ROOT, "feed.json"), encoding="utf-8"))
+    nxt = os.path.join(ROOT, "fila_next.json")
+    if os.path.exists(nxt):
+        feed = {"items": list(feed.get("items", [])) + list(json.load(open(nxt, encoding="utf-8")).get("items", []))}
     idx_path = os.path.join(IMG, "index.json")
     idx = json.load(open(idx_path, encoding="utf-8")) if os.path.exists(idx_path) else {}
     done = 0

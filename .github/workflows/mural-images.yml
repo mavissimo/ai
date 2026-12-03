@@ -3,7 +3,7 @@ name: Mural — imagens
 on:
   push:
     branches: [main]
-    paths: ["mural/feed.json", "mural/fetch_images.py", ".github/workflows/mural-images.yml"]
+    paths: ["mural/feed.json", "mural/fila_next.json", "mural/fetch_images.py", ".github/workflows/mural-images.yml"]
   workflow_dispatch:
 
 permissions:
