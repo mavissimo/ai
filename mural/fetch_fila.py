@@ -6,7 +6,8 @@ link, duração e miniatura de cada vídeo.
 import json, os, sys
 import requests
 
-SHOWCASES = ["9674661", "4952892", "9685062"]
+SHOWCASES = ["9674661", "4952892", "9685062", "9329224"]
+VIDEOS = ["1052229239", "275803520"]
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
@@ -33,5 +34,36 @@ for sid in SHOWCASES:
         nxt = (j.get("paging") or {}).get("next")
         url = "https://api.vimeo.com" + nxt if nxt else None
         n += 1
+for vid in VIDEOS:
+    d = s.get("https://api.vimeo.com/videos/%s?fields=name,link,user.name,duration,pictures.base_link" % vid, headers={"Authorization": "jwt " + tok}, timeout=30)
+    print("video", vid, d.status_code)
+    if d.ok:
+        v = d.json()
+        out.append({"sc": "Avulsos", "t": v.get("name"), "u": (v.get("user") or {}).get("name"), "l": v.get("link") or "https://vimeo.com/" + vid,
+                    "d": v.get("duration"), "p": (v.get("pictures") or {}).get("base_link")})
+
+# Directors' Library: lista os filmes pelo sitemap do site
+import re, xml.etree.ElementTree as ET
+dl = []
+try:
+    seen = set()
+    queue = ["https://www.directorslibrary.com/sitemap.xml"]
+    urls = []
+    while queue and len(seen) < 30:
+        u = queue.pop(0)
+        if u in seen:
+            continue
+        seen.add(u)
+        r = s.get(u, timeout=30)
+        print("dl sitemap", u, r.status_code, len(r.text))
+        if not r.ok:
+            continue
+        locs = re.findall(r"<loc>([^<]+)</loc>", r.text)
+        for l in locs:
+            (queue if l.endswith(".xml") else urls).append(l.strip())
+    open(os.path.join(ROOT, "dl_urls.txt"), "w").write("\n".join(urls))
+    print("dl urls", len(urls))
+except Exception as e:
+    print("dl erro", e)
 json.dump(out, open(os.path.join(ROOT, "fila.json"), "w"), ensure_ascii=False, indent=0)
 print("total", len(out))
