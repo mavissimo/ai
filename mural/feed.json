@@ -1,6 +1,210 @@
 {
-"updated": "04/12 16:17",
+"updated": "04/12 16:33",
 "items": [
+{
+"id": "garimpo-va-creativity-1204",
+"title": "V&A, Creativity. It's What Makes Us, Georgia Hudson",
+"url": "https://www.onepointfour.co/entries/georgia-hudson-creativity-its-what-makes-us/",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Georgia Hudson",
+"V&A",
+"manequim"
+],
+"sum": "Um manequim ganha vida e percorre o prédio do V&A em Cromwell Road, parando diante de moda, joias, fotografia e escultura.",
+"onde": "",
+"ts": 1796412725314,
+"img": "https://www.onepointfour.co/wp-content/uploads/2022/11/e8cfd574-a633-ed11-aba9-063d7060e829.jpeg"
+},
+{
+"id": "garimpo-severance-main-title-1204",
+"title": "Severance, abertura, Oliver Latta",
+"url": "https://www.artofthetitle.com/title/severance/",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Oliver Latta",
+"extraweg",
+"title sequence"
+],
+"sum": "Corpos em 3D derretem por paredes e móveis, caem de uma xícara de café e viram balão, num estacionamento com neve e corredores corporativos estéreis.",
+"onde": "",
+"ts": 1796412725313,
+"img": "https://www.artofthetitle.com/assets/sm/upload/mp/fn/id/9l/s_t.png?k=37cdd235ba"
+},
+{
+"id": "garimpo-earth-mama-1204",
+"title": "Earth Mama, Savanah Leaf",
+"url": "https://a24films.com/films/earth-mama",
+"src": "A24",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Savanah Leaf",
+"A24",
+"Bay Area"
+],
+"sum": "Longa de estreia de Savanah Leaf: uma mãe grávida na Bay Area luta para recuperar os dois filhos do sistema de adoção, com o rosto dela no centro do quadro.",
+"onde": "",
+"ts": 1796412725312,
+"img": "https://a24films.com/films/earth-mama/og-image"
+},
+{
+"id": "garimpo-train-dreams-1204",
+"title": "Train Dreams (trailer), Clint Bentley",
+"url": "https://www.netflix.com/tudum/videos/watch-the-train-dreams-trailer",
+"src": "Netflix Tudum",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Clint Bentley",
+"Adolpho Veloso",
+"Joel Edgerton"
+],
+"sum": "Fotografia de Adolpho Veloso para a vida inteira de um lenhador no oeste americano, com Joel Edgerton e Felicity Jones entre floresta e ferrovia.",
+"onde": "Netflix",
+"ts": 1796412725311,
+"img": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQaF_uAgzOSfxF4Pcrqq9aue7vyo9SrD4ZDjs1FSbiRHJ1xT_M04EiZOWK06xq-duJ1NhM7nEPUihl1NRNoaAGYQbB6TKZaQ44pPpDmDde4hs7yIc2NLDlcRD3Tq0iPzN_slyYcxEgzK47ad4R7_nxThA_Xc.jpg?r=002"
+},
+{
+"id": "garimpo-zion-1204",
+"title": "Zion, Floyd Russ",
+"url": "https://media.netflix.com/en/only-on-netflix/80239831",
+"src": "Netflix",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Floyd Russ",
+"Zion Clark",
+"anamórfico"
+],
+"sum": "Retrato de um lutador nascido sem pernas, filmado em Alexa com lentes anamórficas, muito steadicam e quase nenhuma luz artificial.",
+"onde": "Netflix",
+"ts": 1796412725310,
+"img": "https://dnm.nflximg.net/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZnBSF3cXrT5fzindI1vnR5nAw13l-yUCSzZiGsq4HcADs_9ikQ3fUIyGY9RwBSi9788vpOiuNI0RjRS9K4qxIk6kjrudN4alWHr.jpg?r=8eb"
+},
+{
+"id": "garimpo-limbo-1204",
+"title": "LIMBO, Eliot Rausch",
+"url": "https://vimeo.com/35672609",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Eliot Rausch",
+"handycam",
+"imigração"
+],
+"sum": "Três estudantes sem documentos filmam a própria vida por três meses com uma handycam pequena, e a imagem crua deles vira o filme.",
+"onde": "Vimeo",
+"ts": 1796412725309,
+"img": "https://i.vimeocdn.com/video/304346777-9f4ba8fff053357bac811f2d67afa62478e13c5c194bb359a596bf7aec7bd7d7-d?f=webp&region=us"
+},
+{
+"id": "garimpo-process-sampha-1204",
+"title": "Sampha, Process, Kahlil Joseph",
+"url": "https://mubi.com/en/us/films/sampha-process",
+"src": "MUBI",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Kahlil Joseph",
+"Sampha",
+"luto"
+],
+"sum": "37 minutos entre Morden e Freetown: Sampha num Rhodes dentro de um coreto pichado no frio, surfistas como guias espirituais e danças em círculo, dedicado à mãe dele.",
+"onde": "MUBI",
+"ts": 1796412725308,
+"img": "https://images.mubicdn.net/images/film/164947/cache-225607-1745493781/image-w1280.jpg"
+},
+{
+"id": "garimpo-tennis-oranges-1204",
+"title": "Tennis, Oranges, Sean Pecknold",
+"url": "https://www.shortoftheweek.com/2026/07/02/tennis-oranges/",
+"src": "Short of the Week",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Sean Pecknold",
+"stop-motion",
+"luz naturalista"
+],
+"sum": "Stop-motion filmado como live action: um aspirador robô percorre corredores vazios e um coelho repete a rotina, com sets grandes, profundidade de campo funda e câmera que se move devagar.",
+"onde": "",
+"ts": 1796412725307,
+"img": "https://www.shortoftheweek.com/wp-content/uploads/2026/07/TENNIS_ORANGES_SEAN_PECKNOLD_04.jpeg"
+},
+{
+"id": "garimpo-ordinary-victories-1204",
+"title": "Jacques, Ordinary Victories, Pantera",
+"url": "https://www.promonews.tv/videos/2022/04/13/jacques-ordinary-victories-pantera/75148",
+"src": "Promonews",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Pantera",
+"Jacques",
+"absurdo"
+],
+"sum": "Nove minutos em capítulos: a cabeça do músico se abre, ele anda por Paris, entra no bolso da própria calça e termina numa cova rasa.",
+"onde": "",
+"ts": 1796412725306,
+"img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Jacques%20%27Ordinary%20Victories%27%20by%20Pantera.jpg?itok=8gRt3r-y"
+},
+{
+"id": "garimpo-heartbeats-1204",
+"title": "Amason, Heartbeats (Hjärtebarnsfonden), Marcus Ibanez",
+"url": "https://musebyclios.com/music/powered-by-a-1-year-olds-heartbeat-this-music-video-raises-awareness-of-heart-defects/",
+"src": "Muse by Clios",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Marcus Ibanez",
+"Amason",
+"preto e branco"
+],
+"sum": "Em parte preto e branco, um menino com a cicatriz no peito dança sozinho num cruzamento enquanto lembranças da vida dele piscam em volta, até cair e o filme cortar para o batimento gravado em estúdio.",
+"onde": "",
+"ts": 1796412725305,
+"img": "https://cdn.musebyclios.com/wp-content/uploads/2024/06/11195611/Amason-X-Dante-hed-2020.jpg"
+},
+{
+"id": "garimpo-explore-your-story-1204",
+"title": "Coach, Explore Your Story, Marcus Ibanez",
+"url": "https://shots.net/news/view/explore-your-story-with-coach",
+"src": "Shots",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Marcus Ibanez",
+"Coach",
+"efeito prático"
+],
+"sum": "Elle Fanning vira páginas e entra nas paisagens de Razão e Sensibilidade, com luz que muda, páginas voando e um elevador mágico, tudo feito na câmera em Londres; fotografia de Patrick Golan.",
+"onde": "",
+"ts": 1796412725304,
+"img": "https://images.slatecdn.net/9xa-FvbhBw8YqQOj17OFR46aQo6tzVHWCaJF4HPerXU/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11cy13ZXN0LTEuYW1hemonYXdzLmNvbS9tZWRpYS11cy13ZXN0c2xhdGVhcHBjb20vc2hvdHNtYWcvcHJvZHVjdGlvbi9jbGlwcy81ZmQxZmU0Mi01YzFiLTRiNjMtYjk5MC0xZDgwY2I1NmE5MDAvZXhwbG9yZS15b3VyLXN0b3J5LXN0aWxsLTEuanBlZw?v=1&quality=70&format=jpeg"
+},
+{
+"id": "garimpo-berghain-1204",
+"title": "Rosalía com Björk e Yves Tumor, Berghain, CANADA (Nicolás Méndez)",
+"url": "https://www.promonews.tv/videos/2025/10/28/rosal%C3%ADa-ft-bj%C3%B6rk-yves-tumor-berghain-nicol%C3%A1s-m%C3%A9ndez/93015",
+"src": "Promonews",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"CANADA",
+"Rosalía",
+"orquestra"
+],
+"sum": "Rosalía passa roupa, limpa a casa e anda de ônibus em Varsóvia com uma orquestra inteira atrás dela, até o apartamento virar uma floresta com bichos quando Björk entra.",
+"onde": "",
+"ts": 1796412725303,
+"img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/BERGHAIN_ROSALIA_CANADA_FF%20%2810-01-45-20%29_0.png?itok=NG5Ezuls"
+},
 {
 "id": "garimpo-en-passant-readers-jacket-2026-12-04",
 "title": "En Passant, a marca paralela dos sócios da J. Mueser",
