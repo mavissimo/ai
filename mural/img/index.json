@@ -383,6 +383,10 @@
 "ok": true,
 "src": "https://cdn.booooooom.com/wp-content/uploads/2015/04/eliot-rausch.jpg"
 },
+"garimpo-en-passant-readers-jacket-2026-12-04": {
+"ok": true,
+"src": "https://www.permanentstyle.com/wp-content/uploads/2026/10/THE_ANTHOLOGY_JUNE_26_L120-copy-400x258.jpg"
+},
 "garimpo-estrella-damm-amor-a-primera-vista-1203": {
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2021/11/6f63a3da-6815-ec11-aaaa-06685e255467.jpeg"
@@ -625,15 +629,23 @@
 },
 "laib-polen-de-pinheiro-2026-12-04": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "lewerentz-klippan-2026-12-03": {
 "ok": true,
 "src": "https://i0.wp.com/archeyes.com/wp-content/uploads/2023/09/The-Church-of-St-Peter-in-Klippan-by-Sigurd-Lewerentz-ArchEyes-hao-chen-4.jpg?fit=1000%2C786&ssl=1"
 },
+"look-anderson-sheppard-haberdashery-2026-12-04": {
+"ok": true,
+"src": "https://therake.com/media/blog/anderson-sheppard-the-rake-photograph-1.jpg"
+},
 "look-drakes-return-to-tailoring-2026-12-04": {
 "ok": true,
 "src": "https://us.drakes.com/cdn/shop/articles/BacktoSchool_Layout_1200x1200.jpg?v=1694682112"
+},
+"look-handred-inverno-barroco-2026-12-04": {
+"ok": true,
+"src": "https://forbes.com.br/wp-content/uploads/2026/04/life_handred-capa-1200x675.jpg"
 },
 "look-joao-pimenta-spfw-n61-2026-12-04": {
 "ok": true,
@@ -642,6 +654,14 @@
 "look-lucas-leao-riofw-2026-12-04": {
 "ok": true,
 "src": "https://images.elle.com.br/2026/04/lucas_leao_03_riofw_26_004-scaled-1-1240x1680.jpg"
+},
+"look-ps-moodboard-inverno-2026-12-04": {
+"ok": true,
+"src": "https://www.permanentstyle.com/wp-content/uploads/2025/10/7a227ddad15554d2b89a651b045fda45-467x700.jpg"
+},
+"look-ricardo-almeida-raizes-2026-12-04": {
+"ok": true,
+"src": "https://forbes.com.br/wp-content/uploads/2026/08/Life_Ricardo-Almeida-1200x675.jpg"
 },
 "look-rl-icons-tweed-2026-12-04": {
 "ok": true,
@@ -657,7 +677,7 @@
 },
 "medium-le-corbusier-desonesto-2026-12-04": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "minotauro-zviaguintsev-estreia-2026-12-02": {
 "ok": true,
@@ -777,7 +797,7 @@
 },
 "tolstoi-quanta-terra-2026-12-04": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "tomie-ohtake-o-sol-daqui-2026-12-04": {
 "ok": true,
