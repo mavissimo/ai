@@ -595,6 +595,14 @@
 "ok": true,
 "src": "https://churchlifejournal.nd.edu/assets/630111/1200x/1900px_simone_weil_streetart.jpg"
 },
+"historia-na-estica-hanayra-negreiros-2026-12-04": {
+"ok": true,
+"src": "https://images.elle.com.br/2022/08/gcJaPQEM-origin-752.jpg"
+},
+"historia-sprezzatura-socrates-toga-2026-12-04": {
+"ok": true,
+"src": "https://philosophersmag.com/wp-content/uploads/2018/03/elegance_2.jpg"
+},
 "int-design-solidao-pertencimento-2026-11-27": {
 "ok": true,
 "src": "https://m.itsnicethat.com/original_images/pov_graphic_design_helped_monetise_loneliness_hero.png?class=w1440"
@@ -617,11 +625,27 @@
 },
 "laib-polen-de-pinheiro-2026-12-04": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "lewerentz-klippan-2026-12-03": {
 "ok": true,
 "src": "https://i0.wp.com/archeyes.com/wp-content/uploads/2023/09/The-Church-of-St-Peter-in-Klippan-by-Sigurd-Lewerentz-ArchEyes-hao-chen-4.jpg?fit=1000%2C786&ssl=1"
+},
+"look-drakes-return-to-tailoring-2026-12-04": {
+"ok": true,
+"src": "https://us.drakes.com/cdn/shop/articles/BacktoSchool_Layout_1200x1200.jpg?v=1694682112"
+},
+"look-joao-pimenta-spfw-n61-2026-12-04": {
+"ok": true,
+"src": "https://forbes.com.br/wp-content/uploads/2026/10/Life_joao-pimenta-1200x675.jpg"
+},
+"look-lucas-leao-riofw-2026-12-04": {
+"ok": true,
+"src": "https://images.elle.com.br/2026/04/lucas_leao_03_riofw_26_004-scaled-1-1240x1680.jpg"
+},
+"look-rl-icons-tweed-2026-12-04": {
+"ok": true,
+"src": "https://www.ralphlauren.com/on/demandware.static/-/Library-Sites-RalphLauren_NA_Library/default/dwca743a8b/rlmag/images/Magazine-Issues/2020/09-Sept/tweed-rl-icons-hero_crop_articlehero_large.jpg"
 },
 "marder-pensar-planta-2026-11-28": {
 "ok": true,
@@ -633,7 +657,7 @@
 },
 "medium-le-corbusier-desonesto-2026-12-04": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "minotauro-zviaguintsev-estreia-2026-12-02": {
 "ok": true,
@@ -753,7 +777,7 @@
 },
 "tolstoi-quanta-terra-2026-12-04": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "tomie-ohtake-o-sol-daqui-2026-12-04": {
 "ok": true,
