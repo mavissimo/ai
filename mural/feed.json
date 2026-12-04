@@ -1,6 +1,112 @@
 {
-"updated": "04/12 16:33",
+"updated": "04/12 17:53",
 "items": [
+{
+"id": "historia-anatomia-alfaiataria-napolitana-2026-12-04",
+"title": "História e anatomia da alfaiataria napolitana",
+"url": "https://therake.com/default/stories/the-history-and-anatomy-of-neapolitan-tailoring",
+"src": "The Rake",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"história",
+"nápoles",
+"spalla camicia",
+"rubinacci"
+],
+"sum": "Christian Barker vai da confraria de alfaiates do século XIV a Vincenzo Attolini, que nos anos 30 desmontou o paletó inglês na casa Rubinacci. Bom glossário: spalla camicia, barchetta, bolso pignata, três botões rolando para dois. Material direto para um vídeo sobre leveza como ideia.",
+"onde": "The Rake (artigo online)",
+"ts": 1796417519141,
+"img": "https://therake.com/media/blog/Featured_image_1920x1080_3__3.png"
+},
+{
+"id": "look-ethan-newton-brycelands-2026-12-04",
+"title": "O que aprender com Ethan Newton, da Bryceland's",
+"url": "https://articlesofstyle.com/blogs/news/what-you-can-learn-from-ethandesu",
+"src": "Articles of Style",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"bryceland's",
+"linho",
+"camisa western"
+],
+"sum": "Terno marrom de linho com lenço branco e acessórios tan, calça de alfaiataria com jaqueta Lee Westerner vintage, Solaro e denim cru gastos. Observe a mistura de xadrez, listra e paisley controlada por escala e cor: é a ponte entre o western e a alfaiataria dos anos 40 que está no seu guarda-roupa.",
+"onde": "Articles of Style; Bryceland's em Tóquio e Londres e loja online",
+"ts": 1796417519140
+},
+{
+"id": "look-rashid-silvera-polo-1990-2026-12-04",
+"title": "Rashid Silvera nas campanhas Polo de 1990 e 1991",
+"url": "https://www.ralphlauren.com/rlmag/RalphLauren-Style-Polo-Rashid-Silvera.html",
+"src": "RL Magazine",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"ralph lauren",
+"arquivo",
+"tweed"
+],
+"sum": "Professor de escola em Scarsdale que virou rosto da Polo em 1990. Nas fotos de arquivo, observe o blazer com punho funcional, a gravata borboleta e o tweed e tartan usados com naturalidade de quem veste aquilo há décadas: é sprezzatura de verdade, sem pose.",
+"onde": "RL Magazine; acervo Polo e Purple Label em brechós e no site da Ralph Lauren",
+"ts": 1796417519139,
+"img": "https://www.ralphlauren.com/on/demandware.static/-/Library-Sites-RalphLauren_NA_Library/default/dwc9e66e60/rlmag/images/Magazine-Issues/2021/01-Jan/rashid-hero_crop_articlehero_large.jpg"
+},
+{
+"id": "garimpo-dod-alfaiataria-2026-12-04",
+"title": "DOD Alfaiataria, Pinheiros: a calça como peça principal",
+"url": "https://elle.com.br/moda/mindse7-e-dod-alfaiataria-unem-forcas-em-nova-collab",
+"src": "Elle Brasil",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"garimpo",
+"calça ampla",
+"sob medida",
+"são paulo"
+],
+"sum": "Marca paulistana de Jubba Sam, ex-vendedor de Ellus e Forum, que começou fazendo a roupa que não achava. A calça de perna ampla é o carro-chefe e há sob medida com a equipe do alfaiate Toninho. Puxa mais para o urbano que para o clássico, então vale olhar só as calças.",
+"onde": "Loja própria em Pinheiros, São Paulo; Instagram da marca",
+"ts": 1796417519138
+},
+{
+"id": "look-ricardo-almeida-blazer-desestruturado-2026-12-04",
+"title": "Ricardo Almeida e o blazer sem entretela",
+"url": "https://forbes.com.br/forbes-life/2026/11/a-aposta-de-ricardo-almeida-para-a-alfaiataria-masculina-e-conforto/",
+"src": "Forbes Brasil",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"blazer desestruturado",
+"sob medida",
+"ricardo almeida"
+],
+"sum": "O que observar: ombro sem enchimento rígido e sem entretela densa, meio forro em jacquard paisley. É a lógica napolitana aplicada por um alfaiate paulistano; no sob medida dá para pedir manga e comprimento certos para 1,89 m.",
+"onde": "Studio Ricardo Almeida, Cidade Matarazzo, São Paulo (sob medida com agendamento)",
+"ts": 1796417519137,
+"img": "https://forbes.com.br/wp-content/uploads/2026/11/life_ricardo-almeida-1-1200x675.jpg"
+},
+{
+"id": "look-carnan-verao-2027-niemeyer-2026-12-04",
+"title": "Carnan verão 2027: workwear com faixa na cintura e Niemeyer",
+"url": "https://elle.com.br/desfiles/carnan-verao-2027",
+"src": "Elle Brasil",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"carnan",
+"workwear",
+"risca de giz"
+],
+"sum": "Repare como a Carnan põe a faixa de cintura da alfaiataria sobre jaquetas pesadas de trabalho, e o jacquard com risca de giz que lembra o Copan. Bermuda de alfaiataria e de camurça mostram o caminho para o calor sem perder a forma.",
+"onde": "Loja Carnan em Pinheiros, São Paulo, e site da marca",
+"ts": 1796417519136,
+"img": "https://images.elle.com.br/2026/09/verao-2027_carnan_lb_035-620x827.jpg"
+},
 {
 "id": "garimpo-va-creativity-1204",
 "title": "V&A, Creativity. It's What Makes Us, Georgia Hudson",
