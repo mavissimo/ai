@@ -383,6 +383,10 @@
 "ok": true,
 "src": "https://www.nowness.com/media/vcfhnej3/der-mann-und-sein-haus-kriti-dale.jpg"
 },
+"garimpo-dod-alfaiataria-2026-12-04": {
+"ok": true,
+"src": "https://images.elle.com.br/2022/08/m0sN7UOs-origin-1304-768x1024.jpg"
+},
 "garimpo-earth-mama-1204": {
 "ok": true,
 "src": "https://a24films.com/films/earth-mama/og-image"
@@ -401,7 +405,7 @@
 },
 "garimpo-explore-your-story-1204": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "garimpo-fardosa-1203": {
 "ok": true,
@@ -647,6 +651,10 @@
 "ok": true,
 "src": "https://churchlifejournal.nd.edu/assets/630111/1200x/1900px_simone_weil_streetart.jpg"
 },
+"historia-anatomia-alfaiataria-napolitana-2026-12-04": {
+"ok": true,
+"src": "https://therake.com/media/blog/Featured_image_1920x1080_3__3.png"
+},
 "historia-na-estica-hanayra-negreiros-2026-12-04": {
 "ok": true,
 "src": "https://images.elle.com.br/2022/08/gcJaPQEM-origin-752.jpg"
@@ -687,9 +695,17 @@
 "ok": true,
 "src": "https://therake.com/media/blog/anderson-sheppard-the-rake-photograph-1.jpg"
 },
+"look-carnan-verao-2027-niemeyer-2026-12-04": {
+"ok": true,
+"src": "https://images.elle.com.br/2026/09/verao-2027_carnan_lb_035-620x827.jpg"
+},
 "look-drakes-return-to-tailoring-2026-12-04": {
 "ok": true,
 "src": "https://us.drakes.com/cdn/shop/articles/BacktoSchool_Layout_1200x1200.jpg?v=1694682112"
+},
+"look-ethan-newton-brycelands-2026-12-04": {
+"ok": false,
+"tries": 1
 },
 "look-handred-inverno-barroco-2026-12-04": {
 "ok": true,
@@ -706,6 +722,14 @@
 "look-ps-moodboard-inverno-2026-12-04": {
 "ok": true,
 "src": "https://www.permanentstyle.com/wp-content/uploads/2025/10/7a227ddad15554d2b89a651b045fda45-467x700.jpg"
+},
+"look-rashid-silvera-polo-1990-2026-12-04": {
+"ok": true,
+"src": "https://www.ralphlauren.com/on/demandware.static/-/Library-Sites-RalphLauren_NA_Library/default/dwc9e66e60/rlmag/images/Magazine-Issues/2021/01-Jan/rashid-hero_crop_articlehero_large.jpg"
+},
+"look-ricardo-almeida-blazer-desestruturado-2026-12-04": {
+"ok": true,
+"src": "https://forbes.com.br/wp-content/uploads/2026/11/life_ricardo-almeida-1-1200x675.jpg"
 },
 "look-ricardo-almeida-raizes-2026-12-04": {
 "ok": true,
