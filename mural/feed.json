@@ -1,6 +1,77 @@
 {
-"updated": "03/12 23:06",
+"updated": "04/12 08:07",
 "items": [
+{
+"id": "achado-east-of-wall-beecroft-1204",
+"title": "East of Wall",
+"url": "https://www.sonyclassics.com/film/eastofwall/",
+"src": "Sony Pictures Classics · Kate Beecroft",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"longa",
+"documentário",
+"cavalo",
+"luz natural"
+],
+"sum": "Longa de estreia de Kate Beecroft, híbrido de documentário e ficção nas Badlands de Dakota do Sul: Tabatha Zimiga, treinadora de cavalos, faz o próprio papel ao lado de Scoot McNairy e Jennifer Ehle. Prêmio do público no Sundance 2025. Serve como referência de documentário com tratamento de cinema: não atores, luz natural, cavalos e o luto dentro do trabalho manual.",
+"onde": "Netflix (EUA, desde fev/2026); disponibilidade no Brasil a confirmar",
+"ts": 1796381768380,
+"img": "https://www.sonyclassics.com/assets/img/films/eastofwall/photos/large/1.jpg"
+},
+{
+"id": "achado-all-of-this-unreal-time-1204",
+"title": "All of This Unreal Time",
+"url": "https://www.tribecafilm.com/films/all-of-this-unreal-time-2022",
+"src": "Tribeca · Aoife McArdle",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"curta",
+"monólogo",
+"Aoife McArdle",
+"melancolia"
+],
+"sum": "Curta de 24 minutos de Aoife McArdle (Smuggler) com Cillian Murphy, texto de Max Porter, música de Jon Hopkins e dos irmãos Dessner, fotografia de Nanu Segal. Um homem atravessa a cidade da noite para a luz confessando suas falhas: monólogo, rosto e caminhada como estrutura única, a regra formal que vira identidade do filme.",
+"onde": "Festivais (MIF 2021, Tribeca 2022); sem streaming aberto conhecido",
+"ts": 1796381768379,
+"img": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/5021/medium_ALL_OF_THIS_UNREAL_TIME__AOIFE_MCARDLE__1_1920X1080.png"
+},
+{
+"id": "dirlib-gravel-salomon-arbaizar-1204",
+"title": "Gravel FW26, Salomon",
+"url": "https://directorslibrary.com/2026/latest/campaigns/gravel-fw26-salomon/",
+"src": "Directors' Library",
+"ch": "cinema",
+"tipo": "noticia",
+"tags": [
+"publicidade",
+"paisagem",
+"fotografia"
+],
+"sum": "Campanha de inverno da Salomon dirigida por Martí Arbaizar pela Cadence Films, fotografia de Juanjo L. Salazar. Vale pela atmosfera: movimento e resistência tratados como estado de espírito, produto em segundo plano e corpo na paisagem.",
+"onde": "Directors' Library (player Vimeo)",
+"ts": 1796381768378,
+"img": "https://directorslibrary.com/wp-content/uploads/2026/11/Gravel-FW26-Salomon-1-e1795027032833.jpg"
+},
+{
+"id": "dirlib-divers-gonzalez-1204",
+"title": "Divers",
+"url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/divers/",
+"src": "Directors' Library",
+"ch": "cinema",
+"tipo": "noticia",
+"tags": [
+"curta",
+"película",
+"paisagem",
+"fotografia"
+],
+"sum": "Curta novo de Beltran Gonzalez (Bel), com Pol Alberdi e Joaquin Balestra, filmado em 16mm entre a Jordânia e a Espanha, fotografia de Theodore Hugonnier. Referência de grão e paisagem: dois corpos em território árido, com a película segurando a luz dura do deserto.",
+"onde": "Directors' Library (player Vimeo)",
+"ts": 1796381768377,
+"img": "https://directorslibrary.com/wp-content/uploads/2026/11/Divers-1.jpg"
+},
 {
 "id": "garimpo-jil-all-your-words-1203",
 "title": "JIL, All Your Words, Anton Tammi",
