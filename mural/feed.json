@@ -1,6 +1,160 @@
 {
-"updated": "04/12 11:25",
+"updated": "04/12 13:04",
 "items": [
+{
+"id": "medium-le-corbusier-desonesto-2026-12-04",
+"title": "Dimensões do fracasso: uma resenha de Le Corbusier, o arquiteto desonesto",
+"url": "https://medium.com/@jotaguedes/dimens%C3%B5es-do-fracasso-uma-cr%C3%ADtica-a-le-corbusier-o-arquiteto-desonesto-35f1c8a15e27",
+"src": "Medium · J. Guedes",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"leitura",
+"medium",
+"arquitetura"
+],
+"sum": "Resenha crítica de um livro que acusa Le Corbusier de desonestidade. Bom par com a capela de Zumthor de hoje: duas ideias opostas sobre o que a arquitetura deve ao lugar e às pessoas.",
+"onde": "Na sua lista de leitura do Medium",
+"ts": 1796400169576
+},
+{
+"id": "laib-polen-de-pinheiro-2026-12-04",
+"title": "Pólen de pinheiro, de Wolfgang Laib",
+"url": "https://www.depont.nl/en/collection/artists/wolfgang-laib/blütenstaub-von-kiefern",
+"src": "Museum De Pont",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"artes visuais",
+"matéria",
+"sagrado",
+"trabalho manual"
+],
+"sum": "Um retângulo de 2,70 por 2,50 m de pólen peneirado direto no chão. Laib colhe o pólen à mão, estação por estação, perto de casa no sul da Alemanha, e depois da mostra guarda tudo em potes para reusar. É trabalho manual feito com paciência, quase como uma oração.",
+"onde": "Acervo do Museum De Pont, Tilburg, Holanda (obra de 1993). Laib já mostrou peças com pólen de avelã no MoMA, em Nova York, em 2013.",
+"ts": 1796400169576
+},
+{
+"id": "nostalghia-tarkovsky-lanci-2026-12-04",
+"title": "Nostalghia, de Tarkovsky, pela luz de Giuseppe Lanci",
+"url": "https://thefilmstage.com/nostalghia-cinematographer-giuseppe-lanci-on-andrei-tarkovskys-total-control-and-overseeing-the-new-restoration",
+"src": "The Film Stage",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"cinema",
+"fotografia",
+"sagrado",
+"deslocamento"
+],
+"sum": "O diretor de fotografia conta como a luz servia à narrativa: a mudança de luz dentro de um plano contínuo no hotel, a névoa escolhida por Tarkovsky, os espelhos na água da igreja submersa. É deslocamento e sagrado em forma de imagem, e a entrevista é sobre a restauração 4K.",
+"onde": "Streaming no Brasil pela Looke (assinatura), segundo o JustWatch. Restauração 4K feita em Roma (CSC e Augustus Color), estreada no Cinema Ritrovato, Bolonha.",
+"ts": 1796400169576,
+"img": "https://thefilmstage.com/wp-content/uploads/2024/02/Nostalghia.jpeg"
+},
+{
+"id": "futura-rohrwacher-mubi-2026-12-04",
+"title": "Futura, de Alice Rohrwacher, Pietro Marcello e Francesco Munzi, chega à MUBI",
+"url": "https://mubi.com/films/futura",
+"src": "MUBI",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"lançamento",
+"documentário",
+"streaming"
+],
+"sum": "Documentário de 2021 em que três diretores italianos percorrem o país ouvindo jovens sobre o que esperam do futuro. Rohrwacher em registro de escuta, com rosto e paisagem no centro.",
+"onde": "MUBI Brasil, a partir de 23/12/2026, segundo a agenda de dezembro da plataforma (Oficina da Net). Antes disso, sem streaming no Brasil.",
+"ts": 1796400169576,
+"img": "https://images.mubicdn.net/images/film/303646/cache-685690-1745498609/image-w1280.jpg"
+},
+{
+"id": "zumthor-bruder-klaus-2026-12-04",
+"title": "Capela Bruder Klaus, de Peter Zumthor",
+"url": "https://archeyes.com/bruder-klaus-field-chapel-by-peter-zumthor-in-wachendorf/",
+"src": "ArchEyes",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"arquitetura",
+"sagrado",
+"matéria"
+],
+"sum": "Concreto apiloado à mão em 24 camadas sobre 112 troncos que depois foram queimados por dentro. Olhe o interior carbonizado com a marca da madeira, os pontos de vidro soprado e o óculo que deixa entrar luz e chuva no piso de chumbo.",
+"onde": "Mechernich-Wachendorf, região de Eifel, Alemanha (sudoeste de Colônia). Capela em campo aberto, visitável. Concluída em 2007.",
+"ts": 1796400169576,
+"img": "https://i0.wp.com/archeyes.com/wp-content/uploads/2026/05/chapel-on-horizon-spring-landscape-bruder-klaus-field-chapel-peter-zumthor-jonas-klock-archeyes.jpg?fit=2048%2C1360&ssl=1"
+},
+{
+"id": "tolstoi-quanta-terra-2026-12-04",
+"title": "De quanta terra precisa o homem?, de Tolstói",
+"url": "https://www.marxists.org/archive/tolstoy/1886/how-much-land-does-a-man-need.html",
+"src": "Marxists Internet Archive",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"leitura",
+"sugestão",
+"literatura",
+"morte"
+],
+"sum": "Conto de 1886 sobre um camponês que corre para ganhar toda a terra que conseguir contornar até o pôr do sol, e termina com só o tamanho da própria cova. Lê-se em vinte minutos e combina com o que você salvou sobre morte e sentido. Citado no episódio #129, Meio-Dia, do Elefantes na Neblina.",
+"onde": "Texto integral online, em inglês (tradução de Aylmer e Louise Maude). Em português, publicado pela Companhia das Letras como De quanta terra precisa o homem?",
+"ts": 1796400169576
+},
+{
+"id": "tomie-ohtake-o-sol-daqui-2026-12-04",
+"title": "Tomie Ohtake: O sol daqui, retrospectiva de 25 anos do instituto",
+"url": "https://www.institutotomieohtake.org.br/exposicoes/tomie-ohtake-o-sol-daqui/",
+"src": "Instituto Tomie Ohtake",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"exposição",
+"em cartaz",
+"artes visuais",
+"pintura"
+],
+"sum": "Cerca de 150 itens, uns 100 deles pinturas, em ordem de décadas, com cartas, estudos e colagens da casa-ateliê, muitos inéditos. Vale ver como a cor e o gesto viram matéria e luz ao longo de seis décadas.",
+"onde": "Instituto Tomie Ohtake, Rua Coropés, 88, Pinheiros (metrô Faria Lima). De 18/11/2026 a 21/02/2027. Entrada gratuita.",
+"ts": 1796400169576,
+"img": "https://www.institutotomieohtake.org.br/wp-content/uploads/2026/11/P-82-08-1x1.jpg"
+},
+{
+"id": "ghirri-kodachrome-2026-12-04",
+"title": "Kodachrome, de Luigi Ghirri",
+"url": "https://aperture.org/editorial/luigi-ghirri-kodachrome/",
+"src": "Aperture",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"fotografia",
+"melancolia",
+"paisagem"
+],
+"sum": "Primeiro livro de Ghirri, publicado por ele mesmo em 1978: a Itália comum fotografada em cor suave, com molduras dentro de molduras, cartazes e muros. Repare como ele apaga o espaço em volta e deixa só o que basta no quadro.",
+"onde": "Livro Kodachrome (1978, depois reeditado). Fotos do livro foram expostas na Matthew Marks Gallery, Nova York, em 2013. Online na Aperture.",
+"ts": 1796400169576,
+"img": "https://aperture.org/wp-content/uploads/2020/06/2013_05_01_LuigiGhirri-Kodachrome.jpg"
+},
+{
+"id": "cameron-winter-carnegie-hall-pta-2026-12-04",
+"title": "Cameron Winter at Carnegie Hall: o filme-concerto de Paul Thomas Anderson em 35mm",
+"url": "https://www.thewrap.com/creative-content/movies/cameron-winter-at-carnegie-hall-review/",
+"src": "TheWrap",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"lançamento",
+"música",
+"película"
+],
+"sum": "PTA filmou em 16mm e 35mm o recital solo de piano e voz do vocalista do Geese, gravado em dezembro de 2025. Interessa pela decisão de tratar um show como cinema: poucas câmeras, película e o rosto do músico.",
+"onde": "Turnê em cópias 35mm nos cinemas da América do Norte desde 20/11/2026, por Janus Films e Criterion. Sem data anunciada no Brasil.",
+"ts": 1796400169576,
+"img": "https://www.thewrap.com/wp-content/uploads/2026/08/Cameron-Winter-at-Carnegie-Hall.jpg"
+},
 {
 "id": "garimpo-back-room-beatitudes-1204",
 "title": "Back Room Beatitudes, Jordan Robson",
