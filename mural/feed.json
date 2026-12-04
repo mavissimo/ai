@@ -1,6 +1,159 @@
 {
-"updated": "03/12 16:31",
+"updated": "03/12 23:06",
 "items": [
+{
+"id": "garimpo-jil-all-your-words-1203",
+"title": "JIL, All Your Words, Anton Tammi",
+"url": "https://tv.booooooom.com/?p=11276",
+"src": "Booooooom TV",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Anton Tammi",
+"JIL",
+"metrô"
+],
+"sum": "A fantasia de uma garota sozinha que cruza o olhar com um estranho no metrô de Nova York, esticada no tempo de um piscar de olhos.",
+"onde": "",
+"ts": 1796344520174,
+"img": "https://tv.booooooom.com/wp-content/uploads/2017/03/ANTON-TAMMI-INTERVIEW-13.jpg"
+},
+{
+"id": "garimpo-the-weeknd-heartless-1203",
+"title": "The Weeknd, Heartless, Anton Tammi",
+"url": "https://onepointfour.co/entries/anton-tammi-the-weeknd-heartless",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Anton Tammi",
+"The Weeknd",
+"neon"
+],
+"sum": "The Weeknd de terno vermelho numa noite alucinada em Las Vegas, com luz piscante e neon, abrindo a era After Hours.",
+"onde": "",
+"ts": 1796344520173,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/01/596db626-a308-eb11-aa80-0686039f5a82.jpg"
+},
+{
+"id": "garimpo-rosalia-tkn-1203",
+"title": "Rosalía e Travis Scott, TKN, CANADA (Nicolás Méndez)",
+"url": "https://onepointfour.co/entries/nicolas-mendez-aka-canada-rosalia-travis-scott-tkn",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"CANADA",
+"Rosalía",
+"noir"
+],
+"sum": "Rosalía e Travis Scott no meio de um bando de crianças agitadas, em clima noir rodado em Pomona e North Hollywood.",
+"onde": "",
+"ts": 1796344520172,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/01/32180e81-0f1a-eb11-aa80-0686039f5a82.jpg"
+},
+{
+"id": "garimpo-gucci-in-bloom-1203",
+"title": "Gucci, In Bloom, Matt Lambert",
+"url": "https://www.dazeddigital.com/fashion/article/28658/1/matt-lambert-captures-the-idleness-of-youth-for-gucci",
+"src": "Dazed",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Matt Lambert",
+"Gucci",
+"intimidade"
+],
+"sum": "O modelo sueco Love Erik Rönnlund largado num quarto ornamentado lembra o verão, em câmera próxima e tempo lento de juventude ociosa.",
+"onde": "",
+"ts": 1796344520171,
+"img": "https://images-prod.dazeddigital.com/1200/233-0-1409-939/azure/dazed-prod/1150/1/1151266.jpg"
+},
+{
+"id": "garimpo-mediterranean-dream-1203",
+"title": "Mediterranean Dream, Diana Kunst",
+"url": "https://www.onepointfour.co/entries/diana-kunst-mediterranean-dream",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Diana Kunst",
+"Mediterrâneo",
+"colagem"
+],
+"sum": "Colagem de momentos cotidianos que mistura lembrança, presente e futuro imaginado para desenhar o espírito do Mediterrâneo.",
+"onde": "",
+"ts": 1796344520170,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/11/c2b59d8e-6a15-ec11-aaaa-06685e255467.jpg"
+},
+{
+"id": "garimpo-versace-dylan-blue-1203",
+"title": "Versace Dylan Blue, Gordon von Steiner",
+"url": "https://vimeo.com/461025462",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Gordon von Steiner",
+"Versace",
+"perfume"
+],
+"sum": "Filme de perfume com Bella Hadid e Hailey Bieber, produzido pela Farago Projects, em registro de editorial de moda em movimento.",
+"onde": "",
+"ts": 1796344520169,
+"img": "https://i.vimeocdn.com/video/963448501-b2ebb2c6f3bb0cb72a51f39cde413abd807c0b96c10d7921a61a33e60072121a-d?f=webp&region=us"
+},
+{
+"id": "garimpo-el-pescador-1203",
+"title": "El Pescador, Eliot Rausch",
+"url": "https://booooooom.com/2015/04/21/video-of-the-day-el-pescador-by-eliot-rausch",
+"src": "Booooooom",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Eliot Rausch",
+"Ben Loeb",
+"parábola"
+],
+"sum": "Releitura da parábola do pescador que se contenta com pouco, fotografada por Ben Loeb com o mar e o trabalho diário no centro do quadro.",
+"onde": "",
+"ts": 1796344520168,
+"img": "https://cdn.booooooom.com/wp-content/uploads/2015/04/eliot-rausch.jpg"
+},
+{
+"id": "garimpo-childish-gambino-sober-1203",
+"title": "Childish Gambino, Sober, Hiro Murai",
+"url": "https://www.booooooom.com/2015/01/14/music-video-childish-gambino-sober",
+"src": "Booooooom",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Hiro Murai",
+"Childish Gambino",
+"dança"
+],
+"sum": "Gambino sozinho numa lanchonete de fast food à noite, entre dança coreografada por Ian Eastwood e devaneio, com cor de Ricky Gausis na MPC.",
+"onde": "",
+"ts": 1796344520167,
+"img": "https://cdn.booooooom.com/wp-content/uploads/2015/01/childishgambino-sober.jpg"
+},
+{
+"id": "garimpo-burberry-festive-1203",
+"title": "Burberry, Festive, Megaforce",
+"url": "https://www.onepointfour.co/entries/megaforce-burberry-festive",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Megaforce",
+"Burberry",
+"coreografia"
+],
+"sum": "Quatro homens de terno dançam pela rua numa coreografia do coletivo HORDE que relê a cena da chuva de Singin' in the Rain, com blocos de gelo no lugar da água.",
+"onde": "",
+"ts": 1796344520166,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/11/592d6828-c71b-ec11-aaaa-06685e255467.jpg"
+},
 {
 "id": "garimpo-estrella-damm-amor-a-primera-vista-1203",
 "title": "Estrella Damm, Amor a primera vista, Ian Pons Jewell",
@@ -1639,20 +1792,6 @@
 "dostoiévski"
 ],
 "sum": "A Via Leitura (Grupo Edipro) lançou em 2026 uma edição da novela de 1848 traduzida do russo por Rafael Bonavina, da USP. É o Dostoiévski lírico e breve: quatro noites, um sonhador solitário e um amor que não se cumpre.",
-"ts": 1795708189147
-},
-{
-"id": "attia-414-treino-de-forca-idade-2026-11-26",
-"title": "Treino de força com a idade: Peter Attia conversa com Jeff Cavaliere (#414)",
-"url": "https://peterattiamd.com/jeffcavaliere/",
-"src": "Peter Attia · The Drive",
-"ch": "cultura",
-"tags": [
-"saúde",
-"treino",
-"longevidade"
-],
-"sum": "Conversa longa sobre como ajustar a musculação a partir dos 40: menos volume inútil, escolha de exercícios que poupem articulação, e dor tratada com ajuste de carga em vez de repouso total. A base é a prática clínica de um fisioterapeuta e preparador (ex-New York Mets), não um estudo novo; vale como orientação de especialista.",
 "ts": 1795708189147
 },
 {
