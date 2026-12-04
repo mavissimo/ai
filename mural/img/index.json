@@ -71,6 +71,10 @@
 "ok": true,
 "src": "https://www.brycelandsco.com/cdn/shop/files/CheckedWesternShirt_01.jpg?v=1792215920"
 },
+"cameron-winter-carnegie-hall-pta-2026-12-04": {
+"ok": true,
+"src": "https://www.thewrap.com/wp-content/uploads/2026/08/Cameron-Winter-at-Carnegie-Hall.jpg"
+},
 "capas-de-livro-redes-sociais-2026-11-29": {
 "ok": true,
 "src": "https://www.publishnews.com.br/wp-content/uploads/2026/11/capas-celular-destacada.jpg"
@@ -335,6 +339,10 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/1184417711-09b67e20ee56f893d5eb3b20c147c177c7469110ebafbf85aadd15fec88ef94d-d?region=us"
 },
+"futura-rohrwacher-mubi-2026-12-04": {
+"ok": true,
+"src": "https://images.mubicdn.net/images/film/303646/cache-685690-1745498609/image-w1280.jpg"
+},
 "garimpo-ayia-easy-1203": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/1709943387-c3b8fd2c616408fce487a72588ce4529a082c53072bdc09c392aa422d23872a8-d?f=webp&region=us"
@@ -563,6 +571,10 @@
 "ok": false,
 "tries": 3
 },
+"ghirri-kodachrome-2026-12-04": {
+"ok": true,
+"src": "https://aperture.org/wp-content/uploads/2020/06/2013_05_01_LuigiGhirri-Kodachrome.jpg"
+},
 "goethe-anos-de-viagem-wilhelm-meister-2026-11-29": {
 "ok": false,
 "tries": 3
@@ -603,6 +615,10 @@
 "ok": true,
 "src": "https://www.magnumphotos.com/wp-content/uploads/2016/05/cortex/par65493.jpg"
 },
+"laib-polen-de-pinheiro-2026-12-04": {
+"ok": false,
+"tries": 1
+},
 "lewerentz-klippan-2026-12-03": {
 "ok": true,
 "src": "https://i0.wp.com/archeyes.com/wp-content/uploads/2023/09/The-Church-of-St-Peter-in-Klippan-by-Sigurd-Lewerentz-ArchEyes-hao-chen-4.jpg?fit=1000%2C786&ssl=1"
@@ -614,6 +630,10 @@
 "medium-han-seneca-2026-12-03": {
 "ok": false,
 "tries": 3
+},
+"medium-le-corbusier-desonesto-2026-12-04": {
+"ok": false,
+"tries": 1
 },
 "minotauro-zviaguintsev-estreia-2026-12-02": {
 "ok": true,
@@ -646,6 +666,10 @@
 "nmx8zjv33th": {
 "ok": true,
 "src": "https://vumbnail.com/1200256902.jpg"
+},
+"nostalghia-tarkovsky-lanci-2026-12-04": {
+"ok": true,
+"src": "https://thefilmstage.com/wp-content/uploads/2024/02/Nostalghia.jpeg"
 },
 "nowness-even-if-you-dont-root-for-me-1127": {
 "ok": true,
@@ -727,6 +751,14 @@
 "ok": true,
 "src": "https://publicdelivery.org/wp-content/uploads/2016/12/Hiroshi-Sugimoto-Tyrrhenain-Sea-Scilla-1993-800x620.jpg"
 },
+"tolstoi-quanta-terra-2026-12-04": {
+"ok": false,
+"tries": 1
+},
+"tomie-ohtake-o-sol-daqui-2026-12-04": {
+"ok": true,
+"src": "https://www.institutotomieohtake.org.br/wp-content/uploads/2023/10/share.png"
+},
 "via-satelite-nam-june-paik-pinacoteca-2026-12-03": {
 "ok": true,
 "src": "https://pinacoteca.org.br/wp-content/uploads/2025/12/4.-Magnet-TV-1.jpg"
@@ -738,5 +770,9 @@
 "youtube-em-busca-do-mainstream-2026-11-30": {
 "ok": false,
 "tries": 3
+},
+"zumthor-bruder-klaus-2026-12-04": {
+"ok": true,
+"src": "https://i0.wp.com/archeyes.com/wp-content/uploads/2026/05/chapel-on-horizon-spring-landscape-bruder-klaus-field-chapel-peter-zumthor-jonas-klock-archeyes.jpg?fit=2048%2C1360&ssl=1"
 }
 }
