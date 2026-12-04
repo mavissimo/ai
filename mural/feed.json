@@ -1,6 +1,114 @@
 {
-"updated": "04/12 13:04",
+"updated": "04/12 16:15",
 "items": [
+{
+"id": "historia-sprezzatura-socrates-toga-2026-12-04",
+"title": "Sprezzatura, bom gosto e a toga suja de Sócrates",
+"url": "https://philosophersmag.com/sprezzatura-good-taste-and-socrates-dirty-toga/",
+"src": "The Philosophers' Magazine, Andrea Baldini",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"história",
+"sprezzatura",
+"castiglione",
+"filosofia"
+],
+"sum": "Baldini contesta a desconfiança de Sócrates, Platão e Kant em relação à roupa e usa a sprezzatura de Castiglione para defender duas originalidades no vestir masculino: a formal (o desalinho calculado de Agnelli) e a performativa (o jeito de portar a roupa). Leitura direta para os vídeos de moda e filosofia.",
+"onde": "The Philosophers' Magazine (online); base: O Cortesão, de Castiglione",
+"ts": 1796411649285,
+"img": "https://philosophersmag.com/wp-content/uploads/2018/03/elegance_2.jpg"
+},
+{
+"id": "look-drakes-return-to-tailoring-2026-12-04",
+"title": "Drake's, A Return to Tailoring (outono 2023)",
+"url": "https://us.drakes.com/blogs/news/a-return-to-tailoring-autumn-23-drakes-lookbook",
+"src": "Drake's",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"harris tweed",
+"calça de pregas",
+"drake's"
+],
+"sum": "Blazer Games e calça de pregas em Harris Tweed, terno de drill de algodão, veludo cotelê, cardigã de lambswool e gravata de grenadine. Repare como a gravata de seda e o cardigã quebram a formalidade do tweed sem tirar o ar clássico.",
+"onde": "drakes.com e loja da Savile Row, Londres",
+"ts": 1796411649284,
+"img": "https://us.drakes.com/cdn/shop/articles/BacktoSchool_Layout_1200x1200.jpg?v=1694682112"
+},
+{
+"id": "look-rl-icons-tweed-2026-12-04",
+"title": "Ralph Lauren e o tweed",
+"url": "https://www.ralphlauren.com/rlmag/rl-icons-tweed.html",
+"src": "RL Magazine",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"tweed",
+"ralph lauren",
+"espinha de peixe"
+],
+"sum": "No fim dos anos 60 Ralph usava tweed para fugir do terno escuro; os primeiros ternos tinham silhueta longa e ombro natural, e a 'battle jacket' de espinha de peixe vinha com calça pesada de pregas e barra virada. Observe o comprimento do paletó e o peso da calça, que funcionam bem em quem é alto.",
+"onde": "RL Magazine; peças em tweed na Polo e na RRL",
+"ts": 1796411649283,
+"img": "https://www.ralphlauren.com/on/demandware.static/-/Library-Sites-RalphLauren_NA_Library/default/dwca743a8b/rlmag/images/Magazine-Issues/2020/09-Sept/tweed-rl-icons-hero_crop_articlehero_large.jpg"
+},
+{
+"id": "historia-na-estica-hanayra-negreiros-2026-12-04",
+"title": "Na estica! O vestir de homens negros no Brasil",
+"url": "https://elle.com.br/colunistas/na-estica-as-insurgencias-no-vestir-de-homens-negros",
+"src": "ELLE Brasil, coluna de Hanayrá Negreiros",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"história",
+"alfaiates",
+"revolta dos alfaiates",
+"brasil"
+],
+"sum": "Da Revolta dos Alfaiates em Salvador (1798) ao Aristocrata Clube de São Paulo nos anos 60, passando por Luiz Gama de terno e gravata listrada: estar 'na estica' como respeitabilidade, memória e resistência. Bom ponto de partida para um vídeo sobre roupa e dignidade.",
+"onde": "Coluna na ELLE Brasil (dez. 2020)",
+"ts": 1796411649282,
+"img": "https://images.elle.com.br/2022/08/gcJaPQEM-origin-752.jpg"
+},
+{
+"id": "look-joao-pimenta-spfw-n61-2026-12-04",
+"title": "João Pimenta, SPFW N61: black tie e jazz carioca dos anos 40",
+"url": "https://forbes.com.br/forbes-life/2026/10/joao-pimenta-subverte-alfaiataria-e-quer-que-homens-se-divirtam-mais-com-a-moda/",
+"src": "Forbes Brasil",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"black tie",
+"anos 40",
+"construção"
+],
+"sum": "O traje a rigor relido a partir do jazz do Rio nos anos 1940: prega invertida para dentro, entretela, ombreira e alinhavo postos do lado de fora como ornamento. Vale como aula de construção: o que normalmente fica escondido num paletó aparece aqui.",
+"onde": "Desfile na SPFW N61 (15/10/2026); galeria na Forbes Brasil",
+"ts": 1796411649281,
+"img": "https://forbes.com.br/wp-content/uploads/2026/10/Life_joao-pimenta-1200x675.jpg"
+},
+{
+"id": "look-lucas-leao-riofw-2026-12-04",
+"title": "Lucas Leão, RioFW 2026: o Rio dos anos 1920",
+"url": "https://elle.com.br/desfiles/riofw-2026-lucas-leao",
+"src": "ELLE Brasil",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"jaquetão",
+"anos 20",
+"alfaiataria"
+],
+"sum": "Jaquetão de ombro marcado, trench e calça folgada de caimento solto, com o Rio dos anos 1920 e os avós alfaiate e costureira como referência. Observe a lapela dupla e o forro longo em contraste, que deixam à mostra as etapas de uma peça sob medida; ignore as penas do final.",
+"onde": "Desfile no RioFW 2026; galeria completa na ELLE Brasil",
+"ts": 1796411649280,
+"img": "https://images.elle.com.br/2026/04/lucas_leao_03_riofw_26_004-scaled-1-1240x1680.jpg"
+},
 {
 "id": "medium-le-corbusier-desonesto-2026-12-04",
 "title": "Dimensões do fracasso: uma resenha de Le Corbusier, o arquiteto desonesto",
@@ -1767,19 +1875,6 @@
 "ts": 1796035441726
 },
 {
-"id": "attia-415-exames-de-sangue-2026-11-29",
-"title": "O que exame de sangue diz e não diz sobre a sua saúde: Peter Attia (#415, AMA 91)",
-"url": "https://peterattiamd.com/ama91/",
-"src": "Peter Attia · The Drive",
-"ch": "cultura",
-"tags": [
-"saúde",
-"longevidade"
-],
-"sum": "Episódio de 9 de novembro sobre os limites dos exames: valem mais em série do que isolados, não medem função física nem cognitiva, e alguns testes vendidos direto ao consumidor, como subfracionamento lipídico e escores de idade biológica, não têm utilidade clínica clara. A base é a prática clínica de Attia; a página aberta só traz a prévia, e as referências completas ficam para assinantes.",
-"ts": 1795967282624
-},
-{
 "id": "capas-de-livro-redes-sociais-2026-11-29",
 "title": "A capa de livro agora é desenhada para o feed e para a imagem do leitor",
 "url": "https://www.publishnews.com.br/materias/2026/11/26/capas-de-livro-redes-sociais/",
@@ -1876,20 +1971,6 @@
 ],
 "sum": "Matéria de Ellis Tree, de 26 de novembro: a artista ocupou vinte outdoors com colagens maximalistas feitas para cada endereço, a partir de desenhos de observação de comércios, personagens e histórias do bairro, por encomenda da empresa de mídia Buildhollywood. Importa porque é a própria dona do espaço publicitário cedendo a tela para imagem sem venda e ligada ao lugar, sinal de que mídia de rua com vínculo local e mão visível ganha valor diante do anúncio genérico.",
 "ts": 1795880978138
-},
-{
-"id": "attia-413-neurociencia-emocao-2026-11-28",
-"title": "A neurociência da emoção: Peter Attia conversa com Lisa Feldman Barrett (#413)",
-"url": "https://peterattiamd.com/lisafeldmanbarrett/",
-"src": "Peter Attia · The Drive",
-"ch": "cultura",
-"tags": [
-"saúde",
-"vida",
-"ensaio"
-],
-"sum": "Episódio de 26 de outubro com a psicóloga e neurocientista da Northeastern e de Harvard (mais de 275 artigos), autora da teoria da emoção construída: medo, raiva e tristeza não teriam assinatura biológica fixa, e o cérebro age por previsão, regulando o orçamento metabólico do corpo. Passa por estresse crônico, luto, o papel dos vínculos e o espanto no cotidiano; a base é a pesquisa dela, que é influente mas ainda disputada na área.",
-"ts": 1795880978137
 },
 {
 "id": "marder-pensar-planta-2026-11-28",
@@ -2031,19 +2112,6 @@
 "literatura"
 ],
 "sum": "O braço editorial da produtora Somesuch encomenda a diretores pequenos filmes, que chama de \"blurbs visuais\", para apresentar seus romances a quem não entra em livraria; matéria de 21 de outubro. Importa porque abre um formato de encomenda para diretor, em que o filme traduz o tom de um texto em vez de vender um produto, e mostra produtora virando selo cultural.",
-"ts": 1795794553672
-},
-{
-"id": "attia-416-mitocondrias-2026-11-27",
-"title": "Mitocôndrias, envelhecimento e suplementos: Peter Attia conversa com Navdeep Chandel (#416)",
-"url": "https://peterattiamd.com/navchandel2/",
-"src": "Peter Attia · The Drive",
-"ch": "cultura",
-"tags": [
-"saúde",
-"longevidade"
-],
-"sum": "Episódio de 16 de novembro com um pesquisador de metabolismo da Northwestern (mais de 300 artigos publicados), que discute se \"disfunção mitocondrial\" explica de fato o envelhecimento e passa em revista metformina, NMN, NR, urolitina A, CoQ10, luz vermelha e testes que prometem medir função mitocondrial. A fonte é um cientista de bancada avaliando a literatura; a página aberta lista os temas, mas não os vereditos, que estão no áudio.",
 "ts": 1795794553672
 },
 {
