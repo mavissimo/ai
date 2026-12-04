@@ -1,6 +1,95 @@
 {
-"updated": "04/12 16:15",
+"updated": "04/12 16:17",
 "items": [
+{
+"id": "garimpo-en-passant-readers-jacket-2026-12-04",
+"title": "En Passant, a marca paralela dos sócios da J. Mueser",
+"url": "https://www.permanentstyle.com/2026/10/autumn-winter-highlights-en-passant-cutler-p-johnson.html",
+"src": "Permanent Style",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"garimpo",
+"moleskin",
+"paletó de caça",
+"oliva"
+],
+"sum": "Marca pequena tocada por dois sócios da J. Mueser, com paletós e calças feitos em Portugal. A Readers Jacket simplifica o paletó de caça e fica melhor em moleskin oliva; custa £301 e veste um pouco justa, então vale subir um número.",
+"onde": "Resenha na Permanent Style; venda pela própria marca",
+"ts": 1796411778633
+},
+{
+"id": "look-ps-moodboard-inverno-2026-12-04",
+"title": "Permanent Style: moodboard de inverno com Caine, Hoffman e Redford",
+"url": "https://www.permanentstyle.com/2025/10/the-vibe-of-the-winter-lucass-moodboard-a-w-2025.html",
+"src": "Permanent Style",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"cinema",
+"camelo",
+"espinha de peixe"
+],
+"sum": "Painel de referências de cinema: Michael Caine de trench de camurça, Dustin Hoffman de M65 oliva desbotada sobre oxford e cachecol marinho, Al Pacino de paletó de pêlo de camelo com cinza, calça de tweed espinha de peixe com tricô grosso. Bom para quem pensa roupa como figurino.",
+"onde": "permanentstyle.com",
+"ts": 1796411778632,
+"img": "https://www.permanentstyle.com/wp-content/uploads/2025/10/7a227ddad15554d2b89a651b045fda45-467x700.jpg"
+},
+{
+"id": "look-anderson-sheppard-haberdashery-2026-12-04",
+"title": "Anderson & Sheppard: o casual de Savile Row",
+"url": "https://therake.com/stories/anderson-sheppard-aw19",
+"src": "The Rake",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"gurkha",
+"veludo cotelê",
+"cardigã"
+],
+"sum": "Calça estilo gurkha em veludo cotelê fino tabaco, calça de flanela de perna um pouco mais larga, cardigã de lambswool com gola xale e jaqueta de drill cor taupe. O ponto é a silhueta nem quadrada nem justa, com tecido de peso que cai bem.",
+"onde": "Anderson & Sheppard Haberdashery, Clifford Street, Londres, e loja online",
+"ts": 1796411778631,
+"img": "https://therake.com/media/blog/anderson-sheppard-the-rake-photograph-1.jpg"
+},
+{
+"id": "look-handred-inverno-barroco-2026-12-04",
+"title": "Handred, inverno 2026: camadas em marrom e cobre",
+"url": "https://forbes.com.br/forbes-life/2026/04/handred-faz-de-seu-inverno-uma-opera-barroca-em-camadas-de-elegancia/",
+"src": "Forbes Brasil",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"veludo",
+"paleta terra",
+"camadas"
+],
+"sum": "Alfaiataria leve e fluida em sarja, lã, veludo e seda, numa paleta de marrom, preto e cobre. Observe a sobreposição de tecidos de pesos diferentes, que dá volume sem perder o caimento.",
+"onde": "Lojas Handred e handred.com.br",
+"ts": 1796411778630,
+"img": "https://forbes.com.br/wp-content/uploads/2026/04/life_handred-capa-1200x675.jpg"
+},
+{
+"id": "look-ricardo-almeida-raizes-2026-12-04",
+"title": "Ricardo Almeida, Raízes: 30 anos de alfaiataria",
+"url": "https://forbes.com.br/forbes-life/2026/08/ricardo-almeida-celebra-sua-trajetoria-em-desfile-impecavel/",
+"src": "Forbes Brasil",
+"ch": "moda",
+"tipo": "achado",
+"tags": [
+"look",
+"calça de pregas",
+"linho",
+"mocassim"
+],
+"sum": "Paletó mais longo com abotoamento baixo sobre calça de pregas folgada, lãs Super 130's a 180's misturadas com linho amassado, e mocassim macio em tom desbotado. O paletó alongado e o botão baixo favorecem quem tem 1,89 m.",
+"onde": "Lojas Ricardo Almeida e ricardoalmeida.com.br",
+"ts": 1796411778629,
+"img": "https://forbes.com.br/wp-content/uploads/2026/08/Life_Ricardo-Almeida-1200x675.jpg"
+},
 {
 "id": "historia-sprezzatura-socrates-toga-2026-12-04",
 "title": "Sprezzatura, bom gosto e a toga suja de Sócrates",
