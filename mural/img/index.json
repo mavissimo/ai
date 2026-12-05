@@ -343,6 +343,10 @@
 "ok": true,
 "src": "https://images.mubicdn.net/images/film/303646/cache-685690-1745498609/image-w1280.jpg"
 },
+"garimpo-a-hidden-life-1204": {
+"ok": true,
+"src": "https://images.mubicdn.net/images/film/155534/cache-175370-1745493308/image-w1280.jpg"
+},
 "garimpo-ayia-easy-1203": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/1709943387-c3b8fd2c616408fce487a72588ce4529a082c53072bdc09c392aa422d23872a8-d?f=webp&region=us"
@@ -363,6 +367,10 @@
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2021/11/036a1c1f-e225-ec11-aaaa-06685e255467.jpg"
 },
+"garimpo-black-man-in-a-white-world-1204": {
+"ok": true,
+"src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Michael-Kiwanuka-3.jpg?itok=VA3Azo7_"
+},
 "garimpo-burberry-festive-1203": {
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2021/11/592d6828-c71b-ec11-aaaa-06685e255467.jpg"
@@ -374,6 +382,10 @@
 "garimpo-burberry-open-spaces-1203": {
 "ok": true,
 "src": "https://www.datocms-assets.com/156916/1747152326-justin-brown-3-868x578.png?auto=format&fit=max&w=1200"
+},
+"garimpo-burberry-singing-in-the-rain-1204": {
+"ok": true,
+"src": "https://www.datocms-assets.com/156916/1747152491-burberry.png?auto=format&fit=max&w=1200"
 },
 "garimpo-childish-gambino-sober-1203": {
 "ok": true,
@@ -405,7 +417,7 @@
 },
 "garimpo-explore-your-story-1204": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "garimpo-fardosa-1203": {
 "ok": true,
@@ -447,6 +459,10 @@
 "ok": true,
 "src": "https://tv.booooooom.com/wp-content/uploads/2017/03/ANTON-TAMMI-INTERVIEW-13.jpg"
 },
+"garimpo-lacoste-crocodile-inside-1204": {
+"ok": true,
+"src": "https://www.datocms-assets.com/156916/1747153059-a10011-01-crocodile-inside.jpg?auto=format&fit=max&w=1200"
+},
 "garimpo-last-minutes-with-oden-1203": {
 "ok": true,
 "src": "https://www.shortoftheweek.com/wp-content/uploads/2010/01/Oden.jpg"
@@ -470,6 +486,10 @@
 "garimpo-luis-benz-1203": {
 "ok": true,
 "src": "https://vumbnail.com/948463218.jpg"
+},
+"garimpo-malamente-1204": {
+"ok": true,
+"src": "https://s3.amazonaws.com/images.imvdb.com/video/985289540714-rosalia-malamente-cap1-augurio_music_video_ov.jpg?v=2"
 },
 "garimpo-mediterranean-dream-1203": {
 "ok": true,
@@ -507,6 +527,10 @@
 "ok": true,
 "src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/001.png?itok=tSK8s37d"
 },
+"garimpo-pachinko-main-title-1204": {
+"ok": true,
+"src": "https://www.artofthetitle.com/assets/sm/upload/0k/qj/pf/sp/p_t.png?k=9d84305f92"
+},
 "garimpo-penny-the-wish-1203": {
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2022/11/Screenshot-2022-11-07-at-20.53.34.jpg"
@@ -531,6 +555,10 @@
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2020/11/Swim-Hunt.jpg"
 },
+"garimpo-take-it-there-1204": {
+"ok": true,
+"src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Massive%20Attack%20Take-It-There-feat--Tricky---3D.jpg?itok=UsAPWRGJ"
+},
 "garimpo-tennis-oranges-1204": {
 "ok": true,
 "src": "https://www.shortoftheweek.com/wp-content/uploads/2026/07/TENNIS_ORANGES_SEAN_PECKNOLD_04.jpeg"
@@ -547,9 +575,21 @@
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2021/11/13cce0e1-f322-ec11-aaaa-06685e255467.jpg"
 },
+"garimpo-the-leftovers-main-title-1204": {
+"ok": true,
+"src": "https://www.artofthetitle.com/assets/sm/upload/f7/hy/nl/0f/leftovers2_t.jpg?k=b52ed5df31"
+},
 "garimpo-the-making-of-a-shirt-1204": {
 "ok": true,
 "src": "https://www.nowness.com/media/ryed0tnj/margaret-howell-the-making-of-a-shirt.jpg"
+},
+"garimpo-the-staggering-girl-1204": {
+"ok": true,
+"src": "https://images.mubicdn.net/images/film/234623/cache-432557-1745495994/image-w1280.jpg"
+},
+"garimpo-the-visitor-1204": {
+"ok": false,
+"tries": 1
 },
 "garimpo-the-weeknd-heartless-1203": {
 "ok": true,
@@ -582,6 +622,10 @@
 "garimpo-tshegue-muanapoto-1203": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/704413056-525f33eeece478e0723bdac64ea0dfacfee9d9cc5a390d0e1f952cfd71cc1800-d?f=webp&region=us"
+},
+"garimpo-twilight-of-the-masters-1204": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/544136019-2f355277b9b475169d25cfe606469da7d512293a4ce112f8ffd9bb90b77ce1a6-d?f=webp&region=us"
 },
 "garimpo-un-ifad-still-i-rise-1203": {
 "ok": true,
@@ -622,6 +666,10 @@
 "garimpo-young-fathers-toy-1203": {
 "ok": false,
 "tries": 3
+},
+"garimpo-zapateria-1204": {
+"ok": true,
+"src": "https://images.aeonmedia.co/images/9e471a50-b673-4d0a-be00-c2ef1b6075b8/zapateria-aeon-video.png?width=1200&quality=75&format=jpeg"
 },
 "garimpo-zion-1204": {
 "ok": true,
@@ -705,7 +753,7 @@
 },
 "look-ethan-newton-brycelands-2026-12-04": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "look-handred-inverno-barroco-2026-12-04": {
 "ok": true,
