@@ -93,7 +93,7 @@
 },
 "days-of-heaven-malick-2026-12-05": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "dirlib-artificial-guadagnino-1128": {
 "ok": true,
@@ -467,6 +467,10 @@
 "ok": true,
 "src": "https://images-prod.dazeddigital.com/1200/233-0-1409-939/azure/dazed-prod/1150/1/1151266.jpg"
 },
+"garimpo-halt-and-catch-fire-main-title-1205": {
+"ok": true,
+"src": "https://www.artofthetitle.com/assets/sm/upload/ng/f5/1j/pw/hacf_t.jpg?k=37e27dc5fe"
+},
 "garimpo-hard-rain-1203": {
 "ok": true,
 "src": "https://tv.booooooom.com/wp-content/uploads/2018/05/li.jpg"
@@ -491,6 +495,14 @@
 "ok": true,
 "src": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/7e/e8/9d/7ee89df9-2da7-80cc-7208-fbbb5f021f28/SPE_JOCKEY_TH_WW_ARTWORK_EN_EN-AU_EN-GB_EN-US_3840x2160_35AZCF0000021T.lsr/1200x675.jpg"
 },
+"garimpo-john-lewis-the-perfect-tree-1205": {
+"ok": true,
+"src": "https://www.onepointfour.co/wp-content/uploads/2025/03/e0278374-6bb0-4d43-8785-d8b86c3553ca.jpg"
+},
+"garimpo-justice-one-night-all-night-1205": {
+"ok": true,
+"src": "https://www.onepointfour.co/wp-content/uploads/2024/03/4026f41c-32b9-ee11-ac6f-0606526c02ab.jpg"
+},
 "garimpo-lacoste-crocodile-inside-1204": {
 "ok": true,
 "src": "https://www.datocms-assets.com/156916/1747153059-a10011-01-crocodile-inside.jpg?auto=format&fit=max&w=1200"
@@ -511,6 +523,10 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/304346777-9f4ba8fff053357bac811f2d67afa62478e13c5c194bb359a596bf7aec7bd7d7-d?f=webp&region=us"
 },
+"garimpo-lo-que-desaparece-1205": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/2039146466-765b385c7931d882b1c997344d8edfc3401d4055e51252edf60a5b67e6f395e6-d?f=webp&region=us"
+},
 "garimpo-longchamp-paris-seveille-1205": {
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2021/11/c048a600-461d-ec11-aaaa-06685e255467-scaled.jpg"
@@ -526,6 +542,10 @@
 "garimpo-luis-benz-1203": {
 "ok": true,
 "src": "https://vumbnail.com/948463218.jpg"
+},
+"garimpo-madame-sata-1205": {
+"ok": false,
+"tries": 1
 },
 "garimpo-malamente-1204": {
 "ok": true,
@@ -619,6 +639,10 @@
 "ok": true,
 "src": "https://www.artofthetitle.com/assets/sm/upload/k7/zk/h6/2p/thebear_s2_e6-t.jpg?k=ab6404ac8a"
 },
+"garimpo-the-crown-main-title-1205": {
+"ok": true,
+"src": "https://www.artofthetitle.com/assets/sm/upload/dc/p4/8s/a6/thecrown_t.jpg?k=7d59a6ca3a"
+},
 "garimpo-the-edge-of-the-light-1204": {
 "ok": true,
 "src": "https://www.nowness.com/media/v2rpvtp1/the-edge-of-the-light.jpg"
@@ -638,6 +662,10 @@
 "garimpo-the-making-of-a-shirt-1204": {
 "ok": true,
 "src": "https://www.nowness.com/media/ryed0tnj/margaret-howell-the-making-of-a-shirt.jpg"
+},
+"garimpo-the-master-1205": {
+"ok": true,
+"src": "https://images.mubicdn.net/images/film/97752/cache-64910-1745491344/image-w1280.jpg"
 },
 "garimpo-the-staggering-girl-1204": {
 "ok": true,
@@ -707,6 +735,10 @@
 "ok": true,
 "src": "https://images.slatecdn.net/antMHLQ7cBpCZv8Rdl2GcMW6JonKh4Gauplsqobdftk/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy8zMjQ4M2E0MC05/NTlmLTRjY2EtOWY0/OS1lZmVlZTJkMzA4/ZWYvc2NyZWVuc2hv/dC0yMDIzLTA2LTE5/LWF0LTExLjA2LjU1/LnBuZw?v=1&quality=70&format=jpeg"
 },
+"garimpo-westworld-main-title-1205": {
+"ok": true,
+"src": "https://www.artofthetitle.com/assets/sm/upload/uu/l9/nt/3h/ww_t.jpg?k=92cd831370"
+},
 "garimpo-what-remains-billy-adams-1204": {
 "ok": true,
 "src": "https://www.nowness.com/media/1igfgzay/what-remains-billy-adams-ceramics.jpg"
@@ -722,6 +754,10 @@
 "garimpo-young-fathers-toy-1203": {
 "ok": false,
 "tries": 3
+},
+"garimpo-youth-1205": {
+"ok": true,
+"src": "https://images.mubicdn.net/images/film/119758/cache-109042-1796160876/image-w1280.jpg"
 },
 "garimpo-zapateria-1204": {
 "ok": true,
@@ -861,7 +897,7 @@
 },
 "medium-sobre-a-morte-2026-12-05": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "minotauro-zviaguintsev-estreia-2026-12-02": {
 "ok": true,
@@ -945,7 +981,7 @@
 },
 "rothko-chapel-2026-12-05": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "saul-leiter-early-color-2026-12-05": {
 "ok": true,
