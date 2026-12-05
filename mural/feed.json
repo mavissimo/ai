@@ -1,6 +1,163 @@
 {
-"updated": "05/12 13:07",
+"updated": "05/12 16:25",
 "items": [
+{
+"id": "garimpo-justice-one-night-all-night-1205",
+"title": "Justice, One Night/All Night, Anton Tammi",
+"url": "https://www.onepointfour.co/entries/anton-tammi-justice-one-night-all-night",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Anton Tammi",
+"Justice",
+"Phantasm",
+"luminescência"
+],
+"sum": "Começa em imagem microscópica e abre de escala até revelar uma cruz gigante com um esqueleto orgânico que brilha contra o escuro cósmico.",
+"onde": "",
+"ts": 1796498611988,
+"img": "https://www.onepointfour.co/wp-content/uploads/2024/03/4026f41c-32b9-ee11-ac6f-0606526c02ab.jpg"
+},
+{
+"id": "garimpo-john-lewis-the-perfect-tree-1205",
+"title": "John Lewis, Snapper: The Perfect Tree, Megaforce",
+"url": "https://onepointfour.co/entries/megaforce-john-lewis-snapper-the-perfect-tree",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Megaforce",
+"John Lewis",
+"Riff Raff"
+],
+"sum": "Um menino cria uma planta carnívora que cresce até ocupar a casa e virar a árvore de Natal da família, em luz doméstica quente.",
+"onde": "",
+"ts": 1796498611987,
+"img": "https://www.onepointfour.co/wp-content/uploads/2025/03/e0278374-6bb0-4d43-8785-d8b86c3553ca.jpg"
+},
+{
+"id": "garimpo-madame-sata-1205",
+"title": "Madame Satã, Karim Aïnouz",
+"url": "https://www.festival-cannes.com/en/f/madame-sata/",
+"src": "Festival de Cannes",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Karim Aïnouz",
+"Walter Carvalho",
+"Lapa"
+],
+"sum": "A Lapa dos anos 1930 fotografada por Walter Carvalho com a câmera colada à pele e ao suor de Lázaro Ramos, em interiores escuros e luz quente.",
+"onde": "",
+"ts": 1796498611986,
+"img": "https://d27csu38upkiqd.cloudfront.net/eyJidWNrZXQiOiJmZGMtc2l0ZXB1YmxpYy1tZWRpYS1wcm9kIiwia2V5IjoidXBsb2Fkc1wvMjAyM1wvMDNcLzE5NDIxLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTYwMCwiZml0IjoiY292ZXIifX19"
+},
+{
+"id": "garimpo-youth-1205",
+"title": "Youth, Paolo Sorrentino",
+"url": "https://mubi.com/en/br/films/youth-2015",
+"src": "MUBI",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Sorrentino",
+"Luca Bigazzi",
+"Alpes"
+],
+"sum": "Dois velhos amigos num hotel nos Alpes suíços, em planos simétricos e lentos, com corpos na água, montanhas e um maestro regendo vacas e sinos no pasto.",
+"onde": "",
+"ts": 1796498611985,
+"img": "https://images.mubicdn.net/images/film/119758/cache-109042-1796160876/image-w1280.jpg"
+},
+{
+"id": "garimpo-the-master-1205",
+"title": "The Master, Paul Thomas Anderson",
+"url": "https://mubi.com/en/us/films/the-master-2012",
+"src": "MUBI",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"P. T. Anderson",
+"Mihai Mălaimare Jr.",
+"65mm"
+],
+"sum": "Rodado em 65mm, fica muito perto dos rostos de Joaquin Phoenix e Philip Seymour Hoffman, entre a cor da América do pós-guerra e o mar aberto.",
+"onde": "",
+"ts": 1796498611984,
+"img": "https://images.mubicdn.net/images/film/97752/cache-64910-1745491344/image-w1280.jpg"
+},
+{
+"id": "garimpo-westworld-main-title-1205",
+"title": "Westworld, abertura, Elastic (Patrick Clair)",
+"url": "https://www.artofthetitle.com/title/westworld",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Patrick Clair",
+"Elastic",
+"HBO",
+"simetria"
+],
+"sum": "Braços robóticos montam ao amanhecer um cavalo de costelas expostas que galopa como estudo de movimento, ao lado de um piano que toca sozinho, em branco, círculos e simetria.",
+"onde": "",
+"ts": 1796498611983,
+"img": "https://www.artofthetitle.com/assets/sm/upload/uu/l9/nt/3h/ww_t.jpg?k=92cd831370"
+},
+{
+"id": "garimpo-the-crown-main-title-1205",
+"title": "The Crown, abertura, Elastic (Patrick Clair)",
+"url": "https://www.artofthetitle.com/title/the-crown",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Patrick Clair",
+"Elastic",
+"Netflix",
+"ouro líquido"
+],
+"sum": "Ouro líquido escorre no escuro e vai tomando forma, com brilhos metálicos em bordas ásperas e sombra pesada.",
+"onde": "",
+"ts": 1796498611982,
+"img": "https://www.artofthetitle.com/assets/sm/upload/dc/p4/8s/a6/thecrown_t.jpg?k=7d59a6ca3a"
+},
+{
+"id": "garimpo-halt-and-catch-fire-main-title-1205",
+"title": "Halt and Catch Fire, abertura, Elastic (Patrick Clair e Raoul Marks)",
+"url": "https://artofthetitle.com/title/halt-and-catch-fire",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Patrick Clair",
+"Elastic",
+"AMC",
+"glitch"
+],
+"sum": "Uma faísca corre por um campo vermelho e magenta até acender uma lâmpada de LED, enquanto rostos do elenco se desfazem em pixels que tremem e escorrem em linhas retas.",
+"onde": "",
+"ts": 1796498611981,
+"img": "https://www.artofthetitle.com/assets/sm/upload/ng/f5/1j/pw/hacf_t.jpg?k=37e27dc5fe"
+},
+{
+"id": "garimpo-lo-que-desaparece-1205",
+"title": "Lo Que Desaparece (trailer), Nono + Rodrigo",
+"url": "https://vimeo.com/1103135936",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Nono + Rodrigo",
+"Persona",
+"35mm"
+],
+"sum": "Trailer de curta rodado em 35mm na Argentina: uma mulher de 70 anos isolada numa paisagem árida recebe a visita de uma jovem estranha que a obriga a encarar a própria solidão.",
+"onde": "",
+"ts": 1796498611980,
+"img": "https://i.vimeocdn.com/video/2039146466-765b385c7931d882b1c997344d8edfc3401d4055e51252edf60a5b67e6f395e6-d?f=webp&region=us"
+},
 {
 "id": "weil-against-distraction-2026-12-05",
 "title": "Simone Weil contra a distração",
