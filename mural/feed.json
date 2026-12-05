@@ -1,6 +1,347 @@
 {
-"updated": "05/12 08:06",
+"updated": "05/12 13:07",
 "items": [
+{
+"id": "weil-against-distraction-2026-12-05",
+"title": "Simone Weil contra a distração",
+"url": "https://hedgehogreview.com/web-features/thr/posts/simone-weil-against-distraction",
+"src": "The Hedgehog Review",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"leitura",
+"sugestão",
+"filosofia",
+"teologia"
+],
+"sum": "Ensaio curto sobre a ideia de Weil de que a atenção pura é uma forma de oração: abertura sem expectativa, generosidade diante do sofrimento do outro. Conversa direto com o Han que você salvou.",
+"onde": "The Hedgehog Review (online, gratuito). Base: Espera de Deus e A gravidade e a graça, de Simone Weil.",
+"ts": 1796486730916
+},
+{
+"id": "medium-sobre-a-morte-2026-12-05",
+"title": "Sobre a morte",
+"url": "https://medium.com/@henrique089_21758/sobre-a-morte-230a2d7bdc33",
+"src": "Henrique de Moraes, Medium",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"leitura",
+"medium",
+"morte"
+],
+"sum": "Texto que você guardou e ainda não voltou a ler. Combina com a linha de memento mori que tem aparecido aqui: bom para ler junto com o Tolstói da semana.",
+"onde": "Na sua lista de leitura do Medium",
+"ts": 1796486730915
+},
+{
+"id": "days-of-heaven-malick-2026-12-05",
+"title": "Days of Heaven, Terrence Malick (1978)",
+"url": "https://www.criterion.com/films/213-days-of-heaven",
+"src": "The Criterion Collection",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"cinema",
+"fotografia",
+"luz natural",
+"trabalho manual"
+],
+"sum": "Trigo, gafanhotos e fogo no Texas de 1916, filmados por Néstor Almendros quase só na hora mágica. Olhe os interiores com luz de janela e as silhuetas contra o céu: é a matriz do Malick que você ama.",
+"onde": "Edição Criterion em 4K UHD e Blu-ray (lombada 409), restauração supervisionada por Malick. Streaming no Brasil não confirmado nesta rodada.",
+"ts": 1796486730914
+},
+{
+"id": "morandi-natura-morta-1943-2026-12-05",
+"title": "Giorgio Morandi, Natura morta (1943)",
+"url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/collezione-d_arte-contemporanea/sala-20--giorgio-morandi/giorgio-morandi--natura-morta.html",
+"src": "Musei Vaticani",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"pintura",
+"presença",
+"luz natural",
+"matéria"
+],
+"sum": "Sete objetos apertados num espaço curto, pintados no ateliê da Via Fondazza em plena guerra. A protagonista é a luz clara de primavera; repare na moldura passe-partout, feita pelo próprio Morandi.",
+"onde": "Museus Vaticanos, Coleção de Arte Contemporânea, Sala 20, Cidade do Vaticano. Óleo sobre tela, 28 x 42,5 cm.",
+"ts": 1796486730913,
+"img": "https://www.museivaticani.va/content/dam/museivaticani/immagini/collezioni/musei/collezione_arte_contemporanea/19_01_Morandi_Natura_morta.jpg/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg"
+},
+{
+"id": "saul-leiter-early-color-2026-12-05",
+"title": "Saul Leiter, cor inédita de Nova York",
+"url": "https://aperture.org/editorial/saul-leiters-ravishing-color-photographs-of-new-york/",
+"src": "Aperture",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"fotografia",
+"melancolia",
+"luz natural"
+],
+"sum": "Slides 35mm dos anos 1950, a maior parte nunca revelada em vida. Leiter fotografa através de vidro embaçado, neve e reflexo: olhe como o assunto ocupa um canto mínimo do quadro e o resto é cor e véu.",
+"onde": "Acervo da Saul Leiter Foundation (online) e livro Early Color (Steidl, 2006). Ensaio na Aperture, 2022.",
+"ts": 1796486730912,
+"img": "https://aperture.org/wp-content/uploads/2022/10/242MAG201_Leiter-HR-1024x1536-1.jpg"
+},
+{
+"id": "rothko-chapel-2026-12-05",
+"title": "Rothko Chapel, Houston",
+"url": "https://www.rothkochapel.org/visit/rothko-chapel",
+"src": "Rothko Chapel",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"artes visuais",
+"sagrado",
+"presença",
+"luz natural"
+],
+"sum": "Catorze telas escuras de Rothko num octógono iluminado só por uma claraboia, restaurada em 2020. Aqui a pintura vira lugar de silêncio: repare como a cor muda com o céu de fora ao longo do dia.",
+"onde": "1410 Sul Ross, Houston, Texas. Ter a sáb, 10h às 18h; dom, 14h30 às 18h; fechada às segundas.",
+"ts": 1796486730911
+},
+{
+"id": "scarpa-memoriale-brion-2026-12-05",
+"title": "Carlo Scarpa, Memoriale Brion",
+"url": "https://fondoambiente.it/luoghi/memoriale-brion",
+"src": "FAI, Fondo Ambiente Italiano",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"arquitetura",
+"morte",
+"matéria",
+"sagrado"
+],
+"sum": "A última grande obra de Scarpa (1970 a 1978), um túmulo que é jardim, água e concreto trabalhado à mão. Olhe os dois anéis entrelaçados na parede, os sarcófagos inclinados um para o outro e o modo como o concreto em degraus segura a luz.",
+"onde": "Via Brioni, San Vito d'Altivole (Treviso), Itália. Bem do FAI desde 2022; visitas com reserva no site do FAI.",
+"ts": 1796486730910,
+"img": "https://fai-platform.imgix.net/media/veneto/tv/memoriale-brion_149346.jpg?w=1200&h=630&fit=crop"
+},
+{
+"id": "ida-pawlikowski-mubi-2026-12-05",
+"title": "Ida, de Paweł Pawlikowski, entra na MUBI no Natal",
+"url": "https://mubi.com/en/gb/films/ida",
+"src": "MUBI",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"lançamento",
+"streaming",
+"sagrado"
+],
+"sum": "Uma noviça na Polônia dos anos 1960 descobre, antes dos votos, a história judia da família. Preto e branco em 4:3, quadros com muito céu e pouca gente: um filme sobre fé e o que resta dela, para ver com atenção ao enquadramento.",
+"onde": "MUBI Brasil, a partir de 25/12/2026.",
+"ts": 1796486730909,
+"img": "https://images.mubicdn.net/images/film/109808/cache-84626-1745491701/image-w1280.jpg"
+},
+{
+"id": "duas-estacoes-miyake-mubi-2026-12-05",
+"title": "Duas Estações, Dois Desconhecidos, de Sho Miyake, chega à MUBI",
+"url": "https://mubi.com/films/two-seasons-two-strangers",
+"src": "MUBI",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"lançamento",
+"streaming",
+"longa"
+],
+"sum": "Um díptico japonês: um verão de praia entre duas estranhas e um inverno de neve numa pousada de montanha, ligados por uma roteirista que perdeu o rumo. Cinema de silêncio, paisagem e deslocamento, no registro que você procura.",
+"onde": "MUBI Brasil, a partir de 18/12/2026.",
+"ts": 1796486730908,
+"img": "https://images.mubicdn.net/images/film/449320/cache-1165431-1794413721/image-w1280.jpg"
+},
+{
+"id": "noite-de-festa-theatro-municipal-2026-12-05",
+"title": "Noite de Festa: Fantasia Coral de Beethoven e Belshazzar's Feast no Theatro Municipal",
+"url": "https://catracalivre.com.br/gira/theatro-municipal-encerra-o-ano-com-concertos-natalinos-beethoven-e-ensaios-abertos-gratuitos/",
+"src": "Catraca Livre / Theatro Municipal de São Paulo",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"música erudita",
+"concerto",
+"em cartaz"
+],
+"sum": "O Municipal fecha a temporada com orquestra, dois coros e Roberto Minczuk na regência: a Fantasia Coral de Beethoven com Pablo Rossi ao piano, a Fantasia Brasileira nº 3 de Mignone, Unsuk Chin e o oratório Belshazzar's Feast, de Walton, que raramente aparece por aqui.",
+"onde": "Theatro Municipal de São Paulo, Praça Ramos de Azevedo, s/n, República. Sexta 18/12/2026 às 20h e sábado 19/12/2026 às 17h. Ingressos de R$ 13 a R$ 100 (inteira) no site do Theatro Municipal.",
+"ts": 1796486730907,
+"img": "https://catracalivre.com.br/i/zEw670OwqIVlv4qeqsuu18LeRDfDqgxJJKAQn1OPFDE/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMi9sYXJpc3NhcGF6LTcxMDAtc2NhbGVkLmpwZw"
+},
+{
+"id": "garimpo-a-field-in-paris-1205",
+"title": "Buen Dia 0222, A Field in Paris, Pantera",
+"url": "https://directorslibrary.com/2025/latest/campaigns/a-field-in-paris-buen-dia-0222/",
+"src": "Directors' Library",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Pantera",
+"Andreas Bjørseth",
+"35mm"
+],
+"sum": "Em 35mm, um grande quadro único à moda das aberturas de filme dos anos 1970, onde cada personagem, filmado em separado, vai entrando no mesmo plano.",
+"onde": "",
+"ts": 1796481001229,
+"img": "https://directorslibrary.com/wp-content/uploads/2025/11/A-Field-in-Paris-BUEN-DIA-0222-1.jpg"
+},
+{
+"id": "garimpo-longchamp-paris-seveille-1205",
+"title": "Longchamp, Il est cinq heures, Paris s'éveille, CANADA (Lope Serrano)",
+"url": "https://onepointfour.co/entries/lope-serrano-canada-longchamp-il-est-cinq-heures-paris-seveille",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"CANADA",
+"Longchamp",
+"Paris de madrugada"
+],
+"sum": "Duas bolsas trocadas por engano arrastam dois estranhos pela noite de Paris até a cidade acordar às cinco da manhã.",
+"onde": "",
+"ts": 1796481001228,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/11/c048a600-461d-ec11-aaaa-06685e255467-scaled.jpg"
+},
+{
+"id": "garimpo-a-working-space-1205",
+"title": "Margaret Howell, A Working Space, Emily Richardson",
+"url": "https://wallpaper.com/fashion/short-film-takes-you-behind-the-scenes-at-margaret-howell",
+"src": "Wallpaper",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Emily Richardson",
+"Margaret Howell",
+"ofício"
+],
+"sum": "Mãos embrulham uma compra em papel de seda, provas e reuniões na sede da Wigmore Street, e Margaret Howell recolhe folhas sozinha num pátio pequeno.",
+"onde": "",
+"ts": 1796481001227,
+"img": "https://cdn.mos.cms.futurecdn.net/pRGKz6X9VQC9qEWgvt6BEB-2560-80.jpg"
+},
+{
+"id": "garimpo-looms-1205",
+"title": "Looms, Taylor Jones",
+"url": "https://tv.booooooom.com/?p=32907",
+"src": "Booooooom TV",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Taylor Jones",
+"SGBG Atelier",
+"tear manual"
+],
+"sum": "Mãe e filho trabalham num tear de madeira em Chennai, com a câmera colada nas mãos, no bordado e nos carretéis pendurados na parede.",
+"onde": "",
+"ts": 1796481001226,
+"img": "https://tv.booooooom.com/wp-content/uploads/2020/05/taylor-600x500.jpg"
+},
+{
+"id": "garimpo-jockey-1205",
+"title": "Jockey, Clint Bentley (fotografia de Adolpho Veloso)",
+"url": "https://tv.apple.com/us/movie/umc.cmc.1evvt5x23y51elpzwpncyswo0",
+"src": "Apple TV",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Adolpho Veloso",
+"Clint Bentley",
+"hora mágica"
+],
+"sum": "Quase tudo filmado na hora mágica, com o rosto gasto de Clifton Collins Jr. contra o pó e o sol baixo de uma pista de corrida no Arizona.",
+"onde": "Apple TV",
+"ts": 1796481001225,
+"img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/7e/e8/9d/7ee89df9-2da7-80cc-7208-fbbb5f021f28/SPE_JOCKEY_TH_WW_ARTWORK_EN_EN-AU_EN-GB_EN-US_3840x2160_35AZCF0000021T.lsr/1200x675.jpg"
+},
+{
+"id": "garimpo-blknws-terms-conditions-1205",
+"title": "BLKNWS: Terms & Conditions, Kahlil Joseph",
+"url": "https://tv.apple.com/us/movie/blknws-terms--conditions/umc.cmc.1z9yrs0atzsss387g09q3zmf2",
+"src": "Apple TV",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Kahlil Joseph",
+"colagem",
+"2025"
+],
+"sum": "Arquivo, telejornal encenado, artistas e a família do diretor montados como um disco em faixas, com Du Bois e Garvey em versões ficcionais.",
+"onde": "Apple TV",
+"ts": 1796481001224,
+"img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2c/dd/4e/2cdd4e40-577e-ea6b-8eae-2443ff95a3ba/BLKNewsTermsAndConditions_3840x2160.png/1200x675.jpg"
+},
+{
+"id": "garimpo-station-eleven-wheel-of-fire-1205",
+"title": "Station Eleven, Wheel of Fire (ep. 1), Hiro Murai",
+"url": "https://tv.apple.com/us/episode/wheel-of-fire/umc.cmc.kv6znvnbzsr8x3ceb2n8kg96?l=en-US",
+"src": "Apple TV",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Hiro Murai",
+"Christian Sprenger",
+"neve"
+],
+"sum": "Uma montagem de Rei Lear em Chicago é interrompida na noite em que a pandemia começa, e a câmera segue uma menina e um estranho atravessando a cidade na neve.",
+"onde": "HBO Max, Apple TV",
+"ts": 1796481001223,
+"img": "https://is1-ssl.mzstatic.com/image/thumb/Is7jXO3BnGbTNwPnhAkO6Q/1200x675.jpg"
+},
+{
+"id": "garimpo-the-bear-fishes-1205",
+"title": "The Bear, Fishes (T2E6), abertura, Christopher Storer",
+"url": "https://www.artofthetitle.com/title/the-bear-season-2-episode-6",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Christopher Storer",
+"Andrew Wehde",
+"créditos sobre a cena"
+],
+"sum": "Os créditos correm sobre a cena de abertura do episódio da ceia de Natal dos Berzatto, fotografado por Andrew Wehde em janela 1.85.",
+"onde": "Disney+",
+"ts": 1796481001222,
+"img": "https://www.artofthetitle.com/assets/sm/upload/k7/zk/h6/2p/thebear_s2_e6-t.jpg?k=ab6404ac8a"
+},
+{
+"id": "garimpo-succession-main-title-1205",
+"title": "Succession, abertura, Picture Mill",
+"url": "https://www.artofthetitle.com/title/succession",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Picture Mill",
+"Succession",
+"vídeo caseiro"
+],
+"sum": "Vídeo caseiro granulado de uma infância rica se alterna com Manhattan vista do alto, cortado no compasso do piano e da batida de Nicholas Britell.",
+"onde": "HBO Max",
+"ts": 1796481001221,
+"img": "https://www.artofthetitle.com/assets/sm/upload/to/69/7s/1v/s_t.jpg?k=58f2ce7a3a"
+},
+{
+"id": "garimpo-shogun-main-title-1205",
+"title": "Shōgun, abertura, Elastic (Nadia Tzuo)",
+"url": "https://www.artofthetitle.com/title/shogun-2024",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Elastic",
+"Shōgun",
+"jardim zen"
+],
+"sum": "Formas em 3D inspiradas em jardim zen, pedra, água e tinta se movem devagar sobre fundo escuro, no ritmo percussivo do tema de Leopold Ross.",
+"onde": "Disney+",
+"ts": 1796481001220,
+"img": "https://www.artofthetitle.com/assets/sm/upload/wy/3q/z7/dm/shogun_t.jpg?k=69341e2af8"
+},
 {
 "id": "achado-curiosity-equinor-thurah-1205",
 "title": "Curiosity, Equinor",
