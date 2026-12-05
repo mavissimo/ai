@@ -11,6 +11,10 @@
 "ok": true,
 "src": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/5021/medium_ALL_OF_THIS_UNREAL_TIME__AOIFE_MCARDLE__1_1920X1080.png"
 },
+"achado-curiosity-equinor-thurah-1205": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/10/Curiosity-Equinor-1.jpg"
+},
 "achado-east-of-wall-beecroft-1204": {
 "ok": true,
 "src": "https://www.sonyclassics.com/assets/img/films/eastofwall/photos/large/1.jpg"
@@ -110,6 +114,10 @@
 "dirlib-gravel-salomon-arbaizar-1204": {
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2026/11/Gravel-FW26-Salomon-1-e1795027032833.jpg"
+},
+"dirlib-heirlooms-scarosso-1205": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/11/Heirlooms-Sarosso-Frames-21.jpg"
 },
 "dirlib-picture-a-tree-1129": {
 "ok": true,
@@ -589,7 +597,7 @@
 },
 "garimpo-the-visitor-1204": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "garimpo-the-weeknd-heartless-1203": {
 "ok": true,
@@ -753,7 +761,7 @@
 },
 "look-ethan-newton-brycelands-2026-12-04": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "look-handred-inverno-barroco-2026-12-04": {
 "ok": true,
