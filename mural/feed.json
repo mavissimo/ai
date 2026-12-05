@@ -1,6 +1,42 @@
 {
-"updated": "04/12 21:35",
+"updated": "05/12 08:06",
 "items": [
+{
+"id": "achado-curiosity-equinor-thurah-1205",
+"title": "Curiosity, Equinor",
+"url": "https://directorslibrary.com/2026/latest/campaigns/curiosity-equinor/",
+"src": "Directors' Library",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"martin de thurah",
+"Bacon",
+"publicidade",
+"crianças"
+],
+"sum": "Martin de Thurah, pela Bacon, vira do avesso a pergunta que todo jovem ouve, num filme para a Equinor com fotografia de Daniel Voldheim e montagem de Peter Brandt. Referência de como Thurah dá peso de cinema a uma ideia simples: luz norueguesa contida, rostos e uma regra formal clara.",
+"onde": "YouTube: https://www.youtube.com/watch?v=FND0AVr_68s",
+"ts": 1796467844174,
+"img": "https://directorslibrary.com/wp-content/uploads/2026/10/Curiosity-Equinor-1.jpg"
+},
+{
+"id": "dirlib-heirlooms-scarosso-1205",
+"title": "Heirlooms, Scarosso",
+"url": "https://directorslibrary.com/2026/latest/campaigns/heirlooms-scarosso/",
+"src": "Directors' Library",
+"ch": "cinema",
+"tipo": "noticia",
+"tags": [
+"trabalho manual",
+"memória",
+"sapateiro",
+"publicidade"
+],
+"sum": "Filme de Bruno Nogarotto para a sapataria italiana Scarosso, sobre memória e ofício, com fotografia de Jacopo Ambroggio e montagem do próprio diretor. Serve de referência pelo gesto antes do objeto: o sapato como herança, mãos e detalhe em primeiro plano.",
+"onde": "Vimeo: https://vimeo.com/1237254322",
+"ts": 1796467844173,
+"img": "https://directorslibrary.com/wp-content/uploads/2026/11/Heirlooms-Sarosso-Frames-21.jpg"
+},
 {
 "id": "garimpo-the-visitor-1204",
 "title": "The Visitor, Gordon von Steiner",
