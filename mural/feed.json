@@ -1,6 +1,219 @@
 {
-"updated": "04/12 17:53",
+"updated": "04/12 21:35",
 "items": [
+{
+"id": "garimpo-the-visitor-1204",
+"title": "The Visitor, Gordon von Steiner",
+"url": "https://showstudio.com/projects/fashion_film_exclusives/the_visitor",
+"src": "SHOWstudio",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Gordon von Steiner",
+"25 Magazine",
+"gótico"
+],
+"sum": "Filme para a 25 Magazine numa casa de campo, com referências ao cinema e à literatura gótica e os cinco sentidos como tema, em atmosfera inquietante.",
+"onde": "",
+"ts": 1796430871950
+},
+{
+"id": "garimpo-a-hidden-life-1204",
+"title": "A Hidden Life, Terrence Malick",
+"url": "https://mubi.com/en/us/films/a-hidden-life-2019",
+"src": "MUBI",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Malick",
+"Jörg Widmer",
+"Alpes",
+"fé"
+],
+"sum": "O camponês austríaco Franz Jägerstätter recusa lutar pelos nazistas: grande angular rente aos rostos, campos e montanhas dos Alpes em luz natural, câmera que flutua com a família.",
+"onde": "MUBI",
+"ts": 1796430871949,
+"img": "https://images.mubicdn.net/images/film/155534/cache-175370-1745493308/image-w1280.jpg"
+},
+{
+"id": "garimpo-lacoste-crocodile-inside-1204",
+"title": "Lacoste, Crocodile Inside, Megaforce",
+"url": "https://newland.tv/work/life-is-a-beautiful-sport/",
+"src": "New Land",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Megaforce",
+"Lacoste",
+"BETC",
+"Piaf"
+],
+"sum": "Um casal briga num apartamento que racha ao meio e desaba ao som de L'Hymne à l'Amour, sem diálogo, só música e a arquitetura caindo em volta deles.",
+"onde": "",
+"ts": 1796430871948,
+"img": "https://www.datocms-assets.com/156916/1747153059-a10011-01-crocodile-inside.jpg?auto=format&fit=max&w=1200"
+},
+{
+"id": "garimpo-burberry-singing-in-the-rain-1204",
+"title": "Burberry, Singing in the Rain, Megaforce",
+"url": "https://newland.tv/work/singing-in-the-rain/",
+"src": "New Land",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Megaforce",
+"Burberry",
+"HORDE",
+"dança"
+],
+"sum": "Quatro amigos de trench coat dançam pelas ruas de Londres enquanto blocos de gelo caem no lugar da chuva, com coreografia do coletivo HORDE.",
+"onde": "",
+"ts": 1796430871947,
+"img": "https://www.datocms-assets.com/156916/1747152491-burberry.png?auto=format&fit=max&w=1200"
+},
+{
+"id": "garimpo-the-staggering-girl-1204",
+"title": "The Staggering Girl, Luca Guadagnino",
+"url": "https://mubi.com/en/us/films/the-staggering-girl",
+"src": "MUBI",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Guadagnino",
+"Valentino",
+"Julianne Moore",
+"memória"
+],
+"sum": "Filme de 37 minutos feito com a Valentino: Julianne Moore volta à casa da infância na Itália e memória e presente se misturam em figurinos de alta-costura e interiores de luz suave.",
+"onde": "MUBI",
+"ts": 1796430871946,
+"img": "https://images.mubicdn.net/images/film/234623/cache-432557-1745495994/image-w1280.jpg"
+},
+{
+"id": "garimpo-twilight-of-the-masters-1204",
+"title": "Twilight of the Masters, John Gutierrez",
+"url": "https://vimeo.com/143975303",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"John Gutierrez",
+"Rogan",
+"mestres",
+"ofício"
+],
+"sum": "Três mestres no fim da carreira, um ceramista em Minnesota, um forjador de espadas no Japão e um mestre de malte na Escócia, filmados no gesto de trabalho e na passagem do ofício.",
+"onde": "Vimeo",
+"ts": 1796430871945,
+"img": "https://i.vimeocdn.com/video/544136019-2f355277b9b475169d25cfe606469da7d512293a4ce112f8ffd9bb90b77ce1a6-d?f=webp&region=us"
+},
+{
+"id": "garimpo-zapateria-1204",
+"title": "Zapatería, Travis Lee Ratcliff",
+"url": "https://aeon.co/videos/i-makes-shoes-because-of-beauty-not-because-of-shoes-on-craft-as-a-calling",
+"src": "Aeon",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Travis Lee Ratcliff",
+"Norman Vilalta",
+"sapateiro",
+"ofício"
+],
+"sum": "Retrato do sapateiro patagônico Norman Vilalta, que trocou o direito pelo ofício, na sua loja e oficina em Barcelona: sapatos na vitrine, reflexos e figuras desfocadas ao fundo.",
+"onde": "",
+"ts": 1796430871944,
+"img": "https://images.aeonmedia.co/images/9e471a50-b673-4d0a-be00-c2ef1b6075b8/zapateria-aeon-video.png?width=1200&quality=75&format=jpeg"
+},
+{
+"id": "garimpo-pachinko-main-title-1204",
+"title": "Pachinko, abertura, Elastic (Angus Wall e Nadia Tzuo)",
+"url": "https://www.artofthetitle.com/title/pachinko",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Elastic",
+"Apple TV",
+"dança",
+"scope 2.39"
+],
+"sum": "O elenco dança entre as máquinas de um salão de pachinko em live action, quadro 2.39:1, com os créditos escritos sobre a cena.",
+"onde": "Apple TV",
+"ts": 1796430871943,
+"img": "https://www.artofthetitle.com/assets/sm/upload/0k/qj/pf/sp/p_t.png?k=9d84305f92"
+},
+{
+"id": "garimpo-the-leftovers-main-title-1204",
+"title": "The Leftovers, abertura, yU+co (Garson Yu)",
+"url": "https://www.artofthetitle.com/title/the-leftovers",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"yU+co",
+"HBO",
+"afresco",
+"sagrado"
+],
+"sum": "Afresco pintado à mão em estilo renascentista, percorrido devagar pela câmera, com a tipografia de Etsuko Uji assentada sobre a pintura.",
+"onde": "HBO Max",
+"ts": 1796430871942,
+"img": "https://www.artofthetitle.com/assets/sm/upload/f7/hy/nl/0f/leftovers2_t.jpg?k=b52ed5df31"
+},
+{
+"id": "garimpo-black-man-in-a-white-world-1204",
+"title": "Michael Kiwanuka, Black Man In A White World, Hiro Murai",
+"url": "https://www.promonews.tv/videos/2016/03/31/michael-kiwanuka-black-man-white-world-hiro-murai",
+"src": "Promonews",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Hiro Murai",
+"Michael Kiwanuka",
+"contenção"
+],
+"sum": "Um homem uivando sob um helicóptero, um menino parado num cruzamento que nunca atravessa: cenas de rua observadas à distância, sem acusação, com o ritmo seco da música.",
+"onde": "",
+"ts": 1796430871941,
+"img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Michael-Kiwanuka-3.jpg?itok=VA3Azo7_"
+},
+{
+"id": "garimpo-take-it-there-1204",
+"title": "Massive Attack com Tricky, Take It There, Hiro Murai",
+"url": "https://www.promonews.tv/videos/2016/01/29/massive-attack-tricky-3d-take-it-there-hiro-murai/39342",
+"src": "Promonews",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Hiro Murai",
+"Massive Attack",
+"John Hawkes",
+"noite"
+],
+"sum": "John Hawkes arrasta o corpo por um subúrbio de Los Angeles à noite, com luz quase só de rua, e a coreografia de Ryan Heffington transforma os demônios dele em dança.",
+"onde": "",
+"ts": 1796430871940,
+"img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Massive%20Attack%20Take-It-There-feat--Tricky---3D.jpg?itok=UsAPWRGJ"
+},
+{
+"id": "garimpo-malamente-1204",
+"title": "Rosalía, Malamente (Cap.1: Augurio), CANADA",
+"url": "https://imvdb.com/video/rosalia/malamente-cap1-augurio",
+"src": "IMVDb",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"CANADA",
+"Rosalía",
+"Daniel F. Abelló",
+"simbolismo"
+],
+"sum": "Flamenco na periferia de Madrid filmado como presságio: motos, toureiros, capuzes e ícones religiosos em quadros frontais de cor saturada, fotografia de Daniel F. Abelló.",
+"onde": "YouTube",
+"ts": 1796430871939,
+"img": "https://s3.amazonaws.com/images.imvdb.com/video/985289540714-rosalia-malamente-cap1-augurio_music_video_ov.jpg?v=2"
+},
 {
 "id": "historia-anatomia-alfaiataria-napolitana-2026-12-04",
 "title": "História e anatomia da alfaiataria napolitana",
