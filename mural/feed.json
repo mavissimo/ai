@@ -1,6 +1,234 @@
 {
-"updated": "05/12 16:25",
+"updated": "05/12 21:29",
 "items": [
+{
+"id": "garimpo-valentino-pavillon-des-folies-1205",
+"title": "Valentino, Pavillon des Folies, Glen Luchford",
+"url": "https://www.adsoftheworld.com/campaigns/pavillon-des-folies",
+"src": "Ads of the World",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Glen Luchford",
+"Valentino",
+"Alessandro Michele",
+"retrato"
+],
+"sum": "Retratos de pessoas diversas como arquétipos vestidos por Alessandro Michele, numa fantasia maximalista e delicada que Glen Luchford dirige e fotografa.",
+"onde": "",
+"ts": 1796516880866,
+"img": "https://www.adsoftheworld.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL1dyRVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--7b638833ea1ed9bfa389ce674b777b4223f4e19c/Valentino.jpg"
+},
+{
+"id": "garimpo-earl-sweatshirt-grief-1205",
+"title": "Earl Sweatshirt, Grief, Hiro Murai",
+"url": "https://promonews.tv/videos/2015/03/19/earl-sweatshirt-grief-hiro-murai/32636",
+"src": "Promonews",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Hiro Murai",
+"Larkin Seiple",
+"Earl Sweatshirt",
+"negativo"
+],
+"sum": "Earl e os amigos aparecem como figuras de raio-x em espaço negativo, a imagem vista por uma criatura noturna, com fotografia de Larkin Seiple.",
+"onde": "",
+"ts": 1796516880865
+},
+{
+"id": "garimpo-sam-dew-moonlit-fools-1205",
+"title": "Sam Dew, The Moonlit Fools Trilogy, Alex Takács (Young Replicant)",
+"url": "https://onepointfour.co/entries/young-replicant-sam-dew-the-moonlit-fools-trilogy",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Alex Takács",
+"Sam Dew",
+"noite",
+"porto"
+],
+"sum": "Entregadores noturnos de aplicativo saem de uma cantina no porto a pé, de moto e de carro levando recados de amor pela cidade, numa trilogia de clipes que recria o mito.",
+"onde": "",
+"ts": 1796516880864,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/11/d32856de-c305-ec11-aaaa-06685e255467.jpg"
+},
+{
+"id": "garimpo-rimowa-for-a-lifetime-of-lives-1205",
+"title": "RIMOWA, For a Lifetime of Lives, Pantera",
+"url": "https://www.rimowa.com/ie/en/for-a-lifetime-of-lives",
+"src": "RIMOWA",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Pantera",
+"RIMOWA",
+"Theo Croker",
+"trompete"
+],
+"sum": "Três episódios guiados pelo trompete de Theo Croker: um pai com o filho nas costas, ensaios, palcos e estrada, a mala como companheira de uma vida inteira.",
+"onde": "",
+"ts": 1796516880863
+},
+{
+"id": "garimpo-volvo-moments-that-never-happen-1205",
+"title": "Volvo EX90, Moments That Never Happen, Marcus Ibanez",
+"url": "https://shots.net/news/view/volvo-focusses-on-the-moment",
+"src": "Shots",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Marcus Ibanez",
+"Hoyte van Hoytema",
+"Volvo"
+],
+"sum": "A vida inteira de uma mulher passa em fragmentos no instante de um quase acidente, com câmera de Hoyte van Hoytema e montagem em lampejos de memória.",
+"onde": "",
+"ts": 1796516880862,
+"img": "https://images.slatecdn.net/ayWy6g6ZylRWDs31ybFTR4wDJGkVwRxu1m4Kbme-CX0/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy8yMTU5ZDkwYy1l/ZmQxLTRhYWYtYTM3/Yi00YjJmYjRmZGRm/ZWQvYnJhbmQtZmls/bS5qcGVn?v=1&quality=70&format=jpeg"
+},
+{
+"id": "garimpo-hands-of-sicily-1205",
+"title": "Hands of Sicily, Marko Roth",
+"url": "https://www.onepointfour.co/entries/marko-roth-hands-of-sicily",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Marko Roth",
+"Sicília",
+"mãos"
+],
+"sum": "Retrato da Sicília pelas mãos de artistas, agricultores e senhoras filmados de perto, sem roteiro nem locação fixa, de um aperitivo ao outro.",
+"onde": "",
+"ts": 1796516880861,
+"img": "https://www.onepointfour.co/wp-content/uploads/2024/03/8db43c23-b692-ee11-ac6f-0606526c02ab-scaled.jpg"
+},
+{
+"id": "garimpo-we-were-the-scenery-1205",
+"title": "We Were the Scenery, Christopher Radcliff",
+"url": "https://vimeo.com/1139491180",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Christopher Radcliff",
+"Staff Pick",
+"refúgio",
+"memória"
+],
+"sum": "Os pais de Cathy Linh Che, refugiados vietnamitas que fizeram figuração em Apocalypse Now, revisitam esse passado entre o Vietnã, as Filipinas e Long Beach.",
+"onde": "",
+"ts": 1796516880860,
+"img": "https://i.vimeocdn.com/video/2086771094-b817696264b33edc5e2bbb9c6c89607dfefdc3461fbdb4d44bc4def6b3fd608a-d?f=webp&region=us"
+},
+{
+"id": "garimpo-my-fathers-tools-1205",
+"title": "My Father's Tools, Heather Condo",
+"url": "https://vimeo.com/244882764",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Heather Condo",
+"Staff Pick",
+"cestaria",
+"trabalho manual"
+],
+"sum": "Sem fala e sem narração, a câmera acompanha as mãos de Stephen Jerome trançando cestos de freixo negro com as ferramentas herdadas do pai, no ateliê em Gesgapegiag.",
+"onde": "",
+"ts": 1796516880859,
+"img": "https://i.vimeocdn.com/video/669403898-02b972ab2269f2481726ef1cb9145053226c3b5280386658e8cb1b06d75f1923-d?f=webp&region=us"
+},
+{
+"id": "garimpo-a-vida-invisivel-1205",
+"title": "A Vida Invisível, Karim Aïnouz",
+"url": "https://mubi.com/en/br/films/the-invisible-life-of-euridice-gusmao",
+"src": "MUBI",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Karim Aïnouz",
+"Hélène Louvart",
+"Rio",
+"cor saturada"
+],
+"sum": "Rio dos anos 1950 em cores saturadas e úmidas, câmera colada no rosto das duas irmãs, com o verde tropical e a penumbra de casa fechada da fotografia de Hélène Louvart.",
+"onde": "MUBI",
+"ts": 1796516880858,
+"img": "https://images.mubicdn.net/images/film/234146/cache-429028-1745495962/image-w1280.jpg"
+},
+{
+"id": "garimpo-phantom-thread-1205",
+"title": "Trama Fantasma, Paul Thomas Anderson",
+"url": "https://mubi.com/films/phantom-thread",
+"src": "MUBI",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"PTA",
+"alfaiataria",
+"película"
+],
+"sum": "Londres dos anos 1950 em película com grão e luz suave de janela, o ateliê de Reynolds Woodcock filmado no detalhe do tecido, da agulha e do café da manhã em silêncio.",
+"onde": "MUBI",
+"ts": 1796516880857,
+"img": "https://images.mubicdn.net/images/film/157754/cache-225739-1764350842/image-w1280.jpg"
+},
+{
+"id": "garimpo-the-great-beauty-1205",
+"title": "A Grande Beleza, Paolo Sorrentino",
+"url": "https://mubi.com/en/films/the-great-beauty",
+"src": "MUBI",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Sorrentino",
+"Luca Bigazzi",
+"Roma",
+"steadicam"
+],
+"sum": "Roma em travellings lentos de steadicam, da festa no terraço ao amanhecer nos claustros, com a luz dourada e o azul de madrugada de Luca Bigazzi.",
+"onde": "MUBI",
+"ts": 1796516880856,
+"img": "https://images.mubicdn.net/images/film/104592/cache-73706-1745491539/image-w1280.jpg"
+},
+{
+"id": "garimpo-sufjan-lakes-of-canada-1205",
+"title": "Sufjan Stevens, The Lakes of Canada (Take Away Show), Vincent Moon",
+"url": "https://blogotheque.net/articles/sufjan-stevens",
+"src": "La Blogothèque",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Vincent Moon",
+"Sufjan Stevens",
+"câmera na mão"
+],
+"sum": "Vincent Moon filma Sufjan Stevens cantando The Lakes of Canada em Cincinnati com câmera na mão, plano longo e som direto, sem cenário montado.",
+"onde": "La Blogothèque",
+"ts": 1796516880855,
+"img": "https://cdn.blogotheque.net/blogotheque/2020/01/13/30985848363686b948f0d7f95d22d630.png"
+},
+{
+"id": "garimpo-the-young-pope-main-title-1205",
+"title": "The Young Pope, abertura, Elastic (Ahmet Ahmet)",
+"url": "https://www.artofthetitle.com/title/the-young-pope",
+"src": "Art of the Title",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Elastic",
+"Sorrentino",
+"pintura",
+"travelling"
+],
+"sum": "Jude Law atravessa uma galeria de pinturas da história da Igreja enquanto um cometa corta os quadros e cai sobre a estátua de João Paulo II, num travelling lateral contínuo.",
+"onde": "",
+"ts": 1796516880854,
+"img": "https://www.artofthetitle.com/assets/sm/upload/f4/az/m1/o9/typ_t.jpg?k=a6ab6f9a26"
+},
 {
 "id": "garimpo-justice-one-night-all-night-1205",
 "title": "Justice, One Night/All Night, Anton Tammi",
