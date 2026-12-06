@@ -1,6 +1,233 @@
 {
-"updated": "06/12 07:51",
+"updated": "06/12 11:27",
 "items": [
+{
+"id": "garimpo-flamenco-carla-simon-1206",
+"title": "Flamenco, Carla Simón",
+"url": "https://www.nowness.com/films/flamenco-carla-simon/",
+"src": "NOWNESS",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Carla Simón",
+"Rocío Molina",
+"Niño de Elche",
+"dança"
+],
+"sum": "Filme de movimento em vez de enredo: Rocío Molina e outras bailaoras entre imagens de arquivo raras e palco de vanguarda, sobre paisagem sonora de Niño de Elche.",
+"onde": "",
+"ts": 1796567164713,
+"img": "https://www.nowness.com/media/4ssltcid/flamenco-carla-simon.jpg"
+},
+{
+"id": "garimpo-jil-sander-paused-1206",
+"title": "Jil Sander, Paused, Wim Wenders",
+"url": "https://shots.net/news/view/95082-jil-sander-paternoster",
+"src": "Shots",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Wim Wenders",
+"Jil Sander",
+"Berlim",
+"Laurent Petitgand"
+],
+"sum": "Série de filmes curtos em Berlim para o verão 2018, cada um congelado no começo, no meio ou no fim de um filme que não existe, com trilha de Laurent Petitgand.",
+"onde": "",
+"ts": 1796567164712,
+"img": "https://images.slatecdn.net/8UNf3eN7vfaseo6Wcejf3rvV6GZAlMIc4v-6Zk5zOM4/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9tZWRp/YS91cGxvYWRzL3Rl/bXBfSmlsIFNhbmRl/ciBfMjEwMi5qcGc?v=1&quality=70&format=jpeg"
+},
+{
+"id": "garimpo-bonjour-tristesse-1206",
+"title": "Bonjour Tristesse (trailer), Durga Chew-Bose",
+"url": "https://directorslibrary.com/2025/latest/film-tv/bonjour-tristesse/",
+"src": "Directors' Library",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Durga Chew-Bose",
+"Maximilian Pittner",
+"verão"
+],
+"sum": "Um verão parado entre pai e filha no sul da França, desmanchado pela chegada de Anne, com a luz de Maximilian Pittner.",
+"onde": "",
+"ts": 1796567164711,
+"img": "https://directorslibrary.com/wp-content/uploads/2025/04/Bonjour-Tristesse-1.jpg"
+},
+{
+"id": "garimpo-growing-pains-gucci-1206",
+"title": "Gucci Bloom x Dazed Beauty, Growing Pains, Camille Summers-Valli",
+"url": "https://directorslibrary.com/2018/latest/campaigns/growing-pains-dazed-x-gucci/",
+"src": "Directors' Library",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Camille Summers-Valli",
+"Maximilian Pittner",
+"Gucci",
+"Kelsey Lu"
+],
+"sum": "Kelsey Lu e Hari Nef falam de beleza e de crescer, filmadas num teatro vazio de Londres com fotografia de Maximilian Pittner.",
+"onde": "",
+"ts": 1796567164710,
+"img": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2018-12-11-at-19.43.10.jpg"
+},
+{
+"id": "garimpo-black-mary-1206",
+"title": "Black Mary, Kahlil Joseph",
+"url": "https://vimeo.com/277024541",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Kahlil Joseph",
+"Alice Smith",
+"Roy DeCarava",
+"preto e branco"
+],
+"sum": "Encomendado pela Tate e inspirado nas fotos em preto e branco de Roy DeCarava, o filme reduz dias de filmagem a uma única apresentação da cantora Alice Smith.",
+"onde": "",
+"ts": 1796567164709,
+"img": "https://i.vimeocdn.com/video/709692266-26e4a94af112c138f266f63b6f587a0cbdbe00852931f0c10b440e2c78e2ad76-d?f=webp&region=us"
+},
+{
+"id": "garimpo-color-me-1206",
+"title": "Color Me, Martin de Thurah",
+"url": "https://vimeo.com/451425991",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Martin de Thurah",
+"Active Child",
+"Bacon",
+"escultura"
+],
+"sum": "Uma crise de pânico vira matéria física: live action, animação e escultura em slime, silicone e argila, com corpos flutuando acima do chão como nos clipes antigos de de Thurah.",
+"onde": "",
+"ts": 1796567164708,
+"img": "https://i.vimeocdn.com/video/947992340-1d02ba7573bac182ae43571d076dba2563713e6653081dc1d87d66bd19e30cb0-d?f=webp&region=us"
+},
+{
+"id": "garimpo-temper-1206",
+"title": "Temper, Georgia Hudson",
+"url": "https://www.nowness.com/topic/relationships/temper-georgia-hudson",
+"src": "NOWNESS",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Georgia Hudson",
+"Nova York",
+"híbrido"
+],
+"sum": "Histórias tiradas da vida de desconhecidos em Nova York, filmadas entre a imagem de fuga e a aspereza do documentário.",
+"onde": "",
+"ts": 1796567164707,
+"img": "https://www.nowness.com/media/ggbigzsm/temper-georgia-hudson.jpg"
+},
+{
+"id": "garimpo-click-msf-1206",
+"title": "Médecins Sans Frontières, Click, Marcus Ibanez",
+"url": "https://directorslibrary.com/2021/latest/campaigns/click-doctors-without-borders/",
+"src": "Directors' Library",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Marcus Ibanez",
+"Erik Henriksson",
+"MSF"
+],
+"sum": "Câmera colada numa pessoa em sofrimento até o leito do hospital, onde remédios e equipe médica surgem num estalo a cada som de clique, fotografia de Erik Henriksson.",
+"onde": "",
+"ts": 1796567164706,
+"img": "https://directorslibrary.com/wp-content/uploads/2024/02/Click-Doctors-Without-Borders-2.png"
+},
+{
+"id": "garimpo-hm-denim-1206",
+"title": "H&M, Denim (Director's Cut), Marcus Ibanez",
+"url": "https://shots.net/news/view/reverse-engineered-fashion",
+"src": "Shots",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Marcus Ibanez",
+"H&M",
+"reverso"
+],
+"sum": "Toda a ação roda de trás para frente, com as pessoas de jeans andando, dançando e se vestindo em reverso sem perder a naturalidade.",
+"onde": "",
+"ts": 1796567164705,
+"img": "https://images.slatecdn.net/Ud7Df_yLkz_5tO9YBdM0wq5xE5XXvxRGBsJ9Hj988nY/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy8xNGRiZTM2NS1j/YzdkLTQyZTctYTg0/MS0xNzQ1NzMxZjMz/ZWMvaC1tLWhlcm8u/anBn?v=1&quality=70&format=jpeg"
+},
+{
+"id": "garimpo-time-is-a-nagra-1206",
+"title": "Time Is a Nagra, Sean Pecknold",
+"url": "https://vimeo.com/365814422",
+"src": "Vimeo",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Sean Pecknold",
+"Antfood",
+"animação"
+],
+"sum": "Um casal real, Liana Jegers e Clay Hickson, ganha a chance de virar pássaro, e a imagem mistura live action e animação feita à mão para mostrar o preço da transformação.",
+"onde": "",
+"ts": 1796567164704,
+"img": "https://i.vimeocdn.com/video/1003792337-9ae549e1c53967b0f5292f6032abceb1f6bdf27a06202cc776c407bd90c374b1-d?f=webp&region=us"
+},
+{
+"id": "garimpo-fishing-lessons-1206",
+"title": "Diaries: Fishing Lessons, Guy Kozak",
+"url": "https://www.nowness.com/films/diaries-fishing-lessons/",
+"src": "NOWNESS",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Guy Kozak",
+"Cape Cod",
+"película vencida"
+],
+"sum": "Três homens mais velhos falam de amor, vida e pesca na costa parada de Cape Cod, filmados em cinco rolos de 16mm vencido que deformam a cor e a luz de jeito imprevisível.",
+"onde": "",
+"ts": 1796567164703,
+"img": "https://www.nowness.com/media/eoojj32v/fishing-lessons-still-2.png"
+},
+{
+"id": "garimpo-raw-materials-nidal-1206",
+"title": "Raw Materials: Nidal, Sebastian M Aguilar",
+"url": "https://www.nowness.com/films/nidal-pol-agusti-javier-senosiain-conjunto-satelite-mexico/",
+"src": "NOWNESS",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Sebastian M Aguilar",
+"Javier Senosiain",
+"16mm",
+"arquitetura"
+],
+"sum": "Em 16mm, as casas orgânicas de Javier Senosiain, enterradas num terreno ondulado perto da Cidade do México, dividem o quadro com as esculturas biomórficas de Pol Agustí, curva rimando com curva.",
+"onde": "",
+"ts": 1796567164702,
+"img": "https://www.nowness.com/media/ipoegqln/nidal_still_002.png"
+},
+{
+"id": "garimpo-clapping-for-the-wrong-reasons-1206",
+"title": "Clapping for the Wrong Reasons, Hiro Murai",
+"url": "https://www.shortoftheweek.com/2016/09/03/clapping-wrong-reasons/",
+"src": "Short of the Week",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"Hiro Murai",
+"Donald Glover",
+"16mm"
+],
+"sum": "Um dia inteiro numa mansão de Los Angeles em 16mm com luz natural, planos longos e parados que observam a piscina, o pomar de limões e o estúdio sem pressa de chegar a lugar nenhum.",
+"onde": "",
+"ts": 1796567164701,
+"img": "https://www.shortoftheweek.com/wp-content/uploads/2016/09/clapping.jpg"
+},
 {
 "id": "achado-the-hills-haycock-1206",
 "title": "Leonard Cohen, The Hills, Vincent Haycock",
