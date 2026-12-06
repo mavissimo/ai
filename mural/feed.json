@@ -1,6 +1,158 @@
 {
-"updated": "06/12 11:27",
+"updated": "06/12 13:08",
 "items": [
+{
+"id": "lina-sesc-pompeia-2026-12-06",
+"title": "Lina Bo Bardi, Sesc Pompeia",
+"url": "https://www.archdaily.com/pt/01-153205/classicos-da-arquitetura-sesc-pompeia-slash-lina-bo-bardi",
+"src": "ArchDaily",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"arquitetura",
+"matéria",
+"são paulo"
+],
+"sum": "Uma fábrica de tambores virou praça, e ao lado dela três volumes de concreto com a marca das tábuas de madeira, janelas em buraco irregular e passarelas que se cruzam no ar. Matéria bruta tratada com carinho, e aberta a quem passar.",
+"onde": "Sesc Pompeia, Rua Clélia, 93, Pompeia, São Paulo. Aberto ao público, entrada gratuita.",
+"ts": 1796573210568,
+"img": "https://images.adsttc.com/media/images/5283/7518/e8e4/4e52/4b00/00c6/large_jpg/754_pb1280.jpg?1384346897"
+},
+{
+"id": "wajda-mubi-2026-12-06",
+"title": "Seis filmes de Andrzej Wajda chegam à MUBI",
+"url": "https://mubi.com/en/ar/films/man-of-marble",
+"src": "MUBI / Oficina da Net",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"lançamento",
+"cinema",
+"streaming"
+],
+"sum": "Mostra do polonês com O Homem de Mármore, O Homem de Ferro, Terra Prometida, O Casamento, Sem Anestesia e Os Inocentes Charmosos. Comece por O Homem de Mármore (1977): uma jovem cineasta escava a história de um pedreiro herói do trabalho que caiu em desgraça.",
+"onde": "MUBI Brasil, a partir de 11/12/2026, segundo a programação de dezembro divulgada pela plataforma.",
+"ts": 1796573210568,
+"img": "https://images.mubicdn.net/images/film/12370/cache-92291-1794314075/image-w1280.jpg"
+},
+{
+"id": "medium-foroux-utilidade-2026-12-06",
+"title": "The Purpose Of Life Is Not Happiness: It's Usefulness",
+"url": "https://medium.com/darius-foroux/the-purpose-of-life-is-not-happiness-its-usefulness-65064d0cdd59",
+"src": "Darius Foroux, Medium",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"leitura",
+"medium",
+"sentido"
+],
+"sum": "Foroux conta como buscou felicidade em consumo e aprovação e propõe trocar a pergunta: menos por que estou infeliz, mais para que sirvo. Leitura rápida, de tom estoico prático.",
+"onde": "Na sua lista de leitura do Medium.",
+"ts": 1796573210568
+},
+{
+"id": "kawauchi-illuminance-2026-12-06",
+"title": "Rinko Kawauchi, Illuminance",
+"url": "https://store.aperture.org/products/illuminance",
+"src": "Aperture",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"fotografia",
+"luz natural",
+"fotolivro"
+],
+"sum": "Quinze anos de fotografias de coisas pequenas, luz atravessando água, insetos, mãos, superfícies, montadas em pares que conversam. Repare na exposição sempre um pouco estourada: a luz é o assunto, não o objeto.",
+"onde": "Livro Illuminance, Aperture (2011; edição de dez anos em 2021, 384 páginas), hoje esgotado na editora; procurar em sebos e livrarias de fotolivro.",
+"ts": 1796573210568,
+"img": "https://store.aperture.org/cdn/shop/files/Illuminancecover1_2400px.jpg?v=1772825817&width=2400"
+},
+{
+"id": "manguel-resistencia-2026-12-06",
+"title": "Resistência, de Alberto Manguel: por que escrever num mundo ferido",
+"url": "https://www.companhiadasletras.com.br/9788535947199-resistencia/p",
+"src": "Companhia das Letras",
+"ch": "cultura",
+"tipo": "noticia",
+"tags": [
+"lançamento",
+"literatura",
+"ensaio"
+],
+"sum": "O autor de Uma história da leitura pergunta por que escrevemos e defende que escrita, leitura e vida em comum não se separam, de Gilgamesh a Kafka. Ensaio curto, 168 páginas, tradução de Denise Bottmann.",
+"onde": "Companhia das Letras, lançamento em 15/12/2026, R$ 82,90, nas livrarias e no site da editora.",
+"ts": 1796573210568,
+"img": "https://ciadasletras.vtexassets.com/arquivos/ids/220774/capa-9788535947199.jpg?v=639276181015930000"
+},
+{
+"id": "agnes-martin-dia-beacon-2026-12-06",
+"title": "Agnes Martin, Untitled (c. 1959)",
+"url": "https://www.pacegallery.com/journal/agnes-martin-at-dia-beacon/",
+"src": "Pace Gallery",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"artes visuais",
+"presença",
+"pintura"
+],
+"sum": "Antes das grades a grafite, Martin pintava formas orgânicas soltas, quase respirando. A partir delas dá para ver o caminho até a pintura como estado de atenção, quase oração. Olhe de perto a irregularidade da linha feita à mão.",
+"onde": "Dia Beacon, Beacon, Nova York: Painting is not making paintings, em exibição de longa duração desde 2026.",
+"ts": 1796573210568,
+"img": "https://www.pacegallery.com/media/images/untitled_circa1959_001-max_res_4000_pixel__png_.original.png"
+},
+{
+"id": "kierkegaard-desespero-2026-12-06",
+"title": "Kierkegaard e o desespero como distância entre o eu e o eu possível",
+"url": "https://www.themarginalian.org/2023/06/10/kierkegaard-despair/",
+"src": "The Marginalian",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"leitura",
+"sugestão",
+"filosofia"
+],
+"sum": "Maria Popova lê A doença para a morte: o desespero não é defeito a eliminar, é sinal da distância entre quem você é e quem poderia ser, e tentar sair dele só pelo esforço próprio o aprofunda. Conversa direto com os textos sobre morte e sentido que você salvou.",
+"onde": "The Marginalian (online, gratuito). O livro: A doença para a morte, de Kierkegaard, com edições no Brasil.",
+"ts": 1796573210568,
+"img": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/06/kierkegaard_sicknessuntodeath.jpg"
+},
+{
+"id": "ando-igreja-da-luz-2026-12-06",
+"title": "Tadao Ando, Igreja da Luz (1989)",
+"url": "https://archeyes.com/church-of-light-by-tadao-ando-minimalism-and-the-play-of-light",
+"src": "ArchEyes",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"arquitetura",
+"o sagrado",
+"luz natural"
+],
+"sum": "Uma caixa de concreto escuro e uma cruz que não existe como objeto: é só o sol entrando por duas fendas na parede do altar. Olhe como a luz muda de cor e de espessura ao longo do dia, e como o chão desce em direção a ela.",
+"onde": "Ibaraki, Osaka, Japão. Igreja em funcionamento; visitas com reserva antecipada fora dos horários de culto.",
+"ts": 1796573210568,
+"img": "https://i0.wp.com/archeyes.com/wp-content/uploads/2024/09/Exterior-View-Church-of-Light-by-Tadao-Ando-ArchEyes-Photograph-by-Hiromitsu-Morimoto.jpg?fit=2000%2C1325&ssl=1"
+},
+{
+"id": "bresson-balthazar-2026-12-06",
+"title": "Au hasard Balthazar, Robert Bresson (1966)",
+"url": "https://www.criterionchannel.com/au-hasard-balthazar",
+"src": "The Criterion Channel",
+"ch": "cultura",
+"tipo": "achado",
+"tags": [
+"cinema",
+"o sagrado",
+"presença"
+],
+"sum": "Um burro passa de dono em dono, uns bons, outros cruéis, e atravessa tudo em silêncio. Fotografia de Ghislain Cloquet, atores sem interpretação, gestos de mão em close: veja como Bresson tira o sagrado da pura presença.",
+"onde": "The Criterion Channel (EUA e Canadá) e Blu-ray da Criterion com restauro 4K.",
+"ts": 1796573210568,
+"img": "https://cdn.jwplayer.com/v2/media/r0IvEQMR/images/hero_wide.webp?fallback=default_16x9&width=1200"
+},
 {
 "id": "garimpo-flamenco-carla-simon-1206",
 "title": "Flamenco, Carla Simón",
