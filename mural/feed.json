@@ -1,6 +1,42 @@
 {
-"updated": "05/12 21:29",
+"updated": "06/12 07:51",
 "items": [
+{
+"id": "achado-the-hills-haycock-1206",
+"title": "Leonard Cohen, The Hills, Vincent Haycock",
+"url": "https://www.onepointfour.co/entries/vincent-haycock-the-hills-by-leonard-cohen",
+"src": "1.4",
+"ch": "cinema",
+"tipo": "achado",
+"tags": [
+"clipe",
+"preto e branco",
+"paisagem",
+"o sagrado"
+],
+"sum": "Clipe de Vincent Haycock (Somesuch x Division) para a última fase de Leonard Cohen, com Isaach De Bankolé atravessando uma paisagem do Texas rumo a um lugar de repouso. Referência de preto e branco com câmera fixa e discreta (fotografia de Nicolai Neirmann), paisagem e ator carregando a narrativa, e um final em fogo feito na câmera sobre o tema da morte e da aceitação.",
+"onde": "Série da NOWNESS com Adam Cohen; também no YouTube",
+"ts": 1796554215263,
+"img": "https://www.onepointfour.co/wp-content/uploads/2021/01/b4de1fe8-9a08-eb11-aa80-0686039f5a82.jpg"
+},
+{
+"id": "dirlib-a-soft-touch-heather-young-1206",
+"title": "A Soft Touch, Heather Young",
+"url": "https://directorslibrary.com/2026/latest/shorts/narrative-short/a-soft-touch/",
+"src": "Directors' Library",
+"ch": "cinema",
+"tipo": "noticia",
+"tags": [
+"curta",
+"rosto",
+"melancolia",
+"ficção"
+],
+"sum": "Curta canadense de Heather Young (Houseplant Films): Ellen, 81 anos, precisa decidir o que fazer depois que uma amiga some com o dinheiro que pegou emprestado. Serve de referência pelo rosto de uma não atriz sustentando o filme inteiro, câmera parada e paciente de Kevin A. Fraser e drama feito só de gesto e silêncio.",
+"onde": "Vimeo, embutido na página do Directors' Library",
+"ts": 1796554215262,
+"img": "https://directorslibrary.com/wp-content/uploads/2026/11/A-Soft-Touch-1.jpg"
+},
 {
 "id": "garimpo-valentino-pavillon-des-folies-1205",
 "title": "Valentino, Pavillon des Folies, Glen Luchford",
