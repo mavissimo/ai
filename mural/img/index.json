@@ -19,6 +19,10 @@
 "ok": true,
 "src": "https://www.sonyclassics.com/assets/img/films/eastofwall/photos/large/1.jpg"
 },
+"achado-the-hills-haycock-1206": {
+"ok": true,
+"src": "https://www.onepointfour.co/wp-content/uploads/2021/01/b4de1fe8-9a08-eb11-aa80-0686039f5a82.jpg"
+},
 "aeon-at-least-it-remembers-2026-11-26": {
 "ok": true,
 "src": "https://images.aeonmedia.co/images/67889061-dbb5-4c47-87eb-21851f330133/essay-gettyimages-1950705233.jpg?width=1200&quality=75&format=jpeg"
@@ -94,6 +98,10 @@
 "days-of-heaven-malick-2026-12-05": {
 "ok": false,
 "tries": 3
+},
+"dirlib-a-soft-touch-heather-young-1206": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/11/A-Soft-Touch-1.jpg"
 },
 "dirlib-artificial-guadagnino-1128": {
 "ok": true,
@@ -433,7 +441,7 @@
 },
 "garimpo-earl-sweatshirt-grief-1205": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "garimpo-earth-mama-1204": {
 "ok": true,
@@ -557,7 +565,7 @@
 },
 "garimpo-madame-sata-1205": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "garimpo-malamente-1204": {
 "ok": true,
@@ -625,7 +633,7 @@
 },
 "garimpo-rimowa-for-a-lifetime-of-lives-1205": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "garimpo-rosalia-tkn-1203": {
 "ok": true,
