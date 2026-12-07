@@ -1,6 +1,141 @@
 {
- "updated": "07/12 11:36",
+ "updated": "07/12 13:00",
  "items": [
+  {
+   "id": "pallasmaa-architecture-is-a-verb-2026-12-07",
+   "title": "Juhani Pallasmaa: a arquitetura é um verbo",
+   "url": "https://www.architecturalrecord.com/articles/15581-juhani-pallasmaa-architecture-is-a-verb",
+   "src": "Architectural Record (via Common Edge)",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "arquitetura"
+   ],
+   "sum": "Entrevista com o autor de Os olhos da pele sobre a arquitetura feita só para o olho, a perda do corpo no projeto e o valor do silêncio. Conversa com o que você salvou sobre Han e sobre Le Corbusier: a crítica de um mundo que só quer imagem.",
+   "onde": "Leitura online e gratuita na Architectural Record (março de 2022), republicada do Common Edge.",
+   "ts": 1796659162758,
+   "img": "https://www.architecturalrecord.com/ext/resources/news/2022/March/Common-Edge-Juhani/Common-Edge-Juhani-1.jpg?height=635&t=1647971575&width=1200"
+  },
+  {
+   "id": "perfect-days-wenders-2026-12-07",
+   "title": "Dias Perfeitos, Wim Wenders (2023)",
+   "url": "https://mubi.com/pt/br/films/perfect-days",
+   "src": "MUBI",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "presença",
+    "luz natural",
+    "trabalho manual"
+   ],
+   "sum": "Hirayama limpa banheiros em Tóquio e fotografa, todo dia, a luz que passa entre as folhas, o komorebi. Olhe os planos de rotina repetidos e como cada repetição muda um pouco: é um filme sobre presença e trabalho bem feito.",
+   "onde": "Streaming no Brasil: MUBI e Netflix (assinatura); aluguel na Apple TV e Amazon Video.",
+   "ts": 1796659162757,
+   "img": "https://images.mubicdn.net/images/film/343977/cache-903999-1745501776/image-w1280.jpg"
+  },
+  {
+   "id": "penone-respirare-lombra-2026-12-07",
+   "title": "Giuseppe Penone, Respirare l'ombra (2004)",
+   "url": "https://giuseppepenone.com/en/works/0026-respirare-lombra",
+   "src": "Giuseppe Penone",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "artes visuais",
+    "matéria",
+    "trabalho manual"
+   ],
+   "sum": "Paredes inteiras forradas de folhas de louro presas em malha de arame, com um pulmão de bronze no centro. A sala cheira a folha seca: é uma escultura sobre respirar a sombra de uma árvore. Olhe a textura de perto, folha por folha, trabalho manual de acumulação.",
+   "onde": "Coleção da Fondation Hubert Looser, Kunsthaus Zürich, Zurique. Outras versões da obra estão no Centre Pompidou, Paris.",
+   "ts": 1796659162756,
+   "img": "https://giuseppepenone.com/media/images/01-PENONE_004_Respirare_l_ombra_c26_digArchi.max-400x400.jpg"
+  },
+  {
+   "id": "siza-marco-de-canaveses-2026-12-07",
+   "title": "Álvaro Siza, Igreja de Santa Maria, Marco de Canaveses (1990-1996)",
+   "url": "https://arquitecturaviva.com/works/iglesia-parroquial-marco-de-canaveses-",
+   "src": "Arquitectura Viva",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "sagrado",
+    "luz natural"
+   ],
+   "sum": "Uma caixa branca sobre base de granito, com uma única janela horizontal na altura dos olhos e luz que desce de janelas altas sobre o altar. Repare na entrada estreita, quase uma fenda, e em como a luz lateral rasante faz a parede virar matéria.",
+   "onde": "Marco de Canaveses, norte de Portugal, a cerca de uma hora do Porto. Igreja paroquial em uso; conferir horários com a paróquia antes de ir.",
+   "ts": 1796659162755,
+   "img": "https://arquitecturaviva.com/assets/uploads/obras/51801/av_thumb__av_imagen.webp"
+  },
+  {
+   "id": "larrain-valparaiso-2026-12-07",
+   "title": "Sergio Larrain, Valparaíso",
+   "url": "https://www.magnumphotos.com/arts-culture/larrains-valparaiso-and-los-abandonados/",
+   "src": "Magnum Photos",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "melancolia",
+    "deslocamento"
+   ],
+   "sum": "O porto chileno fotografado a partir de 1957, quando Larrain viajou com Neruda: escadarias, sombras cortando o quadro, crianças sozinhas na rua. Olhe como ele deixa o primeiro plano desfocado e põe a vida no canto da imagem. Ele largou a fotografia profissional pouco depois.",
+   "onde": "Livro Valparaíso (nova edição ampliada pela Atelier EXB) e acervo da Magnum Photos; a página traz a série com cópias em gelatina e prata.",
+   "ts": 1796659162754
+  },
+  {
+   "id": "fernando-lemos-ims-paulista-2026-12-07",
+   "title": "Fernando Lemos no IMS Paulista: Quanto mais desejo, mais invento o que vejo",
+   "url": "https://ims.com.br/exposicao/fernando-lemos/",
+   "src": "Instituto Moreira Salles",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "exposição",
+    "em cartaz",
+    "fotografia"
+   ],
+   "sum": "Centenário do fotógrafo e poeta surrealista português que se fixou em São Paulo: cerca de 400 objetos em 70 anos, com as fotografias de dupla exposição, desenhos, cartazes e design. Vale ir pelas fotos dos anos 1940, retratos que parecem sonhados.",
+   "onde": "IMS Paulista, Av. Paulista, 2424, São Paulo. De 19/9/2026 a 7/2/2027 (data da página oficial da mostra), terça a domingo e feriados, 10h às 20h. Entrada gratuita.",
+   "ts": 1796659162753,
+   "img": "https://ims.com.br/wp-content/uploads/2026/08/0011_01_FL0045_A_s_1920x1080.jpg"
+  },
+  {
+   "id": "retrospectiva-reichenbach-cinemateca-2026-12-07",
+   "title": "Retrospectiva Carlos Reichenbach na Cinemateca, em cópias 35 mm",
+   "url": "https://cinemateca.org.br/serie/retrospectiva-carlos-reichenbach/",
+   "src": "Cinemateca Brasileira",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "em cartaz",
+    "cinema",
+    "película"
+   ],
+   "sum": "A Cinemateca fecha o ano com 15 cópias em película do próprio acervo, da Boca do Lixo aos filmes confessionais. Chance rara de ver Alma Corsária e Garotas do ABC projetados em 35 mm, de graça.",
+   "onde": "Cinemateca Brasileira, Sala Grande Otelo, Largo Senador Raul Cardoso, 207, Vila Clementino. De 11 a 20/12/2026. Entrada gratuita, ingressos distribuídos uma hora antes de cada sessão. Ex.: 11/12 às 17h, Sangue Corsário + Alma Corsária.",
+   "ts": 1796659162752
+  },
+  {
+   "id": "tarkovsky-tempo-de-viagem-belas-artes-2026-12-07",
+   "title": "Tarkovsky: Tempo de Viagem, inédito no Brasil, em cartaz no Belas Artes",
+   "url": "https://www.omelete.com.br/filmes/tarkovsky-tempo-de-viagem-trailer-filme",
+   "src": "Omelete",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "em cartaz",
+    "cinema",
+    "documentário"
+   ],
+   "sum": "O documentário de 1983 em que Tarkovsky e Tonino Guerra percorrem a Itália atrás de locações para Nostalghia. É o diretor pensando em voz alta sobre luz, lugar e o papel do artista, e chega aos cinemas nos 40 anos da morte dele.",
+   "onde": "Cine Belas Artes, Rua da Consolação, 2423, São Paulo (sessão confirmada hoje, 7/12, às 18h20, legendado; conferir a grade da semana no site do cinema) e Cinesystem Belas Artes Botafogo, Rio. Estreou em 3/12/2026, distribuição Pandora Filmes. Também no catálogo da MUBI como Voyage in Time.",
+   "ts": 1796659162751,
+   "img": "https://cdn.ome.lt/FwtDG78VqZGQopRiNTb2FdGjk_E=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-11-19_185821.png"
+  },
   {
    "id": "garimpo-there-will-be-blood-1207",
    "title": "Sangue Negro, Paul Thomas Anderson",
