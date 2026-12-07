@@ -195,6 +195,10 @@
 "ok": false,
 "tries": 3
 },
+"fernando-lemos-ims-paulista-2026-12-07": {
+"ok": true,
+"src": "https://ims.com.br/wp-content/uploads/2026/08/0011_01_FL0045_A_s_1920x1080.jpg"
+},
 "fila-dl13e9469153": {
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2017-05-25-at-14.34.33.jpg"
@@ -250,6 +254,10 @@
 "fila-v1137833782": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/2090380325-8fd9bf3caa4dff67c3c7b29b43462a042ae31e487b3ca28c6fd256a24f942573-d?region=us"
+},
+"fila-v1169631312": {
+"ok": true,
+"src": "https://vumbnail.com/1169631312.jpg"
 },
 "fila-v1170278073": {
 "ok": true,
@@ -721,7 +729,7 @@
 },
 "garimpo-miu-miu-the-twist-1207": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "garimpo-mr-martyr-1203": {
 "ok": true,
@@ -1115,6 +1123,10 @@
 "ok": false,
 "tries": 3
 },
+"larrain-valparaiso-2026-12-07": {
+"ok": false,
+"tries": 1
+},
 "lewerentz-klippan-2026-12-03": {
 "ok": true,
 "src": "https://i0.wp.com/archeyes.com/wp-content/uploads/2023/09/The-Church-of-St-Peter-in-Klippan-by-Sigurd-Lewerentz-ArchEyes-hao-chen-4.jpg?fit=1000%2C786&ssl=1"
@@ -1267,6 +1279,18 @@
 "ok": true,
 "src": "https://www.oldfieldclothing.com/cdn/shop/collections/IMG_8158.jpg?v=1793187195&width=2048"
 },
+"pallasmaa-architecture-is-a-verb-2026-12-07": {
+"ok": true,
+"src": "https://www.architecturalrecord.com/ext/resources/news/2022/March/Common-Edge-Juhani/Common-Edge-Juhani-1.jpg?height=635&t=1647971575&width=1200"
+},
+"penone-respirare-lombra-2026-12-07": {
+"ok": true,
+"src": "https://giuseppepenone.com/media/images/01-PENONE_004_Respirare_l_ombra_c26_digArchi.max-400x400.jpg"
+},
+"perfect-days-wenders-2026-12-07": {
+"ok": true,
+"src": "https://images.mubicdn.net/images/film/343977/cache-903999-1745501776/image-w1280.jpg"
+},
 "pessoa-poesia-1902-1917-2026-12-01": {
 "ok": true,
 "src": "https://ciadasletras.vtexassets.com/arquivos/ids/187365/cdl-9788535943962.jpg?v=639192111343700000"
@@ -1282,6 +1306,10 @@
 "psyche-memento-mori-ebenstein-2026-12-03": {
 "ok": true,
 "src": "https://images.aeonmedia.co/images/3ce2b1ef-f384-4440-9dbb-906687c529e1/50-antakya_archaeology_museum_skeleton_mosaic_sept_2019_5915.jpg?top=202&left=0&cropWidth=3552&cropHeight=1998&width=1200&quality=75&format=jpeg"
+},
+"retrospectiva-reichenbach-cinemateca-2026-12-07": {
+"ok": false,
+"tries": 1
 },
 "rothko-chapel-2026-12-05": {
 "ok": false,
@@ -1319,6 +1347,10 @@
 "ok": true,
 "src": "https://scottfrasercollection.com/cdn/shop/files/ScottFraserCollection-Classsicwidelegtrousers-3.jpg?v=1791974345"
 },
+"siza-marco-de-canaveses-2026-12-07": {
+"ok": true,
+"src": "https://arquitecturaviva.com/assets/uploads/obras/51801/av_thumb__av_imagen.webp"
+},
 "somesuch-trailer-de-livro-2026-11-27": {
 "ok": true,
 "src": "https://m.itsnicethat.com/original_images/MARLOESHAARMANS_SOMESUCH_NOWBURNSBLUE_2_sggwhlY.jpeg?class=w1440"
@@ -1338,6 +1370,10 @@
 "sugimoto-seascapes-2026-12-03": {
 "ok": true,
 "src": "https://publicdelivery.org/wp-content/uploads/2016/12/Hiroshi-Sugimoto-Tyrrhenain-Sea-Scilla-1993-800x620.jpg"
+},
+"tarkovsky-tempo-de-viagem-belas-artes-2026-12-07": {
+"ok": true,
+"src": "https://cdn.ome.lt/FwtDG78VqZGQopRiNTb2FdGjk_E=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-11-19_185821.png"
 },
 "tolstoi-quanta-terra-2026-12-04": {
 "ok": false,
