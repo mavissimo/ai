@@ -1,6 +1,267 @@
 {
- "updated": "07/12 07:57",
+ "updated": "07/12 11:36",
  "items": [
+  {
+   "id": "garimpo-there-will-be-blood-1207",
+   "title": "Sangue Negro, Paul Thomas Anderson",
+   "url": "https://mubi.com/en/us/films/there-will-be-blood",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Paul Thomas Anderson",
+    "petróleo",
+    "deserto",
+    "trabalho"
+   ],
+   "sum": "Um garimpeiro sozinho no fundo de um poço no Novo México vira barão do petróleo na Califórnia, entre poeira, fogo e silêncio de trabalho braçal.",
+   "onde": "",
+   "ts": 1796654069651,
+   "img": "https://images.mubicdn.net/images/film/75/cache-47484-1745490946/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-the-hand-of-god-1207",
+   "title": "A Mão de Deus, Paolo Sorrentino",
+   "url": "https://mubi.com/films/the-hand-of-god",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Sorrentino",
+    "Nápoles",
+    "Maradona",
+    "memória"
+   ],
+   "sum": "Nápoles dos anos 1980 vista por um adolescente que perde o chão e se encontra depois que Maradona, sem saber, o salva de um acidente.",
+   "onde": "",
+   "ts": 1796654069650,
+   "img": "https://images.mubicdn.net/images/film/280613/cache-699507-1745498765/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-james-blake-retrograde-1207",
+   "title": "James Blake, Retrograde, Martin de Thurah",
+   "url": "https://www.booooooom.com/2013/02/13/james-blake-retrograde-music-video/",
+   "src": "Booooooom",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Martin de Thurah",
+    "Martijn van Broekhuizen",
+    "James Blake",
+    "meteoro"
+   ],
+   "sum": "Um meteoro incandescente cai na periferia de Copenhague, filmado em um dia e meio com atmosfera de fim de tarde e fotografia de Martijn van Broekhuizen.",
+   "onde": "",
+   "ts": 1796654069649,
+   "img": "https://cdn.booooooom.com/wp-content/uploads/2013/02/jamesblake.jpg"
+  },
+  {
+   "id": "garimpo-chet-faker-gold-1207",
+   "title": "Chet Faker, Gold, Hiro Murai",
+   "url": "https://www.promonews.tv/videos/2014/08/14/chet-faker-gold-hiro-murai/28480",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Chet Faker",
+    "plano único",
+    "estrada"
+   ],
+   "sum": "Plano único da traseira de um carro numa estrada à noite, a câmera presa à faixa central até três patinadoras surgirem no farol e dançarem.",
+   "onde": "",
+   "ts": 1796654069648,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Chet%20Faker%20%27Gold%27%20by%20Hiro%20Murai.jpg?itok=F-9MBAPZ"
+  },
+  {
+   "id": "garimpo-lacoste-timeless-1207",
+   "title": "Lacoste, Timeless, Seb Edwards",
+   "url": "https://www.academyfilms.com/blog/lacoste-directed-by-seb-edwards-1",
+   "src": "Academy Films",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Seb Edwards",
+    "Hoyte van Hoytema",
+    "Lacoste",
+    "trem"
+   ],
+   "sum": "Um homem persegue a mulher que ama pelos vagões de um trem que atravessa décadas, numa luz de época assinada por Hoyte van Hoytema e filmada em Budapeste.",
+   "onde": "",
+   "ts": 1796654069647,
+   "img": "https://static.fabrik.io/13ef/efa8b8efc3d8e413.png?lossless=1&w=1280&h=1280&fit=max&s=a9ea38685e45a9f43134cf8debf486a6"
+  },
+  {
+   "id": "garimpo-nike-nothing-beats-a-londoner-1207",
+   "title": "Nike, Nothing Beats a Londoner, Megaforce",
+   "url": "https://newland.tv/work/nothing-beats-a-londoner/",
+   "src": "new—land",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "Nike",
+    "Londres",
+    "montagem"
+   ],
+   "sum": "Jovens de bairros de Londres encenam suas rotinas de esporte numa corrente de cortes rápidos que passa de um para outro e atravessa a cidade.",
+   "onde": "",
+   "ts": 1796654069646,
+   "img": "https://www.datocms-assets.com/156916/1747152645-nothing-beats-a-londoner-hed-2018.webp?auto=format&fit=max&w=1200"
+  },
+  {
+   "id": "garimpo-paolo-nutini-iron-sky-1207",
+   "title": "Paolo Nutini, Iron Sky, Daniel Wolfe",
+   "url": "https://www.promonews.tv/videos/2014/08/07/paolo-nutini-iron-sky-daniel-wolfe/28343",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Daniel Wolfe",
+    "Paolo Nutini",
+    "Chaplin",
+    "plano longo"
+   ],
+   "sum": "Oito minutos de um mundo distópico com imagens inquietantes e um plano de seis minutos sobre um afresco do século 20, ao som do discurso de O Grande Ditador.",
+   "onde": "",
+   "ts": 1796654069645,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Paolo-1.jpg?itok=6hdG1tw7"
+  },
+  {
+   "id": "garimpo-catch-me-daddy-1207",
+   "title": "Catch Me Daddy, Daniel Wolfe",
+   "url": "https://mubi.com/films/catch-me-daddy",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Daniel Wolfe",
+    "Yorkshire",
+    "fuga",
+    "longa"
+   ],
+   "sum": "Uma jovem escondida com o namorado numa cidade das charnecas de Yorkshire foge noite adentro quando o irmão chega com uma gangue para levá-la de volta.",
+   "onde": "",
+   "ts": 1796654069644,
+   "img": "https://images.mubicdn.net/images/film/114172/cache-93081-1745491939/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-sam-fender-dead-boys-1207",
+   "title": "Sam Fender, Dead Boys, Vincent Haycock",
+   "url": "https://imvdb.com/video/sam-fender/dead-boys",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Vincent Haycock",
+    "Rina Yang",
+    "Sam Fender",
+    "Park Pictures"
+   ],
+   "sum": "Clipe sobre a perda de jovens homens numa cidade do norte da Inglaterra, fotografado por Rina Yang com a luz crua do lugar.",
+   "onde": "",
+   "ts": 1796654069643,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/271072605520-sam-fender-dead-boys_music_video_ov.jpg?v=2"
+  },
+  {
+   "id": "garimpo-miu-miu-the-twist-1207",
+   "title": "Miu Miu, The Twist, CANADA (Lope Serrano)",
+   "url": "https://fashionfilmfestivalmilano.com/project/the-twist-by-lope-serrano-aka-canada-2019/",
+   "src": "Fashion Film Festival Milano",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Lope Serrano",
+    "CANADA",
+    "Miu Miu",
+    "surreal"
+   ],
+   "sum": "Dois minutos de Elle Fanning dentro de um mundo de fantasia da Miu Miu, com situações surreais encenadas como pequenas viradas de roteiro.",
+   "onde": "",
+   "ts": 1796654069642
+  },
+  {
+   "id": "garimpo-creme-caramel-1207",
+   "title": "Define Beauty: Crème Caramel, CANADA",
+   "url": "https://www.nowness.com/series/define-beauty/creme-caramel",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "CANADA",
+    "NOWNESS",
+    "retrô",
+    "beleza"
+   ],
+   "sum": "Um pudim tremendo vira metáfora do corpo feminino, entre ilustrações caleidoscópicas, discos dos anos 1970 e um filtro de cor retrô.",
+   "onde": "",
+   "ts": 1796654069641,
+   "img": "https://www.nowness.com/media/uqtjveht/creme-caramel.png"
+  },
+  {
+   "id": "garimpo-deadwood-main-title-1207",
+   "title": "Deadwood, abertura, Elastic (Angus Wall)",
+   "url": "https://www.artofthetitle.com/title/deadwood",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Angus Wall",
+    "Elastic",
+    "live action",
+    "western"
+   ],
+   "sum": "Montagem em live action de fragmentos da cidade de garimpo, com textura de madeira, lama e luz baixa, cortada no ritmo de um western editorial.",
+   "onde": "",
+   "ts": 1796654069640,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/d9/p9/8q/zx/deadwood_t.jpg?k=2b9c461a89"
+  },
+  {
+   "id": "garimpo-carnivale-main-title-1207",
+   "title": "Carnivàle, abertura, Elastic (Angus Wall)",
+   "url": "https://www.artofthetitle.com/title/carnivale/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Angus Wall",
+    "Elastic",
+    "tarô",
+    "arquivo"
+   ],
+   "sum": "Imagens de arquivo dos anos 1930 e de cinejornal americano se fundem com cartas de tarô, num estilo de expressionismo alemão em que a câmera parece flutuar entre cenas históricas.",
+   "onde": "",
+   "ts": 1796654069639,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/56/e9/ko/sn/carnivale_t.jpg?k=443535da18"
+  },
+  {
+   "id": "nmxda2oupxo",
+   "title": "Hennessy Presents Maurice Ashley & The Black Bear School - Directed by Daniel Wolfe, Sonnenberg Casting",
+   "url": "https://vimeo.com/463696774",
+   "src": "Vimeo · poetic  visual",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "poetic  visual"
+   ],
+   "sum": "",
+   "onde": "Vimeo",
+   "ts": 1796648409169
+  },
+  {
+   "id": "nmxd9b8a36t",
+   "title": "The Cause Of The Accident That Started The Fire, CANADA",
+   "url": "https://vimeo.com/1052229239",
+   "src": "Vimeo · Avulsos",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "avulsos"
+   ],
+   "sum": "",
+   "onde": "Vimeo",
+   "ts": 1796647127979
+  },
   {
    "id": "achado-naeem-ag-rojas-1207",
    "title": "Bon Iver, Naeem, AG Rojas",
