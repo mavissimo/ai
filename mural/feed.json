@@ -1,6 +1,58 @@
 {
- "updated": "06/12 21:40",
+ "updated": "07/12 07:57",
  "items": [
+  {
+   "id": "achado-naeem-ag-rojas-1207",
+   "title": "Bon Iver, Naeem, AG Rojas",
+   "url": "https://lbbonline.com/news/bon-iver-releases-naeem-music-video-by-park-pictures-director-ag-rojas",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "clipe",
+    "fotografia",
+    "o sagrado"
+   ],
+   "sum": "Clipe de 2019 escrito e dirigido por AG Rojas (Park Pictures), com fotografia de Alexis Zabé, sobre cura entre gerações: mãe e filho, a pedra que flutua e a água que brota da rocha como em Moisés. Vale pelo sagrado tratado com secura, sem letra cantada em cena, e pela luz de Zabé, o mesmo fotógrafo de Reygadas.",
+   "onde": "YouTube: https://youtu.be/r1bTeElWBSg",
+   "ts": 1796641008969,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/Screen_Shot_2019-11-26_at_4.29.38_PM.png"
+  },
+  {
+   "id": "dirlib-glimpses-ryan-booth-1207",
+   "title": "Glimpses, Ryan Booth",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/glimpses/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "película",
+    "curta"
+   ],
+   "sum": "Curta documental de Ryan Booth pela division7, rodado em 16mm por ele, Tyler Clark e Chris Chu no meio da multidão que tomou as ruas de Nova York na noite do título dos Knicks. Referência de câmera que participa: três operadores soltos na euforia, grão e rostos em vez de cobertura de evento.",
+   "onde": "YouTube, embed no Directors' Library",
+   "ts": 1796641008968,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Glimpses-1.jpg"
+  },
+  {
+   "id": "dirlib-to-hold-a-mountain-1207",
+   "title": "To Hold a Mountain, Biljana Tutorov e Petar Glomazić",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/to-hold-a-mountain/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "longa",
+    "paisagem",
+    "trabalho manual"
+   ],
+   "sum": "Documentário longo de Biljana Tutorov e Petar Glomazić, com fotografia de Eva Kraljević: uma pastora e a filha adolescente defendem a montanha onde vivem de virar campo de treino militar da OTAN. Serve de referência pela paisagem como personagem e pelo trabalho manual filmado de perto, mãe e filha no gesto diário antes do conflito.",
+   "onde": "Trailer no Directors' Library (YouTube); filme em circuito de festivais",
+   "ts": 1796641008967,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/To-Hold-a-Mountain-2.jpg"
+  },
   {
    "id": "garimpo-the-roots-weaver-1206",
    "title": "The Roots Weaver, Fernando Saldivia Yáñez",
