@@ -1,6 +1,317 @@
 {
- "updated": "07/12 13:00",
+ "updated": "07/12 17:48",
  "items": [
+  {
+   "id": "historia-oficio-alfaiate-minas-2026-12-07",
+   "title": "O ofício do alfaiate em Minas, de pai para filho",
+   "url": "https://www.em.com.br/feminino-e-masculino/2026/08/7475770-oficio-do-alfaiate-arte-que-atravessa-geracoes.html",
+   "src": "Estado de Minas",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "história",
+    "alfaiates",
+    "minas gerais",
+    "ofício"
+   ],
+   "sum": "Perfil de Geraldino Nunes Filho e de Marcelo Blade, que herdou clientes do pai, alfaiate de José Alencar. Mostra o método: terno provado primeiro em algodão, cinco provas, oito profissionais por peça e calça feita por calceiro em Sabinópolis. Bom material para falar de tempo e mão na roupa.",
+   "onde": "Alfaiataria Geraldino e Blade Alfaiataria, Belo Horizonte; em.com.br",
+   "ts": 1796676410171,
+   "img": "https://midias.em.com.br/_midias/jpg/2026/08/07/1000x1000/1_roupa-67358627.jpg"
+  },
+  {
+   "id": "garimpo-alexandre-won-bespoke-2026-12-07",
+   "title": "Alexandre Won: bespoke paulistano entre a escola japonesa e a italiana",
+   "url": "https://exame.com/casual/os-novos-rostos-da-alfaiataria/",
+   "src": "Exame Casual",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "garimpo",
+    "sob medida",
+    "calça de pregas",
+    "são paulo"
+   ],
+   "sum": "Alfaiate de São Paulo, aluno de Jonas Oliveira, com 42 medidas, duas provas e acabamento à mão; paletó com 103 partes. Faz calça com pregas, barra italiana e sem passante de cinto, exatamente a calça de cintura alta que serve para 1,89 m. Na mesma matéria: BRNC (Bruno Colella) e Merino.",
+   "onde": "Ateliê Alexandre Won, São Paulo (com agendamento)",
+   "ts": 1796676410170,
+   "img": "https://classic.exame.com/wp-content/uploads/2020/03/vip-alfa-1-ok-1-e1585146515289.jpg"
+  },
+  {
+   "id": "look-joao-pimenta-spfw-n60-linho-2026-12-07",
+   "title": "João Pimenta, SPFW N60: alfaiataria sem forro para o calor",
+   "url": "https://elle.com.br/desfiles/spfw-n60-joao-pimenta",
+   "src": "ELLE Brasil",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "linho",
+    "paletó sem forro",
+    "alfaiataria"
+   ],
+   "sum": "Paletó sem forro em linho e algodão, silhueta lânguida e calça com mais movimento: é a tentativa de abrasileirar a alfaiataria. Observe como o paletó desestruturado em fibra natural resolve terno em clima quente; ignore as peças esportivas.",
+   "onde": "João Pimenta, São Paulo; elle.com.br",
+   "ts": 1796676410169,
+   "img": "https://images.elle.com.br/2025/10/Joao-Pimenta-SPFW-N60-620x826.jpg"
+  },
+  {
+   "id": "garimpo-museum-garments-2026-12-07",
+   "title": "Museum Garments: marca parisiense entre o clássico e o moderno",
+   "url": "https://www.permanentstyle.com/2026/06/museum-garments-an-effective-mix-of-classic-and-modern.html",
+   "src": "Permanent Style",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "garimpo",
+    "suede",
+    "paris",
+    "workwear"
+   ],
+   "sum": "Marca francesa lançada em 2024 por Joachim Piry, Oscar Fassenot e Alain Duruy. Destaques: jaqueta de trabalho em suede (£1150), ombro um pouco largo e cintura afinada; sobrecamisa de lã (£240) com calça combinando; jaqueta de caça branca.",
+   "onde": "Loja online da marca, Colbo (Londres); a partir do outono, Galeries Lafayette e Ships (Japão)",
+   "ts": 1796676410168,
+   "img": "https://www.permanentstyle.com/wp-content/uploads/2026/06/Museum-Garments-paris-467x700.webp"
+  },
+  {
+   "id": "look-norton-sons-aw25-tweed-2026-12-07",
+   "title": "Norton & Sons, outono-inverno 25: tweed espinha de peixe e flanela",
+   "url": "https://nortonandsons.co.uk/blogs/news/the-autumn-winter-25-style-guide",
+   "src": "Norton & Sons",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "tweed",
+    "savile row",
+    "espinha de peixe"
+   ],
+   "sum": "Guia de estilo de uma casa de Savile Row. Observe o paletó de tweed Shetland espinha de peixe marrom (mistura de marrom, verde e laranja) e o xadrez verde floresta com calça de flanela carvão e camisa de denim: tecido pesado, paleta de terra e camisa casual sob alfaiataria.",
+   "onde": "Norton & Sons, 16 Savile Row, Londres; nortonandsons.co.uk",
+   "ts": 1796676410167,
+   "img": "https://nortonandsons.co.uk/cdn/shop/articles/Norton_and_Sons_AW25-11_5188d82a-7fde-46ac-9c5a-e4636a3c3096.jpg?v=1786030063"
+  },
+  {
+   "id": "look-rl-hail-the-wale-cotele-2026-12-07",
+   "title": "Ralph Lauren: o veludo cotelê de 1976 até hoje",
+   "url": "https://www.ralphlauren.com/rlmag/ralph-lauren-style-corduroy.html",
+   "src": "RL Mag",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "veludo cotelê",
+    "ralph lauren",
+    "arquivo"
+   ],
+   "sum": "Ensaio do acervo da Ralph Lauren sobre o cotelê, do tecido de trabalho de Manchester ao professor dos anos 50 de paletó marrom. Observe a calça de cotelê de perna ampla com blazer de lapela pontuda e como o tom saturado (vinho, verde caça, tabaco) segura o look sozinho.",
+   "onde": "RL Mag, ralphlauren.com",
+   "ts": 1796676410166,
+   "img": "https://www.ralphlauren.com/on/demandware.static/-/Library-Sites-RalphLauren_NA_Library/default/dw6a6c09dd/rlmag/images/Magazine-Issues/2022/01-Jan/corduroy-hero_crop_articlehero_large.jpg"
+  },
+  {
+   "id": "garimpo-simone-rocha-aw23-1207",
+   "title": "Simone Rocha, AW23, Hugh Mulhern",
+   "url": "https://www.youtube.com/watch?v=EpaOq5IA7Ow",
+   "src": "YouTube",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hugh Mulhern",
+    "Simone Rocha",
+    "preto e branco"
+   ],
+   "sum": "Preto e branco no Central Hall Westminster: Olwen Fouéré descasca uma maçã com faca e Patrick Gibson deixa cair feijões num pote de água diante de Toni O'Rourke.",
+   "onde": "",
+   "ts": 1796671481517,
+   "img": "https://images-prod.anothermag.com/1200/0-374-2400-1600/azure/another-prod/430/1/431179.jpg"
+  },
+  {
+   "id": "garimpo-a-wild-kindness-1207",
+   "title": "A Wild Kindness, Mattias Evangelista",
+   "url": "https://www.shortoftheweek.com/2025/07/23/a-wild-kindness/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Mattias Evangelista",
+    "Christian Klein",
+    "marcenaria"
+   ],
+   "sum": "Documentário com um personagem de ficção dentro, numa marcenaria de uma ilha do Noroeste Pacífico, com quadros compostos sem pressa pela fotografia de Christian Klein.",
+   "onde": "",
+   "ts": 1796671481516,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2025/07/A-Wild-Kindness-03.jpg"
+  },
+  {
+   "id": "garimpo-theres-no-end-1207",
+   "title": "There's No End, Mattias Evangelista",
+   "url": "https://shortoftheweek.com/2022/02/23/theres-no-end",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Mattias Evangelista",
+    "Phil Elverum",
+    "Riley Donavan"
+   ],
+   "sum": "Retrato observacional de Phil Elverum criando a filha nas ilhas San Juan depois de uma perda, com rotina de cozinha e longos silêncios na fotografia de Riley Donavan.",
+   "onde": "",
+   "ts": 1796671481515,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2022/02/NeverEnds.jpg"
+  },
+  {
+   "id": "garimpo-volvo-family-bond-1207",
+   "title": "Volvo, Family Bond, Gustav Johansson",
+   "url": "https://www.shootonline.com/shoot_video2/best-work-you-may-never-see-director-gustav-johansson-forms-family-bond-volvo/",
+   "src": "SHOOT",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Gustav Johansson",
+    "Volvo",
+    "olhar de criança"
+   ],
+   "sum": "A câmera segue um menino de cinco anos por um set de 360 graus que monta a casa inteira, e a rotina apressada dos pais aparece da altura dele.",
+   "onde": "",
+   "ts": 1796671481514
+  },
+  {
+   "id": "garimpo-former-cult-member-1207",
+   "title": "Former Cult Member Hears Music For The First Time, Kristoffer Borgli",
+   "url": "https://vimeo.com/blog/post/staff-pick-premiere-former-cult-member-hears-music-for-the-first-time-by-kristoffer-borgli",
+   "src": "Vimeo Staff Picks",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kristoffer Borgli",
+    "falso documentário",
+    "Sundance"
+   ],
+   "sum": "Falso documentário em tom de reportagem: um ex-membro de seita ouve música pela primeira vez e o experimento escorrega para o absurdo.",
+   "onde": "",
+   "ts": 1796671481513,
+   "img": "https://f.vimeocdn.com/cms-images/2020/02/Former-Cult-Member-Hears-Music-For-The-First-Time.jpeg"
+  },
+  {
+   "id": "garimpo-sick-of-myself-1207",
+   "title": "Sick of Myself, Kristoffer Borgli",
+   "url": "https://mubi.com/en/br/films/sick-of-myself-2022",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kristoffer Borgli",
+    "Oslo",
+    "rosto"
+   ],
+   "sum": "Câmera contida em Oslo acompanha Signe enquanto ela toma um remédio que desfigura o próprio rosto para roubar a atenção do namorado artista.",
+   "onde": "MUBI",
+   "ts": 1796671481512,
+   "img": "https://images.mubicdn.net/images/film/339521/cache-772989-1745499783/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-lost-in-translation-1207",
+   "title": "Encontros e Desencontros, Sofia Coppola (fotografia de Lance Acord)",
+   "url": "https://mubi.com/en/us/films/lost-in-translation",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Lance Acord",
+    "Sofia Coppola",
+    "Tóquio"
+   ],
+   "sum": "Tóquio vista da janela de um hotel, luz de madrugada e neon na fotografia de Lance Acord, dois estrangeiros insones dividindo silêncio no bar e no quarto.",
+   "onde": "MUBI",
+   "ts": 1796671481511,
+   "img": "https://images.mubicdn.net/images/film/289/cache-94453-1745491964/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-grimes-player-of-games-1207",
+   "title": "Grimes, Player of Games, Anton Tammi",
+   "url": "https://www.promonews.tv/videos/2022/01/13/grimes-player-games-anton-tammi/74539",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "Grimes",
+    "fantasia"
+   ],
+   "sum": "Vinhetas de épico de fantasia em que Grimes e um cavaleiro se enfrentam em partidas de xadrez e duelos de espada.",
+   "onde": "",
+   "ts": 1796671481510,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Grimes%20%27Player%20Of%20Games%27%20by%20Anton%20Tammi.jpg?itok=A_L2DXzO"
+  },
+  {
+   "id": "garimpo-the-weeknd-after-hours-1207",
+   "title": "The Weeknd, After Hours, Anton Tammi",
+   "url": "https://www.promonews.tv/videos/2020/03/09/weeknd-after-hours-anton-tammi/63691",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "The Weeknd",
+    "Oliver Millar"
+   ],
+   "sum": "Do aplauso de um talk show a um metrô onde uma força invisível joga o cantor de um lado a outro; Oliver Millar deixa o rosto quase sempre na sombra e passa do travelling lento ao chicote de câmera.",
+   "onde": "",
+   "ts": 1796671481509,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/the-weeknd-after-hours-short-film-1583339456.jpg?itok=xZfVRn8M"
+  },
+  {
+   "id": "garimpo-fleet-foxes-take-away-show-1207",
+   "title": "Fleet Foxes, Take Away Show, Vincent Moon",
+   "url": "https://vimeo.com/2143576",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Vincent Moon",
+    "La Blogothèque",
+    "Fleet Foxes"
+   ],
+   "sum": "A banda canta numa ala abandonada e cheia de eco do Grand Palais e depois na esplanada dos Invalides, filmada de perto por Vincent Moon em 2008.",
+   "onde": "",
+   "ts": 1796671481508,
+   "img": "https://vincentmoon.com/site/assets/files/9083/vmoon_fleetfoxes2.1200x0.jpg"
+  },
+  {
+   "id": "garimpo-the-night-of-main-title-1207",
+   "title": "The Night Of, abertura, Method Design (John Likens)",
+   "url": "https://www.artofthetitle.com/title/the-night-of",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "John Likens",
+    "HBO",
+    "preto e branco"
+   ],
+   "sum": "Nova York sem ninguém em preto e branco, ruas no escuro com luzes que piscam, planos aéreos e macro em câmera lenta.",
+   "onde": "",
+   "ts": 1796671481507,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/wn/rr/qv/f0/tno_t.jpg?k=6ee004421f"
+  },
+  {
+   "id": "garimpo-mad-men-main-title-1207",
+   "title": "Mad Men, abertura, Imaginary Forces (Mark Gardner e Steve Fuller)",
+   "url": "https://www.artofthetitle.com/title/mad-men/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Imaginary Forces",
+    "Mad Men",
+    "silhueta"
+   ],
+   "sum": "Silhueta de um homem cai entre arranha-céus de papel quadriculado e anúncios de anel, família e meia-calça, em paleta curta que cita Saul Bass, até reaparecer sentado e composto.",
+   "onde": "",
+   "ts": 1796671481506,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/xt/9m/bf/37/mad_men_t.jpg?k=fdbc5754a3"
+  },
   {
    "id": "pallasmaa-architecture-is-a-verb-2026-12-07",
    "title": "Juhani Pallasmaa: a arquitetura é um verbo",
