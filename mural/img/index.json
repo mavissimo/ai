@@ -411,9 +411,17 @@
 "ok": true,
 "src": "https://images.mubicdn.net/images/film/234146/cache-429028-1745495962/image-w1280.jpg"
 },
+"garimpo-a-wild-kindness-1207": {
+"ok": true,
+"src": "https://www.shortoftheweek.com/wp-content/uploads/2025/07/A-Wild-Kindness-03.jpg"
+},
 "garimpo-a-working-space-1205": {
 "ok": true,
 "src": "https://cdn.mos.cms.futurecdn.net/pRGKz6X9VQC9qEWgvt6BEB-2560-80.jpg"
+},
+"garimpo-alexandre-won-bespoke-2026-12-07": {
+"ok": true,
+"src": "https://classic.exame.com/wp-content/uploads/2020/03/vip-alfa-1-ok-1-e1585146515289.jpg"
 },
 "garimpo-ayia-easy-1203": {
 "ok": true,
@@ -575,13 +583,25 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/723659317-6e0c59a899d286661d1d3dd49896ede9ca87c0101c4a4b00193104391f5c64a0-d?f=webp&region=us"
 },
+"garimpo-fleet-foxes-take-away-show-1207": {
+"ok": true,
+"src": "https://vincentmoon.com/site/assets/files/9083/vmoon_fleetfoxes2.1200x0.jpg"
+},
 "garimpo-flood-1206": {
 "ok": true,
 "src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Little%20Simz%20%27Flood%27%20by%20Salomon%20Ligthelm3.png?itok=YkD16KXR"
 },
+"garimpo-former-cult-member-1207": {
+"ok": true,
+"src": "https://f.vimeocdn.com/cms-images/2020/02/Former-Cult-Member-Hears-Music-For-The-First-Time.jpeg"
+},
 "garimpo-greenwood-1204": {
 "ok": true,
 "src": "https://nofilmschool.com/media-library/adam-newport-berra-s-greenwood.png?id=34084987&width=1200&height=600&coordinates=144%2C0%2C144%2C0"
+},
+"garimpo-grimes-player-of-games-1207": {
+"ok": true,
+"src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Grimes%20%27Player%20Of%20Games%27%20by%20Anton%20Tammi.jpg?itok=A_L2DXzO"
 },
 "garimpo-growing-pains-gucci-1206": {
 "ok": true,
@@ -695,6 +715,10 @@
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2021/11/LooseFish-1.jpg"
 },
+"garimpo-lost-in-translation-1207": {
+"ok": true,
+"src": "https://images.mubicdn.net/images/film/289/cache-94453-1745491964/image-w1280.jpg"
+},
 "garimpo-luis-benz-1203": {
 "ok": true,
 "src": "https://vumbnail.com/948463218.jpg"
@@ -702,6 +726,10 @@
 "garimpo-maad-kahlil-joseph-1206": {
 "ok": true,
 "src": "https://image.okayplayer.com/718993.jpg?imageId=718993&panox=0&panoy=0&panow=0&panoh=0&width=1200&height=683"
+},
+"garimpo-mad-men-main-title-1207": {
+"ok": true,
+"src": "https://www.artofthetitle.com/assets/sm/upload/xt/9m/bf/37/mad_men_t.jpg?k=fdbc5754a3"
 },
 "garimpo-madame-sata-1205": {
 "ok": false,
@@ -729,11 +757,15 @@
 },
 "garimpo-miu-miu-the-twist-1207": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "garimpo-mr-martyr-1203": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/635122664-2d25aed84a47f2772138ed83ba46f5a48ab291d3c90962bca788304bca3a9f78-d?f=webp&region=us"
+},
+"garimpo-museum-garments-2026-12-07": {
+"ok": true,
+"src": "https://www.permanentstyle.com/wp-content/uploads/2026/06/Museum-Garments-paris-467x700.webp"
 },
 "garimpo-my-fathers-tools-1205": {
 "ok": true,
@@ -823,6 +855,14 @@
 "ok": true,
 "src": "https://www.artofthetitle.com/assets/sm/upload/wy/3q/z7/dm/shogun_t.jpg?k=69341e2af8"
 },
+"garimpo-sick-of-myself-1207": {
+"ok": true,
+"src": "https://images.mubicdn.net/images/film/339521/cache-772989-1745499783/image-w1280.jpg"
+},
+"garimpo-simone-rocha-aw23-1207": {
+"ok": true,
+"src": "https://images-prod.anothermag.com/1200/0-374-2400-1600/azure/another-prod/430/1/431179.jpg"
+},
 "garimpo-station-eleven-wheel-of-fire-1205": {
 "ok": true,
 "src": "https://is1-ssl.mzstatic.com/image/thumb/Is7jXO3BnGbTNwPnhAkO6Q/1200x675.jpg"
@@ -907,6 +947,10 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/486402134-6324ed21814f188f5e5883008ebc99d6bb3f3cb7b19a0700c30dfca889342995-d?f=webp&region=us"
 },
+"garimpo-the-night-of-main-title-1207": {
+"ok": true,
+"src": "https://www.artofthetitle.com/assets/sm/upload/wn/rr/qv/f0/tno_t.jpg?k=6ee004421f"
+},
 "garimpo-the-papermaker-1206": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/645641375-0812accdc42b3295c7fdd061c03af97fb49f1be1d2391c932358e4b1312cc309-d?f=webp&region=us"
@@ -923,6 +967,10 @@
 "ok": false,
 "tries": 3
 },
+"garimpo-the-weeknd-after-hours-1207": {
+"ok": true,
+"src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/the-weeknd-after-hours-short-film-1583339456.jpg?itok=xZfVRn8M"
+},
 "garimpo-the-weeknd-heartless-1203": {
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2021/01/596db626-a308-eb11-aa80-0686039f5a82.jpg"
@@ -938,6 +986,10 @@
 "garimpo-there-will-be-blood-1207": {
 "ok": true,
 "src": "https://images.mubicdn.net/images/film/75/cache-47484-1745490946/image-w1280.jpg"
+},
+"garimpo-theres-no-end-1207": {
+"ok": true,
+"src": "https://www.shortoftheweek.com/wp-content/uploads/2022/02/NeverEnds.jpg"
 },
 "garimpo-they-saw-the-sun-first-1203": {
 "ok": true,
@@ -998,6 +1050,10 @@
 "garimpo-volvo-ex30-cross-country-1206": {
 "ok": true,
 "src": "https://www.datocms-assets.com/156916/1746693047-ex_thumb.png?auto=format&fit=max&w=1200"
+},
+"garimpo-volvo-family-bond-1207": {
+"ok": true,
+"src": "https://wp-shoot.s3.amazonaws.com/wp-content/uploads/2023/07/vlcsnap-2022-12-09-06h53m03s160.jpg"
 },
 "garimpo-volvo-little-things-1203": {
 "ok": true,
@@ -1083,6 +1139,10 @@
 "ok": true,
 "src": "https://images.elle.com.br/2022/08/gcJaPQEM-origin-752.jpg"
 },
+"historia-oficio-alfaiate-minas-2026-12-07": {
+"ok": true,
+"src": "https://midias.em.com.br/_midias/jpg/2026/08/07/1000x1000/1_roupa-67358627.jpg"
+},
 "historia-sprezzatura-socrates-toga-2026-12-04": {
 "ok": true,
 "src": "https://philosophersmag.com/wp-content/uploads/2018/03/elegance_2.jpg"
@@ -1124,8 +1184,8 @@
 "tries": 3
 },
 "larrain-valparaiso-2026-12-07": {
-"ok": false,
-"tries": 1
+"ok": true,
+"src": "https://www.magnumphotos.com/wp-content/uploads/2024/09/PAR164327_.jpg"
 },
 "lewerentz-klippan-2026-12-03": {
 "ok": true,
@@ -1155,6 +1215,10 @@
 "ok": true,
 "src": "https://forbes.com.br/wp-content/uploads/2026/04/life_handred-capa-1200x675.jpg"
 },
+"look-joao-pimenta-spfw-n60-linho-2026-12-07": {
+"ok": true,
+"src": "https://images.elle.com.br/2025/10/Joao-Pimenta-SPFW-N60-620x826.jpg"
+},
 "look-joao-pimenta-spfw-n61-2026-12-04": {
 "ok": true,
 "src": "https://forbes.com.br/wp-content/uploads/2026/10/Life_joao-pimenta-1200x675.jpg"
@@ -1162,6 +1226,10 @@
 "look-lucas-leao-riofw-2026-12-04": {
 "ok": true,
 "src": "https://images.elle.com.br/2026/04/lucas_leao_03_riofw_26_004-scaled-1-1240x1680.jpg"
+},
+"look-norton-sons-aw25-tweed-2026-12-07": {
+"ok": true,
+"src": "https://nortonandsons.co.uk/cdn/shop/articles/Norton_and_Sons_AW25-11_5188d82a-7fde-46ac-9c5a-e4636a3c3096.jpg?v=1786030063"
 },
 "look-ps-moodboard-inverno-2026-12-04": {
 "ok": true,
@@ -1178,6 +1246,10 @@
 "look-ricardo-almeida-raizes-2026-12-04": {
 "ok": true,
 "src": "https://forbes.com.br/wp-content/uploads/2026/08/Life_Ricardo-Almeida-1200x675.jpg"
+},
+"look-rl-hail-the-wale-cotele-2026-12-07": {
+"ok": true,
+"src": "https://www.ralphlauren.com/on/demandware.static/-/Library-Sites-RalphLauren_NA_Library/default/dw6a6c09dd/rlmag/images/Magazine-Issues/2022/01-Jan/corduroy-hero_crop_articlehero_large.jpg"
 },
 "look-rl-icons-tweed-2026-12-04": {
 "ok": true,
@@ -1309,7 +1381,7 @@
 },
 "retrospectiva-reichenbach-cinemateca-2026-12-07": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "rothko-chapel-2026-12-05": {
 "ok": false,
