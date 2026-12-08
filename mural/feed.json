@@ -1,6 +1,58 @@
 {
- "updated": "07/12 21:32",
+ "updated": "08/12 08:06",
  "items": [
+  {
+   "id": "achado-small-little-things-hogan-1208",
+   "title": "Small Little Things, Jared Hogan",
+   "url": "https://cinephiliabeyond.org/jared-hogans-small-little-things-complexities-love/amp/",
+   "src": "Cinephilia & Beyond",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "curta",
+    "melancolia",
+    "Jared Hogan"
+   ],
+   "sum": "Curta de menos de 11 minutos escrito, dirigido e montado por Jared Hogan, com fotografia de Ben Joyner: dois adolescentes se apaixonam e se machucam, quase sem diálogo. Referência de como contar um amor inteiro só com olhares, luz e montagem, num registro melancólico que antecede o Hogan dos filmes publicitários.",
+   "onde": "Vimeo de Jared Hogan (vimeo.com/jaredhogan)",
+   "ts": 1796727019688,
+   "img": "https://cinephiliabeyond.org/wp-content/uploads/2024/10/007_t.png"
+  },
+  {
+   "id": "dirlib-you-are-not-alone-harvey-pearson-1208",
+   "title": "Kingston Carers Network, You Are Not Alone, Harvey Pearson",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/you-are-not-alone-kingston-carers-network/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "publicidade",
+    "retrato"
+   ],
+   "sum": "Filme de Harvey Pearson pela Brother Film para uma rede de apoio a jovens cuidadores no Reino Unido, um retrato íntimo de quem cuida de alguém da família. Fotografia de George Beattie em 4:3: serve de referência para documentário com tratamento de cinema em causa social, o gesto de cuidar no lugar do discurso.",
+   "onde": "Vimeo (player.vimeo.com/video/1250382036), via Directors' Library",
+   "ts": 1796727019687,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/You-Are-Not-Alone-Kingston-Carers-Network-Frames-3.jpg"
+  },
+  {
+   "id": "dirlib-au-pays-des-merveilles-bonfanti-1208",
+   "title": "Au Pays des Merveilles, Tobias Bonfanti",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/in-wonderland/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "curta",
+    "35mm",
+    "película",
+    "rosto"
+   ],
+   "sum": "Curta de Tobias Bonfanti pela hillton, com Alice Gachot, sobre o momento em que as telas apagam e o mundo cabe numa respiração. Filmado em 35mm e 4:3 por Gabriel Koller: a referência é a janela fechada e o grão segurando um filme inteiro num rosto.",
+   "onde": "Vimeo (player.vimeo.com/video/1248649256), via Directors' Library",
+   "ts": 1796727019686,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/In-Wonderland-1.jpg"
+  },
   {
    "id": "garimpo-two-one-1207",
    "title": "Two/One, Juan Cabral",
