@@ -1,6 +1,203 @@
 {
- "updated": "08/12 08:06",
+ "updated": "08/12 11:31",
  "items": [
+  {
+   "id": "garimpo-vertigo-main-title-1208",
+   "title": "Vertigo, abertura, Saul Bass",
+   "url": "https://www.artofthetitle.com/title/vertigo/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Saul Bass",
+    "Hitchcock",
+    "John Whitney",
+    "espiral"
+   ],
+   "sum": "Close-ups do rosto de Kim Novak dão lugar a espirais geradas por John Whitney, girando sobre a música de Bernard Herrmann.",
+   "onde": "",
+   "ts": 1796740213697,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/gz/7g/65/cu/vertigo_t.jpg?k=84cf438c12"
+  },
+  {
+   "id": "garimpo-se7en-main-title-1208",
+   "title": "Se7en, abertura, Kyle Cooper",
+   "url": "https://www.artofthetitle.com/title/se7en/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kyle Cooper",
+    "David Fincher",
+    "tipografia",
+    "película"
+   ],
+   "sum": "Mãos escrevem em cadernos, recortes e fotos reveladas em casa aparecem em fragmentos, letras riscadas à mão tremem entre ruídos de ponta de filme e corte nervoso.",
+   "onde": "",
+   "ts": 1796740213696,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/kv/vg/9u/1d/seven_t.jpg?k=38a77ea267"
+  },
+  {
+   "id": "garimpo-glacier-view-1208",
+   "title": "Portrait of a Place: Glacier View, Jamie Shipston-Mourn",
+   "url": "https://www.nowness.com/films/glacier-view-alaska-jamie-shipston-mourn/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jamie Shipston-Mourn",
+    "Alasca",
+    "observacional"
+   ],
+   "sum": "Câmera observacional no 4 de julho de Glacier View, no Alasca, onde carros enfeitados são lançados de um penhasco de 90 metros sobre a paisagem.",
+   "onde": "",
+   "ts": 1796740213695,
+   "img": "https://www.nowness.com/media/rlefyxub/glacier-view-alaska-jamie-shipston-mourn.jpg"
+  },
+  {
+   "id": "garimpo-origin-story-1208",
+   "title": "Origin Story, Marcela Jacobina",
+   "url": "https://www.nowness.com/films/origin-story-marcela-jacobina-valentina-herszage/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Marcela Jacobina",
+    "Valentina Herszage",
+    "Brasil",
+    "teste de elenco"
+   ],
+   "sum": "Valentina Herszage faz uma atriz brasileira que recita monólogos de vilã num teste para um filme americano.",
+   "onde": "",
+   "ts": 1796740213694,
+   "img": "https://www.nowness.com/media/d1eoiznb/origin-story-marcela-jacobina-valentina-herszage.jpg"
+  },
+  {
+   "id": "garimpo-kiss-of-the-rabbit-god-1208",
+   "title": "Kiss of the Rabbit God, Andrew Thomas Huang",
+   "url": "https://vimeo.com/298076755",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Andrew Thomas Huang",
+    "Rina Yang",
+    "NOWNESS",
+    "noite"
+   ],
+   "sum": "Um funcionário de restaurante sino-americano recebe à noite a visita de um deus da dinastia Qing, numa fábula de desejo fotografada por Rina Yang.",
+   "onde": "",
+   "ts": 1796740213693,
+   "img": "https://i.vimeocdn.com/video/798398858-04ea7a20248faadc35b307879112fa224430ff8cb08e989bccc1307a1f77424f-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-this-is-america-1208",
+   "title": "Childish Gambino, This Is America, Hiro Murai",
+   "url": "https://directorslibrary.com/2018/latest/music-videos/this-is-america-childish-gambino/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Childish Gambino",
+    "plano-sequência",
+    "galpão"
+   ],
+   "sum": "Câmera em movimento contínuo por um galpão vazio enquanto Donald Glover dança em primeiro plano e o caos se acumula no fundo do quadro.",
+   "onde": "",
+   "ts": 1796740213692,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2018-05-06-at-17.11.46.png"
+  },
+  {
+   "id": "garimpo-handmade-brioni-1208",
+   "title": "Handmade (Brioni para Wallpaper*), Lernert & Sander",
+   "url": "https://directorslibrary.com/2012/latest/campaigns/handmade/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Lernert & Sander",
+    "Brioni",
+    "alfaiataria",
+    "trabalho manual"
+   ],
+   "sum": "Os alfaiates da Brioni fazem um trabalho sob medida tendo uma mão como cliente, em planos limpos e frontais do ofício.",
+   "onde": "",
+   "ts": 1796740213691,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/01/Screen-Shot-2016-11-30-at-23.00.30.jpg"
+  },
+  {
+   "id": "garimpo-latimmier-collection-no-4-1208",
+   "title": "Latimmier, Collection No. 4, Anton Tammi",
+   "url": "https://directorslibrary.com/2023/latest/campaigns/collection-no-4-latimmier/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "Tuomas Nurmi",
+    "Latimmier",
+    "alfaiataria"
+   ],
+   "sum": "O terno corporativo masculino é deformado e reinventado num jogo de realidade dobrada, com fotografia de Tuomas Nurmi.",
+   "onde": "",
+   "ts": 1796740213690,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Collection-No.-4-Latimmier-1.png"
+  },
+  {
+   "id": "garimpo-volvo-the-parents-1208",
+   "title": "Volvo, The Parents, Niclas Larsson",
+   "url": "https://vimeo.com/460189926",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Niclas Larsson",
+    "Linus Sandgren",
+    "Volvo",
+    "rotina"
+   ],
+   "sum": "Noventa segundos de rotina repetida com um bebê, fralda, madrugada e colo, até o cansaço dos pais virar o argumento de segurança do carro, com fotografia de Linus Sandgren.",
+   "onde": "",
+   "ts": 1796740213689,
+   "img": "https://i.vimeocdn.com/video/961330472-7a9818a88fc3f37041c30bff2938082a4ee34f3ab62f432984e48c73af9c82ca-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-bmw-small-escape-1208",
+   "title": "BMW, Small Escape, Alex Feil",
+   "url": "https://vimeo.com/364054252",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Khalid Mohtaseb",
+    "BMW",
+    "anamórfico",
+    "1989"
+   ],
+   "sum": "Budapeste faz as vezes da Berlim dividida, filmada em anamórfico, numa história de fuga pela fronteira para marcar os 30 anos da queda do Muro.",
+   "onde": "",
+   "ts": 1796740213688,
+   "img": "https://i.vimeocdn.com/video/819395363-1acfa876c11c4c9f82aee56884d7d551e5d126d7d299f5ea41421e1031f1d2ea-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-apple-airtag-couch-1208",
+   "title": "Apple AirTag, Couch, Megaforce",
+   "url": "https://vimeo.com/539377300",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "Rina Yang",
+    "Apple",
+    "escala"
+   ],
+   "sum": "Um homem perde as chaves e cai entre as almofadas do sofá num mundo gigante de objetos perdidos, guiado pelo iPhone, com fotografia de Rina Yang.",
+   "onde": "",
+   "ts": 1796740213687,
+   "img": "https://i.vimeocdn.com/video/1116653343-a4e6bc59c32da9fc025a782d8aa01e60f8047977117492d22d34ee9b4d8a0699-d?f=webp&region=us"
+  },
   {
    "id": "achado-small-little-things-hogan-1208",
    "title": "Small Little Things, Jared Hogan",
