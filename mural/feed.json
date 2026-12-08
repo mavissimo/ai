@@ -1,6 +1,240 @@
 {
- "updated": "07/12 17:48",
+ "updated": "07/12 21:32",
  "items": [
+  {
+   "id": "garimpo-two-one-1207",
+   "title": "Two/One, Juan Cabral",
+   "url": "https://mubi.com/en/br/films/two-one",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Juan Cabral",
+    "Canadá",
+    "Xangai",
+    "duplo"
+   ],
+   "sum": "Um saltador de esqui no Canadá e um executivo em Xangai dividem sonhos e identidade sem nunca se conhecerem.",
+   "onde": "MUBI",
+   "ts": 1796689825142,
+   "img": "https://images.mubicdn.net/images/film/230447/cache-416652-1745495839/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-freedom-90-1207",
+   "title": "Freedom 90', Gordon von Steiner",
+   "url": "https://www.nowness.com/topic/gordon-von-steiner/freedom-90",
+   "src": "Nowness",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Gordon von Steiner",
+    "George Michael",
+    "Nova York",
+    "modelos"
+   ],
+   "sum": "Um grupo de modelos toma Nova York numa disputa de dublagem de Freedom! '90, de George Michael.",
+   "onde": "",
+   "ts": 1796689825141,
+   "img": "https://www.nowness.com/media/luenqw1g/freedom-90.jpg"
+  },
+  {
+   "id": "garimpo-sunshine-no-clouds-1207",
+   "title": "Sunshine, No Clouds, Kris Lüdi",
+   "url": "https://www.nowness.com/films/sunshine-no-clouds-st-moritz/",
+   "src": "Nowness",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kris Lüdi",
+    "St. Moritz",
+    "montanha",
+    "docuficção"
+   ],
+   "sum": "Os moradores de St. Moritz filmados como se atuassem num palco, na fronteira entre documentário e ficção.",
+   "onde": "",
+   "ts": 1796689825140,
+   "img": "https://www.nowness.com/media/3l5fx2ll/sunshine-no-clouds-st-moritz.jpg"
+  },
+  {
+   "id": "garimpo-french-water-1207",
+   "title": "Saint Laurent, French Water, Jim Jarmusch",
+   "url": "https://www.nowness.com/films/french-water-saint-laurent-summer-21-jim-jarmusch/",
+   "src": "Nowness",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jim Jarmusch",
+    "Saint Laurent",
+    "Charlotte Gainsbourg",
+    "espelhos"
+   ],
+   "sum": "Charlotte Gainsbourg, Julianne Moore, Chloë Sevigny e Indya Moore são as últimas convidadas de um jantar, vistas por um garçom entre portas de correr e paredes espelhadas.",
+   "onde": "",
+   "ts": 1796689825139,
+   "img": "https://www.nowness.com/media/r0ihudvi/french-water-saint-laurent-summer-21-jim-jarmusch.jpg"
+  },
+  {
+   "id": "garimpo-my-hands-purpose-1207",
+   "title": "My Hands Purpose, John Sippel",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/my-hands-purpose",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "John Sippel",
+    "Jonathan Patterson",
+    "escultura",
+    "Detroit"
+   ],
+   "sum": "O escultor Austen Brantley faz em Detroit uma homenagem a Joe Louis, e o trabalho das mãos no ateliê revela uma parte escondida da história do boxeador.",
+   "onde": "",
+   "ts": 1796689825138,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/04/My-Hands-Purpose-Frames-8.jpg"
+  },
+  {
+   "id": "garimpo-the-tree-of-life-1207",
+   "title": "A Árvore da Vida, Terrence Malick",
+   "url": "https://mubi.com/en/us/films/the-tree-of-life",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Terrence Malick",
+    "Emmanuel Lubezki",
+    "luz natural",
+    "Texas"
+   ],
+   "sum": "Uma família no Texas dos anos 1950 vista pelo filho mais velho, em luz natural e câmera que flutua entre a infância e a origem do universo.",
+   "onde": "MUBI",
+   "ts": 1796689825137,
+   "img": "https://images.mubicdn.net/images/film/36141/cache-90909-1745491860/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-pressed-to-fit-1207",
+   "title": "Pressed to Fit, Sara Silkin",
+   "url": "https://www.nowness.com/series/nowness-shorts/pressed-to-fit-sara-silkin",
+   "src": "Nowness",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Sara Silkin",
+    "Iain Trimble",
+    "35mm",
+    "dança"
+   ],
+   "sum": "Um ex-fabricante de casacos volta a um galpão de roupas abandonado onde as peças dançam como memórias, em 35mm, com azuis que escurecem conforme ele afunda no luto.",
+   "onde": "",
+   "ts": 1796689825136,
+   "img": "https://www.nowness.com/media/rc3nckx1/pressed-to-fit-sara-silkin.jpg"
+  },
+  {
+   "id": "garimpo-the-art-of-typography-1207",
+   "title": "Craft Work: The Art of Typography, Antimo Campanile",
+   "url": "https://www.nowness.com/films/the-art-of-typography-naples/",
+   "src": "Nowness",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Antimo Campanile",
+    "Nápoles",
+    "tipografia",
+    "ofício"
+   ],
+   "sum": "Um tipógrafo de Nápoles trabalha em prensas do século 20, filmado no gesto repetido, na textura do papel e no som das máquinas.",
+   "onde": "",
+   "ts": 1796689825135,
+   "img": "https://www.nowness.com/media/vf1hntop/the-art-of-typography-naples.jpg"
+  },
+  {
+   "id": "garimpo-the-americans-main-title-1207",
+   "title": "The Americans, abertura, Elastic (Angus Wall)",
+   "url": "https://www.artofthetitle.com/title/the-americans/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Angus Wall",
+    "Elastic",
+    "arquivo",
+    "Guerra Fria"
+   ],
+   "sum": "Fotografias e filmes de arquivo da Guerra Fria, americanos e soviéticos, montados em choque com tipografia por cima.",
+   "onde": "",
+   "ts": 1796689825134,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/1k/ps/ro/vy/americans_t.jpg?k=4569f718ab"
+  },
+  {
+   "id": "garimpo-arcade-fire-take-away-show-1207",
+   "title": "Arcade Fire, Take Away Show, Vincent Moon",
+   "url": "https://blogotheque.net/articles/arcade-fire",
+   "src": "La Blogothèque",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Vincent Moon",
+    "Arcade Fire",
+    "Take Away Show",
+    "câmera na mão"
+   ],
+   "sum": "Câmera na mão dentro de um elevador de carga em Paris, a banda espremida tocando Neon Bible até as portas se abrirem para a multidão do Olympia.",
+   "onde": "",
+   "ts": 1796689825133,
+   "img": "https://cdn.blogotheque.net/blogotheque/2019/11/18/b8591a56d0ca45510dc9e6364a203a08.jpg"
+  },
+  {
+   "id": "garimpo-sacrilege-1207",
+   "title": "Yeah Yeah Yeahs, Sacrilege, Megaforce",
+   "url": "https://www.promonews.tv/videos/2013/03/27/yeah-yeah-yeahs-sacrilege-megaforce/17500",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "Yeah Yeah Yeahs",
+    "Lily Cole",
+    "narrativa reversa"
+   ],
+   "sum": "A vida de uma moça (Lily Cole) numa cidadezinha americana contada de trás para frente, da morte nas mãos da comunidade até o começo, num tom de romance policial noir.",
+   "onde": "",
+   "ts": 1796689825132,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Yeah-Yeah-Yeahs-Sacrilege-by-Megaforce.jpg?itok=cY3wAV_K"
+  },
+  {
+   "id": "garimpo-little-foot-big-foot-1207",
+   "title": "Childish Gambino com Young Nudy, Little Foot Big Foot, Hiro Murai",
+   "url": "https://directorslibrary.com/2024/latest/music-videos/little-foot-big-foot-childish-gambino/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Childish Gambino",
+    "Larkin Seiple",
+    "noir"
+   ],
+   "sum": "Um grupo se apresenta para uma plateia apática numa casa noturna decadente da América rural da Depressão, em noir de época, com coreografia dos artistas negros do meio do século e Young Nudy gigante sobre a paisagem no fim.",
+   "onde": "",
+   "ts": 1796689825131,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/05/Little-Foot-Big-Foot-Childish-Gambino-3.png"
+  },
+  {
+   "id": "garimpo-haim-relationships-1207",
+   "title": "HAIM, Relationships, Camille Summers-Valli",
+   "url": "https://vimeo.com/1065193997",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Camille Summers-Valli",
+    "HAIM",
+    "Xiaolong Liu",
+    "película"
+   ],
+   "sum": "Filmado em Kodak, acompanha Alana Haim e as irmãs num caso com Drew Starkey, com a câmera colada nos corpos e o tom íntimo de um drama de TV.",
+   "onde": "",
+   "ts": 1796689825130,
+   "img": "https://i.vimeocdn.com/video/1992742268-030d83ac622641e0bc9514ac828e559d8814112bd524d25045f290240b990fbb-d?f=webp&region=us"
+  },
   {
    "id": "historia-oficio-alfaiate-minas-2026-12-07",
    "title": "O ofício do alfaiate em Minas, de pai para filho",
