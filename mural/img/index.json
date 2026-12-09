@@ -267,6 +267,10 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/2090380325-8fd9bf3caa4dff67c3c7b29b43462a042ae31e487b3ca28c6fd256a24f942573-d?region=us"
 },
+"fila-v1161934090": {
+"ok": true,
+"src": "https://vumbnail.com/1161934090.jpg"
+},
 "fila-v1169631312": {
 "ok": true,
 "src": "https://vumbnail.com/1169631312.jpg"
@@ -406,6 +410,10 @@
 "fila-ve9a896d30b": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/1184417711-09b67e20ee56f893d5eb3b20c147c177c7469110ebafbf85aadd15fec88ef94d-d?region=us"
+},
+"fra-angelico-anunciacao-san-marco-2026-12-08": {
+"ok": false,
+"tries": 1
 },
 "futura-rohrwacher-mubi-2026-12-04": {
 "ok": true,
@@ -1219,6 +1227,10 @@
 "ok": true,
 "src": "https://aperture.org/wp-content/uploads/2020/06/2013_05_01_LuigiGhirri-Kodachrome.jpg"
 },
+"giacomelli-pretini-2026-12-08": {
+"ok": true,
+"src": "https://www.finestresullarte.info/rivista/immagini/2025/3117/mario-giacomelli-io-non-ho-mani-che-mi-accarezzino-il-volto-1961-1963-3-1.jpg"
+},
 "goethe-anos-de-viagem-wilhelm-meister-2026-11-29": {
 "ok": false,
 "tries": 3
@@ -1371,6 +1383,10 @@
 "ok": true,
 "src": "https://www.publishnews.com.br/wp-content/uploads/2026/11/06-lying-flat-1024x768.jpg"
 },
+"marias-sentido-da-morte-gazeta-2026-12-08": {
+"ok": true,
+"src": "https://media.gazetadopovo.com.br/2020/04/15221732/descida-infernos-pascoa-seculo-xii.png"
+},
 "medium-foroux-utilidade-2026-12-06": {
 "ok": false,
 "tries": 3
@@ -1378,6 +1394,10 @@
 "medium-han-seneca-2026-12-03": {
 "ok": false,
 "tries": 3
+},
+"medium-infarto-da-alma-2026-12-08": {
+"ok": false,
+"tries": 1
 },
 "medium-le-corbusier-desonesto-2026-12-04": {
 "ok": false,
@@ -1431,6 +1451,10 @@
 "ok": true,
 "src": "https://vumbnail.com/463696774.jpg"
 },
+"nmxg3sb6hi1": {
+"ok": true,
+"src": "https://vumbnail.com/1197514785.jpg"
+},
 "noite-de-festa-theatro-municipal-2026-12-05": {
 "ok": true,
 "src": "https://catracalivre.com.br/i/zEw670OwqIVlv4qeqsuu18LeRDfDqgxJJKAQn1OPFDE/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMi9sYXJpc3NhcGF6LTcxMDAtc2NhbGVkLmpwZw"
@@ -1474,6 +1498,10 @@
 "pessoa-poesia-1902-1917-2026-12-01": {
 "ok": true,
 "src": "https://ciadasletras.vtexassets.com/arquivos/ids/187365/cdl-9788535943962.jpg?v=639192111343700000"
+},
+"pictogramas-japan-house-2026-12-08": {
+"ok": true,
+"src": "https://catracalivre.com.br/i/a-FEAsvHi0REIzUvR580t10rHXRzj_NZD3Ic0V4ITNY/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMS9waWN0b2dyYW1zLWV4aGliaXRpb24tcGhvdG9ncmFwaHktamVyZW1pZS1zb3V0ZXlyYXQtamFwYW4taG91c2UtbG9uZG9uLTMuanBn"
 },
 "ps-brycelands-jaquetao-mtm-2026-11-27": {
 "ok": true,
@@ -1547,6 +1575,10 @@
 "ok": true,
 "src": "https://vumbnail.com/1225933284.jpg"
 },
+"sudek-janela-atelie-2026-12-08": {
+"ok": true,
+"src": "https://noma.org/wp-content/uploads/2020/05/Sudek-82-36_o3.jpg"
+},
 "sugimoto-seascapes-2026-12-03": {
 "ok": true,
 "src": "https://publicdelivery.org/wp-content/uploads/2016/12/Hiroshi-Sugimoto-Tyrrhenain-Sea-Scilla-1993-800x620.jpg"
@@ -1562,6 +1594,14 @@
 "tomie-ohtake-o-sol-daqui-2026-12-04": {
 "ok": true,
 "src": "https://www.institutotomieohtake.org.br/wp-content/uploads/2023/10/share.png"
+},
+"um-dia-um-gato-jasny-mubi-2026-12-08": {
+"ok": true,
+"src": "https://images.mubicdn.net/images/film/22690/cache-14915-1745489750/image-w1280.jpg"
+},
+"van-der-laan-vaals-2026-12-08": {
+"ok": true,
+"src": "https://images.divisare.com//image/upload/c_fit,f_jpg,q_80,w_1200/v1485550051/ihhmn85gsoiqqn9zfnng.jpg"
 },
 "via-satelite-nam-june-paik-pinacoteca-2026-12-03": {
 "ok": true,
