@@ -1,6 +1,154 @@
 {
- "updated": "08/12 11:31",
+ "updated": "09/12 09:38",
  "items": [
+  {
+   "id": "nmxg3sb6hi1",
+   "title": "Cerveza Indio - The Mexican Dream, NONO",
+   "url": "https://vimeo.com/1197514785",
+   "src": "Vimeo · MANIFIESTO",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "manifiesto"
+   ],
+   "sum": "",
+   "onde": "Vimeo",
+   "ts": 1796819245721
+  },
+  {
+   "id": "pictogramas-japan-house-2026-12-08",
+   "title": "Pictogramas: Japão em símbolos, na Japan House",
+   "url": "https://catracalivre.com.br/gira/exposicao-pictogramas-japao-em-simbolos-japan-house-sao-paulo/",
+   "src": "Catraca Livre",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "exposição",
+    "em cartaz",
+    "design"
+   ],
+   "sum": "Mostra desenhada por Daigo Daikoku, do Nippon Design Center, sobre como o pictograma virou linguagem: dos ícones dos Jogos de Tóquio 1964 aos primeiros emojis de 1999, com sinalizações de Tóquio, Londres, Los Angeles e São Paulo lado a lado. Bom para quem pensa em regra formal e economia de signo.",
+   "onde": "Japan House São Paulo, térreo, Av. Paulista, 52. De 17/11/2026 a 25/04/2027, ter a sex 10h às 18h, sáb, dom e feriados 10h às 19h. Entrada gratuita. Datas segundo a divulgação; não consegui abrir o site da Japan House nesta rodada.",
+   "ts": 1796746508830,
+   "img": "https://catracalivre.com.br/i/a-FEAsvHi0REIzUvR580t10rHXRzj_NZD3Ic0V4ITNY/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMS9waWN0b2dyYW1zLWV4aGliaXRpb24tcGhvdG9ncmFwaHktamVyZW1pZS1zb3V0ZXlyYXQtamFwYW4taG91c2UtbG9uZG9uLTMuanBn"
+  },
+  {
+   "id": "um-dia-um-gato-jasny-mubi-2026-12-08",
+   "title": "Um Dia, Um Gato, de Vojtěch Jasný, chega à MUBI",
+   "url": "https://mubi.com/it/us/films/the-cassandra-cat",
+   "src": "MUBI",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "cinema",
+    "lançamento",
+    "streaming"
+   ],
+   "sum": "Fábula tcheca de 1963, Prêmio Especial do Júri em Cannes: um gato de óculos escuros que, ao tirá-los, tinge as pessoas com a cor do que sentem. Cor usada como ideia de roteiro, num filme da Nova Onda tcheca pouco visto no Brasil.",
+   "onde": "MUBI Brasil a partir de 22/12/2026, segundo a lista de lançamentos de dezembro publicada pelo Oficina da Net.",
+   "ts": 1796746508829,
+   "img": "https://images.mubicdn.net/images/film/22690/cache-14915-1745489750/image-w1280.jpg"
+  },
+  {
+   "id": "giacomelli-pretini-2026-12-08",
+   "title": "Mario Giacomelli, Io non ho mani che mi accarezzino il volto (1961-1963)",
+   "url": "https://www.finestresullarte.info/en/works-and-artists/mario-giacomelli-s-pretenders-when-photography-is-a-reflection-on-existence",
+   "src": "Finestre sull'Arte",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "sagrado",
+    "preto e branco"
+   ],
+   "sum": "Seminaristas de batina brincando na neve do pátio do seminário de Senigallia, recortados em preto sobre um branco quase sem chão. Olhe como o contraste extremo tira o peso dos corpos: parecem pássaros. O título vem de um poema do padre David Maria Turoldo.",
+   "onde": "Série no acervo de vários museus (SFMoMA, QAGOMA, Castello di Rivoli); reproduzida no artigo da Finestre sull'Arte.",
+   "ts": 1796746508828,
+   "img": "https://www.finestresullarte.info/rivista/immagini/2025/3117/mario-giacomelli-io-non-ho-mani-che-mi-accarezzino-il-volto-1961-1963-3-1.jpg"
+  },
+  {
+   "id": "van-der-laan-vaals-2026-12-08",
+   "title": "Dom Hans van der Laan, Abadia de Sint-Benedictusberg, Vaals (1967)",
+   "url": "https://divisare.com/projects/336071-dom-hans-van-der-laan-jeroen-verrecht-saint-benedict-abbey",
+   "src": "Divisare",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "sagrado",
+    "matéria"
+   ],
+   "sum": "Igreja de um monge-arquiteto beneditino que inventou um sistema de proporções próprio, o número plástico. Veja nas fotos de Jeroen Verrecht como pedra bruta, concreto e luz lateral fazem o espaço inteiro parecer uma única matéria em silêncio.",
+   "onde": "Mamelis, perto de Vaals, Países Baixos. A abadia recebe visitantes na igreja; fotos no Divisare.",
+   "ts": 1796746508827,
+   "img": "https://images.divisare.com//image/upload/c_fit,f_jpg,q_80,w_1200/v1485550051/ihhmn85gsoiqqn9zfnng.jpg"
+  },
+  {
+   "id": "sudek-janela-atelie-2026-12-08",
+   "title": "Josef Sudek, A janela do meu ateliê (1940-1954)",
+   "url": "https://noma.org/object-lesson-the-window-of-my-studio-by-josef-sudek/",
+   "src": "New Orleans Museum of Art",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "melancolia",
+    "luz natural"
+   ],
+   "sum": "Catorze anos fotografando a mesma janela em Praga, durante a ocupação e o regime que veio depois. Olhe o vidro: geada e gotas transformam o jardim lá fora em quase abstração, e a janela vira ao mesmo tempo moldura e parede.",
+   "onde": "Acervos do NOMA, MoMA, SFMoMA e V&A; livro Josef Sudek: The Window of My Studio (Torst).",
+   "ts": 1796746508826,
+   "img": "https://noma.org/wp-content/uploads/2020/05/Sudek-82-36_o3.jpg"
+  },
+  {
+   "id": "fra-angelico-anunciacao-san-marco-2026-12-08",
+   "title": "Fra Angelico, Anunciação, convento de San Marco (c. 1438-1447)",
+   "url": "https://smarthistory.org/fra-angelico-the-annunciation-c-1438-47/",
+   "src": "Smarthistory",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "sagrado",
+    "luz natural"
+   ],
+   "sum": "Afresco pintado no alto da escada que leva às celas dos frades, para ser visto todo dia por quem subia. Repare na coluna central que divide luz e sombra, no anjo que não projeta sombra e nas asas com sílica que brilhavam na penumbra original.",
+   "onde": "Museo di San Marco, Florença, corredor do dormitório do antigo convento.",
+   "ts": 1796746508825
+  },
+  {
+   "id": "medium-infarto-da-alma-2026-12-08",
+   "title": "O infarto da alma",
+   "url": "https://medium.com/@henrique089_21758/o-infarto-da-alma-e8a69b386029",
+   "src": "Medium · Henrique de Moraes",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "medium",
+    "ensaio"
+   ],
+   "sum": "Do mesmo autor de Sobre a morte, que já saiu da sua lista. Não consegui abrir a página nesta rodada para resumir; fica aqui para você ler direto.",
+   "onde": "Na sua lista de leitura do Medium",
+   "ts": 1796746508824
+  },
+  {
+   "id": "marias-sentido-da-morte-gazeta-2026-12-08",
+   "title": "O que dá sentido à morte também dá sentido à vida",
+   "url": "https://www.gazetadopovo.com.br/ideias/o-que-da-sentido-a-morte-tambem-da-sentido-a-vida/",
+   "src": "Gazeta do Povo · Rafael Salvi",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia"
+   ],
+   "sum": "Ensaio curto que parte de Saint-Exupéry e passa por Julián Marías para defender que uma vida só ganha forma vista a partir do fim, e que pensar a morte cedo é escrever a própria biografia com intenção. Conversa com os textos sobre morte e sentido que você salvou.",
+   "onde": "Gazeta do Povo, seção Ideias (publicado em 11/05/2020).",
+   "ts": 1796746508823,
+   "img": "https://media.gazetadopovo.com.br/2020/04/15221732/descida-infernos-pascoa-seculo-xii.png"
+  },
   {
    "id": "garimpo-vertigo-main-title-1208",
    "title": "Vertigo, abertura, Saul Bass",
