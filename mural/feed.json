@@ -1,6 +1,667 @@
 {
- "updated": "09/12 13:35",
+ "updated": "10/12 13:25",
  "items": [
+  {
+   "id": "leitura-cohen-han-aeon-2026-12-10",
+   "title": "Convite a desbravar a obra de Byung-Chul Han",
+   "url": "https://outraspalavras.net/crise-brasileira/convite-a-desbravar-a-obra-de-byung-chul-han/",
+   "src": "Outras Palavras (tradução de Josh Cohen, Aeon)",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "han"
+   ],
+   "sum": "Josh Cohen percorre de A Sociedade do Cansaço a Vita Contemplativa e pergunta se o tom sempre negativo de Han não virou sintoma do que ele critica, apontando para o lado mais vivo dele, o do pensamento oriental e do jardim.",
+   "onde": "Outras Palavras, tradução de Rôney Rodrigues; original em inglês na Aeon",
+   "ts": 1796919777310,
+   "img": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2025/06/XB5BR6JDMZG5RFF6I4WXPJOEUE.jpg"
+  },
+  {
+   "id": "medium-geracao-y-2026-12-10",
+   "title": "O que diabos aconteceu com a Geração Y?!",
+   "url": "https://medium.com/o-novo-mercado/o-que-diabos-aconteceu-com-gera%C3%A7%C3%A3o-y-73cd16ccc5c9",
+   "src": "O Novo Mercado (Medium)",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "medium"
+   ],
+   "sum": "Texto que você salvou no Medium, do O Novo Mercado, sobre o que aconteceu com a Geração Y. Rende leitura ao lado do que Han diz sobre a sociedade do desempenho.",
+   "onde": "Na sua lista de leitura do Medium",
+   "ts": 1796919777309
+  },
+  {
+   "id": "pikionis-caminhos-acropole-2026-12-10",
+   "title": "Dimitris Pikionis, os caminhos da Acrópole",
+   "url": "https://archleague.org/article/pikionis-pathway-paving-acropolis/",
+   "src": "The Architectural League",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "matéria",
+    "grécia"
+   ],
+   "sum": "Entre 1954 e 1957 Pikionis pavimentou as subidas da Acrópole e do monte Filopapo com pedra e telha reaproveitadas, concreto em espiral e oliveiras. Olhe o desgaste das pedras, os bancos e a capela de São Demétrio no meio do caminho: trabalho manual virando arquitetura.",
+   "onde": "Atenas, Grécia: caminhos da Acrópole e do monte Filopapo, abertos ao público; texto de Kevin Malawski na Architectural League.",
+   "ts": 1796919777308,
+   "img": "https://archleague.org/wp-content/uploads/2018/08/acropolis_1300x867_KevinMalawski.jpg"
+  },
+  {
+   "id": "ueda-dunas-tottori-2026-12-10",
+   "title": "Shoji Ueda, as dunas de Tottori",
+   "url": "https://openers.jp/en/lounge/lounge_art/18471",
+   "src": "OPENERS",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "japão",
+    "paisagem"
+   ],
+   "sum": "Pessoas e objetos postos como escultura contra o céu e a areia das dunas de Tottori: a família de Ueda posando com chapéus, guarda-chuvas e muito vazio em volta. Encenação seca e poética, referência direta para enquadramento em paisagem.",
+   "onde": "Shoji Ueda Museum of Photography, Houki-cho, Tottori, Japão (fecha às terças); livros da obra em reedições japonesas.",
+   "ts": 1796919777307,
+   "img": "https://openers.jp/articles/images/000/020/149/small/4a6bb726-fde8-49ce-99ea-71a0bd613eda.jpg"
+  },
+  {
+   "id": "stromholm-place-blanche-2026-12-10",
+   "title": "Christer Strömholm, Les Amies de Place Blanche",
+   "url": "https://www.lensculture.com/articles/christer-stromholm-les-amies-de-place-blanche",
+   "src": "LensCulture",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "fotolivro",
+    "preto e branco"
+   ],
+   "sum": "O sueco Strömholm fotografou entre o fim dos anos 1950 e 1968 a comunidade trans da Place Blanche, em Paris, com intimidade e sem exotismo: retratos noturnos, quartos, espelhos. Fotolivro clássico de 1983.",
+   "onde": "Livro Les Amies de Place Blanche, reedição Aman Iman / Dewi Lewis (224 páginas, 142 duotons); primeira edição de 1983 pela ETC.",
+   "ts": 1796919777306,
+   "img": "https://images.lensculture.com/image/5755d043-b202-410a-aca4-1a2e83a5cc00/large"
+  },
+  {
+   "id": "iturbide-juchitan-2026-12-10",
+   "title": "Graciela Iturbide, Juchitán de las mujeres",
+   "url": "https://fundacionmapfre.org/arte-y-cultura/colecciones/graciela-iturbide/juchitan-de-las-mujeres",
+   "src": "Fundación MAPFRE",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "sagrado"
+   ],
+   "sum": "Série em preto e branco feita entre 1979 e 1988 em Juchitán, no México: mercado, galos, cemitério, Quinta-feira Santa e as mulheres zapotecas no centro de tudo. É o sagrado misturado ao cotidiano, na mesma linhagem de Cravo Neto.",
+   "onde": "Coleção da Fundación MAPFRE (Madri), consultável no catálogo online; a série também saiu em livro, procure em sebos e livrarias de fotografia.",
+   "ts": 1796919777305,
+   "img": "https://www.fundacionmapfre.org/media/arte-cultura/colecciones/graciela-iturbide/fm000662.jpg"
+  },
+  {
+   "id": "covarde-dhont-estreia-2026-12-10",
+   "title": "Covarde, de Lukas Dhont, estreia no Brasil",
+   "url": "https://www.ingresso.com/noticias/filme-covarde-representante-disputa-belgica-oscar-trailer-1-oficial",
+   "src": "Ingresso.com",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "lançamento",
+    "cinema",
+    "lukas dhont"
+   ],
+   "sum": "O novo filme do diretor de Close: na Primeira Guerra, o jovem soldado Pierre conhece Francis, que quer montar um espetáculo de teatro no front, e a fuga das trincheiras vira história de amor. Os dois atores dividiram o prêmio de interpretação em Cannes 2026, e o filme é o candidato da Bélgica ao Oscar.",
+   "onde": "Cinemas do Brasil a partir de 31/12/2026, com sessões antecipadas em salas selecionadas desde 17/12 (segundo a Ingresso.com; trailer lançado por MUBI e O2 Play). Conferir a programação das salas de rua de São Paulo na semana.",
+   "ts": 1796919777304,
+   "img": "https://ingresso-a.akamaihd.net/b2b/production/uploads/article/image/6647/37ec9e02b26bbd96e4473ed221bf5e9b.jpg"
+  },
+  {
+   "id": "garimpo-beyond-failure-1210",
+   "title": "Beyond Failure, Marissa Losoya",
+   "url": "https://www.shortoftheweek.com/2025/04/14/beyond-failure/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "marissa losoya",
+    "youtube",
+    "pombos"
+   ],
+   "sum": "Estética de YouTube antigo, com uma cena de treino que corta para pombos levantando voo de um fio. Prêmio do júri do Short of the Week 2026.",
+   "onde": "",
+   "ts": 1796919666886,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2025/04/Beyond-Failure-Marissa-Losoya-01.jpeg"
+  },
+  {
+   "id": "garimpo-retirement-plan-1210",
+   "title": "Retirement Plan, John Kelly",
+   "url": "https://www.shortoftheweek.com/2025/11/28/retirement-plan/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "john kelly",
+    "animação",
+    "irlanda"
+   ],
+   "sum": "Animação irlandesa mínima, de movimento contido e paleta escolhida para pesar a emoção, sobre os planos que um homem faz para a aposentadoria.",
+   "onde": "",
+   "ts": 1796919666885,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2025/11/Retirement_Plan_Short_Film_01.jpeg"
+  },
+  {
+   "id": "garimpo-forgotten-spaceman-1210",
+   "title": "Forgotten Spaceman, Elham Ehsas",
+   "url": "https://directorsnotes.com/2026/11/22/elham-ehsas-forgotten-spaceman/",
+   "src": "Directors Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "elham ehsas",
+    "afeganistão",
+    "4:3"
+   ],
+   "sum": "Documentário em 4:3 com material de arquivo sobre o primeiro e único astronauta do Afeganistão, indicado ao BIFA de melhor curta britânico.",
+   "onde": "",
+   "ts": 1796919666884,
+   "img": "https://directorsnotes.com/wp-content/uploads/2026/11/forgotten_spaceman_03.jpg"
+  },
+  {
+   "id": "garimpo-figlie-di-partenope-1210",
+   "title": "Figlie di Partenope, Lorenz Klapfer",
+   "url": "https://directorsnotes.com/2026/05/13/lorenz-klapfer-figlie-di-partenope/",
+   "src": "Directors Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "lorenz klapfer",
+    "nápoles",
+    "16mm"
+   ],
+   "sum": "Docuficção em 16mm com grão e contraste pelas ruas estreitas de Nápoles, alternando a lenda do século 13 encenada com retratos de três femminielli.",
+   "onde": "",
+   "ts": 1796919666883,
+   "img": "https://directorsnotes.com/wp-content/uploads/2026/05/figlie_di_partenope_01.jpg"
+  },
+  {
+   "id": "garimpo-far-away-murnane-1210",
+   "title": "Far Away, Emily Murnane",
+   "url": "https://www.shortoftheweek.com/2025/12/17/far-away/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "emily murnane",
+    "apartamento",
+    "reflexo"
+   ],
+   "sum": "Um apartamento minúsculo visto por uma câmera de voyeur, que enquadra a cena por portas, copos e reflexos para dar a sensação de estar longe.",
+   "onde": "",
+   "ts": 1796919666882,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2025/12/Far-Away-Emily-Murnane-01.jpeg"
+  },
+  {
+   "id": "garimpo-last-resort-1210",
+   "title": "Last Resort, Bren Cukier",
+   "url": "https://www.shortoftheweek.com/2025/12/03/last-resort/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "bren cukier",
+    "vídeo caseiro",
+    "luto"
+   ],
+   "sum": "Vídeo caseiro do mesmo resort gravado com 25 anos de distância, a alegria da família antes e o luto agora lado a lado. Documentário do ano no Short of the Week.",
+   "onde": "",
+   "ts": 1796919666881,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2025/12/Last-Resort-Bren-Cukier-01.jpeg"
+  },
+  {
+   "id": "garimpo-a-body-called-life-1210",
+   "title": "A Body Called Life, Spencer MacDonald",
+   "url": "https://www.shortoftheweek.com/2025/02/24/a-body-called-life/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "spencer macdonald",
+    "fabian kimoto",
+    "microscópio"
+   ],
+   "sum": "Híbrido de documentário e ficção filmado na Polônia, em que a câmera de Fabian Kimoto rima com o microscópio do protagonista e passa de organismos minúsculos para o cotidiano dele.",
+   "onde": "",
+   "ts": 1796919666880,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2025/02/A-BODY-CALLED-LIFE-SPENCER-MACDONALD-01.jpeg"
+  },
+  {
+   "id": "garimpo-final-copy-ilon-specht-1210",
+   "title": "The Final Copy of Ilon Specht, Ben Proudfoot",
+   "url": "https://shortoftheweek.com/2025/03/20/the-final-copy-of-ilon-specht",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ben proudfoot",
+    "publicidade",
+    "arquivo"
+   ],
+   "sum": "Entrevistas num apartamento de Manhattan, montagens rápidas e arquivo de primeira sobre a redatora que escreveu o Because I'm worth it da L'Oréal.",
+   "onde": "",
+   "ts": 1796919666879,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2025/03/THE_FINAL_COPY_OF_ILON_SPECHT.jpg"
+  },
+  {
+   "id": "garimpo-tiger-loren-waters-1210",
+   "title": "Tiger, Loren Waters",
+   "url": "https://www.shortoftheweek.com/2026/03/30/tiger/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "loren waters",
+    "pintura",
+    "retrato"
+   ],
+   "sum": "Retrato da pintora Dana Tiger que mistura imagem ao vivo, arquivo e técnicas mistas, com enquadramentos que imitam a própria pintura dela.",
+   "onde": "",
+   "ts": 1796919666878,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2026/03/Tiger-Loren-Waters-01.jpg"
+  },
+  {
+   "id": "garimpo-netflix-youre-not-ready-1210",
+   "title": "Netflix, You're Not Ready, Megaforce",
+   "url": "https://shots.net/news/view/youre-not-ready-for-megaforces-easter-egg-filled-netflix-teaser",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "megaforce",
+    "netflix",
+    "colagem"
+   ],
+   "sum": "Uma espectadora atravessa as séries da plataforma recriando figurino e imagem de Stranger Things, Round 6 e Wandinha numa colagem rápida, para a W+K Portland com a Iconoclast.",
+   "onde": "",
+   "ts": 1796919666877,
+   "img": "https://images.slatecdn.net/DQAw-ieO6sTB50YHxUgLucQzZXCuPIKAwJFkLX-LIPY/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy9iNGVkMDM1Ni1h/ZjgzLTQwOTItYWQw/NS04NTllYmNlOTNh/ZmIveW91LXJlLW5v/dC1yZWFkeS1jb3B5/LmpwZw?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-talented-mr-ripley-main-title-1210",
+   "title": "The Talented Mr. Ripley, abertura, Deborah Ross",
+   "url": "https://www.artofthetitle.com/title/the-talented-mr-ripley",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "deborah ross",
+    "tipografia",
+    "minghella"
+   ],
+   "sum": "Adjetivos piscam um a um no lugar de talented, misterioso, solitário, apaixonado, em faixas de tipografia que deslizam sobre o quadro, antes do filme de Minghella começar.",
+   "onde": "",
+   "ts": 1796919579596,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/vg/y8/5h/pr/ttmr_t.jpg?k=1848ce3671"
+  },
+  {
+   "id": "garimpo-first-cow-main-title-1210",
+   "title": "First Cow, abertura, Susanne Sasic",
+   "url": "https://www.artofthetitle.com/title/first-cow",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "kelly reichardt",
+    "tipografia",
+    "4:3"
+   ],
+   "sum": "Cartela de título e epígrafe de William Blake no quadro quase quadrado do filme de Kelly Reichardt, tipografia sóbria que já anuncia a amizade como assunto.",
+   "onde": "",
+   "ts": 1796919579595,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/94/zb/na/ij/fc_t.jpg?k=f8e9f28961"
+  },
+  {
+   "id": "garimpo-masters-of-the-air-main-title-1210",
+   "title": "Masters of the Air, abertura, Imaginary Forces (Alan Williams)",
+   "url": "https://imaginaryforces.com/project/masters-of-the-air",
+   "src": "Imaginary Forces",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "imaginary forces",
+    "céu",
+    "guerra"
+   ],
+   "sum": "O céu é o personagem: tudo visto do ponto de vista das nuvens, opondo o caos do combate aéreo a uma ideia de céu e inferno.",
+   "onde": "",
+   "ts": 1796919579594,
+   "img": "https://imaginaryforces.com/images/pics/728_TyN66l_masters_of_the_air_still_04.jpg"
+  },
+  {
+   "id": "garimpo-the-pacific-main-title-1210",
+   "title": "The Pacific, abertura, Imaginary Forces",
+   "url": "https://www.artofthetitle.com/title/the-pacific/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "imaginary forces",
+    "carvão",
+    "guerra"
+   ],
+   "sum": "Rostos e esboços em carvão sobre papel texturizado se alternam com imagem de arquivo em preto e branco tingida de vermelho, e fragmentos de carvão voam pelo quadro como estilhaço.",
+   "onde": "",
+   "ts": 1796919579593,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/gc/uz/eq/4y/pacific_t.jpg?k=15cfa2e09e"
+  },
+  {
+   "id": "garimpo-fargo-main-title-1210",
+   "title": "Fargo, abertura, Balsmeyer & Everett",
+   "url": "https://www.artofthetitle.com/title/fargo/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "coen",
+    "roger deakins",
+    "neve"
+   ],
+   "sum": "Branco quase total de nevasca, de onde um carro rebocando outro vai surgindo devagar atrás de uma cerca, com a música de Carter Burwell e a luz de Roger Deakins.",
+   "onde": "",
+   "ts": 1796919579592,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/e8/20/hf/i2/fargo_t2.jpg?k=aca11d03fa"
+  },
+  {
+   "id": "garimpo-the-last-of-us-main-title-1210",
+   "title": "The Last of Us, abertura, Elastic (Andy Hall e Nadia Tzuo)",
+   "url": "https://www.artofthetitle.com/title/the-last-of-us-2023",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "elastic",
+    "nadia tzuo",
+    "fungo"
+   ],
+   "sum": "O crescimento de fungo vira mapa, paisagem e figura humana em tons de terra e verde, ao som do violão de Gustavo Santaolalla.",
+   "onde": "",
+   "ts": 1796919579591,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/j8/x7/yw/ap/tlou_t.png?k=1c70033cd6"
+  },
+  {
+   "id": "garimpo-pearls-negras-make-it-last-1210",
+   "title": "Pearls Negras, Make It Last, Ian Pons Jewell",
+   "url": "https://www.promonews.tv/videos/2014/09/01/pearls-negras-make-it-last-ian-pons-jewell/28724",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ian pons jewell",
+    "pearls negras",
+    "vhs"
+   ],
+   "sum": "Trio carioca em imagem de VHS gasto, como uma fita gravada por cima mil vezes, com coreografia no meio e moldura de abertura e final de telenovela.",
+   "onde": "",
+   "ts": 1796919579590,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Pearls%20Negras%20%27Make%20It%20Last%27%20by%20Ian%20Pons%20Jewell.jpg?itok=xZVgrurI"
+  },
+  {
+   "id": "garimpo-kwes-rollerblades-1210",
+   "title": "Kwes, Rollerblades, Ian Pons Jewell",
+   "url": "https://www.promonews.tv/videos/2014/01/29/kwes-rollerblades-ian-pons-jewell/23843",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ian pons jewell",
+    "kwes",
+    "steadicam"
+   ],
+   "sum": "Palco escuro e mínimo, um patinador tira um plugue do pescoço do cantor e o esvazia até sobrar só a pilha de roupa, em takes longos de steadicam.",
+   "onde": "",
+   "ts": 1796919579589,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Kwes%20%27Rollerblades%27%20by%20Ian%20Pons%20Jewell.jpg?itok=NFdY1Ays"
+  },
+  {
+   "id": "garimpo-sevdaliza-hear-my-pain-heal-1210",
+   "title": "Sevdaliza, Hear My Pain Heal, Ian Pons Jewell",
+   "url": "https://www.promonews.tv/videos/2017/11/24/sevdaliza-hear-my-pain-heal-ian-pons-jewell",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ian pons jewell",
+    "sevdaliza",
+    "luto"
+   ],
+   "sum": "Filmado na Itália, Sevdaliza vive o luto pela morte súbita de um amante num drama sensual e onírico, com um motivo visual para a alma que vai embora e o rosto dela segurando o quadro.",
+   "onde": "",
+   "ts": 1796919579588,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Sevdaliza.jpg?itok=fsYje1rG"
+  },
+  {
+   "id": "garimpo-pekko-hunger-1210",
+   "title": "Pekko, Hunger, Anton Tammi",
+   "url": "https://www.promonews.tv/videos/2016/02/02/pekko-hunger-anton-tammi/39381",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anton tammi",
+    "pekko",
+    "bando"
+   ],
+   "sum": "Câmera colada num bando de homens duros e excêntricos, em imagem que parece arder em brasa, num dos primeiros clipes do finlandês antes da fase The Weeknd.",
+   "onde": "",
+   "ts": 1796919579587,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Pekko%20Hunger%20by%20Anton%20Tammi.jpg?itok=TYkaEyx0"
+  },
+  {
+   "id": "garimpo-idols-1210",
+   "title": "IDOLS, Matt Halsall",
+   "url": "https://www.shortoftheweek.com/2026/12/07/idols/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "matt halsall",
+    "coreia",
+    "k-pop"
+   ],
+   "sum": "Curta coreano que começa com a imagem lisa e iluminada de vídeo de ídolo pop e escurece aos poucos até virar horror.",
+   "onde": "",
+   "ts": 1796919463164,
+   "img": "https://media.shortverse.com/media/film/30352/1x1-W10=-45c06c285d0b51c17be3cecbf8f21225.png"
+  },
+  {
+   "id": "garimpo-the-grandfather-puzzle-1210",
+   "title": "The Grandfather Puzzle, Ora DeKornfeld",
+   "url": "https://www.shortoftheweek.com/2026/12/02/the-grandfather-puzzle/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ora dekornfeld",
+    "hungria",
+    "autorretrato"
+   ],
+   "sum": "A diretora filma a si mesma como personagem e câmera, numa van de produção e num terraço em onda de calor na Hungria, montando a história de um avô.",
+   "onde": "",
+   "ts": 1796919463163,
+   "img": "https://media.shortverse.com/media/film/27967/1x1-W10=-a9a858a6fc4c1d56675fe366292e52cd.jpg"
+  },
+  {
+   "id": "garimpo-prada-fw26-barry-jenkins-1210",
+   "title": "Prada FW26, Barry Jenkins",
+   "url": "https://www.highsnobiety.com/p/prada-fw26-film-cinema/",
+   "src": "Highsnobiety",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "barry jenkins",
+    "prada",
+    "retrato"
+   ],
+   "sum": "Barry Jenkins filma Chen Haoyu, Kelvin Harrison Jr., Hunter Schafer e Troye Sivan em cenas de vida comum para a campanha de inverno 2026 da Prada.",
+   "onde": "",
+   "ts": 1796919463162,
+   "img": "https://www.highsnobiety.com/static-assets/dato/1784803105-prada-fw26-art-fashion-03-1.jpg"
+  },
+  {
+   "id": "garimpo-leah-weller-strangers-1210",
+   "title": "Leah Weller, Strangers (Maison Bent AW21), Caroline Hajny",
+   "url": "https://www.promonews.tv/videos/2021/03/01/leah-weller-strangers-caroline-hajny/69712",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "caroline hajny",
+    "maison bent",
+    "olho de peixe"
+   ],
+   "sum": "Performance de Leah Weller cortada com a coleção AW21 da Maison Bent, filmada em lente olho de peixe, cor viva contra tons neutros e styling inspirado na geração Windrush.",
+   "onde": "",
+   "ts": 1796919463161,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Leah%20Weller%20%27Strangers%27%20by%20Caroline%20Hajny.jpg?itok=dKjL6Zbt"
+  },
+  {
+   "id": "garimpo-mine-all-mine-1210",
+   "title": "NOWNESS, Mine All Mine, Tell No One",
+   "url": "https://www.promonews.tv/videos/2014/03/12/mine-all-mine-tell-no-one/24719",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "tell no one",
+    "nowness",
+    "dança"
+   ],
+   "sum": "Cinco bailarinos do Sadler's Wells em roupa de baixo trocam peças de Louis Vuitton, Kenzo e Rick Owens de corpo em corpo enquanto se aproximam e se afastam.",
+   "onde": "",
+   "ts": 1796919463160,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/3_10.jpg?itok=KKwMk9ek"
+  },
+  {
+   "id": "garimpo-put-it-on-your-face-1210",
+   "title": "Isamaya Ffrench x Danny Harle, Put It On Your Face!!, Rodrigo Inada",
+   "url": "https://www.promonews.tv/videos/2022/01/10/isamaya-ffrench-x-danny-harle-put-it-your-face-rodrigo-inada/74497",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "rodrigo inada",
+    "isamaya ffrench",
+    "byredo"
+   ],
+   "sum": "Filme de beleza teatral do paulistano Rodrigo Inada, com números de dança, maquiagem de Isamaya Ffrench e uma mistura anacrônica de épocas, produzido pela Prettybird.",
+   "onde": "",
+   "ts": 1796919463159,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Isamaya%20Ffrench%20X%20Danny%20Harle%20%27Put%20It%20On%20Your%20Face%21%21%27%20by%20Rodrigo%20Inada.jpg?itok=PzgNaJG7"
+  },
+  {
+   "id": "garimpo-renault-historias-argentinas-1210",
+   "title": "Renault, Historias Argentinas, Pantera",
+   "url": "https://smugglersite.com/europe/commercial/directors/pantera/renault-historias-argentinas/",
+   "src": "Smuggler",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "pantera",
+    "renault",
+    "argentina"
+   ],
+   "sum": "Viagem pelo tempo e pela paisagem argentina com os Renault que o país dirigiu, Fuego, R4, R12 e R18, até a passagem para o elétrico, com cor e grão de memória de família.",
+   "onde": "",
+   "ts": 1796919463158,
+   "img": "https://api.smugglersite.com/wp-content/uploads/2025/02/Renault.jpg"
+  },
+  {
+   "id": "garimpo-severance-trailer-1210",
+   "title": "Severance, Trailer, Aoife McArdle",
+   "url": "https://smugglersite.com/global/commercial/directors/aoife-mcardle/severance-trailer/",
+   "src": "Smuggler",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "aoife mcardle",
+    "severance",
+    "apple tv"
+   ],
+   "sum": "Trailer da série da Apple TV+ assinado por Aoife McArdle, que também dirigiu episódios: corredores brancos da Lumon, geometria fria de escritório e rostos presos num silêncio corporativo.",
+   "onde": "",
+   "ts": 1796919463157,
+   "img": "https://api.smugglersite.com/wp-content/uploads/2022/03/Severance_Trailer.jpg"
+  },
+  {
+   "id": "garimpo-mary-dont-you-weep-1210",
+   "title": "Prince, Mary Don't You Weep, Salomon Ligthelm",
+   "url": "https://www.promonews.tv/videos/2018/09/26/prince-mary-dont-you-weep-salomon-ligthelm/55210",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "salomon ligthelm",
+    "prince",
+    "luto"
+   ],
+   "sum": "Família em Nova York velando um jovem morto a tiros, do dia seguinte ao enterro, enquanto o fantasma dele e anjos da guarda observam em silêncio, só piano e voz.",
+   "onde": "",
+   "ts": 1796919463156,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/PRINCE_DRAFT_CONFORM_1.78%20CROP.00_06_10_21.Still128.jpeg?itok=glwf8Ndc"
+  },
+  {
+   "id": "garimpo-telegraph-ave-1210",
+   "title": "Childish Gambino, Telegraph Ave, Hiro Murai",
+   "url": "https://www.promonews.tv/videos/2014/10/17/childish-gambino-telegraph-avenue-hiro-murai/29652",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "hiro murai",
+    "childish gambino",
+    "estrada"
+   ],
+   "sum": "Casal em viagem por estrada sinuosa, floresta e praia com ondas, em tom de filme de fim de semana, até a virada estranha do último trecho.",
+   "onde": "",
+   "ts": 1796919463155,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Childish%20Gambino%20%27Telegraph%20Avenue%27%20by%20Hiro%20Murai.jpg?itok=LGfZ_Njc"
+  },
+  {
+   "id": "smuggler-open-eye-signal-mcardle-1210",
+   "title": "Jon Hopkins, Open Eye Signal, Aoife McArdle",
+   "url": "https://smugglersite.com/global/commercial/directors/aoife-mcardle/jon-hopkins-open-eye-signal/",
+   "src": "Smuggler",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "aoife mcardle",
+    "jon hopkins",
+    "noite"
+   ],
+   "sum": "Clipe de Aoife McArdle para a faixa de Jon Hopkins: um garoto atravessa a cidade e a estrada à noite de skate, e a câmera acompanha a viagem como se fosse um filme de estrada de um homem só. Referência de ritmo longo amarrado à música.",
+   "onde": "Smuggler (reel da diretora)",
+   "ts": 1796918401475,
+   "img": "https://api.smugglersite.com/wp-content/uploads/2021/08/JonHopkins_OpenEyeSignal_Image.jpg"
+  },
+  {
+   "id": "sotw-a-wolf-in-the-suburbs-1210",
+   "title": "A Wolf in the Suburbs, Amélie Hardy",
+   "url": "https://www.shortoftheweek.com/2026/12/09/a-wolf-in-the-suburbs/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "op-docs",
+    "retrato"
+   ],
+   "sum": "Documentário de Amélie Hardy sobre Wolf Ruck, 80 anos, ex-atleta olímpico processado em Mississauga por deixar o gramado crescer selvagem. A fotografia de Myriam Payette mistura vérité, vídeos caseiros dele e cenas encenadas com um absurdo kafkiano: boa referência de documentário com tratamento de ficção.",
+   "onde": "Shortverse (shortverse.com/films/27918) e NYT Op-Docs",
+   "ts": 1796918401474,
+   "img": "https://media.shortverse.com/media/film/27918/1x1-eyJtaW1lX3R5cGUiOiJpbWFnZVwvanBlZyJ9-445945162255133ac4189151bc2f6c02.jpg"
+  },
   {
    "id": "look-normando-spfw-n61-2026-12-09",
    "title": "Normando na SPFW N61: alfaiataria e camisaria de cintura marcada",
