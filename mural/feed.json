@@ -1,6 +1,705 @@
 {
- "updated": "11/12 13:04",
+ "updated": "12/12 13:17",
  "items": [
+  {
+   "id": "simone-weil-against-distraction-hedgehog-2026-12-12",
+   "title": "Simone Weil contra a distração",
+   "url": "https://hedgehogreview.com/web-features/thr/posts/simone-weil-against-distraction",
+   "src": "The Hedgehog Review",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia",
+    "simone weil"
+   ],
+   "sum": "Ensaio que parte da ideia de Weil de que prestar atenção é uma forma de oração: atenção como abertura receptiva, não esforço de vontade, e por isso mais urgente na era da distração digital. Conversa direto com o que você salvou de Han.",
+   "onde": "The Hedgehog Review, leitura online gratuita",
+   "ts": 1797092155417
+  },
+  {
+   "id": "herzog-crepusculo-do-mundo-onoda-2026-12-12",
+   "title": "Werner Herzog, O Crepúsculo do Mundo (The Twilight World)",
+   "url": "https://www.penguin.co.uk/articles/2022/05/twilight-world-extract-werner-herzog-hiroo-onoda",
+   "src": "Penguin",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "herzog",
+    "literatura"
+   ],
+   "sum": "Primeiro romance de Herzog: Hiroo Onoda, o tenente japonês que seguiu lutando sozinho na ilha de Lubang até 1974 porque ninguém revogou a ordem. Um livro curto sobre dever, tempo e a guerra que só existe na cabeça de quem a trava.",
+   "onde": "Vintage, 2023, tradução inglesa de Michael Hofmann, 144 páginas",
+   "ts": 1797092155416,
+   "img": "https://cdn.penguin.co.uk/dam-assets/books/9781529116243/9781529116243-jacket-large.jpg"
+  },
+  {
+   "id": "miguel-rio-branco-dulce-sudor-amargo-2026-12-12",
+   "title": "Miguel Rio Branco, Dulce Sudor Amargo (1979-1985)",
+   "url": "https://magnumphotos.com/?p=12669",
+   "src": "Magnum Photos",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "brasil",
+    "magnum",
+    "sagrado"
+   ],
+   "sum": "Salvador no fim dos anos 1970: o Pelourinho decadente, um jangadeiro em Piatã, capoeira, mulheres do Maciel. Ensaio sobre vida e morte em cor saturada e sombra funda, o contrário da Bahia de cartão-postal.",
+   "onde": "Livro Dulce Sudor Amargo (Fondo de Cultura Económica, México, 1985); ensaio no site da Magnum",
+   "ts": 1797092155415,
+   "img": "https://www.magnumphotos.com/wp-content/uploads/2016/05/cortex/par100530.jpg"
+  },
+  {
+   "id": "anders-petersen-cafe-lehmitz-2026-12-12",
+   "title": "Anders Petersen, Café Lehmitz (1968)",
+   "url": "https://www.mep-fr.org/e-librairie/petersen-cafe-lehmitz/",
+   "src": "La MEP, e-librairie",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro"
+   ],
+   "sum": "Os frequentadores de um bar da Reeperbahn, em Hamburgo, fotografados de dentro em 1968: prostitutas, operários, travestis e pequenos golpistas com a dignidade intacta. Uma das fotos virou capa de Rain Dogs, de Tom Waits; o olhar é de quem pertence ao lugar, não de quem visita.",
+   "onde": "Fotolivro, 1ª edição 1978; reedição Prestel 2022 com prefácio de Tom Waits, € 44 na livraria da Maison Européenne de la Photographie, Paris",
+   "ts": 1797092155414,
+   "img": "https://www.mep-fr.org/wp-content/thumbnails/uploads/2023/06/9783791389288-475x500-1-tt-width-443-height-630-fill-0-crop-1-bgcolor-ffffff-lazyload-1.jpg"
+  },
+  {
+   "id": "trent-parke-minutes-to-midnight-2026-12-12",
+   "title": "Trent Parke, Minutes to Midnight (2002-2004)",
+   "url": "https://www.magnumphotos.com/?p=14564",
+   "src": "Magnum Photos",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "magnum",
+    "deslocamento"
+   ],
+   "sum": "Dois anos e 90 mil quilômetros pela Austrália com Narelle Autio, em preto e branco: raposas-voadoras no céu noturno, um homem abrigado sob toldos depois da tempestade, uma criança vendo TV num trailer. Olhe como Parke usa a luz dura para deixar o país estranho e um pouco ameaçador.",
+   "onde": "Ensaio no site da Magnum; o livro Minutes to Midnight (Steidl, 2013) e a exposição que circulou pelo mundo",
+   "ts": 1797092155413,
+   "img": "https://www.magnumphotos.com/wp-content/uploads/2016/05/cortex/lon66010.jpg"
+  },
+  {
+   "id": "garimpo-green-bank-pastoral-urdaneta-1212",
+   "title": "Green Bank Pastoral, Federico Urdaneta",
+   "url": "https://directorslibrary.com/2023/latest/shorts/documentary-short/green-bank-pastoral/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "federico urdaneta",
+    "apaláchia",
+    "silêncio"
+   ],
+   "sum": "A cidade dos Apalaches onde sinal sem fio é proibido por causa de um radiotelescópio, e quem se muda para lá fugindo das ondas; trilha com Bach, estreou no IDFA.",
+   "onde": "Vimeo, embutido na página",
+   "ts": 1797091409324,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Green-Bank-Pastoral-1.png"
+  },
+  {
+   "id": "garimpo-kukeri-lassabliere-1212",
+   "title": "Kukeri, Killian Lassablière",
+   "url": "https://directorslibrary.com/2023/latest/shorts/documentary-short/kukeri/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "killian lassablière",
+    "yoann suberviolle",
+    "bulgária"
+   ],
+   "sum": "Olhar de perto sobre os kukeri, a tradição búlgara de máscaras e sinos para espantar maus espíritos; fotografia de Yoann Suberviolle.",
+   "onde": "YouTube, embutido na página",
+   "ts": 1797091409323,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Kukeri-3.jpg"
+  },
+  {
+   "id": "garimpo-gaucho-tom-peyrat-1212",
+   "title": "Gaucho, Tom Peyrat",
+   "url": "https://directorslibrary.com/2023/latest/shorts/documentary-short/gaucho/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "tom peyrat",
+    "patagônia",
+    "ofício"
+   ],
+   "sum": "Homenagem curta aos gaúchos filmada na Patagônia: cavalo, vento e trabalho no campo.",
+   "onde": "Vimeo, embutido na página",
+   "ts": 1797091409322,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Gaucho-1.png"
+  },
+  {
+   "id": "garimpo-burrnesha-lukas-tielke-1212",
+   "title": "Burrnesha, Lukas Tielke",
+   "url": "https://directorslibrary.com/2023/latest/shorts/documentary-short/burrnesha/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "lukas tielke",
+    "jens wirtzfeld",
+    "albânia"
+   ],
+   "sum": "As virgens juramentadas da Albânia, mulheres que abriram mão da identidade social para poder circular livres; fotografia de Jens Wirtzfeld.",
+   "onde": "Vimeo, embutido na página",
+   "ts": 1797091409321,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Burrnesha-1.png"
+  },
+  {
+   "id": "garimpo-rose-of-nevada-mark-jenkin-1212",
+   "title": "Rose of Nevada, Mark Jenkin",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/rose-of-nevada/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "mark jenkin",
+    "cornualha",
+    "barco"
+   ],
+   "sum": "Um barco desaparecido volta a uma vila 30 anos depois e leva dois homens de volta no tempo; Mark Jenkin dirige e fotografa, com George MacKay e Callum Turner.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797091409320,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/Rose-of-Nevada-1.jpg"
+  },
+  {
+   "id": "garimpo-pompei-below-the-clouds-rosi-1212",
+   "title": "Pompei: Below the Clouds, Gianfranco Rosi",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/pompei-below-the-clouds/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "gianfranco rosi",
+    "nápoles",
+    "vulcão"
+   ],
+   "sum": "Rosi filma e fotografa Nápoles entre o Vesúvio e os Campos Flegreus: arqueólogos trabalhando e moradores vivendo com os tremores; passou em Veneza.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797091409319,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/Below-the-Clouds-1.jpg"
+  },
+  {
+   "id": "garimpo-fatherland-pawlikowski-1212",
+   "title": "Fatherland, Paweł Pawlikowski",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/fatherland/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "pawlikowski",
+    "łukasz żal",
+    "guerra fria"
+   ],
+   "sum": "Thomas Mann e a filha Erika atravessam a Alemanha em ruínas num Buick preto; Pawlikowski de novo com Łukasz Żal na fotografia, seleção de Cannes.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797091409318,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Fatherland-2.jpg"
+  },
+  {
+   "id": "garimpo-i-dont-speak-french-summers-valli-1212",
+   "title": "Rose Gray, I don't speak french, Camille Summers-Valli",
+   "url": "https://lbbonline.com/work/153137",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "camille summers-valli",
+    "joao de botelho",
+    "rose gray"
+   ],
+   "sum": "Clipe de Camille Summers-Valli pela Iconoclast UK, fotografia de Joao de Botelho.",
+   "onde": "LBB, vídeo na página",
+   "ts": 1797091409317,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/work_audio_thumbnail/2025-11/rg_1_0009_rg_1.1.111.qaQAC_B8.jpg"
+  },
+  {
+   "id": "garimpo-dom-perignon-eternal-journey-summers-valli-1212",
+   "title": "Dom Pérignon, Creation Is An Eternal Journey, Camille Summers-Valli",
+   "url": "https://lbbonline.com/work/135910",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "camille summers-valli",
+    "nicolai niermann",
+    "iconoclast"
+   ],
+   "sum": "Filme da Dom Pérignon pela Iconoclast UK com fotografia de Nicolai Niermann.",
+   "onde": "LBB, vídeo na página",
+   "ts": 1797091409316,
+   "img": "https://d36n87jdkoqgg2.cloudfront.net/resized/300/6836f265de3c0e001ab1f7d5/frame_0000.png"
+  },
+  {
+   "id": "garimpo-apple-watch-between-beats-summers-valli-1212",
+   "title": "Apple Watch Series 12, Between Beats, Camille Summers-Valli",
+   "url": "https://lbbonline.com/work/181692",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "camille summers-valli",
+    "hoyte van hoytema",
+    "mjz"
+   ],
+   "sum": "Camille Summers-Valli filmando com Hoyte van Hoytema na fotografia, pela MJZ e TBWA\\Media Arts Lab: vale ver como ela leva o registro íntimo dos clipes para uma campanha grande.",
+   "onde": "LBB, vídeo na página",
+   "ts": 1797091409315,
+   "img": "https://d36n87jdkoqgg2.cloudfront.net/resized/300/6aa2de7753a07d6020b0d2ab/frame_0016.png"
+  },
+  {
+   "id": "garimpo-designed-for-life-suri-gripeos-1212",
+   "title": "Suri, Designed for Life, Giannis Gripeos",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/designed-for-life-suri/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "giannis gripeos",
+    "16mm e 35mm",
+    "4:3"
+   ],
+   "sum": "Retrato do cotidiano contado em closes de boca e dentes, rodado em 16mm e 35mm, quadro 4:3; fotografia de Evangelos Polychronopoulos.",
+   "onde": "Vimeo, embutido na página",
+   "ts": 1797090729065,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Designed-for-Life-Suri-1-e1793051024696.jpg"
+  },
+  {
+   "id": "garimpo-if-the-sun-exists-harbulot-1212",
+   "title": "Asinine, If The Sun Exists, Jules Harbulot",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/if-the-sun-exists-asinine/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "jules harbulot",
+    "cyan mariani",
+    "premier cri"
+   ],
+   "sum": "Clipe sobre os lugares onde a inocência se apaga, em quadro 3:2, fotografia de Cyan Mariani, produção Premier Cri.",
+   "onde": "Vimeo, embutido na página",
+   "ts": 1797090729064,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/12/If-The-Sun-Exists-Asinine-1.jpg"
+  },
+  {
+   "id": "garimpo-conner-ives-ss25-khodnevich-1212",
+   "title": "Conner Ives SS25, Valentina Khodnevich",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/conner-ives-ss25/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "valentina khodnevich",
+    "cebe",
+    "conner ives"
+   ],
+   "sum": "Filme da coleção de verão 2025 de Conner Ives, dirigido por Valentina Khodnevich pela CEBE; a página de frames do Directors' Library tem 15 quadros.",
+   "onde": "Vimeo, embutido na página",
+   "ts": 1797090729063,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/03/Conner-Ives-SS25-1.jpg"
+  },
+  {
+   "id": "garimpo-nylon-farm-prada-dial-1212",
+   "title": "Prada, Nylon Farm (trailer), D I • A L",
+   "url": "https://vimeo.com/272080959",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "d i • a l",
+    "diego indraccolo",
+    "prada"
+   ],
+   "sum": "Fashion film da Prada que venceu melhor filme de moda italiano no Fashion Film Festival Milano 2018; fotografia de Diego Indraccolo.",
+   "onde": "Vimeo",
+   "ts": 1797090729062,
+   "img": "https://i.vimeocdn.com/video/703545125-1d87693894c6b8876fc7614bcaad411cebf29a2ece6a04b66c0728f8aaefe183-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-criss-cross-diana-kunst-1212",
+   "title": "The Rolling Stones, Criss Cross, Diana Kunst",
+   "url": "https://onepointfour.co/entries/diana-kunst-the-rolling-stones-criss-cross",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "diana kunst",
+    "object & animal",
+    "rolling stones"
+   ],
+   "sum": "Clipe de Diana Kunst pela Object & Animal; a diretora vem da fotografia e trabalha luz e enquadramento a serviço da história.",
+   "onde": "1.4",
+   "ts": 1797090729061,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2021/01/5563bad0-5709-eb11-aa80-0686039f5a82.jpg"
+  },
+  {
+   "id": "garimpo-in-residence-xavier-corbero-albert-moya-1212",
+   "title": "In Residence: Xavier Corberó, Albert Moya",
+   "url": "https://www.archdaily.com/es/761405/in-residence-xavier-corbero",
+   "src": "ArchDaily",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "albert moya",
+    "nowness",
+    "arquitetura"
+   ],
+   "sum": "Último episódio da série In Residence da NOWNESS: a casa-ateliê de Xavier Corberó em Esplugues, com arcos e escadas que parecem impossíveis e o artista atravessando os espaços.",
+   "onde": "Player da NOWNESS, embutido na página",
+   "ts": 1797090729060,
+   "img": "https://images.adsttc.com/media/images/54c8/b3cb/e58e/ce5c/5e00/018a/large_jpg/CU7B4887.jpg?1422439362"
+  },
+  {
+   "id": "garimpo-dreamin-cuco-ag-rojas-1212",
+   "title": "Cuco, Dreamin', AG Rojas",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/dreamin-cuco/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ag rojas",
+    "edson reyes",
+    "16mm"
+   ],
+   "sum": "Em 16mm, o pequeno Cuco tenta soltar um cachorro acorrentado no quintal vizinho e acaba descobrindo quem mora ali; fotografia de Edson Reyes.",
+   "onde": "YouTube, embutido na página",
+   "ts": 1797090729059,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/12/Dreamin-Cuco-1.jpg"
+  },
+  {
+   "id": "garimpo-aha-biji-maceo-frost-1212",
+   "title": "BIJI, AHA, Maceo Frost",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/aha-biji/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "maceo frost",
+    "curdistão",
+    "4:3"
+   ],
+   "sum": "Retrato do Curdistão iraquiano pelos olhos dos jovens, passado e presente no mesmo quadro 4:3; Maceo Frost dirige, fotografa, monta e faz a cor.",
+   "onde": "YouTube, embutido na página",
+   "ts": 1797090729058,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/12/AHA-BIJI-1.jpg"
+  },
+  {
+   "id": "garimpo-the-link-institut-pasteur-guiod-1212",
+   "title": "Institut Pasteur, The Link, Valentin Guiod",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/the-link-institut-pasteur/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "valentin guiod",
+    "benoît soler",
+    "4:3"
+   ],
+   "sum": "Filme em 4:3 sobre o elo invisível entre a pesquisa científica e as vidas que ela muda; fotografia de Benoît Soler, produção BIRTH.",
+   "onde": "Vimeo, embutido na página",
+   "ts": 1797090729057,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/The-Link-Institut-Pasteur-1.jpg"
+  },
+  {
+   "id": "garimpo-the-dreamer-apple-matsoukas-1212",
+   "title": "Apple, The Dreamer, Melina Matsoukas",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/the-dreamer-apple/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "melina matsoukas",
+    "bradford young",
+    "prettybird"
+   ],
+   "sum": "Campanha da Apple sobre criatividade e quem a inspira, com fotografia de Bradford Young pela Prettybird: vale ver a luz baixa e quente que é assinatura dele.",
+   "onde": "YouTube, embutido na página",
+   "ts": 1797090729056,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/The-Dreamer-Apple-1.jpg"
+  },
+  {
+   "id": "garimpo-fieldwork-fw26-sawyer-brice-1212",
+   "title": "Fieldwork FW26, Sawyer Brice",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/fieldwork-fw26/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "sawyer brice",
+    "kellen witschen",
+    "movimento"
+   ],
+   "sum": "Filme de coleção que estuda o corpo em movimento dentro da roupa, com Ethan Rud; fotografia de Kellen Witschen.",
+   "onde": "Vimeo, embutido na página",
+   "ts": 1797090729055,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Fieldwork-FW26-1.jpg"
+  },
+  {
+   "id": "garimpo-digger-inarritu-1212",
+   "title": "Digger, Alejandro G. Iñárritu",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/digger/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "iñárritu",
+    "emmanuel lubezki",
+    "sátira"
+   ],
+   "sum": "Iñárritu volta a filmar com Emmanuel Lubezki numa comédia satírica sobre um líder que tenta se vender como salvador enquanto um desastre que ele causou avança.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797090624955,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Digger-1.jpg"
+  },
+  {
+   "id": "garimpo-if-i-had-legs-bronstein-1212",
+   "title": "If I Had Legs I'd Kick You, Mary Bronstein",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/if-i-had-legs-id-kick-you/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "mary bronstein",
+    "christopher messina",
+    "colapso"
+   ],
+   "sum": "Uma mãe à beira do colapso entre trabalho, a doença da filha e o marido ausente; câmera de Christopher Messina colada no rosto dela.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797090624954,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/If-I-Had-Legs-Id-Kick-You-2.jpg"
+  },
+  {
+   "id": "garimpo-lost-boys-oppenheim-1212",
+   "title": "Phoebe Bridgers, Lost Boys, Lance Oppenheim e Pablo Rochat",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/lost-boys-phoebe-bridgers/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "lance oppenheim",
+    "biscuit filmworks",
+    "phoebe bridgers"
+   ],
+   "sum": "Clipe do documentarista Lance Oppenheim com Pablo Rochat, fotografia de Nate Hurtsellers, pela Biscuit Filmworks.",
+   "onde": "YouTube, embutido na página",
+   "ts": 1797090624953,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/07/Lost-Boys-Phoebe-Bridgers-1.jpg"
+  },
+  {
+   "id": "garimpo-heads-of-cerberus-szy-1212",
+   "title": "Heads of Cerberus, Sara e Nadia Szy",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/heads-of-cerberus/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "sara e nadia szy",
+    "35mm",
+    "ensaio visual"
+   ],
+   "sum": "Ensaio visual em 35mm de duas gêmeas idênticas que dirigem e fotografam juntas, partindo do mito de Cérbero para falar de identidade e intimidade.",
+   "onde": "YouTube, embutido na página",
+   "ts": 1797090624952,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/07/Heads-of-Cerberus-7.jpg"
+  },
+  {
+   "id": "garimpo-takita-bleu-desert-1212",
+   "title": "Lesram, Takita, Bleu Désert",
+   "url": "https://www.promonews.tv/videos/2025/11/18/lesram-takita-bleu-d%C3%A9sert/93226",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "bleu désert",
+    "motion control",
+    "camargue"
+   ],
+   "sum": "Road movie dentro de um elevador: a câmera em motion control repete o mesmo giro enquanto, pelas portas de metal, passam mar, floresta, deserto e campo; Lesram fica imóvel.",
+   "onde": "Promonews",
+   "ts": 1797090624951,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Screenshot%202025-11-18%20at%2013.01.34.png?itok=zMXRcVSD"
+  },
+  {
+   "id": "garimpo-cruel-love-alex-takacs-1212",
+   "title": "Leon Vynehall ft. Beau Nox, Cruel Love, Alex Takács",
+   "url": "https://www.promonews.tv/videos/2025/11/10/leon-vynehall-ft-beau-nox-cruel-love-alex-tak%C3%A1cs/92552",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "alex takács",
+    "dustin lane",
+    "distopia"
+   ],
+   "sum": "Vynehall preso num apartamento que parece cela, cercado de tecnologia, até escorregar para um estado de sonho; fotografia de Dustin Lane, melhor clipe de dance no UKMVA 2025.",
+   "onde": "Promonews",
+   "ts": 1797090624950,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Leon%20Vynehall%20ft%20Beau%20Nox%20%27Cruel%20Love%27%20by%20Alex%20Taka%CC%81cs2.png?itok=rtac417W"
+  },
+  {
+   "id": "garimpo-stillness-omar-almahri-1212",
+   "title": "Stillness, Omar Almahri",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/stillness/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "omar almahri",
+    "16mm",
+    "golfo"
+   ],
+   "sum": "Curta em 16mm, quadro 3:2, fotografia de Anas Al Kassim: a vida nos Emirados seguindo sob uma ameaça distante, em cenas de espera e rotina.",
+   "onde": "Vimeo, embutido na página",
+   "ts": 1797090624949,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/Stillness-Frame-24-1.jpg"
+  },
+  {
+   "id": "garimpo-amazomania-grossman-1212",
+   "title": "Amazomania, Nathan Grossman",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/amazomania/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nathan grossman",
+    "b-reel films",
+    "amazônia"
+   ],
+   "sum": "Imagens redescobertas de uma expedição de 1996 ao povo Korubo, na Amazônia, revistas hoje; produção B-Reel Films.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797090624948,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/07/Amazomania-2.jpg"
+  },
+  {
+   "id": "garimpo-father-otec-nvotova-1212",
+   "title": "Father (Otec), Tereza Nvotová",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/father/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "tereza nvotová",
+    "adam suzin",
+    "eslováquia"
+   ],
+   "sum": "Drama eslovaco fotografado por Adam Suzin: a vida de um homem desaba quando o bebê some da creche e um lapso de memória vem à tona.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797090624947,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/Father-1.jpg"
+  },
+  {
+   "id": "garimpo-nino-pauline-loques-1212",
+   "title": "Nino, Pauline Loquès",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/nino/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "pauline loquès",
+    "lucie baudinaud",
+    "paris"
+   ],
+   "sum": "Depois de um diagnóstico de câncer, um rapaz (Théodore Pellerin) anda por Paris tentando reatar com o mundo; fotografia de Lucie Baudinaud, filme da Semana da Crítica.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797090624946,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/Nino-1.jpg"
+  },
+  {
+   "id": "garimpo-the-ground-beneath-our-feet-fannberg-1212",
+   "title": "The Ground Beneath Our Feet, Yrsa Roca Fannberg",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/the-ground-beneath-our-feet/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "yrsa roca fannberg",
+    "wojciech staroń",
+    "16mm"
+   ],
+   "sum": "Cotidiano de idosos num asilo de Reykjavik filmado em 16mm, janela 1.66, por Wojciech Staroń: rostos e gestos pequenos no fim da vida.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797090624945,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/07/The-Ground-Beneath-Our-Feet-1.jpg"
+  },
+  {
+   "id": "garimpo-landmarks-martel-1212",
+   "title": "Landmarks (Nuestra Tierra), Lucrecia Martel",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/landmarks/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "lucrecia martel",
+    "ernesto de carvalho",
+    "argentina"
+   ],
+   "sum": "Primeiro documentário de Martel, fotografado por Ernesto De Carvalho: o assassinato do líder indígena Javier Chocobar num despejo em 2009 e o julgamento de 2018, montado entre vozes da comunidade e imagens do tribunal.",
+   "onde": "Trailer no YouTube, embutido na página",
+   "ts": 1797090624944,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/Landmarks-1.jpg"
+  },
+  {
+   "id": "moeder-vitaly-salomon-ligthelm-2026-12-12",
+   "title": "MOEDER, Vitaly (teaser), Salomon Ligthelm",
+   "url": "https://vimeo.com/790841791",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "salomon ligthelm",
+    "farhad ghaderi",
+    "curta"
+   ],
+   "sum": "Curta de Salomon Ligthelm com fotografia de Farhad Ghaderi, roteiro dele com Joshua Sullivan; passou por Clermont-Ferrand e ganhou menção do júri no Venezia Shorts 2024. Serve de referência para ver como Ligthelm leva para a ficção o mesmo peso de rosto e silêncio dos clipes.",
+   "onde": "Teaser no Vimeo",
+   "ts": 1797090530438,
+   "img": "https://i.vimeocdn.com/video/1603163116-2d94be09765967405e913b60c3725f501d29b78980903191f43735af958c3508-d_2400?region=us"
+  },
+  {
+   "id": "closure-michal-marczak-2026-12-12",
+   "title": "Closure, Michał Marczak",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/closure/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "polônia",
+    "luto"
+   ],
+   "sum": "Documentário de Michał Marczak, que também fotografa: um pai vasculha o rio Vístula, em Varsóvia, atrás do filho adolescente desaparecido, dividido entre o medo do salto e a esperança. Produção Braidmade e Warboys; passou em Sundance e Sheffield DocFest. Referência de documentário com tratamento de cinema.",
+   "onde": "Trailer no YouTube (youtube.com/watch?v=C-Q9Zl259yU); circuito de festivais, sem streaming anunciado",
+   "ts": 1797090530437,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Closure-1.jpg"
+  },
+  {
+   "id": "red-origin-pieces-uniques-jack-driscoll-2026-12-12",
+   "title": "Pièces Uniques, Red Origin, Jack Driscoll",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/red-origin-pieces-uniques/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "jack driscoll",
+    "joias",
+    "tailândia"
+   ],
+   "sum": "Campanha nova de Jack Driscoll pela Obvious, rodada na Tailândia com fotografia de Benjamin Todd, em quadro 3:2. Percorre as histórias que formaram a marca de joias Pièces Uniques; vale olhar como o formato mais quadrado aproxima rosto e objeto.",
+   "onde": "Vimeo, embutido na página do Directors' Library",
+   "ts": 1797090530436,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Red-Origin-Pieces-Uniques-1.jpg"
+  },
   {
    "id": "heddels-historia-camisa-western-2026-12-11",
    "title": "A camisa western, da sela ao guarda-roupa: a história dos botões de pressão",
@@ -206,23 +905,6 @@
    "sum": "A Sinfonia nº 9, a despedida de Mahler, fecha a Temporada 2026 da Osesp sob regência de Thierry Fischer. É a última obra que Mahler concluiu, com um final que se apaga devagar até o silêncio.",
    "onde": "Sala São Paulo, Praça Júlio Prestes, 16, Luz. Quinta 17/12/2026 às 20h, sexta 18/12 às 20h e sábado 19/12 às 16h30. Ingressos de R$ 50 a R$ 330 (mais taxa de 20% na compra online). Ensaio aberto na quinta, 17/12, às 10h, R$ 25.",
    "ts": 1797004870138
-  },
-  {
-   "id": "garimpo-born-a-man-manuel-nogueira-1211",
-   "title": "C&A, Born a Man, Manuel Nogueira",
-   "url": "https://tv.booooooom.com/?p=14236",
-   "src": "Booooooom TV",
-   "ch": "cinema",
-   "tipo": "achado",
-   "tags": [
-    "manuel nogueira",
-    "c&a",
-    "fernando bertoluci"
-   ],
-   "sum": "Fashion film para a C&A em que Marcos Noivais e André Gonçalves encarnam a recusa da masculinidade tóxica, com fotografia de Fernando Bertoluci e trilha de Ame Ame.",
-   "onde": "",
-   "ts": 1797004870137,
-   "img": "https://tv.booooooom.com/wp-content/uploads/2017/08/man.jpg"
   },
   {
    "id": "garimpo-nu-your-future-nogari-1211",
