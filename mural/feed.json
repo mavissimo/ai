@@ -1,6 +1,854 @@
 {
- "updated": "12/12 13:17",
+ "updated": "13/12 13:31",
  "items": [
+  {
+   "id": "crawford-shop-class-as-soulcraft-2026-12-13",
+   "title": "Shop Class as Soulcraft, Matthew B. Crawford",
+   "url": "https://thenewatlantis.com/publications/shop-class-as-soulcraft",
+   "src": "The New Atlantis",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "trabalho manual",
+    "filosofia"
+   ],
+   "sum": "Filósofo que virou mecânico de motos defende que o trabalho manual qualificado é pensamento de verdade: diagnosticar um motor junta raciocínio, intuição e experiência. Conversa direto com a oficina, a moto e a marcenaria; comece pela parte da oficina.",
+   "onde": "The New Atlantis, nº 13, verão de 2006, texto integral no site. Virou o livro Shop Class as Soulcraft (Penguin).",
+   "ts": 1797179140659,
+   "img": "https://www.thenewatlantis.com/wp-content/uploads/2026/03/Crawford-Shop-class-share-card.jpg"
+  },
+  {
+   "id": "mendes-da-rocha-capela-sao-pedro-2026-12-13",
+   "title": "Paulo Mendes da Rocha, Capela de São Pedro, Campos do Jordão (1987-1989)",
+   "url": "https://arquitecturaviva.com/obras/39860",
+   "src": "Arquitectura Viva",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "sagrado",
+    "matéria",
+    "luz natural"
+   ],
+   "sum": "Uma única coluna de concreto, a pedra de Pedro, sustenta três lajes em balanço; a congregação desce em arquibancada voltada para o vale, e uma lâmina d'água joga reflexos no teto. O sagrado feito com massa, vidro e luz refletida.",
+   "onde": "Junto ao Palácio Boa Vista, Campos do Jordão (SP), ligada a ele por um túnel. Obra de 1987 a 1989.",
+   "ts": 1797179140658,
+   "img": "https://arquitecturaviva.com/assets/uploads/obras/39860/av_thumb__av_imagen.webp"
+  },
+  {
+   "id": "thomaz-farkas-escadaria-prestes-maia-2026-12-13",
+   "title": "Thomaz Farkas, Escadaria da Galeria Prestes Maia (1946)",
+   "url": "https://artsandculture.google.com/asset/stairs-down-to-the-prestes-maia-passage-são-paulo-sp-brazil-farkas-thomaz/MwElPG3x3lLKMQ?hl=pt-br",
+   "src": "IMS no Google Arts & Culture",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "são paulo",
+    "brasil"
+   ],
+   "sum": "O centro de São Paulo virando geometria nos anos 1940, pelo fotógrafo que montou o laboratório do MASP com Geraldo de Barros. Olhe a luz rasante nos degraus e como a escada vira quase abstração.",
+   "onde": "Acervo Thomaz Farkas no Instituto Moreira Salles; a foto está no Google Arts & Culture. A Galeria Prestes Maia fica no Vale do Anhangabaú, centro de São Paulo.",
+   "ts": 1797179140657,
+   "img": "https://lh3.googleusercontent.com/ci/AL18g_QFgK_4A_9JhQfJCr-4ml-Xsvo8Aq0bwVbum-DNDacb072nueKHFqISysprhoJUTEXiVUdiRes"
+  },
+  {
+   "id": "eikoh-hosoe-kamaitachi-2026-12-13",
+   "title": "Eikoh Hosoe, Kamaitachi (1965-1968)",
+   "url": "https://aperture.org/editorial/eikoh-hosoes-mythic-worlds/",
+   "src": "Aperture",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "japão",
+    "melancolia"
+   ],
+   "sum": "Hosoe levou o bailarino Tatsumi Hijikata, fundador do butô, aos arrozais de Tohoku, onde os dois passaram a infância na guerra, para encarnar um demônio do folclore. Preto e branco de alto contraste, céu enorme e corpo em fuga: melancolia e memória encenadas.",
+   "onde": "Ensaio e imagens na Aperture (online). Série feita entre 1965 e 1968 no interior de Tohoku, Japão.",
+   "ts": 1797179140656,
+   "img": "https://aperture.org/wp-content/uploads/2023/05/featured-Eikoh-Hosoe-Aperture-250-02.jpg"
+  },
+  {
+   "id": "michael-ackerman-end-time-city-2026-12-13",
+   "title": "Michael Ackerman, End Time City (Varanasi)",
+   "url": "https://exb.fr/en/home/496-end-time-city.html",
+   "src": "Atelier EXB",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro",
+    "sagrado"
+   ],
+   "sum": "Benares, a cidade mais sagrada do hinduísmo, em preto e branco granulado, quase queimado: ruas estreitas, poeira, corpos e animais que parecem fantasmas. Olhe como o desfoque e o contraste extremo fazem do lugar uma visão, não um registro.",
+   "onde": "Fotolivro End Time City, nova edição revista pelo autor (Atelier EXB, Paris), 128 páginas, cerca de 75 fotos e imagens inéditas de 2018 e 2020, texto de Christian Caujolle, 42 euros no site da editora. A primeira edição é de 1999.",
+   "ts": 1797179140655,
+   "img": "https://exb.fr/13379-large_default/end-time-city.jpg"
+  },
+  {
+   "id": "melhores-livros-2026-quatro-cinco-um-2026-12-13",
+   "title": "Os melhores livros de 2026, segundo 127 colaboradores da Quatro Cinco Um",
+   "url": "https://quatrocincoum.com.br/noticias/os-melhores-livros-de-2026/os-melhores-livros-de-2026/",
+   "src": "Quatro Cinco Um",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "lançamento",
+    "literatura",
+    "radar"
+   ],
+   "sum": "A lista anual da revista de livros, votada em duas rodadas. Na estrangeira lideram Mariana Enriquez, Colcoz de Emmanuel Carrère e O que podemos saber de Ian McEwan; no ensaio, Lydia Davis e O fascínio das palavras de Leonardo Fróes. Bom mapa para o Natal.",
+   "onde": "Na Quatro Cinco Um (site e edição de dezembro da revista). Colcoz pela Alfaguara, McEwan pela Companhia das Letras, Fróes pela Editora 34, Lydia Davis pela WMF Martins Fontes.",
+   "ts": 1797179140654,
+   "img": "https://quatrocincoum.com.br/wp-content/uploads/2026/11/melhoresdoano2026_spoiler-capa.jpg"
+  },
+  {
+   "id": "ismael-nery-armadilha-moderna-pinacoteca-2026-12-13",
+   "title": "Ismael Nery: Armadilha Moderna, na Pinacoteca",
+   "url": "https://www.artealdia.com/News/BRAZILIAN-MODERNISM-THE-WORKS-OF-ISMAEL-NERY-AT-THE-PINACOTECA-DE-SAO-PAULO",
+   "src": "Arte al Día",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "exposição",
+    "em cartaz",
+    "pintura",
+    "sagrado"
+   ],
+   "sum": "Cerca de 230 pinturas e desenhos do modernista católico que Murilo Mendes salvou da destruição, com curadoria de Yuri Quevedo. Olhe Visão interna, Agonia e Eternidade (1931): o corpo como lugar da experiência espiritual, sem iconografia de igreja.",
+   "onde": "Pinacoteca, Pina Luz, 1º andar (sete salas), Praça da Luz, 2, Luz. De 5/9/2026 a 31/1/2027, segundo Arte al Día e Rio Times; não consegui confirmar a data final no site da Pinacoteca hoje. Qua a seg, 10h às 18h. R$ 40 inteira, R$ 20 meia; grátis aos sábados e no segundo domingo do mês.",
+   "ts": 1797179140653,
+   "img": "https://www.artealdia.com/var/artealdia_com/storage/images/noticias/modernismo-brasileno-la-obra-de-ismael-nery-en-la-pinacoteca-de-sao-paulo/975016-1-esl-AR/MODERNISMO-BRASILENO-LA-OBRA-DE-ISMAEL-NERY-EN-LA-PINACOTECA-DE-SAO-PAULO_full.jpg"
+  },
+  {
+   "id": "garimpo-sometimes-i-wonder-1213",
+   "title": "Sometimes I Wonder, Theo Le Sourd",
+   "url": "https://vimeo.com/535511325",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "theo le sourd",
+    "sachi bahra",
+    "16mm e 35mm"
+   ],
+   "sum": "Curta rodado em 16mm e 35mm com fotografia de Sachi Bahra; grão de película e textura analógica como linguagem do filme.",
+   "onde": "Vimeo",
+   "ts": 1797178520824,
+   "img": "https://i.vimeocdn.com/video/1158999384-e89b799c8e531adb26c4f243c9a1d9e31202c38816d2654bf2d50f63186505b4-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-you-know-you-wanna-stay-1213",
+   "title": "You Know You Wanna Stay, Alex Heller",
+   "url": "https://vimeo.com/1096005227",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "alex heller",
+    "brody s. anderson",
+    "adolescência"
+   ],
+   "sum": "Uma caloura se esconde no banheiro do garoto de quem gosta e sai dali outra; fotografia de Brody S. Anderson, prêmio Vimeo Staff Pick em Palm Springs 2025.",
+   "onde": "Vimeo",
+   "ts": 1797178520823,
+   "img": "https://i.vimeocdn.com/video/2030456602-62ac0eee095f628e74beba6cfe72540df400046c239f7769490eb0dbf6d67ef8-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-our-legacy-one-of-us-1213",
+   "title": "Our Legacy, One of Us, Linus Bronge e Oskar Pernefeldt",
+   "url": "https://vimeo.com/117487869",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "our legacy",
+    "david hellman",
+    "estocolmo"
+   ],
+   "sum": "Filme da Beckmans Fashion Collaboration 2015 para a sueca Our Legacy, com fotografia de David Hellman; a coleção reinterpretada por estudantes de moda e filmada por estudantes de comunicação visual.",
+   "onde": "Vimeo",
+   "ts": 1797178520822,
+   "img": "https://i.vimeocdn.com/video/505089626-870331cc2dd21964af39848b7be4559438d84decd4f4b9241ef47c63de5b129b-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-moncler-fw22-lindstroem-1213",
+   "title": "Moncler, Fall/Winter 2022, Jonas Lindstroem",
+   "url": "https://www.onepointfour.co/entries/jonas-lindstroem-moncler-fall-winter-2022",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "jonas lindstroem",
+    "moncler",
+    "iconoclast"
+   ],
+   "sum": "Campanha de inverno da Moncler dirigida pelo fotógrafo alemão Jonas Lindstroem, produzida pela Iconoclast; referência de como um fotógrafo de moda leva o retrato para o filme.",
+   "onde": "1.4",
+   "ts": 1797178520821,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2024/03/c9d02f43-9a9a-ee11-ac6f-0606526c02ab.jpg"
+  },
+  {
+   "id": "garimpo-miu-miu-grande-envie-1213",
+   "title": "Miu Miu, Grande Envie, Catherine Martin",
+   "url": "https://thefashionography.com/fashion-culture/cinema/catherine-martin-directs-a-1920s-ghost-story-for-miu-mius-new-capsule/",
+   "src": "The Fashionography",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "catherine martin",
+    "mandy walker",
+    "miu miu",
+    "riviera"
+   ],
+   "sum": "Estreia de Catherine Martin na direção, com fotografia de Mandy Walker: um castelo na Riviera dos anos 1920, Willem Dafoe e Daisy Ridley, sol filtrado e referência nas fotos de Lartigue.",
+   "onde": "The Fashionography (vídeo incorporado do YouTube)",
+   "ts": 1797178520820,
+   "img": "https://images.thefashionography.com/legacy-images/2025/05/catherine-martin-directs-a-1920s-ghost-story-for-miu-mius-new-capsule.jpg"
+  },
+  {
+   "id": "garimpo-oslo-31-agosto-trailer-1213",
+   "title": "Oslo, 31 de Agosto (trailer), Joachim Trier",
+   "url": "https://www.criterionchannel.com/videos/oslo-august-31st-trailer",
+   "src": "Criterion Channel",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "joachim trier",
+    "anders danielsen lie",
+    "oslo"
+   ],
+   "sum": "Um dia inteiro de deriva por Oslo com Anders Danielsen Lie; câmera que acompanha de perto, luz de fim de verão e a cidade ouvida em fragmentos de conversa.",
+   "onde": "Criterion Channel",
+   "ts": 1797178520819
+  },
+  {
+   "id": "garimpo-sentimental-value-trailer-1213",
+   "title": "Valor Sentimental (trailer), Joachim Trier",
+   "url": "https://cineuropa.org/en/video/rdid/476619",
+   "src": "Cineuropa",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "joachim trier",
+    "renate reinsve",
+    "casa de família"
+   ],
+   "sum": "A casa da família em Oslo como personagem central; rostos em plano próximo, luz de janela e o mesmo cômodo atravessando gerações. Grand Prix em Cannes 2025.",
+   "onde": "Trailer no Cineuropa; filme nos cinemas e na MUBI",
+   "ts": 1797178520818,
+   "img": "https://cineuropa.org/Files/2026/03/05/1772703691279.jpg?1772703704260"
+  },
+  {
+   "id": "garimpo-mother-couch-1213",
+   "title": "Mother, Couch, Niclas Larsson",
+   "url": "https://tv.apple.com/us/movie/umc.cmc.62jiv58zebkpp1q5uz6z1dojn",
+   "src": "Apple TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "niclas larsson",
+    "ewan mcgregor",
+    "loja de móveis"
+   ],
+   "sum": "Longa de estreia de Larsson: Ewan McGregor tenta tirar a mãe de um sofá numa loja de móveis que vira labirinto de cômodos, com enquadramento teatral e cor quente.",
+   "onde": "Apple TV (aluguel)",
+   "ts": 1797178520817,
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/48/60/07/48600771-34eb-0918-c9a1-f05009d74c1b/cdf6bab3-0fe9-40b9-b47f-bdb7bebb13ac_Mother_Couch_TVP_CoverArt.png/1200x675.jpg"
+  },
+  {
+   "id": "garimpo-colin-stetson-take-away-1213",
+   "title": "Colin Stetson, Awake on Foreign Shores & Judges (Take Away Show), Derrick Belcham",
+   "url": "https://vimeo.com/19110127",
+   "src": "Vimeo (La Blogothèque)",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "la blogothèque",
+    "derrick belcham",
+    "saxofone",
+    "casa"
+   ],
+   "sum": "Stetson sozinho com os saxofones dentro de casa; Belcham filma e grava tudo, o corpo e a respiração viram a imagem e o som de orquestra sai de um homem só.",
+   "onde": "Vimeo",
+   "ts": 1797178520816,
+   "img": "https://i.vimeocdn.com/video/120848773-8bfe15719ba8251d411a3c0f7e4c0713cb45699380da224358c3fa26b399d455-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-tristano-bach-take-away-1213",
+   "title": "Francesco Tristano, Bach: Partita nº 1, Allemande (Take Away Show), Colin Solal Cardo",
+   "url": "https://vimeo.com/29280518",
+   "src": "Vimeo (La Blogothèque)",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "la blogothèque",
+    "colin solal cardo",
+    "piano",
+    "bach"
+   ],
+   "sum": "Tristano toca a Allemande de Bach no Théâtre de l'Atelier, em Paris; o teatro vazio, o piano e as mãos, com som direto e montagem mínima.",
+   "onde": "Vimeo",
+   "ts": 1797178520815,
+   "img": "https://i.vimeocdn.com/video/195995276-b657ab98f5dad5efd34eaef809bb472b059c74d30b23238ee6589afe15d9a584-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-the-terror-abertura-1213",
+   "title": "The Terror, abertura, Elastic (Patrick Clair e Raoul Marks)",
+   "url": "https://www.artofthetitle.com/title/the-terror",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "patrick clair",
+    "abertura",
+    "preto e branco",
+    "gelo"
+   ],
+   "sum": "Preto e branco visto através de placas de gelo: parélios e auroras, os navios Erebus e Terror presos, a tripulação some um a um até sobrar gente andando no branco.",
+   "onde": "Art of the Title; série na AMC",
+   "ts": 1797178520814,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/87/c3/tr/7a/terror_t.jpg?k=54afc4f053"
+  },
+  {
+   "id": "garimpo-white-lotus-abertura-1213",
+   "title": "The White Lotus, abertura, Plains of Yonder",
+   "url": "https://www.artofthetitle.com/title/the-white-lotus-season-1",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "plains of yonder",
+    "abertura",
+    "papel de parede"
+   ],
+   "sum": "Padronagens tropicais de papel de parede onde bichos e plantas se devoram aos poucos, sob a percussão de Cristobal Tapia de Veer; o ornamento esconde a ameaça.",
+   "onde": "Art of the Title; série na HBO Max",
+   "ts": 1797178520813,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/42/r2/zd/g4/twl_s1_t.png?k=1324e681e6"
+  },
+  {
+   "id": "garimpo-we-were-here-bhasin-1213",
+   "title": "We Were Here, Pranav Bhasin",
+   "url": "https://directorslibrary.com/2026/latest/shorts/narrative-short/we-were-here/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "pranav bhasin",
+    "índia",
+    "personagem"
+   ],
+   "sum": "Três aposentados de uma cidade pequena na Índia protestam contra a automação fazendo o papel dos eletrodomésticos; personagem antes de piada, com fotografia de Rajiv Malu.",
+   "onde": "Directors' Library (YouTube)",
+   "ts": 1797177902175,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/We-Were-Here-1.jpg"
+  },
+  {
+   "id": "garimpo-about-now-phong-bui-1213",
+   "title": "About Now with Phong Bui, Kalum Ko",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/about-now-with-phong-bui/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "kalum ko",
+    "ateliê",
+    "brooklyn rail"
+   ],
+   "sum": "Curta documental que acompanha Phong Bui, do Brooklyn Rail, dentro do ateliê no Brooklyn; fotografia de Evan Ciniello, bom para ver como filmar um artista no espaço de trabalho.",
+   "onde": "Directors' Library (Vimeo)",
+   "ts": 1797177902174,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/08/About-Now-with-Phong-Bui-2.jpg"
+  },
+  {
+   "id": "garimpo-only-child-cucchiara-1213",
+   "title": "Only Child, Lula Cucchiara",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/only-child/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "lula cucchiara",
+    "infância",
+    "retrato"
+   ],
+   "sum": "Retrato íntimo de Florian, 6 anos, filho único, visto pela mãe: imaginação e tédio de criança guardados antes que passem.",
+   "onde": "Directors' Library (Vimeo)",
+   "ts": 1797177902173,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Only-Child-1.jpg"
+  },
+  {
+   "id": "garimpo-all-these-sleepless-nights-1213",
+   "title": "All These Sleepless Nights, Michał Marczak",
+   "url": "https://mubi.com/en/fr/films/all-these-sleepless-nights",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "michał marczak",
+    "varsóvia",
+    "noite"
+   ],
+   "sum": "Dois amigos de escola de arte atravessam as noites de Varsóvia entre festas e romances; o próprio Marczak fotografa, com câmera flutuante colada neles e a luz da cidade de madrugada.",
+   "onde": "MUBI",
+   "ts": 1797177902172,
+   "img": "https://images.mubicdn.net/images/film/135545/cache-126000-1745492635/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-still-processing-romvari-1213",
+   "title": "Still Processing, Sophy Romvari",
+   "url": "https://www.tenk.ca/en/documentaires/intime/still-processing",
+   "src": "TËNK",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "sophy romvari",
+    "arquivo de família",
+    "luto"
+   ],
+   "sum": "Curta documental de 17 minutos: uma caixa de fotos e vídeos caseiros é aberta diante da câmera e o luto pelos irmãos vira matéria do filme.",
+   "onde": "TËNK (aluguel ou compra sob demanda)",
+   "ts": 1797177902171,
+   "img": "https://dhkhp2rgto9nq.cloudfront.net/img/p/2/5/9/8/2598.jpg"
+  },
+  {
+   "id": "garimpo-nike-footballverse-1213",
+   "title": "Nike, The Footballverse, Megaforce",
+   "url": "https://newland.tv/work/the-footballverse/",
+   "src": "new—land",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "megaforce",
+    "nike",
+    "futebol"
+   ],
+   "sum": "Filme da Nike assinado pelo coletivo Megaforce (Brisgand, Berne, Gallet e Rodriguez) na new—land; referência de encenação em grupo e ritmo de montagem para filme de esporte.",
+   "onde": "new—land",
+   "ts": 1797177902170
+  },
+  {
+   "id": "garimpo-rimowa-ludwig-goransson-1213",
+   "title": "Rimowa, Ludwig Göransson, Anton Tammi",
+   "url": "https://fela.tv/artists/live-action/anton-tammi/rimowa-ludwig-goransson/",
+   "src": "Fela",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anton tammi",
+    "rimowa",
+    "ludwig göransson"
+   ],
+   "sum": "Filme da Rimowa com o compositor Ludwig Göransson, no portfólio de Anton Tammi na Fela; serve para ver o registro dele em retrato de personagem fora do clipe.",
+   "onde": "Fela",
+   "ts": 1797177902169,
+   "img": "https://api.fela.tv/wp-content/uploads/2026/08/RIMOWA-x-BO-LUDWIG-GORANSSON-DC-handbrake.00_00_00_00.Still001.jpg"
+  },
+  {
+   "id": "garimpo-anne-with-an-e-abertura-1213",
+   "title": "Anne with an E, abertura, Imaginary Forces (pinturas de Brad Kunkle)",
+   "url": "https://www.artofthetitle.com/title/anne-with-an-e/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "imaginary forces",
+    "brad kunkle",
+    "pintura",
+    "ouro"
+   ],
+   "sum": "Óleo sobre linho com folha de ouro e prata: de um inverno frio com uma menina sozinha a beija-flores, vestidos amarelos e folhas brilhando sob luz filtrada, até o título entalhado em madeira.",
+   "onde": "Netflix (série); abertura no Art of the Title",
+   "ts": 1797177902168,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/b4/ga/3q/i1/a_t.jpg?k=39bdeffd47"
+  },
+  {
+   "id": "garimpo-six-feet-under-abertura-1213",
+   "title": "Six Feet Under, abertura, Digital Kitchen",
+   "url": "https://vimeo.com/5861006",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "digital kitchen",
+    "hbo",
+    "abertura"
+   ],
+   "sum": "Abertura da série da HBO: corvo, mãos que se soltam, maca e lírios em planos limpos e brancos, com a morte tratada como rito silencioso.",
+   "onde": "Vimeo",
+   "ts": 1797177902167,
+   "img": "https://i.vimeocdn.com/video/486839931-16f3386bc054368a9997c9feae08424fc5ccb47bc29366bb8314d2f0a941d60c-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-last-black-man-san-francisco-1213",
+   "title": "The Last Black Man in San Francisco, Joe Talbot (fotografia de Adam Newport-Berra)",
+   "url": "https://tv.apple.com/us/movie/umc.cmc.2wediwezcm5yahtn9utq0uw57",
+   "src": "Apple TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "adam newport-berra",
+    "joe talbot",
+    "a24",
+    "cor"
+   ],
+   "sum": "Jimmie tenta reaver a casa vitoriana que o avô construiu em São Francisco; a fotografia de Adam Newport-Berra trata a cidade e a casa com cor quente e enquadramento frontal, quase de fábula.",
+   "onde": "Apple TV",
+   "ts": 1797177902166,
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/c5/aa/fe/c5aafee2-9ddc-7b68-b7df-4d436821c023/pr_source.lsr/1200x675.jpg"
+  },
+  {
+   "id": "garimpo-dream-scenario-1213",
+   "title": "Dream Scenario, Kristoffer Borgli",
+   "url": "https://tv.apple.com/movie/umc.cmc.2aw1e63evcq23d3v6jszhzmix",
+   "src": "Apple TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "kristoffer borgli",
+    "a24",
+    "nicolas cage"
+   ],
+   "sum": "Nicolas Cage como um professor apagado que passa a aparecer nos sonhos de estranhos; o filme alterna o cotidiano cinzento dele com as aparições oníricas, que vão de banais a pesadelo.",
+   "onde": "Apple TV",
+   "ts": 1797177902165,
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/5c/09/b8/5c09b857-891a-cd87-bf95-e4e8704ed8d8/f7555767-a6a3-4baf-83d2-82e827a857b9_A24-DreamScenario-ATV-3840x2160-CoverArt-p3.lsr/1200x675.jpg"
+  },
+  {
+   "id": "garimpo-tatuape-mahal-tower-1213",
+   "title": "Tatuapé Mahal Tower, Carolina Markowicz e Fernanda Salloum",
+   "url": "https://www.shortoftheweek.com/2017/04/27/tatuape-mahal-tower/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "carolina markowicz",
+    "stop-motion",
+    "são paulo"
+   ],
+   "sum": "Um bonequinho de maquete de lançamento imobiliário paulistano ganha vida própria; animação 3D misturada a stop-motion, em escala miniatura e tom sombrio.",
+   "onde": "Shortverse (via Short of the Week)",
+   "ts": 1797177902164,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2017/04/Tatuape-Mahal-Tower-carolina-Markowicz-01.jpg"
+  },
+  {
+   "id": "garimpo-carvao-markowicz-1213",
+   "title": "Carvão, Carolina Markowicz",
+   "url": "https://mubi.com/pt/br/films/charcoal-2022",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "carolina markowicz",
+    "interior paulista",
+    "drama"
+   ],
+   "sum": "Uma casa de família no interior de São Paulo vira esconderijo de um foragido; a câmera fica rente à rotina doméstica, aos quartos apertados e à fachada de normalidade diante dos vizinhos.",
+   "onde": "MUBI",
+   "ts": 1797177902163,
+   "img": "https://images.mubicdn.net/images/film/352277/cache-805868-1745500279/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-lurpak-where-there-are-cooks-1213",
+   "title": "Lurpak, Where There Are Cooks, Kim Gehrig",
+   "url": "https://vimeo.com/397405876",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "kim gehrig",
+    "lurpak",
+    "somesuch"
+   ],
+   "sum": "Kim Gehrig pela Somesuch, fotografia de Lasse Frank: cozinha caseira em closes de luz baixa e fundo escuro, o gesto de quem cozinha como assunto.",
+   "onde": "Vimeo",
+   "ts": 1797177591348,
+   "img": "https://i.vimeocdn.com/video/864591367-0b8388a6086d4dcd202703b4400d2e1301ffb392d84ccb34652738adab50c2c2-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-bmw-freude-forever-1213",
+   "title": "BMW, Freude Forever, Marcus Ibañez",
+   "url": "https://vimeo.com/896833219",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "marcus ibanez",
+    "bmw",
+    "arseni khachaturan"
+   ],
+   "sum": "Filme de Marcus Ibañez pela Iconoclast Alemanha, rodado com serviço de produção em Tallinn, fotografia de Arseni Khachaturan e direção de arte de Tiiu-Ann Pello.",
+   "onde": "Vimeo",
+   "ts": 1797177591347,
+   "img": "https://i.vimeocdn.com/video/1772300714-40ff74fe59c807950239e961f49e1407bdc33806885a287e965999518a9c113d-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-m-le-monde-fashion-issue-1213",
+   "title": "M Le Monde, The Fashion Issue, Gordon von Steiner",
+   "url": "https://vimeo.com/862100870",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "gordon von steiner",
+    "m le monde",
+    "editorial"
+   ],
+   "sum": "Filme de Gordon von Steiner para a edição de moda da revista M Le Monde: editorial em movimento, com a câmera dele tratando roupa como retrato.",
+   "onde": "Vimeo",
+   "ts": 1797177591346,
+   "img": "https://i.vimeocdn.com/video/1720841399-b6e7ac7f0c84626f53b00f2be6ff1e35eb4a583fc0abf7806053cab12a90f66e-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-les-mains-hermes-1213",
+   "title": "Les mains d'Hermès, Frédéric Laffont e Isabelle Dupuy-Chavanat",
+   "url": "https://vimeo.com/218013436",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "hermès",
+    "artesãos",
+    "trabalho manual"
+   ],
+   "sum": "Filme completo sobre os artesãos da Hermès, contado pelo som e pela voz do próprio trabalho: mãos de ofício em close, sem narração de marca.",
+   "onde": "Vimeo",
+   "ts": 1797177591345,
+   "img": "https://i.vimeocdn.com/video/635374302-374e664630478ab3a52264ea0e5a795b30934eccf28c258c09f93e4d5dcf7884-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-zara-man-origins-1213",
+   "title": "Zara Man, Origins, Roger Guàrdia",
+   "url": "https://vimeo.com/615969232",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "roger guàrdia",
+    "zara",
+    "canada"
+   ],
+   "sum": "Campanha da linha Origins da Zara Man dirigida por Roger Guàrdia, produção da CANADA e fotografia de Ryan Marie Helfant: roupa básica filmada como retrato, com cor tratada por Metropolitana.",
+   "onde": "Vimeo",
+   "ts": 1797177591344,
+   "img": "https://i.vimeocdn.com/video/1258145860-d49486828033074f1614132cc18f922e3f4724360714ee34b38be5e8b9978c29-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-jacquemus-champagne-1213",
+   "title": "Jacquemus, Champagne?, Pantera",
+   "url": "https://vimeo.com/778141208",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "pantera",
+    "jacquemus",
+    "tableau"
+   ],
+   "sum": "Peça curta do coletivo argentino Pantera para a Jacquemus, publicada no Vimeo deles: o mesmo tableau encenado e o humor seco da publicidade deles, agora aplicados à moda.",
+   "onde": "Vimeo",
+   "ts": 1797177591343,
+   "img": "https://i.vimeocdn.com/video/1561690545-4eb8319820dc72ff56fe985293cf6b7efcd33fc5123b3555267ca2c387abc8b7-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-rodantes-1213",
+   "title": "Rodantes, Leandro Lara (fotografia de Adolpho Veloso)",
+   "url": "https://vimeo.com/374786515",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "adolpho veloso",
+    "leandro lara",
+    "anamórfico",
+    "brasil"
+   ],
+   "sum": "Longa brasileiro de Leandro Lara fotografado por Adolpho Veloso com lentes anamórficas Cineovision: quadro largo, fundo que cai e textura de cinema antes de Train Dreams.",
+   "onde": "",
+   "ts": 1797177591342,
+   "img": "https://i.vimeocdn.com/video/2195534049-9c5ae3d394fed2c8b41da5654f4b77205663fd702a9f9a9f6a93b4bc9f9d44f3-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-guava-island-1213",
+   "title": "Guava Island (trecho Deni and Kofi), Hiro Murai",
+   "url": "https://vimeo.com/330518222",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "hiro murai",
+    "donald glover",
+    "rihanna"
+   ],
+   "sum": "Trecho do média de Hiro Murai com Donald Glover e Rihanna, produzido pela Doomsday: cores quentes de ilha tropical, rua e casa de gente comum, música como respiro da história.",
+   "onde": "Prime Video",
+   "ts": 1797177591341,
+   "img": "https://i.vimeocdn.com/video/775609600-ed62c06f2ba614b53fabc98725d8f18aca4d3e412c7b189d4ecc7757d4f6aae1-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-aftersun-1213",
+   "title": "Aftersun, Charlotte Wells",
+   "url": "https://vimeo.com/789753784",
+   "src": "Vimeo (Leopardo Filmes)",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "charlotte wells",
+    "memória",
+    "pai e filha"
+   ],
+   "sum": "Férias de pai e filha num resort turco nos anos 90, lembradas pela filha adulta: luz de verão estourada, imagem de câmera MiniDV e silêncios entre os dois.",
+   "onde": "MUBI",
+   "ts": 1797177591340,
+   "img": "https://i.vimeocdn.com/video/1588768676-3e8235313d59c7d1f222d0aad55aafc5ef8bd83ae74f5853dcfb0ef1137f4d4e-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-columbus-trailer-1213",
+   "title": "Columbus (trailer), Kogonada",
+   "url": "https://vimeo.com/226468533",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "kogonada",
+    "arquitetura",
+    "simetria"
+   ],
+   "sum": "Quadros fixos e simétricos da arquitetura modernista de Columbus, Indiana, com Haley Lu Richardson e John Cho pequenos dentro dos prédios; trailer distribuído pela Visit Films.",
+   "onde": "",
+   "ts": 1797177591339,
+   "img": "https://i.vimeocdn.com/video/646086068-7ad1ac03b07998531fbb0b351fd3f7dad626e5ee78c406487ea8b5624465988e-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-hands-of-bresson-1213",
+   "title": "Hands of Bresson, Kogonada",
+   "url": "https://vimeo.com/98484833",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "kogonada",
+    "bresson",
+    "mãos",
+    "video ensaio"
+   ],
+   "sum": "Ensaio em vídeo feito para a Criterion que monta só closes de mãos nos filmes de Robert Bresson: pegar, abrir, entregar, o gesto antes do rosto.",
+   "onde": "Vimeo",
+   "ts": 1797177591338,
+   "img": "https://i.vimeocdn.com/video/479219307-4a9ed8e0b280016fc3a41ebdec53b35584216618d2f3936cb33026aecadba45d-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-after-yang-abertura-1213",
+   "title": "After Yang, abertura, Kogonada",
+   "url": "https://www.artofthetitle.com/title/after-yang/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "kogonada",
+    "dança",
+    "coreografia"
+   ],
+   "sum": "Famílias inteiras dançam em sincronia diante da câmera fixa, numa competição coreografada por Celia Rowlson-Hall, com o letreiro sobre a cena; a regra formal vira a identidade do filme.",
+   "onde": "",
+   "ts": 1797177591337,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/r8/gd/xp/fk/ay_t2.png?k=dbe99042b0"
+  },
+  {
+   "id": "garimpo-big-little-lies-abertura-1213",
+   "title": "Big Little Lies, abertura, Mark Woollen & Associates",
+   "url": "https://www.artofthetitle.com/title/big-little-lies",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "mark woollen",
+    "hbo",
+    "mar"
+   ],
+   "sum": "Crianças no banco de trás, estrada da costa de Monterey e ondas batendo nas pedras, montados em cima de Cold Little Heart, de Michael Kiwanuka: abertura feita só de gesto e paisagem.",
+   "onde": "HBO Max",
+   "ts": 1797177591336,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/0f/1h/jl/mm/bll_t.jpg?k=c72465b0cd"
+  },
+  {
+   "id": "garimpo-dark-abertura-1213",
+   "title": "Dark, abertura, Lutz Lemke (ARRI Media)",
+   "url": "https://www.artofthetitle.com/title/dark",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "lutz lemke",
+    "dark",
+    "espelhamento"
+   ],
+   "sum": "Corpos, portas e corredores se dobram em espelho sobre si mesmos, em imagens duplicadas e frias, no ritmo lento de Goodbye, de Apparat com Soap&Skin.",
+   "onde": "Netflix",
+   "ts": 1797177591335,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/gq/ru/60/z1/d_t.jpg?k=75d1bc3df1"
+  },
+  {
+   "id": "mormor-far-apart-summers-valli-2026-12-13",
+   "title": "MorMor, Far Apart, Camille Summers-Valli",
+   "url": "https://imvdb.com/video/mormor/far-apart",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "camille summers-valli",
+    "max pittner",
+    "clipe",
+    "somesuch"
+   ],
+   "sum": "Clipe de 2022 de Camille Summers-Valli pela Somesuch, com fotografia de Max Pittner, a mesma dupla de Swim Hunt Run e Beside April. Narrativa dupla entre a corrida da vida normal e a paz e o afeto encontrados no meio do caos; vale para ver como os dois constroem elenco e luz para um clipe que parece filme.",
+   "onde": "YouTube: https://www.youtube.com/watch?v=1EPHbkE_YRw",
+   "ts": 1797177368921,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/154894726794-mormor-far-apart_music_video_ov.jpg?v=2"
+  },
+  {
+   "id": "szczyl-caught-up-in-my-eye-ganjalyan-szpak-2026-12-13",
+   "title": "Szczyl, Caught Up In My Eye (Wpadłaś mi do oka), Helena Ganjalyan e Bartosz Szpak",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/you-caught-my-eye-szczyl/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "clipe",
+    "16mm",
+    "polônia",
+    "vulnerabilidade"
+   ],
+   "sum": "Clipe polonês dirigido por Helena Ganjalyan e Bartosz Szpak, produção Warsaw Production Team, rodado em 16mm na janela 1.66 com fotografia de Jakub Stoszek. Uma história íntima de vulnerabilidade masculina e emoção contida, entre implosão e explosão: referência de película e de rosto em close para falar de sentimento sem dizer.",
+   "onde": "Directors' Library (player do Vimeo na página)",
+   "ts": 1797177368920,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/You-Caught-My-Eye-Szczyl-1-1-e1796580472824.jpg"
+  },
+  {
+   "id": "ruse-rhea-shukla-2026-12-13",
+   "title": "Ruse, Rhea Shukla",
+   "url": "https://directorslibrary.com/2026/latest/shorts/narrative-short/ruse/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "curta",
+    "índia",
+    "adolescência",
+    "dança"
+   ],
+   "sum": "Curta indiano de Rhea Shukla, que passou pela Berlinale e pelo Palm Springs ShortFest e chegou online em dezembro: numa tarde de chuva, três meninas entram numa dança que toma vida própria e desperta um desejo que elas ainda não sabem nomear. Fotografia de Tanmay Chowdhary; vale pelo gesto e pelo corpo antes da fala, na passagem entre inocência e consciência.",
+   "onde": "Directors' Library (player do Vimeo na página)",
+   "ts": 1797177368919,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Ruse-1.png"
+  },
   {
    "id": "simone-weil-against-distraction-hedgehog-2026-12-12",
    "title": "Simone Weil contra a distração",
