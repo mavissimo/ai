@@ -1,0 +1,26 @@
+# Configuração do site no Apache (não funciona em .htaccess).
+# Módulos: dav, dav_fs, dav_lock, alias, allowmethods e auth_basic
+# (ou o módulo do login corporativo).
+# Troque /caminho/do/site pela pasta onde o site foi instalado.
+# Site em subpasta: ponha o nome dela antes de /controle/ em tudo.
+DavLockDB "/var/lib/apache2/davlock"
+
+<Location "/controle/">
+  AuthType Basic
+  AuthName "Controle dos filmes"
+  AuthUserFile "/etc/apache2/controle.senhas"
+  Require valid-user
+</Location>
+
+Alias "/controle/gravar/videos" "/caminho/do/site/videos"
+Alias "/controle/gravar/dados"  "/caminho/do/site/dados"
+# Não ponha outro "Require" neste bloco: ele anularia o login acima.
+<Location "/controle/gravar/">
+  Dav On
+  LimitRequestBody 0
+  AllowMethods GET HEAD PUT
+</Location>
+# só aceita vídeos .mp4 e o videos.json
+<LocationMatch "^/controle/gravar/(?!videos/[a-z0-9-]+\.mp4$|dados/videos\.json$)">
+  Require all denied
+</LocationMatch>

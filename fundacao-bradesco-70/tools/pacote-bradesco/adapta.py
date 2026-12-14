@@ -22,6 +22,7 @@ i.re(r'<!-- prévia ao compartilhar.*?-->', '<!-- imagem ao compartilhar: no lan
 i.troca('<!-- prévia: retirar no lançamento -->', '<!-- retirar esta linha no lançamento -->')
 i.re(r'(?<=</script>)\s*</body>', '\n  <script src="filmes.js"></script> <!-- lê dados/videos.json e abre o site (app.js) -->\n</body>')
 i.t = re.sub(r'((?:src|href)="[\w-]+\.(?:js|css))(?:\?v=[^"]*)?"', rf'\1?v={versao}"', i.t)
+i.troca('<meta name="theme-color"', '<meta name="author" content="Têmpora studio">\n  <meta name="theme-color"')
 i.salva()
 
 a = Arq("app.js")
@@ -75,7 +76,11 @@ c.t = c.t.replace(".sem-videos", ".doc-em-breve"); c.salva()
 
 for f in raiz.rglob("*"):
     if f.suffix in (".js", ".html", ".css"):
-        t = f.read_text(encoding="utf-8").replace("__VERSAO__", versao); f.write_text(t, encoding="utf-8")
+        t = f.read_text(encoding="utf-8").replace("__VERSAO__", versao)
+        credito = "Filmes do livro Fundação Bradesco 70 anos. Criação, produção e desenvolvimento: Têmpora studio."
+        if f.suffix == ".html": t = t.replace("<head>", f"<head>\n  <!-- {credito} -->", 1)
+        else: t = f"/* {credito} */\n" + t
+        f.write_text(t, encoding="utf-8")
         for x in ("mavissimo", "dropbox", "google", "vimeo.com/", "youtube-nocookie", "ipapi", "ipwho", "notion", "planilha", "cronograma", "registro.js", "fb_registro", "fb:registro", "SEM_VIDEOS", "VIDEO_STATUS", "__VERSAO__", "apps.script"):
             assert x.lower() not in t.lower(), (str(f.relative_to(raiz)), x)
         fora = [u for u in re.findall(r"https?://[^\s\"'`)<>]+", t) if "www.w3.org" not in u and "seu-endereco" not in u]

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Têmpora studio">
 <title>LEIA-ME · Site dos filmes · Fundação Bradesco 70 anos</title>
 <style>
 @font-face { font-family: "Sen"; font-weight: 400; src: url("site/assets/fonts/sen-latin-400-normal.woff2") format("woff2"); }
@@ -28,16 +29,16 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <body>
 <img class="selo" src="site/assets/selo-70-roxo.svg" alt="Fundação Bradesco 70 anos">
 <h1>Site dos filmes: instalação e uso</h1>
-<p class="sub">De geração em geração · Fundação Bradesco 70 anos<br>Pacote de __VERSAO__ · Produção: Têmpora studio</p>
+<p class="sub">De geração em geração · Fundação Bradesco 70 anos<br>Pacote de __VERSAO__ · Criação, produção e desenvolvimento: Têmpora studio</p>
 
 <ol class="sumario">
-<li><a href="#resumo">Em resumo</a></li><li><a href="#pacote">O que vem no pacote</a></li><li><a href="#requisitos">O que o servidor precisa ter</a></li><li><a href="#instalar">Instalar</a></li><li><a href="#acesso">Proteger a página de controle</a></li><li><a href="#videos">Colocar os vídeos</a></li><li><a href="#controle">Usar o controle dos filmes</a></li><li><a href="#direto">Publicar direto (opcional)</a></li><li><a href="#seguranca">Segurança e privacidade</a></li><li><a href="#testes">Testes</a></li><li><a href="#lancamento">Lançamento</a></li><li><a href="#problemas">Se algo der errado</a></li><li><a href="#aberto">Conteúdo em aberto</a></li>
+<li><a href="#resumo">Em resumo</a></li><li><a href="#pacote">O que vem no pacote</a></li><li><a href="#requisitos">O que o servidor precisa ter</a></li><li><a href="#instalar">Instalar</a></li><li><a href="#acesso">Login e gravação no controle</a></li><li><a href="#videos">Colocar os vídeos</a></li><li><a href="#controle">Usar o controle dos filmes</a></li><li><a href="#direto">Outro serviço de gravação (opcional)</a></li><li><a href="#seguranca">Segurança e privacidade</a></li><li><a href="#testes">Testes</a></li><li><a href="#lancamento">Lançamento</a></li><li><a href="#problemas">Se algo der errado</a></li><li><a href="#aberto">Conteúdo em aberto</a></li>
 </ol>
 
 <h2 id="resumo">1. Em resumo</h2>
 <ul>
-<li>São duas páginas: o <b>mapa dos filmes</b> (pública) e o <b>controle dos filmes</b> (interna), onde se define qual vídeo toca em cada filme.</li>
-<li>É um site estático: HTML, CSS, JavaScript, imagens e fontes. Não há banco de dados, programa no servidor, etapa de compilação nem dependência para instalar.</li>
+<li>São duas páginas: o <b>mapa dos filmes</b> (pública) e o <b>controle dos filmes</b> (interna), onde se envia o vídeo de cada filme e se decide o que está no site.</li>
+<li>É um site estático: HTML, CSS, JavaScript, imagens e fontes. Não há banco de dados, etapa de compilação nem dependência para instalar. Para o upload, usa a gravação que o próprio servidor já oferece (WebDAV).</li>
 <li>Não se conecta a nenhum serviço de fora. Os vídeos ficam no próprio servidor.</li>
 <li>O pacote chega sem os filmes: todos aparecem como “Em breve” até serem publicados pelo controle.</li>
 </ul>
@@ -63,6 +64,7 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <li>Método <code>HEAD</code> liberado na pasta <code>videos/</code>: é como o controle sabe que o arquivo chegou.</li>
 <li>Estes tipos de arquivo (MIME):<br><code>.mp4</code> video/mp4 · <code>.json</code> application/json · <code>.woff2</code> font/woff2 · <code>.svg</code> image/svg+xml</li>
 <li>Um modo de exigir login na pasta <code>controle/</code>.</li>
+<li>Para o upload pela página: gravação por <b>WebDAV</b> (só o método <code>PUT</code>) em um caminho protegido por esse login, com limite de envio de pelo menos <b>2 GB</b> por arquivo (item 5). Firewall de aplicação (WAF), proxy e CDN precisam deixar passar esse envio.</li>
 </ul>
 <p>Navegadores: versões atuais de Chrome, Edge, Safari e Firefox, no computador e no celular.</p>
 
@@ -70,7 +72,7 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <ol>
 <li>Copie <b>o conteúdo</b> da pasta <code>site/</code> para o endereço escolhido. Pode ser a raiz ou uma subpasta: todos os caminhos são relativos.</li>
 <li>Confira se <code>index.html</code> é o documento padrão, também dentro de <code>controle/</code>.</li>
-<li>Exija login na pasta <code>controle/</code> (item 5).</li>
+<li>Exija login na pasta <code>controle/</code> e libere a gravação (item 5).</li>
 <li>Ajuste o cache: <code>dados/videos.json</code> precisa ser conferido a cada visita (<code>Cache-Control: no-cache</code>). Os outros arquivos podem seguir a regra do servidor. Se houver CDN na frente, vale a mesma exceção.</li>
 <li>Abra o endereço no navegador e siga os testes do item 10.</li>
 </ol>
@@ -81,13 +83,9 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <pre><code>__HTACCESS__</code></pre>
 <h3>Exemplo para Nginx</h3>
 <p>Referência para a equipe adaptar:</p>
-<pre><code>location = /dados/videos.json { add_header Cache-Control "no-cache"; }
-location /controle/ {
-    auth_basic "Controle dos filmes";
-    auth_basic_user_file /etc/nginx/controle.htpasswd;
-}</code></pre>
+<pre><code>location = /dados/videos.json { add_header Cache-Control "no-cache"; }</code></pre>
 <h3>Exemplo para IIS</h3>
-<p>Referência para a equipe adaptar. Arquivo <code>web.config</code> na raiz do site. O login da pasta <code>controle</code> é configurado no Gerenciador do IIS, em Autenticação e Autorização.</p>
+<p>Referência para a equipe adaptar. Arquivo <code>web.config</code> na raiz do site.</p>
 <pre><code>&lt;configuration&gt;
   &lt;system.webServer&gt;
     &lt;staticContent&gt;
@@ -106,13 +104,56 @@ location /controle/ {
   &lt;/location&gt;
 &lt;/configuration&gt;</code></pre>
 
-<h2 id="acesso">5. Proteger a página de controle</h2>
+<h2 id="acesso">5. Login e gravação no controle</h2>
+<h3>Login</h3>
 <p>A página não tem senha própria. O acesso deve ser controlado pelo servidor, com o login corporativo (SSO), rede interna, VPN ou usuário e senha do próprio servidor. Proteja a pasta <code>controle/</code> inteira.</p>
-<p>As pastas <code>dados/</code> e <code>videos/</code> precisam continuar públicas: o mapa lê as duas. Por isso, quem souber o nome de um arquivo consegue abri-lo mesmo antes da publicação. Se um filme for sigiloso até o lançamento, envie o arquivo só na hora de publicar.</p>
-<p>Na configuração padrão, a página de controle não grava nada no servidor. Quem a abrir sem permissão não consegue alterar o site; mesmo assim, ela deve ficar restrita.</p>
+<p>As pastas <code>dados/</code> e <code>videos/</code> precisam continuar públicas, só para leitura: o mapa lê as duas. Por isso, quem souber o nome de um arquivo consegue abri-lo mesmo antes da publicação. Se um filme for sigiloso até o lançamento, envie o arquivo só na hora de publicar.</p>
+<h3>Gravação: o que faz o upload e o botão Publicar funcionarem</h3>
+<p>A página grava em um caminho próprio, dentro da área com login:</p>
+<table>
+<tr><th>Endereço</th><th>Aponta para</th><th>Grava</th></tr>
+<tr><td><code>/controle/gravar/videos/</code></td><td>a pasta <code>videos/</code></td><td>os arquivos <code>.mp4</code></td></tr>
+<tr><td><code>/controle/gravar/dados/</code></td><td>a pasta <code>dados/</code></td><td>o <code>videos.json</code></td></tr>
+</table>
+<ul>
+<li>São dois diretórios virtuais (alias) com WebDAV. Precisam aceitar <code>GET</code>, <code>HEAD</code> e <code>PUT</code>; os outros métodos podem ser bloqueados.</li>
+<li>O usuário do servidor web precisa de permissão de escrita nessas duas pastas, e só nelas.</li>
+<li>Os endereços públicos <code>/videos/</code> e <code>/dados/</code> continuam sem aceitar gravação.</li>
+<li>Para usar outro caminho, mude <code>gravarEm</code> em <code>controle/config.js</code>.</li>
+</ul>
+<p><b>Sem essa liberação, o site funciona do mesmo jeito.</b> O upload fica desligado: a equipe copia os vídeos para a pasta <code>videos/</code>, e o botão Publicar baixa o <code>videos.json</code>, que entra na pasta <code>dados/</code> no lugar do atual. A página percebe sozinha qual é o caso.</p>
+<h3>Apache</h3>
+<p>Configuração testada com este pacote:</p>
+<pre><code>__APACHE__</code></pre>
+<h3>IIS</h3>
+<p>Referência para a equipe adaptar:</p>
+<ol>
+<li>Instale o recurso <b>WebDAV Publishing</b> e ative-o no site.</li>
+<li>Dentro de <code>controle/</code>, crie a pasta <code>gravar</code> e, nela, dois diretórios virtuais: <code>videos</code> e <code>dados</code>, apontando para as pastas do site.</li>
+<li>Em <code>controle</code>, desative a autenticação anônima e ative a do Windows ou a corporativa.</li>
+<li>Em <code>controle/gravar</code>, crie uma regra de criação do WebDAV com leitura e gravação só para o grupo que cuida dos filmes. Não crie regra para o resto do site.</li>
+<li>Em Filtragem de Solicitações, aumente o tamanho máximo do conteúdo nesse caminho (o padrão é cerca de 30 MB). O teto do IIS é de 4 GB.</li>
+</ol>
+<h3>Nginx</h3>
+<p>Referência para a equipe adaptar. Precisa do módulo <code>http_dav</code>:</p>
+<pre><code>location /controle/ {
+    auth_basic "Controle dos filmes";
+    auth_basic_user_file /etc/nginx/controle.htpasswd;
+}
+location ~ ^/controle/gravar/(videos/[a-z0-9-]+\.mp4|dados/videos\.json)$ {
+    auth_basic "Controle dos filmes";
+    auth_basic_user_file /etc/nginx/controle.htpasswd;
+    alias /caminho/do/site/$1;
+    dav_methods PUT;
+    client_max_body_size 2g;
+}</code></pre>
 
 <h2 id="videos">6. Colocar os vídeos</h2>
-<p>Envie os arquivos para a pasta <code>videos/</code>. Com os nomes abaixo, o controle os encontra sozinho. Outros nomes funcionam, desde que sejam escritos no controle. Use letras minúsculas, sem acento nem espaço.</p>
+<p>Há dois jeitos, e eles podem ser misturados:</p>
+<ul>
+<li><b>Pela página de controle:</b> botão Upload, filme por filme. O nome do arquivo no computador não importa; a página grava com o nome certo.</li>
+<li><b>Direto na pasta <code>videos/</code>:</b> melhor para enviar todos de uma vez. Com os nomes abaixo, o controle os encontra sozinho. Outros nomes funcionam, desde que sejam escritos no controle, em letras minúsculas, sem acento nem espaço.</li>
+</ul>
 <h3>Formato sugerido</h3>
 <table>
 <tr><td>Arquivo</td><td>MP4, com o índice no início (“fast start” ou “web optimized”)</td></tr>
@@ -130,34 +171,37 @@ __LISTA__
 <p>Endereço: <code>https://seu-endereco/controle/</code>. Os filmes aparecem agrupados por cidade e por fotógrafo.</p>
 <h3>Pôr um filme no site</h3>
 <ol>
-<li>Envie o arquivo para a pasta <code>videos/</code>. Ao abrir o controle, a linha do filme mostra “Arquivo encontrado”.</li>
+<li>Na linha do filme, clique em <b>Upload</b> e escolha o arquivo, ou arraste-o até a linha. A página confere o vídeo antes de enviar e avisa se ele for pesado demais ou estiver em um formato ruim para a internet.</li>
+<li>Deixe a página aberta até aparecer “Arquivo encontrado”. Dá para pôr vários filmes na fila e continuar usando a página.</li>
 <li>Clique em <b>Testar</b> para assistir.</li>
 <li>Ligue a chave: de “Em breve” para <b>No site</b>. Com vários arquivos prontos, um botão no alto liga todos de uma vez.</li>
-<li>Clique em <b>Publicar</b>, na barra que aparece embaixo, e confira a lista de mudanças.</li>
-<li>Baixe o <code>videos.json</code> e coloque-o na pasta <code>dados/</code> do servidor, no lugar do atual, com esse nome exato.</li>
-<li>De volta ao controle, clique em <b>Conferir</b>. “Está no site” confirma que a mudança vale para todos.</li>
+<li>Clique em <b>Publicar</b>, na barra que aparece embaixo, confira a lista e confirme. “Está no site” garante que a mudança vale para todos.</li>
 </ol>
+<p>O upload sozinho não muda o site: o filme só entra depois de publicar.</p>
+<p>Em vez do upload, também é possível escrever no campo o nome de um arquivo da pasta <code>videos/</code> ou o endereço <code>https://</code> de um arquivo <code>.mp4</code>.</p>
 <h3>Trocar um vídeo</h3>
-<p>Envie o novo arquivo com <b>outro nome</b> (ex.: <code>trailer-v2.mp4</code>), escreva esse nome no campo do filme e publique. O nome novo evita que visitantes recebam a versão antiga guardada no navegador ou na CDN.</p>
+<p>Faça o upload do novo arquivo na mesma linha e publique. Ele é gravado com outro nome (ex.: <code>trailer-v2.mp4</code>), sem apagar o anterior: o site só muda ao publicar, e os visitantes não recebem a versão antiga guardada no navegador. Quem copiar direto para a pasta deve fazer o mesmo e usar um nome novo.</p>
 <h3>Tirar um filme do site</h3>
 <p>Desligue a chave e publique. O filme volta a aparecer como “Em breve”; o arquivo continua na pasta.</p>
 <h3>Voltar atrás</h3>
-<p>Guarde uma cópia do <code>videos.json</code> antes de substituir. Para voltar, coloque a cópia no lugar.</p>
+<p>Escreva no campo o nome do arquivo anterior (ex.: <code>trailer.mp4</code>) e publique. As versões antigas ficam na pasta <code>videos/</code> até alguém apagá-las no servidor. Inclua <code>videos/</code> e <code>dados/</code> no backup.</p>
+<h3>Se a gravação não estiver liberada</h3>
+<p>O botão Publicar baixa o <code>videos.json</code>. Coloque-o na pasta <code>dados/</code> do servidor, no lugar do atual, com esse nome exato, e clique em <b>Conferir</b>.</p>
 <h3>Mudanças não publicadas</h3>
 <p>Ficam guardadas só no navegador de quem as fez, até publicar ou clicar em <b>Desfazer</b>.</p>
 <h3>Mudar textos</h3>
 <p>Endereços, nomes e minibiografias ficam em <code>data.js</code>, um arquivo de texto. Depois de editar, troque o número depois de <code>data.js?v=</code> em <code>index.html</code> e em <code>controle/index.html</code>, para os navegadores buscarem a versão nova. Não mude os <code>id</code>: são eles que ligam cada filme ao seu vídeo.</p>
 
-<h2 id="direto">8. Publicar direto (opcional)</h2>
-<p>Se a equipe preferir que o botão Publicar grave no servidor, sem baixar arquivo, basta oferecer um endereço que receba o novo <code>videos.json</code> e informá-lo em <code>controle/config.js</code>:</p>
-<pre><code>window.CONTROLE = { gravarEm: "/endereco-definido-pela-equipe" };</code></pre>
-<p>O que esse endereço precisa fazer:</p>
+<h2 id="direto">8. Outro serviço de gravação (opcional)</h2>
+<p>Se a equipe não puder usar WebDAV, um serviço interno pode fazer o mesmo papel. Informe o endereço em <code>gravarEm</code>, no arquivo <code>controle/config.js</code>, no mesmo domínio do site. Ele precisa:</p>
 <ul>
-<li>Receber <code>PUT</code> com <code>Content-Type: application/json</code>, no mesmo domínio do site.</li>
-<li>Exigir o mesmo login da pasta <code>controle/</code>. O navegador envia os cookies ou a autenticação junto.</li>
-<li>Aceitar só JSON válido, com no máximo 100 KB, no formato abaixo, e gravá-lo em <code>dados/videos.json</code>, de preferência guardando a versão anterior.</li>
-<li>Responder 200 ou 204 quando gravar; 401 ou 403 sem permissão; outro código de erro nos demais casos.</li>
+<li>Exigir o mesmo login da pasta <code>controle/</code>.</li>
+<li>Responder a <code>GET …/dados/videos.json</code> com o arquivo atual. É assim que a página sabe que a gravação está ligada.</li>
+<li>Aceitar <code>PUT …/dados/videos.json</code>, só com JSON válido, e gravar em <code>dados/videos.json</code>.</li>
+<li>Aceitar <code>PUT …/videos/nome.mp4</code>, com o vídeo no corpo do pedido, e gravar em <code>videos/</code>. O nome só tem letras minúsculas, números e hífen, e termina em <code>.mp4</code>: recuse qualquer outro.</li>
+<li>Responder 200, 201 ou 204 quando gravar; 401 ou 403 sem permissão; 413 se passar do limite.</li>
 </ul>
+<p>Formato do <code>videos.json</code>:</p>
 <pre><code>{
   "atualizado": "2026-12-14T12:00:00.000Z",
   "filmes": {
@@ -165,16 +209,18 @@ __LISTA__
     "documentario": { "video": "", "noSite": false }
   }
 }</code></pre>
-<p>Depois de gravar, a página lê o arquivo de volta e só então confirma a publicação.</p>
+<p>Depois de gravar, a página confere no site público se o vídeo chegou inteiro e se o <code>videos.json</code> mudou. Só então confirma.</p>
 
 <h2 id="seguranca">9. Segurança e privacidade</h2>
 <ul>
 <li>Nenhuma conexão com serviços de fora. Isso só muda se alguém escrever, no controle, o endereço <code>https://</code> de um vídeo hospedado em outro lugar.</li>
+<li>A gravação só existe dentro de <code>/controle/</code>, atrás do login, e limitada a <code>.mp4</code> e ao <code>videos.json</code>. Os arquivos do site não podem ser alterados por ela.</li>
+<li>Os vídeos vão do navegador direto para o servidor da Fundação, sem passar por ninguém.</li>
 <li>Sem cookies, contador de visitas ou coleta de dados pessoais. A página de controle guarda, no navegador de quem a usa, apenas as mudanças não publicadas.</li>
 <li>Política de segurança de conteúdo (CSP) testada com o site:</li>
 </ul>
 <pre><code>__CSP__</code></pre>
-<p>Para vídeos em outro domínio, acrescente <code>media-src 'self' https://esse-dominio</code>. O <code>'unsafe-inline'</code> vale só para estilos (posições e cores do mapa); nenhum script é embutido nas páginas.</p>
+<p>Para vídeos em outro domínio, acrescente <code>https://esse-dominio</code> em <code>media-src</code>. O <code>blob:</code> permite conferir o vídeo no computador antes do upload. O <code>'unsafe-inline'</code> vale só para estilos (posições e cores do mapa); nenhum script é embutido nas páginas.</p>
 
 <h2 id="testes">10. Testes</h2>
 <p>O pacote traz um vídeo curto para testar o caminho inteiro antes da chegada dos filmes.</p>
@@ -188,17 +234,20 @@ __LISTA__
 </ul>
 <h3>Vídeo</h3>
 <ul class="testes">
-<li>No controle, na linha Trailer, escreva <code>teste.mp4</code> e tecle Enter. Aparece “Arquivo encontrado”.</li>
+<li>No controle, na linha Trailer, clique em Upload e escolha <code>teste.mp4</code> (está em <code>site/videos/</code>, no pacote). Aparece “Arquivo encontrado”.</li>
 <li>“Testar” toca o vídeo, com som. Avançar e voltar na barra funciona.</li>
-<li>Ligue a chave do Trailer, publique e clique em “Conferir”. Aparece “Está no site”.</li>
+<li>Ligue a chave do Trailer e publique. Aparece “Está no site”.</li>
 <li>No mapa, o botão Trailer toca o vídeo de teste, também no celular.</li>
 <li>Apague o campo do Trailer e publique de novo. No mapa, ele volta para “Em breve”.</li>
+<li>Faça o upload de um arquivo grande, de 1 GB ou mais, para conferir os limites do servidor, do proxy e do firewall.</li>
 </ul>
 <h3>Conferência técnica</h3>
-<p>A primeira resposta deve ser <code>206</code>; a segunda deve trazer <code>no-cache</code>; a terceira, <code>401</code>, <code>403</code> ou um desvio para o login.</p>
+<p>A primeira resposta deve ser <code>206</code>; a segunda deve trazer <code>no-cache</code>; a terceira e a quarta, <code>401</code>, <code>403</code> ou um desvio para o login; a quinta, um erro (<code>401</code>, <code>403</code> ou <code>405</code>): ninguém grava pelo endereço público.</p>
 <pre><code>curl -sI -H "Range: bytes=0-99" https://seu-endereco/videos/teste.mp4
 curl -sI https://seu-endereco/dados/videos.json
-curl -sI https://seu-endereco/controle/</code></pre>
+curl -sI https://seu-endereco/controle/
+curl -si -X PUT --data x https://seu-endereco/controle/gravar/videos/x.mp4
+curl -si -X PUT --data x https://seu-endereco/videos/x.mp4</code></pre>
 
 <h2 id="lancamento">11. Lançamento</h2>
 <ol>
@@ -213,9 +262,13 @@ curl -sI https://seu-endereco/controle/</code></pre>
 <tr><th>O que acontece</th><th>O que conferir</th></tr>
 <tr><td>Tudo aparece “Em breve” depois de publicar</td><td><code>dados/videos.json</code> abre no navegador? O nome está exato? O tipo <code>.json</code> está liberado? A CDN guarda uma cópia antiga?</td></tr>
 <tr><td>“Arquivo não encontrado”, mas o vídeo está lá</td><td>Maiúsculas e minúsculas no nome; tipo <code>.mp4</code> liberado; método <code>HEAD</code> permitido.</td></tr>
+<tr><td>Vários erros 404 no console, ao abrir o controle</td><td>É normal: a página procura os 41 arquivos para saber quais já chegaram.</td></tr>
+<tr><td>“O upload ainda não foi ligado”</td><td><code>/controle/gravar/dados/videos.json</code> abre no navegador, com o login feito? Se não abre, falta o diretório virtual do item 5.</td></tr>
+<tr><td>O upload para com 413, ou cai sempre no mesmo ponto</td><td>Limite de tamanho ou de tempo no servidor, no proxy ou no firewall.</td></tr>
+<tr><td>O upload para com 403 ou 500</td><td>O usuário do servidor web não tem permissão de escrita em <code>videos/</code> e <code>dados/</code>, ou o firewall bloqueia <code>PUT</code>.</td></tr>
 <tr><td>O vídeo demora a começar</td><td>Arquivo sem “fast start” ou pesado demais (item 6).</td></tr>
 <tr><td>O vídeo não avança, ou não toca no iPhone</td><td>O servidor não responde 206 a pedidos parciais.</td></tr>
-<tr><td>Toca o vídeo antigo depois da troca</td><td>O arquivo novo foi enviado com o mesmo nome. Use outro nome (item 7).</td></tr>
+<tr><td>Toca o vídeo antigo depois da troca</td><td>O arquivo novo foi enviado com o mesmo nome. Use o Upload ou um nome novo (item 7).</td></tr>
 <tr><td>Letras com outra aparência</td><td>O tipo <code>.woff2</code> não está liberado.</td></tr>
 <tr><td>“Não consegui ler dados/videos.json”</td><td>O arquivo foi editado à mão e ficou inválido. Volte à cópia anterior.</td></tr>
 </table>

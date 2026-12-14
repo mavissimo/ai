@@ -4,7 +4,8 @@
   "use strict";
   const BASE = new URL("../", location.href); // raiz do site
   const ARQUIVO = new URL("dados/videos.json", BASE);
-  const GRAVAR = String((window.CONTROLE || {}).gravarEm || "").trim();
+  const GRAVAR = new URL(String((window.CONTROLE || {}).gravarEm || "gravar/").trim().replace(/\/*$/, "/"), location.href); // por onde se grava (LEIA-ME, item 5)
+  let direto = false; // o servidor aceita gravar? (conferido ao abrir)
   const RASCUNHO = "fb-controle-rascunho:" + BASE.pathname;
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -84,6 +85,7 @@
         <input type="text" id="v-${f.id}" value="${esc(a.video)}" placeholder="${sugestao(f.id)}" spellcheck="false" autocomplete="off" aria-label="Vídeo de ${esc(f.titulo)}" aria-describedby="s-${f.id}" title="Nome do arquivo na pasta videos">
         <span class="sit" id="s-${f.id}"></span>
       </div>
+      <button class="bt enviar" type="button" data-enviar title="Enviar o arquivo do vídeo">Upload</button>
       <button class="bt testar" type="button" data-testar>Testar</button>
       <button class="chave" type="button" role="switch" aria-checked="${a.noSite}" aria-label="${esc(f.titulo)} no site" data-chave><i></i><span></span></button>
     </li>`;
@@ -110,11 +112,16 @@
   function pintaArquivo(id) {
     const el = li(id), a = atual[id], x = achado[id], erro = problema(a.video);
     botaoTodos(); if (!el) return;
-    const s = el.querySelector(".sit"), ok = x?.estado === "sim" && x.video === (a.video || sugestao(id));
+    const e = envio[id], s = el.querySelector(".sit"), up = el.querySelector("[data-enviar]");
+    el.classList.toggle("enviando", !!e && !e.erro); up.textContent = e && !e.erro ? "Cancelar" : "Upload";
+    const ok = x?.estado === "sim" && x.video === (a.video || sugestao(id));
     let txt = "", cls = "";
-    if (erro) [txt, cls] = [erro, "ruim"];
+    if (e) {
+      [txt, cls] = [e.erro || e.texto, e.erro ? "ruim" : "indo"];
+      s.style.setProperty("--p", `${e.pct || 0}%`);
+    } else if (erro) [txt, cls] = [erro, "ruim"];
     else if (x?.estado === "vendo" && a.video) txt = "Procurando o arquivo…";
-    else if (ok) [txt, cls] = [`Arquivo encontrado${x.mb >= 1 ? ` · ${Math.round(x.mb)} MB` : ""}`, "bom"];
+    else if (ok) [txt, cls] = [`Arquivo encontrado${x.mb >= 1 ? ` · ${tamanho(x.mb * 1e6)}` : ""}`, "bom"];
     else if (a.video) [txt, cls] = ["Arquivo não encontrado", "ruim"];
     s.textContent = txt; s.className = "sit " + cls;
     el.querySelector("[data-testar]").disabled = !ok;
@@ -143,6 +150,7 @@
   $("#lista").addEventListener("click", (e) => {
     const el = e.target.closest(".filme"); if (!el) return; const id = el.dataset.id;
     if (e.target.closest("[data-chave]")) { liga(id, !atual[id].noSite); resumo(); }
+    if (e.target.closest("[data-enviar]")) envio[id] && !envio[id].erro ? cancela(id) : pede(id);
     if (e.target.closest("[data-testar]")) {
       const f = porId[id];
       window.FBPlayer.open([{ titulo: f.titulo, kicker: "Teste", duracao: f.duracao, url: completo(atual[id].video || sugestao(id)) }], 0);
@@ -151,6 +159,7 @@
   $("#lista").addEventListener("change", (e) => {
     const el = e.target.closest(".filme"); if (!el || !e.target.matches(".campo input")) return; const id = el.dataset.id;
     const v = arruma(e.target.value); e.target.value = v; atual[id].video = v;
+    if (envio[id]?.erro) delete envio[id];
     if (!v) atual[id].noSite = false; // sem vídeo, volta para "Em breve"
     confere(id); pinta(id); resumo();
   });
@@ -162,7 +171,109 @@
   });
   $("#todos").addEventListener("click", () => { prontos().forEach((f) => liga(f.id, true)); desenha(); });
   $("#desfazer").addEventListener("click", () => { atual = completa(servidor.filmes); desenha(); FILMES.forEach((f) => confere(f.id)); });
-  addEventListener("beforeunload", (e) => { if (mudados().length) e.preventDefault(); });
+  addEventListener("beforeunload", (e) => { if (mudados().length || enviando) e.preventDefault(); });
+
+  // ── upload: grava o arquivo em videos/, sempre com um nome livre (não apaga o que está no ar) ──
+  const envio = {}; // id -> { texto, pct } enquanto envia, { erro } se falhou
+  const fila = []; let enviando = null;
+  const seletor = document.createElement("input"); seletor.type = "file"; seletor.accept = ".mp4,video/mp4"; let paraQuem = "";
+  seletor.addEventListener("change", () => { const f = seletor.files[0]; seletor.value = ""; if (f) recebe(paraQuem, f); });
+  const tamanho = (b) => (b >= 1e9 ? `${(b / 1e9).toFixed(1).replace(".", ",")} GB` : `${Math.max(1, Math.round(b / 1e6))} MB`);
+  function pede(id) { if (!direto) return semEnvio(id); paraQuem = id; seletor.click(); }
+  const semEnvio = (id) => abreJanela("O upload ainda não foi ligado", `<p>Falta liberar a gravação no servidor, como explica o item 5 do LEIA-ME.</p><p>Enquanto isso, o arquivo pode ir direto para a pasta <b>videos</b>, com o nome <b>${id}.mp4</b>.</p>`, [["Fechar", () => janela.close(), "principal"]]);
+
+  // arrastar o arquivo até a linha do filme
+  const alvo = (e) => (e.dataTransfer?.types || []).includes("Files") && e.target.closest?.(".filme");
+  const realca = (el) => document.querySelectorAll(".filme.alvo").forEach((x) => x !== el && x.classList.remove("alvo")) || el?.classList.add("alvo");
+  addEventListener("dragover", (e) => { if (!(e.dataTransfer?.types || []).includes("Files")) return; e.preventDefault(); const el = alvo(e); e.dataTransfer.dropEffect = el ? "copy" : "none"; realca(el); });
+  addEventListener("dragleave", (e) => { if (!e.relatedTarget) realca(null); });
+  addEventListener("drop", (e) => {
+    if (!(e.dataTransfer?.types || []).includes("Files")) return; e.preventDefault(); const el = alvo(e); realca(null); if (!el) return;
+    const id = el.dataset.id; if (!direto) return semEnvio(id);
+    if (envio[id] && !envio[id].erro) return; // já está enviando este
+    if (e.dataTransfer.files.length > 1) return recusa(id, "Solte um arquivo de cada vez.");
+    recebe(id, e.dataTransfer.files[0]);
+  });
+  function recusa(id, erro) { envio[id] = { erro }; pintaArquivo(id); }
+
+  // lê o começo do arquivo, no próprio computador, para avisar antes de um envio longo
+  async function examina(file) {
+    if (!/\.mp4$/i.test(file.name)) return { erro: "O vídeo precisa ser um arquivo .mp4." };
+    let pos = 0, moov = -1, mdat = -1, codec = "";
+    for (let i = 0; i < 60 && pos + 8 <= file.size; i++) {
+      const d = new DataView(await file.slice(pos, pos + 16).arrayBuffer());
+      let n = d.getUint32(0); const tipo = String.fromCharCode(d.getUint8(4), d.getUint8(5), d.getUint8(6), d.getUint8(7));
+      if (n === 1 && d.byteLength >= 16) n = Number(d.getBigUint64(8)); else if (n === 0) n = file.size - pos;
+      if (tipo === "mdat" && mdat < 0) mdat = pos;
+      if (tipo === "moov") { moov = pos; codec = (new TextDecoder("latin1").decode(await file.slice(pos, pos + Math.min(n, 3e7)).arrayBuffer()).match(/avc1|avc3|hvc1|hev1|ap4h|apch|apcn|av01/) || [])[0] || ""; }
+      if (n < 8) break; pos += n;
+    }
+    if (moov < 0) return { erro: "O arquivo está incompleto ou não é um vídeo MP4." };
+    const url = URL.createObjectURL(file), v = document.createElement("video"); v.preload = "metadata"; v.muted = true;
+    const dur = await new Promise((ok) => { const t = setTimeout(() => ok(0), 10000); v.onloadedmetadata = () => { clearTimeout(t); ok(v.videoWidth ? v.duration : 0); }; v.onerror = () => { clearTimeout(t); ok(0); }; v.src = url; });
+    v.removeAttribute("src"); v.load(); URL.revokeObjectURL(url);
+    const avisos = [];
+    if (/^ap/.test(codec) || (!dur && !/^h/.test(codec))) return { erro: "O navegador não toca este arquivo. Exporte em MP4, com H.264 e AAC." };
+    if (/^h/.test(codec)) avisos.push("Está em H.265 (HEVC), que não toca em todos os navegadores. O indicado é H.264.");
+    if (dur && file.size * 8 / dur > 2e7) avisos.push(`É pesado para a internet: ${tamanho(file.size)} para ${dur < 90 ? `${Math.round(dur)} segundos` : `${Math.round(dur / 60)} minutos`}. Pode travar em conexões comuns.`);
+    if (mdat >= 0 && moov > mdat) avisos.push("Não foi exportado para a internet (“fast start”), então demora mais para começar.");
+    return { avisos };
+  }
+  async function recebe(id, file) {
+    envio[id] = { texto: "Conferindo o arquivo…" }; const meu = envio[id]; pintaArquivo(id);
+    let x; try { x = await examina(file); } catch { x = { erro: "Não consegui ler este arquivo." }; }
+    if (envio[id] !== meu) return; // cancelado
+    if (x.erro) return recusa(id, x.erro);
+    const vai = () => { envio[id] = { texto: "Na fila" }; fila.push({ id, file }); pintaArquivo(id); proximo(); };
+    if (!x.avisos.length) return vai();
+    let ok = false;
+    janela.addEventListener("close", () => { if (!ok) { delete envio[id]; pintaArquivo(id); } }, { once: true });
+    abreJanela("Enviar mesmo assim?", `<p><b>${esc(file.name)}</b></p><ul class="j-avisos">${x.avisos.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>`,
+      [["Enviar assim", () => { ok = true; janela.close(); vai(); }], ["Escolher outro", () => { janela.close(); pede(id); }, "principal"]]);
+  }
+  function cancela(id) {
+    const i = fila.findIndex((f) => f.id === id); if (i >= 0) fila.splice(i, 1);
+    if (enviando?.id === id) { enviando.parou = true; enviando.xhr?.abort(); }
+    delete envio[id]; pintaArquivo(id);
+  }
+  async function nomeLivre(id) {
+    for (let n = 1; n < 100; n++) {
+      const nome = n === 1 ? `${id}.mp4` : `${id}-v${n}.mp4`;
+      const r = await fetch(new URL("videos/" + nome, BASE), { method: "HEAD", cache: "no-store" });
+      if (r.status === 404 || (r.ok && /text\/html/i.test(r.headers.get("content-type") || ""))) return nome;
+      if (!r.ok) throw new Error(`O servidor respondeu ${r.status} ao procurar o arquivo.`);
+    }
+    throw new Error("Há versões demais deste filme na pasta videos.");
+  }
+  const porque = (n) => ({ 401: "Sem permissão. Entre de novo e tente outra vez.", 403: "Sem permissão para enviar.", 404: "O servidor não aceitou o envio (404).", 405: "O servidor não aceita envio (405).", 413: "O arquivo passa do limite do servidor.", 507: "Acabou o espaço no servidor." }[n] || `O servidor respondeu ${n}.`);
+  const restante = (s) => (s < 60 ? "menos de 1 min" : s < 3600 ? `${Math.round(s / 60)} min` : `${Math.floor(s / 3600)} h ${Math.round(s % 3600 / 60)} min`);
+  async function proximo() {
+    if (enviando || !fila.length) return;
+    const e = (enviando = fila.shift()), { id, file } = e, inicio = Date.now();
+    const diz = (texto, pct) => { if (!e.parou) { envio[id] = { texto, pct }; pintaArquivo(id); } };
+    try {
+      diz(`Enviando ${tamanho(file.size)}`, 0);
+      const nome = await nomeLivre(id); if (e.parou) return;
+      const status = await new Promise((ok, no) => {
+        const x = (e.xhr = new XMLHttpRequest()); x.open("PUT", new URL("videos/" + nome, GRAVAR)); x.setRequestHeader("Content-Type", "video/mp4");
+        x.upload.onprogress = (p) => {
+          const f = p.loaded / file.size, s = (Date.now() - inicio) / 1000;
+          diz(f >= 1 ? "Guardando no servidor…" : `Enviando ${tamanho(file.size)} · ${Math.floor(f * 100)}%${s > 4 && f > .01 ? ` · ${restante(s / f - s)}` : ""}`, f * 100);
+        };
+        x.onload = () => ok(x.status); x.onerror = () => no(new Error("A conexão caiu. Tente de novo.")); x.onabort = () => no(new Error("")); x.send(file);
+      });
+      if (e.parou) return;
+      if (status < 200 || status > 299) throw new Error(porque(status));
+      // só vale se o arquivo inteiro estiver mesmo na pasta
+      const r = await fetch(new URL("videos/" + nome, BASE), { method: "HEAD", cache: "no-store" }), n = r.headers.get("content-length");
+      if (!r.ok || (n !== null && !r.headers.get("content-encoding") && +n !== file.size)) throw new Error("O arquivo não chegou inteiro. Tente de novo.");
+      if (e.parou) return;
+      delete envio[id];
+      atual[id].video = "videos/" + nome; achado[id] = { video: atual[id].video, estado: "sim", mb: file.size / 1e6 };
+      const i = $(`#v-${CSS.escape(id)}`); if (i) i.value = atual[id].video;
+      pinta(id); resumo();
+    } catch (x) { if (!e.parou) recusa(id, x instanceof TypeError ? "A conexão caiu. Tente de novo." : x.message); } finally { enviando = null; proximo(); }
+  }
 
   // ── publicar ──
   const janela = $("#janela");
@@ -199,7 +310,7 @@
       + (sem.length ? `<p class="j-nota">${plural(sem.length, "vídeo não foi encontrado", "vídeos não foram encontrados")} na pasta. No site, ${sem.length === 1 ? "ele não vai tocar" : "eles não vão tocar"}.</p>` : "")
       + (choque.length ? `<p class="j-nota">Outra pessoa mudou ${plural(choque.length, "destes filmes", "destes filmes")} depois que você abriu esta página. Se continuar, vale a sua mudança.</p>` : "");
     const voltar = ["Voltar", () => janela.close()];
-    if (GRAVAR) abreJanela("Publicar no site?", corpo, [voltar, ["Publicar", (b) => grava(novo, b), "principal"]]);
+    if (direto) abreJanela("Publicar no site?", corpo, [voltar, ["Publicar", (b) => grava(novo, b), "principal"]]);
     else abreJanela("Publicar no site", corpo + `<ol class="j-passos"><li>Baixe o arquivo <b>videos.json</b>.</li><li>Coloque-o na pasta <b>dados</b> do site, no lugar do atual.</li><li>Volte aqui e clique em <b>Conferir</b>.</li></ol>`,
       [voltar, ["Baixar videos.json", () => baixa(novo), "principal"], ["Conferir", (b) => conferePublicado(novo, b)]]);
   });
@@ -223,7 +334,7 @@
   async function grava(d, b) {
     b.disabled = true; b.textContent = "Publicando…";
     try {
-      const r = await fetch(new URL(GRAVAR, location.href), { method: "PUT", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: texto(d) });
+      const r = await fetch(new URL("dados/videos.json", GRAVAR), { method: "PUT", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: texto(d) });
       if (!r.ok) throw new Error(r.status === 401 || r.status === 403 ? "Sem permissão para publicar. Entre de novo e tente outra vez" : `O servidor respondeu ${r.status}`);
       const s = await leServidor();
       if (!mesmo(s, d)) throw new Error("O servidor aceitou, mas o arquivo publicado não mudou");
@@ -242,6 +353,7 @@
       servidor = await leServidor();
       if (servidor.falta) aviso("O arquivo dados/videos.json ainda não existe. Ele será criado na primeira publicação.");
     } catch (e) { aviso(`Não consegui ler dados/videos.json: ${e.message}.${e.invalido ? " Volte à cópia anterior. Se publicar agora, a lista recomeça do zero." : ""}`); }
+    try { const r = await fetch(new URL("dados/videos.json", GRAVAR), { cache: "no-store" }); direto = r.ok && !/text\/html/i.test(r.headers.get("content-type") || ""); } catch {}
     atual = completa(servidor.filmes);
     try { // mudanças não publicadas da última vez
       const r = JSON.parse(localStorage.getItem(RASCUNHO) || "null");
