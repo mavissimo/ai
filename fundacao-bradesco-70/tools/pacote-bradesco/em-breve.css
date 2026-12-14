@@ -1,0 +1,20 @@
+
+/* ── "Em breve": arte no lugar do filme ainda não publicado ── */
+.em-breve { container-type: inline-size; overflow: hidden; }
+.eb-arte { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--white); }
+.eb-arte circle { transform-box: fill-box; transform-origin: center; }
+.eb-arte g, .eb-sol { transform-box: view-box; transform-origin: 1150px 450px; animation: eb-chega .9s var(--ease) both calc(var(--i, 0) * 70ms + 80ms); }
+@keyframes eb-chega { from { opacity: 0; transform: scale(.72); } }
+.eb-filme { position: absolute; top: 14px; left: 18px; right: 18px; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.eb-texto { position: absolute; left: 18px; bottom: 16px; font: 800 72px/.88 var(--font); font-size: 16cqw; letter-spacing: -.03em; }
+.panel.cinema .eb-filme { top: 22px; left: 28px; } .panel.cinema .eb-texto { left: 28px; bottom: 28px; }
+@media (max-width: 719px) { .panel.cinema .eb-filme { top: 14px; left: 16px; } .panel.cinema .eb-texto { left: 16px; bottom: 14px; } }
+/* no cartão do documentário, no mapa */
+.doc-poster.em-breve { background: var(--purple-ink); }
+.doc-poster.em-breve::before { content: none; }
+.doc-poster .eb-texto { left: 8%; bottom: 10%; font-size: 17cqw; color: var(--white); }
+.doc-em-breve .doc-feature em { display: none; }
+/* na lista, filme que ainda não toca tem um ponto no lugar do play */
+.vi-ponto { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
+.vitem .vi-ponto { background: #CFC3E6; } .vitem.on .vi-ponto, .panel.cinema .vi-ponto { background: var(--white); } .panel.cinema .vitem.on .vi-ponto { background: var(--purple); }
+@media (prefers-reduced-motion: reduce) { .eb-arte g, .eb-sol { animation: none; } }

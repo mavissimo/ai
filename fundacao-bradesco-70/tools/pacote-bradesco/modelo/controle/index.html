@@ -22,6 +22,11 @@
 
   <p class="aviso" id="aviso" role="alert" hidden></p>
 
+  <nav class="abas" aria-label="O que controlar">
+    <button type="button" data-aba="filmes" aria-pressed="true">Filmes</button>
+    <button type="button" data-aba="fotografos" aria-pressed="false">Fotógrafos</button>
+  </nav>
+
   <div class="barra">
     <input id="busca" type="search" placeholder="Buscar cidade, fotógrafo ou filme" aria-label="Buscar">
     <div class="seg" role="group" aria-label="Mostrar">
@@ -33,6 +38,7 @@
   </div>
 
   <main id="lista"></main>
+  <ul id="fotografos" class="avatares" hidden></ul>
 
   <footer class="feito">Produzido por <b>Têmpora</b> studio</footer>
 

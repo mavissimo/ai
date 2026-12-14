@@ -37,10 +37,10 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 
 <h2 id="resumo">1. Em resumo</h2>
 <ul>
-<li>São duas páginas: o <b>mapa dos filmes</b> (pública) e o <b>controle dos filmes</b> (interna), onde se envia o vídeo de cada filme e se decide o que está no site.</li>
+<li>São duas páginas: o <b>mapa dos filmes</b> (pública) e o <b>controle dos filmes</b> (interna), onde se envia o vídeo de cada filme, se decide o que está no site e se troca o avatar dos fotógrafos.</li>
 <li>É um site estático: HTML, CSS, JavaScript, imagens e fontes. Não há banco de dados, etapa de compilação nem dependência para instalar. Para o upload, usa a gravação que o próprio servidor já oferece (WebDAV).</li>
 <li>Não se conecta a nenhum serviço de fora. Os vídeos ficam no próprio servidor.</li>
-<li>O pacote não traz nenhum vídeo: os filmes aparecem como “Em breve” até serem publicados pelo controle.</li>
+<li>O pacote não traz nenhum vídeo: no lugar de cada filme aparece uma arte de “Em breve”, até ele ser publicado pelo controle.</li>
 </ul>
 
 <h2 id="pacote">2. O que vem no pacote</h2>
@@ -52,7 +52,7 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <tr><td><code>site/data.js</code></td><td>Os textos: escolas, endereços, fotógrafos e créditos.</td></tr>
 <tr><td><code>site/assets/</code></td><td>Imagens e fontes (Sen e Literata, com licença aberta OFL, incluída).</td></tr>
 <tr><td><code>site/controle/</code></td><td>A página de controle. <b>Precisa de login</b> (item 5).</td></tr>
-<tr><td><code>site/dados/videos.json</code></td><td>Diz qual vídeo toca em cada filme e quais estão no site. É o único arquivo que muda no dia a dia.</td></tr>
+<tr><td><code>site/dados/videos.json</code></td><td>Diz qual vídeo toca em cada filme, quais estão no site e guarda os avatares trocados. É o único arquivo que muda no dia a dia.</td></tr>
 <tr><td><code>site/videos/</code></td><td>A pasta dos vídeos. Vai vazia.</td></tr>
 </table>
 
@@ -187,6 +187,8 @@ __LISTA__
 <p>Escreva no campo o nome do arquivo anterior (ex.: <code>trailer.mp4</code>) e publique. As versões antigas ficam na pasta <code>videos/</code> até alguém apagá-las no servidor. Inclua <code>videos/</code> e <code>dados/</code> no backup.</p>
 <h3>Se a gravação não estiver liberada</h3>
 <p>O botão Publicar baixa o <code>videos.json</code>. Coloque-o na pasta <code>dados/</code> do servidor, no lugar do atual, com esse nome exato, e clique em <b>Conferir</b>.</p>
+<h3>Trocar o avatar de um fotógrafo</h3>
+<p>Na aba <b>Fotógrafos</b>, clique em <b>Trocar</b>, escolha a foto (JPG, PNG ou WebP), arraste para posicionar e publique. A foto nova aparece no mapa e na página das escolas; a capa do livro não muda. “Voltar ao original” desfaz. As imagens são reduzidas e ficam dentro do <code>videos.json</code>: não há outro arquivo para enviar.</p>
 <h3>Mudanças não publicadas</h3>
 <p>Ficam guardadas só no navegador de quem as fez, até publicar ou clicar em <b>Desfazer</b>.</p>
 <h3>Mudar textos</h3>
@@ -197,7 +199,7 @@ __LISTA__
 <ul>
 <li>Exigir o mesmo login da pasta <code>controle/</code>.</li>
 <li>Responder a <code>GET …/dados/videos.json</code> com o arquivo atual. É assim que a página sabe que a gravação está ligada.</li>
-<li>Aceitar <code>PUT …/dados/videos.json</code>, só com JSON válido, e gravar em <code>dados/videos.json</code>.</li>
+<li>Aceitar <code>PUT …/dados/videos.json</code>, só com JSON válido de até 1 MB, e gravar em <code>dados/videos.json</code>.</li>
 <li>Aceitar <code>PUT …/videos/nome.mp4</code>, com o vídeo no corpo do pedido, e gravar em <code>videos/</code>. O nome só tem letras minúsculas, números e hífen, e termina em <code>.mp4</code>: recuse qualquer outro.</li>
 <li>Responder 200, 201 ou 204 quando gravar; 401 ou 403 sem permissão; 413 se passar do limite.</li>
 </ul>
@@ -207,7 +209,8 @@ __LISTA__
   "filmes": {
     "trailer": { "video": "videos/trailer.mp4", "noSite": true },
     "documentario": { "video": "", "noSite": false }
-  }
+  },
+  "fotografos": { "elza-lima": "data:image/jpeg;base64,…" }
 }</code></pre>
 <p>Depois de gravar, a página confere no site público se o vídeo chegou inteiro e se o <code>videos.json</code> mudou. Só então confirma.</p>
 
@@ -228,7 +231,7 @@ __LISTA__
 <ul class="testes">
 <li>O endereço abre com o selo dos 70 anos e chega à folha de rosto, com o botão “Explorar o mapa”.</li>
 <li>No mapa, tocar em uma escola e em um fotógrafo abre o painel de cada um.</li>
-<li>Os filmes aparecem como “Em breve”.</li>
+<li>No lugar dos filmes aparece a arte de “Em breve”.</li>
 <li>O mapa funciona também no celular.</li>
 <li><code>/controle/</code> pede login. Em uma janela anônima, não abre.</li>
 </ul>
@@ -239,6 +242,7 @@ __LISTA__
 <li>Ligue a chave do Trailer e publique. Aparece “Está no site”.</li>
 <li>No mapa, o botão Trailer toca o vídeo de teste, também no celular.</li>
 <li>Apague o campo do Trailer e publique de novo. No mapa, ele volta para “Em breve”.</li>
+<li>Na aba Fotógrafos, troque um avatar e publique. Ele muda no mapa. Depois, clique em “Voltar ao original” e publique de novo.</li>
 <li>Faça o upload de um arquivo grande, de 1 GB ou mais, para conferir os limites do servidor, do proxy e do firewall.</li>
 </ul>
 <h3>Conferência técnica</h3>

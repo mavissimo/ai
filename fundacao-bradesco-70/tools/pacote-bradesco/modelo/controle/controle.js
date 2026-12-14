@@ -1,4 +1,4 @@
-// Controle dos filmes: diz qual vídeo toca em cada filme do mapa e quais já estão no site.
+// Controle dos filmes: diz qual vídeo toca em cada filme do mapa, quais já estão no site e o avatar dos fotógrafos.
 // Lê e escreve um único arquivo, dados/videos.json. A lista de filmes vem de data.js (a mesma do mapa).
 (() => {
   "use strict";
@@ -25,8 +25,13 @@
   const sugestao = (id) => `videos/${id}.mp4`;
 
   // ── estado ──
-  let servidor = { atualizado: "", filmes: {} }; // o que está publicado
+  let servidor = { atualizado: "", filmes: {}, fotografos: {} }; // o que está publicado
   let atual = {}; // o que está na tela
+  let fotos = {}; // avatares trocados: fotógrafo -> imagem; sem nada, vale a original do site
+  const FOTOGRAFOS = window.FOTOGRAFOS;
+  const limpaFotos = (o) => Object.fromEntries(FOTOGRAFOS.filter((f) => /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(o?.[f.id] || "")).map((f) => [f.id, o[f.id]]));
+  const fotosMudadas = () => FOTOGRAFOS.filter((f) => (fotos[f.id] || "") !== (servidor.fotografos[f.id] || "")).map((f) => f.id);
+  const total = () => mudados().length + fotosMudadas().length;
   let filtro = "", busca = "";
   const achado = {}; // id -> { video, estado: "sim" | "nao" | "vendo", mb }
   const limpo = (f) => ({ video: typeof f?.video === "string" ? f.video : "", noSite: f?.noSite === true });
@@ -99,6 +104,7 @@
       return L.length ? `<section><h2>${esc(g.nome)}${g.sub ? `<small>${esc(g.sub)}</small>` : ""}</h2><ul>${L.map(linha).join("")}</ul></section>` : "";
     }).join("") || `<p class="vazio">Nenhum filme encontrado.</p>`;
     FILMES.forEach((f) => pinta(f.id));
+    desenhaFotos();
     resumo();
   }
   const li = (id) => document.querySelector(`.filme[data-id="${id}"]`);
@@ -132,11 +138,11 @@
     b.hidden = n < 2; b.textContent = `Pôr no site os ${n} encontrados`;
   }
   function resumo() {
-    const n = FILMES.filter((f) => servidor.filmes[f.id].noSite && servidor.filmes[f.id].video).length, m = mudados().length;
+    const n = FILMES.filter((f) => servidor.filmes[f.id].noSite && servidor.filmes[f.id].video).length, m = total();
     const d = servidor.atualizado && new Date(servidor.atualizado);
     $("#resumo").textContent = `${n} de ${FILMES.length} filmes no site` + (d && !isNaN(d) ? ` · publicado em ${d.toLocaleDateString("pt-BR")} às ${d.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })}` : "");
     $("#publicar").hidden = !m; $("#mudancas").textContent = plural(m, "mudança", "mudanças");
-    try { m ? localStorage.setItem(RASCUNHO, JSON.stringify({ de: servidor.atualizado, filmes: Object.fromEntries(mudados().map((id) => [id, atual[id]])) })) : localStorage.removeItem(RASCUNHO); } catch {}
+    try { m ? localStorage.setItem(RASCUNHO, JSON.stringify({ de: servidor.atualizado, filmes: Object.fromEntries(mudados().map((id) => [id, atual[id]])), fotografos: Object.fromEntries(fotosMudadas().map((id) => [id, fotos[id] || ""])) })) : localStorage.removeItem(RASCUNHO); } catch {}
   }
   function aviso(t) { const a = $("#aviso"); a.textContent = t || ""; a.hidden = !t; }
 
@@ -170,8 +176,8 @@
     document.querySelectorAll("[data-filtro]").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); desenha();
   });
   $("#todos").addEventListener("click", () => { prontos().forEach((f) => liga(f.id, true)); desenha(); });
-  $("#desfazer").addEventListener("click", () => { atual = completa(servidor.filmes); desenha(); FILMES.forEach((f) => confere(f.id)); });
-  addEventListener("beforeunload", (e) => { if (mudados().length || enviando) e.preventDefault(); });
+  $("#desfazer").addEventListener("click", () => { atual = completa(servidor.filmes); fotos = { ...servidor.fotografos }; desenha(); FILMES.forEach((f) => confere(f.id)); });
+  addEventListener("beforeunload", (e) => { if (total() || enviando) e.preventDefault(); });
 
   // ── upload: grava o arquivo em videos/, sempre com um nome livre (não apaga o que está no ar) ──
   const envio = {}; // id -> { texto, pct } enquanto envia, { erro } se falhou
@@ -275,6 +281,57 @@
     } catch (x) { if (!e.parou) recusa(id, x instanceof TypeError ? "A conexão caiu. Tente de novo." : x.message); } finally { enviando = null; proximo(); }
   }
 
+  // ── fotógrafos: o avatar que aparece no mapa ──
+  const nomeFoto = (id) => FOTOGRAFOS.find((f) => f.id === id).nome;
+  const imagem = (id) => fotos[id] || `../assets/capas/${id}-thumb.jpg`;
+  function desenhaFotos() {
+    $("#fotografos").innerHTML = FOTOGRAFOS.map((f) => `<li class="avatar${fotosMudadas().includes(f.id) ? " mudou" : ""}" data-foto="${f.id}" style="--c:${f.cor}">
+      <button type="button" class="av-foto" data-trocar aria-label="Trocar o avatar de ${esc(f.nome)}"><img src="${imagem(f.id)}" alt=""></button>
+      <b>${esc(f.nome)}</b>
+      <button type="button" class="bt" data-trocar>Trocar</button>
+      ${fotos[f.id] ? `<button type="button" class="av-volta" data-original>Voltar ao original</button>` : ""}
+    </li>`).join("");
+  }
+  document.querySelector(".abas").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-aba]"); if (!b) return; const f = b.dataset.aba === "fotografos";
+    document.querySelectorAll("[data-aba]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    $("#fotografos").hidden = !f; $("#lista").hidden = f; $(".barra").hidden = f;
+  });
+  const seletorFoto = document.createElement("input"); seletorFoto.type = "file"; seletorFoto.accept = "image/jpeg,image/png,image/webp"; let fotoDe = "";
+  seletorFoto.addEventListener("change", () => { const a = seletorFoto.files[0]; seletorFoto.value = ""; if (a) recorta(fotoDe, a); });
+  $("#fotografos").addEventListener("click", (e) => {
+    const el = e.target.closest("[data-foto]"); if (!el) return; const id = el.dataset.foto;
+    if (e.target.closest("[data-trocar]")) { fotoDe = id; seletorFoto.click(); }
+    if (e.target.closest("[data-original]")) { delete fotos[id]; desenhaFotos(); resumo(); }
+  });
+  // recorte: arrastar para posicionar, barra (ou roda do mouse) para aproximar
+  async function recorta(id, arquivo) {
+    const erro = (t) => abreJanela("Essa foto não serve", `<p>${t}</p>`, [["Escolher outra", () => { janela.close(); fotoDe = id; seletorFoto.click(); }, "principal"]]);
+    let bmp; try { bmp = await createImageBitmap(arquivo); } catch { return erro("Use uma imagem JPG, PNG ou WebP."); }
+    const menor = Math.min(bmp.width, bmp.height);
+    if (menor < 160) return erro("Ela é pequena demais. O lado menor precisa ter pelo menos 160 pixels.");
+    let z = 1, x = bmp.width / 2, y = Math.min(bmp.height / 2, menor / 2 + (bmp.height - menor) * .35); // retrato em pé: começa mais perto do rosto
+    const pinta = (ctx, n) => {
+      const l = menor / z; x = Math.min(bmp.width - l / 2, Math.max(l / 2, x)); y = Math.min(bmp.height - l / 2, Math.max(l / 2, y));
+      ctx.imageSmoothingQuality = "high"; ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, n, n); ctx.drawImage(bmp, x - l / 2, y - l / 2, l, l, 0, 0, n, n);
+    };
+    const usar = () => {
+      const c = document.createElement("canvas"); c.width = c.height = 240; pinta(c.getContext("2d"), 240);
+      fotos[id] = c.toDataURL("image/jpeg", .84); bmp.close(); janela.close(); desenhaFotos(); resumo();
+    };
+    abreJanela(nomeFoto(id), `<div class="recorte" style="--c:${FOTOGRAFOS.find((f) => f.id === id).cor}"><canvas width="560" height="560" tabindex="0" aria-label="Arraste para posicionar a foto"></canvas>
+      <input type="range" min="1" max="4" step="0.01" value="1" aria-label="Aproximar" title="Aproximar"></div>`, [["Cancelar", () => janela.close()], ["Usar esta foto", usar, "principal"]]);
+    const tela = $(".recorte canvas"), ctx = tela.getContext("2d"), barra = $(".recorte input"), vai = () => pinta(ctx, 560); let pega = null;
+    const anda = (dx, dy) => { const k = menor / z / tela.clientWidth; x -= dx * k; y -= dy * k; vai(); };
+    tela.addEventListener("pointerdown", (e) => { pega = [e.clientX, e.clientY]; tela.setPointerCapture(e.pointerId); });
+    tela.addEventListener("pointermove", (e) => { if (!pega) return; anda(e.clientX - pega[0], e.clientY - pega[1]); pega = [e.clientX, e.clientY]; });
+    ["pointerup", "pointercancel"].forEach((n) => tela.addEventListener(n, () => (pega = null)));
+    tela.addEventListener("keydown", (e) => { const d = { ArrowLeft: [8, 0], ArrowRight: [-8, 0], ArrowUp: [0, 8], ArrowDown: [0, -8] }[e.key]; if (d) { e.preventDefault(); anda(...d); } });
+    tela.addEventListener("wheel", (e) => { e.preventDefault(); z = Math.min(4, Math.max(1, z * Math.exp(-e.deltaY / 400))); barra.value = z; vai(); }, { passive: false });
+    barra.addEventListener("input", () => { z = +barra.value; vai(); });
+    vai();
+  }
+
   // ── publicar ──
   const janela = $("#janela");
   function abreJanela(titulo, corpo, botoes) {
@@ -287,12 +344,12 @@
 
   async function leServidor() {
     const r = await fetch(ARQUIVO, { cache: "no-store" });
-    if (r.status === 404) return { atualizado: "", filmes: completa({}), falta: true };
+    if (r.status === 404) return { atualizado: "", filmes: completa({}), fotografos: {}, falta: true };
     if (!r.ok) throw new Error(`o servidor respondeu ${r.status}`);
     let d; try { d = JSON.parse(await r.text()); } catch { throw Object.assign(new Error("o arquivo está com erro"), { invalido: true }); }
-    return { atualizado: String(d?.atualizado || ""), filmes: completa(d?.filmes) };
+    return { atualizado: String(d?.atualizado || ""), filmes: completa(d?.filmes), fotografos: limpaFotos(d?.fotografos) };
   }
-  const texto = (d) => JSON.stringify({ atualizado: d.atualizado, filmes: d.filmes }, null, 2) + "\n";
+  const texto = (d) => JSON.stringify({ atualizado: d.atualizado, filmes: d.filmes, fotografos: d.fotografos }, null, 2) + "\n";
 
   $("#bt-publicar").addEventListener("click", async () => {
     const ids = mudados(), meus = Object.fromEntries(ids.map((id) => [id, { ...atual[id] }]));
@@ -301,12 +358,14 @@
     // parte sempre do que está no servidor agora: quem publicou antes não perde nada
     let fresco; try { fresco = await leServidor(); } catch (e) {
       if (!e.invalido) return falha("Não consegui ler o arquivo atual", e);
-      fresco = { filmes: completa({}) }; // arquivo estragado: recomeça a lista, como o aviso da página diz
+      fresco = { filmes: completa({}), fotografos: {} }; // arquivo estragado: recomeça a lista, como o aviso da página diz
     }
     const choque = ids.filter((id) => !igual(fresco.filmes[id], servidor.filmes[id]) && !igual(fresco.filmes[id], meus[id]));
-    const novo = { atualizado: new Date().toISOString(), filmes: { ...fresco.filmes, ...meus } };
+    const idsFotos = fotosMudadas(), novo = { atualizado: new Date().toISOString(), filmes: { ...fresco.filmes, ...meus }, fotografos: { ...fresco.fotografos } };
+    idsFotos.forEach((id) => { if (fotos[id]) novo.fotografos[id] = fotos[id]; else delete novo.fotografos[id]; });
     const sem = ids.filter((id) => meus[id].noSite && achado[id]?.estado !== "sim");
-    const corpo = lista(ids, (id) => (meus[id].noSite ? `No site · ${meus[id].video}` : "Em breve"), (id) => sem.includes(id) || choque.includes(id))
+    const corpo = (ids.length ? lista(ids, (id) => (meus[id].noSite ? `No site · ${meus[id].video}` : "Em breve"), (id) => sem.includes(id) || choque.includes(id)) : "")
+      + (idsFotos.length ? `<ul class="j-lista j-fotos">${idsFotos.map((id) => `<li><img src="${imagem(id)}" alt=""><div><b>${esc(nomeFoto(id))}</b><span>${fotos[id] ? "Avatar novo" : "Avatar original"}</span></div></li>`).join("")}</ul>` : "")
       + (sem.length ? `<p class="j-nota">${plural(sem.length, "vídeo não foi encontrado", "vídeos não foram encontrados")} na pasta. No site, ${sem.length === 1 ? "ele não vai tocar" : "eles não vão tocar"}.</p>` : "")
       + (choque.length ? `<p class="j-nota">Outra pessoa mudou ${plural(choque.length, "destes filmes", "destes filmes")} depois que você abriu esta página. Se continuar, vale a sua mudança.</p>` : "");
     const voltar = ["Voltar", () => janela.close()];
@@ -321,7 +380,7 @@
     const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([texto(d)], { type: "application/json" })); a.download = "videos.json";
     document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
   }
-  const mesmo = (a, b) => FILMES.every((f) => igual(a.filmes[f.id], b.filmes[f.id]));
+  const mesmo = (a, b) => FILMES.every((f) => igual(a.filmes[f.id], b.filmes[f.id])) && FOTOGRAFOS.every((f) => (a.fotografos[f.id] || "") === (b.fotografos[f.id] || ""));
   async function conferePublicado(d, b) {
     b.disabled = true;
     try {
@@ -342,7 +401,7 @@
     } catch (e) { falha("Não foi publicado", e); }
   }
   function publicado(s) {
-    servidor = s; atual = completa(s.filmes); desenha(); aviso("");
+    servidor = s; atual = completa(s.filmes); fotos = { ...s.fotografos }; desenha(); aviso("");
     abreJanela("Está no site", `<p>As mudanças já valem para quem abrir o site agora.</p>`, [["Fechar", () => janela.close(), "principal"]]);
   }
 
@@ -354,10 +413,11 @@
       if (servidor.falta) aviso("O arquivo dados/videos.json ainda não existe. Ele será criado na primeira publicação.");
     } catch (e) { aviso(`Não consegui ler dados/videos.json: ${e.message}.${e.invalido ? " Volte à cópia anterior. Se publicar agora, a lista recomeça do zero." : ""}`); }
     try { const r = await fetch(new URL("dados/videos.json", GRAVAR), { cache: "no-store" }); direto = r.ok && !/text\/html/i.test(r.headers.get("content-type") || ""); } catch {}
-    atual = completa(servidor.filmes);
+    atual = completa(servidor.filmes); fotos = { ...servidor.fotografos };
     try { // mudanças não publicadas da última vez
       const r = JSON.parse(localStorage.getItem(RASCUNHO) || "null");
       if (r) Object.entries(r.filmes || {}).forEach(([id, f]) => { if (porId[id]) atual[id] = limpo(f); });
+      if (r?.fotografos) Object.keys(r.fotografos).forEach((id) => { const n = limpaFotos(r.fotografos)[id]; if (n) fotos[id] = n; else if (r.fotografos[id] === "") delete fotos[id]; });
     } catch {}
     desenha();
     for (let i = 0; i < FILMES.length; i += 6) await Promise.all(FILMES.slice(i, i + 6).map((f) => confere(f.id))); // de 6 em 6

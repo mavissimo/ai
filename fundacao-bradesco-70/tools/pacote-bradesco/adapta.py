@@ -2,6 +2,7 @@
 # tira tudo que fala com serviços de fora e deixa dados/videos.json como única fonte dos vídeos.
 # Se o original mudar a ponto de um trecho não ser encontrado, para com erro em vez de gerar um pacote quebrado.
 import re, sys, pathlib
+aqui = pathlib.Path(__file__).resolve().parent
 raiz, versao = pathlib.Path(sys.argv[1]), sys.argv[2]
 
 class Arq:
@@ -27,22 +28,45 @@ i.salva()
 
 a = Arq("app.js")
 a.troca("const MODO_REVISAO = window.MODO_REVISAO !== false;", "const MODO_REVISAO = false;")
-a.re(r'  if \(window\.SEM_VIDEOS\) \{.*?\n  \}\n', '''  if (window.DOC_EM_BREVE) { // o documentário ainda não está no site
-    document.documentElement.classList.add("doc-em-breve");
-    document.querySelectorAll(".doc-feature em").forEach((e) => (e.textContent = "Em breve"));
-  }
-''')
+a.re(r'  if \(window\.SEM_VIDEOS\) \{.*?\n  \}\n')
 a.re(r'  // link final \(planilha de controle.*?\n  const fonte = \(v\) => \{.*?\n  \};\n', '''  // endereço do vídeo, vindo de dados/videos.json (ver filmes.js); sem vídeo no site, o filme aparece como "Em breve"
   const fonte = (v) => {
     const url = window.VIDEO_LINKS[v.id] || "";
-    return url ? { url } : { url, status: "Em breve", nota: "Este filme chega ao site em breve" };
+    return { url };
   };
+''' + (aqui / "em-breve.js").read_text(encoding="utf-8") + '''  if (window.DOC_EM_BREVE) { // o documentário ainda não está no site
+    document.documentElement.classList.add("doc-em-breve");
+    const p = $("#doc-poster"); p.classList.add("em-breve"); p.removeAttribute("style");
+    p.innerHTML = arteEmBreve("documentario", "#3E2475") + '<strong class="eb-texto">Em<br>breve</strong>';
+  }
 ''')
-a.troca('const { final, url, status, nota } = fonte(v);', 'const { url, status, nota } = fonte(v);')
-a.re(r'\$\{!ready \? esc\(nota \|\| "[^"]*"\) : final \? "Toque para assistir" : "[^"]*"\}', '${!ready ? esc(nota) : "Toque para assistir"}')
+a.re(r'  function playerHTML\(v, badge, cor, poster\) \{.*?\n  \}\n', '''  function playerHTML(v, badge, cor, poster) {
+    if (!fonte(v).url) return emBreveHTML(v, cor || "var(--purple)");
+    badge = v.badge || badge;
+    return `<div class="player is-ready${poster ? " has-poster" : ""}" data-start role="button" tabindex="0" aria-label="Assistir ${esc(v.titulo)}" style="--pc:${cor || "var(--purple)"}${poster ? `;--poster:url('${poster}')` : ""}">
+      <div class="player-empty">${PLAYER_DOTS}
+        <span class="pe-badge">${esc(badge)} · ${esc(v.duracao)}</span>
+        <span class="pe-icon is-btn" aria-hidden="true">${ICON_PLAY}</span>
+        <span class="pe-title">${esc(v.titulo)}</span>
+        <span class="pe-note">Toque para assistir</span>
+      </div>
+    </div>`;
+  }
+  const PONTO = '<i class="vi-ponto"></i>';
+''')
+a.troca('<span class="vi-icon">${ICON_PLAY}</span><span class="vi-title">${esc(v.titulo)}', '<span class="vi-icon">${fonte(v).url ? ICON_PLAY : PONTO}</span><span class="vi-title">${esc(v.titulo)}')
+# índice: play só onde já há filme
+a.troca('const row = (href, title, dur) =>', 'const row = (href, title, dur, filmes) =>')
+a.troca('<span class="vi-icon">${ICON_PLAY}</span><span class="vi-title">${esc(title)}', '<span class="vi-icon">${filmes.some((v) => fonte(v).url) ? ICON_PLAY : PONTO}</span><span class="vi-title">${esc(title)}')
+a.troca('DOCUMENTARIO.filme.duracao)}', 'DOCUMENTARIO.filme.duracao, [DOCUMENTARIO.filme])}')
+a.troca('DOCUMENTARIO.trailer.duracao)}', 'DOCUMENTARIO.trailer.duracao, [DOCUMENTARIO.trailer])}')
+a.troca('e.visita.duracao)).join("")}', 'e.visita.duracao, [e.visita])).join("")}')
+a.troca('`${f.pilulas.length} × 1 min`)).join("")}', '`${f.pilulas.length} × 1 min`, f.pilulas)).join("")}')
+a.troca('  withImage($("#doc-poster"), POSTER);', '  if (!window.DOC_EM_BREVE) withImage($("#doc-poster"), POSTER);')
 a.troca(', provisorio: !fonte(v).final,', ',')
 a.re(r"  // links da planilha chegaram depois.*?\n  document\.addEventListener\(\"fb:registro\".*?\n  document\.addEventListener\(\"fb:links\".*?\n")
 a.troca("    const start = 0;\n", "    const start = !fonte(vids[0]).url && fonte(vids[1]).url ? 1 : 0; // sem trailer no site, abre pelo documentário\n")
+a.troca(' onerror="this.remove()"', '') # nada de script embutido: a política de segurança (CSP) bloquearia
 # sem minibiografia, a seção "Sobre" não aparece
 a.re(r'      <h3 class="p-h">Sobre</h3>\n      <p class="p-text">\$\{esc\(f\.bio\)\}</p>\n', '      ${f.bio ? `<h3 class="p-h">Sobre</h3><p class="p-text">${esc(f.bio)}</p>` : ""}\n')
 a.troca(': "Endereço a confirmar";', ': "";')
@@ -72,7 +96,7 @@ d.salva()
 
 c = Arq("styles.css")
 c.re(r"/\* site só com o mapa.*?\*/", "/* enquanto o documentário não está no site, \"Explorar o mapa\" é o botão principal */")
-c.t = c.t.replace(".sem-videos", ".doc-em-breve"); c.salva()
+c.t = c.t.replace(".sem-videos", ".doc-em-breve") + (aqui / "em-breve.css").read_text(encoding="utf-8"); c.salva()
 
 for f in raiz.rglob("*"):
     if f.suffix in (".js", ".html", ".css"):

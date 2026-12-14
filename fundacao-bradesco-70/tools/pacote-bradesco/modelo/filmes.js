@@ -18,13 +18,18 @@
     document.body.append(s);
   };
   const desiste = new AbortController();
-  const prazo = setTimeout(() => desiste.abort(), 6000);
+  const prazo = setTimeout(() => desiste.abort(), 12000);
   fetch("dados/videos.json", { cache: "no-cache", signal: desiste.signal })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))))
     .then((d) => {
       Object.entries((d && d.filmes) || {}).forEach(([id, f]) => {
         const url = f && f.noSite === true ? endereco(f.video) : "";
         if (url) window.VIDEO_LINKS[id] = url;
+      });
+      // avatar trocado pelo controle (uma imagem pequena, guardada no próprio arquivo)
+      window.FOTOGRAFOS.forEach((f) => {
+        const foto = ((d && d.fotografos) || {})[f.id];
+        if (/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(foto || "")) f.retrato = foto;
       });
       window.DOC_EM_BREVE = !window.VIDEO_LINKS.documentario;
     })
