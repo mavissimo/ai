@@ -1,6 +1,814 @@
 {
- "updated": "13/12 13:31",
+ "updated": "14/12 13:55",
  "items": [
+  {
+   "id": "look-misci-dama-do-interior-inverno-2026-2026-12-14",
+   "title": "Misci, inverno 2026 (A Dama do Interior): Cinema Novo em tons de terra",
+   "url": "https://forbes.com.br/forbes-life/2025/11/misci-une-cinema-e-arquitetura-para-a-colecao-do-inverno-2026/",
+   "src": "Forbes Brasil",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "misci",
+    "cinema novo",
+    "paleta terra"
+   ],
+   "sum": "Desfile no Cine Marabá com referências a Cinema Novo, Central do Brasil, Gurgel e renda filé nordestina, em parceria com Isay Weinfeld. Para ele vale olhar a alfaiataria solta e alongada nos tons de terra da marca, em algodão; ignore os roxos, verdes e rosas fortes que dividem a coleção.",
+   "onde": "Misci, Rua Oscar Freire (SP) e Ipanema (RJ); misci.com.br",
+   "ts": 1797267255339,
+   "img": "https://forbes.com.br/wp-content/uploads/2025/11/0.Misci-colecao-inverno-2026-desfilado-no-Cine-Maraba-em-Sao-Paulo-1200x675.jpg"
+  },
+  {
+   "id": "look-misci-culto-a-si-2025-2026-12-14",
+   "title": "Misci, inverno 2025 (O Culto a Si): a alfaiataria clássica de Airon Martin",
+   "url": "https://elle.com.br/moda/misci-2025",
+   "src": "Elle Brasil",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "misci",
+    "alfaiataria",
+    "camurça"
+   ],
+   "sum": "Coleção mostrada num antigo convento em São Paulo, sem nenhuma estampa, em tons que a marca chamou de horizonte de fazenda; é onde Airon Martin estreou sua linha de alfaiataria clássica e simples, com smoking de lapela de cetim, camurça e couro. Observe como a cor única e lisa do terno faz o trabalho que a estampa faria, e como a camurça entra como textura de terra.",
+   "onde": "Misci, loja na Rua Oscar Freire e em Ipanema; misci.com.br",
+   "ts": 1797267255338,
+   "img": "https://images.elle.com.br/2024/11/Misci_2024_lb_001-620x775.jpg"
+  },
+  {
+   "id": "friedrich-monge-a-beira-mar-2026-12-14",
+   "title": "Caspar David Friedrich, O Monge à Beira-Mar (1808-1810)",
+   "url": "https://www.smb.museum/ausstellungen/detail/der-moench-ist-zurueck/",
+   "src": "Staatliche Museen zu Berlin",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "melancolia",
+    "sagrado",
+    "paisagem"
+   ],
+   "sum": "Uma figura mínima diante de um mar escuro e de um céu que ocupa quase tudo: a pintura que tirou o primeiro plano da paisagem. Depois da restauração, a névoa voltou a ter camadas; olhe o quanto o vazio pesa.",
+   "onde": "Alte Nationalgalerie, Berlim, sala Caspar David Friedrich, ao lado de Abadia no Carvalhal. Restaurada entre 2013 e 2016.",
+   "ts": 1797266727796,
+   "img": "https://www.smb.museum/uploads/tx_smb/exhibitions/exhibition_51213/01_CDF_Moench_NEU_1920x937_xl.jpg"
+  },
+  {
+   "id": "herve-le-thoronet-architecture-of-truth-2026-12-14",
+   "title": "Lucien Hervé, Le Thoronet: Architecture of Truth",
+   "url": "https://www.johnpawson.com/works/architecture-of-truth",
+   "src": "John Pawson",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "arquitetura",
+    "sagrado",
+    "preto e branco"
+   ],
+   "sum": "Em meados dos anos 1950, Hervé fotografou a abadia cisterciense do século 12 de um amanhecer a um anoitecer, em preto e branco, para mostrar a pedra mudando com a luz. Olhe como a sombra desenha o edifício mais do que as paredes.",
+   "onde": "Livro Architecture of Truth (Phaidon, 2001), redesenhado pelo escritório de John Pawson, com prefácio de Le Corbusier e texto de um monge de Sept-Fons. A abadia de Le Thoronet fica na Provença, França.",
+   "ts": 1797266727796,
+   "img": "https://www.johnpawson.com/images/2001-architecture-of-truth-01-1280.jpg"
+  },
+  {
+   "id": "medium-casa-duvivier-2026-12-14",
+   "title": "Outro dia eu visitei a casa do Gregório Duvivier",
+   "url": "https://medium.com/@eltonmesquita",
+   "src": "Elton Mesquita, Medium",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "medium"
+   ],
+   "sum": "Texto de Elton Mesquita que você salvou no Medium. O link guardado leva ao perfil do autor, onde o texto está; não consegui abrir a página nesta rodada para resumir.",
+   "onde": "Na sua lista de leitura do Medium",
+   "ts": 1797266727796
+  },
+  {
+   "id": "nakashima-conoid-chair-2026-12-14",
+   "title": "George Nakashima, Conoid Chair (1971)",
+   "url": "https://americanart.si.edu/node/40379",
+   "src": "Smithsonian American Art Museum",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "design",
+    "trabalho manual",
+    "matéria"
+   ],
+   "sum": "Uma tábua de nogueira-preta em balanço sobre duas pernas, com encosto de varetas de hickory que repete as janelas do ateliê de Nakashima em New Hope. Olhe o veio da madeira escolhido como quem escolhe um rosto.",
+   "onde": "Acervo do Smithsonian American Art Museum, Washington (Renwick Gallery). Não está em exposição agora; a peça aparece na página do acervo.",
+   "ts": 1797266727796,
+   "img": "https://ids.si.edu/ids/deliveryService?id=SAAM-1991.125_1&max=960"
+  },
+  {
+   "id": "o-farol-eggers-mubi-2026-12-14",
+   "title": "O Farol, de Robert Eggers, entra na MUBI amanhã, junto com A Bruxa",
+   "url": "https://mubi.com/en/ar/films/the-lighthouse-2018",
+   "src": "MUBI / Oficina da Net",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "lançamento",
+    "streaming",
+    "preto e branco",
+    "película"
+   ],
+   "sum": "Dois faroleiros presos numa ilha da Nova Inglaterra em 1890, filmados em preto e branco de grão pesado e quadro quase quadrado por Jarin Blaschke. É um filme de matéria: sal, lampião, madeira molhada e dois rostos que se desfazem.",
+   "onde": "MUBI, a partir de terça 15/12/2026, junto com A Bruxa, segundo a lista de lançamentos de dezembro da MUBI no Brasil publicada pela Oficina da Net.",
+   "ts": 1797266727796,
+   "img": "https://images.mubicdn.net/images/film/197099/cache-1165244-1794327851/image-w1280.jpg"
+  },
+  {
+   "id": "os-demonios-ken-russell-4k-2026-12-14",
+   "title": "Os Demônios, de Ken Russell, volta aos cinemas em cópia 4K sem cortes",
+   "url": "https://www.omelete.com.br/filmes/os-demonios-relancamento-classico-ken-russell-data-no-brasil",
+   "src": "Omelete / Viva",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "em cartaz",
+    "cinema",
+    "sagrado"
+   ],
+   "sum": "O filme de 1971 sobre a possessão das freiras de Loudun, a partir de Aldous Huxley, com Oliver Reed como o padre Grandier e Vanessa Redgrave como a irmã Jeanne. Volta na versão integral, com as cenas cortadas há mais de 50 anos; vale ver no cinema pela cidade branca e geométrica de Derek Jarman, que assinou os cenários.",
+   "onde": "Nos cinemas em circuito limitado desde 4/12/2026 (Viva; a Omelete citava 3/12), cópia restaurada em 4K, versão do diretor. Em São Paulo: Cine Belas Artes, CineSala, Espaço Petrobras de Cinema, IMS Paulista, Cine Tutu, CineSesc e Cine Marquise, segundo a lista da Viva de 3/12. Confira os horários no site de cada sala.",
+   "ts": 1797266727796,
+   "img": "https://cdn.ome.lt/VgdiVxphiAXc15tIY2dOtLnq64w=/1200x630/smart/filters:format(webp)/extras/conteudos/the-devils-2.webp"
+  },
+  {
+   "id": "paul-strand-un-paese-2026-12-14",
+   "title": "Paul Strand, Un Paese (Luzzara)",
+   "url": "https://vam.ac.uk/articles/paul-strand-un-paese",
+   "src": "V&A",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro",
+    "trabalho manual"
+   ],
+   "sum": "Strand passou semanas em Luzzara, vila do vale do Pó, no pós-guerra, e fez retratos frontais de camponeses, artesãos e famílias na porta de casa. Olhe a dignidade parada dos rostos e das mãos de trabalho; o curador do V&A volta aos mesmos lugares.",
+   "onde": "Fotolivro Un Paese (Einaudi, 1955), com texto de Cesare Zavattini. Cópias no acervo do V&A, Londres, que apresentou a série na mostra de Strand em 2016.",
+   "ts": 1797266727796,
+   "img": "https://assets-cdn.vam.ac.uk/2016/03/18/13/07/13/37704c35-e228-4f09-be59-ffee6679bd56/paese_hero.jpg"
+  },
+  {
+   "id": "scruton-beauty-and-desecration-2026-12-14",
+   "title": "Roger Scruton, Beauty and Desecration",
+   "url": "https://www.city-journal.org/article/beauty-and-desecration",
+   "src": "City Journal",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia",
+    "sagrado"
+   ],
+   "sum": "Scruton defende que, depois do modernismo, a arte trocou a busca da beleza pela profanação, e liga isso à perda do sagrado e do amor. Ensaio curto e direto, bom par para o que você salvou sobre Le Corbusier e sentido.",
+   "onde": "City Journal, edição da primavera de 2009, leitura aberta no site. O mesmo argumento está no documentário Why Beauty Matters (BBC, 2009).",
+   "ts": 1797266727796,
+   "img": "https://media4.manhattan-institute.org/sites/cj/files/beauty-and-desecration.jpg"
+  },
+  {
+   "id": "garimpo-the-raid-thurah-1214",
+   "title": "The Raid, Martin de Thurah",
+   "url": "https://onepointfour.co/entries/martin-de-thurah-the-raid",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "martin de thurah",
+    "museu nacional da dinamarca",
+    "vikings"
+   ],
+   "sum": "Filme de 17 minutos em seis capítulos projetado em grandes velas de barco no Museu Nacional da Dinamarca, ao lado de artefatos reais, contando a tentativa do viking Bjørn Ironside de tomar Roma.",
+   "onde": "Museu Nacional da Dinamarca, Copenhague (exposição de 2021)",
+   "ts": 1797266103800,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2021/11/f8180011-191a-ec11-aaaa-06685e255467.jpeg"
+  },
+  {
+   "id": "garimpo-mark-on-the-wall-1214",
+   "title": "The Mark On The Wall, Anderson Wright",
+   "url": "https://vimeo.com/989082177",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anderson wright",
+    "virginia woolf",
+    "cidade do méxico"
+   ],
+   "sum": "Adaptação do primeiro conto de Virginia Woolf rodada numa casa da Cidade do México: uma mulher nota uma marca na parede e se perde imaginando o que já aconteceu ali; fotografia de Flavia Martinez.",
+   "onde": "Vimeo",
+   "ts": 1797266103799,
+   "img": "https://i.vimeocdn.com/video/1980983937-d0be7464b2b938e0acfe014b53ecc4cf44160907df5c7aa3909f53a6b35cd873-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-the-diver-1214",
+   "title": "The Diver, Anderson Wright",
+   "url": "https://shortoftheweek.com/2023/03/21/the-diver",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anderson wright",
+    "christopher lew",
+    "mar",
+    "luto"
+   ],
+   "sum": "Em nove minutos, Yasuo Takamatsu mergulha no mar do Japão procurando a esposa levada pelo tsunami de 2011; enquadramentos compostos e lentes delicadas, fotografia de Christopher Lew.",
+   "onde": "Shortverse",
+   "ts": 1797266103798,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2023/03/The-Diver-Anderson-Wright-02.jpg"
+  },
+  {
+   "id": "garimpo-jay-z-smile-1214",
+   "title": "Jay-Z com Gloria Carter, Smile, Miles Jay (fotografia de Stuart Winecoff)",
+   "url": "https://www.promonews.tv/videos/2017/12/20/jay-z-ft-gloria-carter-smile-miles-jay/51025",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "miles jay",
+    "stuart winecoff",
+    "jay-z",
+    "anos 70"
+   ],
+   "sum": "Curta-clipe no Brooklyn dos anos 1970 que acompanha Gloria, mãe de Jay-Z, escondendo a própria homossexualidade, com direção de época e fotografia de Stuart Winecoff.",
+   "onde": "",
+   "ts": 1797266103797,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/IMG_2101.JPG?itok=XLddDDj4"
+  },
+  {
+   "id": "garimpo-lcm-matt-lambert-1214",
+   "title": "London Collections: Men, filme oficial, Matt Lambert",
+   "url": "https://www.dazeddigital.com/fashion/article/16334/1/exclusive-lcm-presents-a-film-by-matt-lambert",
+   "src": "Dazed",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "matt lambert",
+    "lc:m",
+    "retrato"
+   ],
+   "sum": "Retratos sem roteiro de rapazes britânicos que fazem o papel de si mesmos e da sua relação com a roupa (Burberry, Hardy Amies, Martine Rose e outros), com intimidade de documentário.",
+   "onde": "",
+   "ts": 1797266103796,
+   "img": "https://images-prod.dazeddigital.com/1200/0-0-1362-908/azure/dazed-prod/1030/7/1037424.jpg"
+  },
+  {
+   "id": "garimpo-gucci-forma-della-bellezza-1214",
+   "title": "Gucci x Vanity Fair, La Forma Della Bellezza, Stella Asia Consonni",
+   "url": "https://www.onepointfour.co/entries/stella-asia-consonni-gucci-x-vanity-fair-la-forma-della-bellezza",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "stella asia consonni",
+    "gucci",
+    "cor contra cinza"
+   ],
+   "sum": "Denise, uma jovem poeta vestida de cor, atravessa um mundo apagado e cinzento; o filme é uma ode à bolsa Diana da Gucci, escrita e dirigida por Consonni.",
+   "onde": "",
+   "ts": 1797266103795,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2022/11/888a5b53-4d08-ed11-aba9-063d7060e829-scaled-1.jpg"
+  },
+  {
+   "id": "garimpo-hermes-della-cavalleria-1214",
+   "title": "Hermès, Della Cavalleria, Charlotte Wales",
+   "url": "https://onepointfour.co/entries/charlotte-wales-hermes-della-cavalleria",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "charlotte wales",
+    "hermès",
+    "conto de fadas"
+   ],
+   "sum": "Teaser de 90 segundos em registro de épico histórico: uma heroína guerreira (Christa Théret), uma rainha má, um príncipe e uma floresta cheia de perigos em volta de uma bolsa.",
+   "onde": "",
+   "ts": 1797266103794,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2022/11/c6a7287c-3e3f-ed11-aba9-063d7060e829-scaled-1.jpg"
+  },
+  {
+   "id": "garimpo-kenzo-voice-generation-1214",
+   "title": "Kenzo, The Voice of This Generation, Jonas Lindstroem",
+   "url": "https://itsnicethat.com/news/jonas-lindstroem-kenzo-190516",
+   "src": "It's Nice That",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "jonas lindstroem",
+    "kenzo",
+    "câmera fixa"
+   ],
+   "sum": "Série de vinhetas silenciosas com a câmera travada no retrato, como fotografias que respiram: alguém de camisa branca boia de olhos fechados numa piscina azul com raias escuras.",
+   "onde": "",
+   "ts": 1797266103793
+  },
+  {
+   "id": "garimpo-hermes-beaute-ah25-1214",
+   "title": "Hermès, Beauté AH25, rubberband.",
+   "url": "https://www.onepointfour.co/entries/rubberband-hermes-beaute-ah25/",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "rubberband.",
+    "hermès",
+    "concreto"
+   ],
+   "sum": "Três mulheres circulam por uma garagem brutalista de concreto em vários níveis enquanto dois batons Hermès correm pelas bordas como carros, com som de Fórmula 1 ecoando no concreto até caírem.",
+   "onde": "",
+   "ts": 1797266103792,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2026/03/c39cc996-6c04-4ce2-b433-980b25679867-1.jpg"
+  },
+  {
+   "id": "garimpo-halsey-graveyard-1214",
+   "title": "Halsey, Graveyard, Anton Tammi",
+   "url": "https://www.promonews.tv/videos/2019/11/06/halsey-graveyard-anton-tammi/61747",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anton tammi",
+    "halsey",
+    "parque noturno"
+   ],
+   "sum": "Halsey desenha uma garota com caneta vermelha num quarto, o desenho ganha corpo e as duas atravessam um parque de diversões à meia-noite cheio de luzes até um túnel de aquário onde a outra se desfaz em estrelas vermelhas.",
+   "onde": "",
+   "ts": 1797266103791,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Halsey%20%27Graveyard%27%20by%20Anton%20Tammi.jpg?itok=5y0kcfSS"
+  },
+  {
+   "id": "garimpo-mercedes-blowfish-1214",
+   "title": "Mercedes-Benz, Blowfish, Pantera",
+   "url": "https://shots.net/news/view/something-fishy-for-mercedes",
+   "src": "Shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "pantera",
+    "mercedes-benz",
+    "fábula"
+   ],
+   "sum": "Um menino encontra um aquário enorme e tenta pescar um peixinho laranja; os baiacus em volta incham para protegê-lo, metáfora em 90 segundos para a segurança do banco traseiro do Classe S.",
+   "onde": "",
+   "ts": 1797266103790,
+   "img": "https://images.slatecdn.net/salcQ1TnvAAwJ9q9HN-PBPx5Y_l8leayW9r6pR84_j4/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11cy13ZXN0LTEuYW1hem9uYXdzLmNvbS9tZWRpYS11cy13ZXN0c2xhdGVhcHBjb20vc2hvdHNtYWcvcHJvZHVjdGlvbi9uZXdzLzE2MDEwMjMxODYzMDEvYmxvd2Zpc2guanBn?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-gambino-3005-1214",
+   "title": "Childish Gambino, 3005, Hiro Murai",
+   "url": "https://www.promonews.tv/videos/2013/12/09/childish-gambino-3005-hiro-murai/23250",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "hiro murai",
+    "childish gambino",
+    "roda-gigante"
+   ],
+   "sum": "Gambino canta numa cabine de roda-gigante de um parque à noite ao lado do seu urso de pelúcia, que vai apanhando ao longo do clipe e no fim continua sentado no banco.",
+   "onde": "",
+   "ts": 1797266103789,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Childish%20Gambino%20%273005%27%20by%20Hiro%20Murai.jpg?itok=xyC7-HRu"
+  },
+  {
+   "id": "garimpo-park-exarchou-1214",
+   "title": "Park, Sofia Exarchou (fotografia de Monika Lenczewska)",
+   "url": "https://mubi.com/en/us/films/park-2016",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Monika Lenczewska",
+    "Sofia Exarchou",
+    "Atenas"
+   ],
+   "sum": "Adolescentes ocupando a vila olímpica abandonada de Atenas, em tons de terra, câmera que circula o grupo de corpos e praias de fim de temporada sob luz cinza.",
+   "onde": "MUBI",
+   "ts": 1797265403420,
+   "img": "https://images.mubicdn.net/images/film/158986/cache-170452-1745493257/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-les-revenants-abertura-1214",
+   "title": "Les Revenants, abertura, Emmanuel Ducruet",
+   "url": "https://www.artofthetitle.com/title/les-revenants/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Emmanuel Ducruet",
+    "Mogwai",
+    "melancolia"
+   ],
+   "sum": "Vinhetas em cor apagada num vale de montanha com represa: menino sozinho na estrada ao lado de flores mortas, menina sem reflexo na poça, silhueta num túnel onde as luzes se apagam, tudo no tempo da música do Mogwai.",
+   "onde": "",
+   "ts": 1797265403419,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/h2/vn/uc/z0/lr_t.jpg?k=5875b467ce"
+  },
+  {
+   "id": "garimpo-glas-haanstra-1214",
+   "title": "Glas, Bert Haanstra",
+   "url": "https://shortoftheweek.com/2016/04/07/glas",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Bert Haanstra",
+    "vidro soprado",
+    "jazz",
+    "trabalho manual"
+   ],
+   "sum": "Sopradores de vidro de uma fábrica holandesa contra a linha mecânica, sem diálogo, montados no ritmo de um jazz solto; Oscar de documentário curto.",
+   "onde": "",
+   "ts": 1797265403418,
+   "img": "https://static.shortoftheweek.com/wp-content/uploads/2016/04/Glas-Bert-Haanstra.jpg"
+  },
+  {
+   "id": "garimpo-pedagio-markowicz-1214",
+   "title": "Pedágio, Carolina Markowicz",
+   "url": "https://mubi.com/films/372156",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Carolina Markowicz",
+    "Maeve Jinkings",
+    "cidade industrial"
+   ],
+   "sum": "Cobradora de pedágio numa cidade industrial entre São Paulo e o litoral, cenário frio e sem vida contra as cores saturadas dos vídeos do filho, fotografia de Luis Armando Arteaga.",
+   "onde": "MUBI",
+   "ts": 1797265403417,
+   "img": "https://images.mubicdn.net/images/film/372156/cache-858508-1745501014/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-voguing-with-beethoven-1214",
+   "title": "Voguing with Beethoven, Emilie Norenberg",
+   "url": "https://directorsnotes.com/2021/01/14/emilie-norenberg-voguing-with-beethoven/",
+   "src": "Directors Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Emilie Norenberg",
+    "Orquestra de Câmara Norueguesa",
+    "16mm",
+    "dança"
+   ],
+   "sum": "Dançarinos de voguing sobre um Beethoven rápido, em 16mm, com a orquestra em cena num dia e, no outro, campo aberto, calçadas e estacionamentos.",
+   "onde": "NOWNESS",
+   "ts": 1797265403416
+  },
+  {
+   "id": "garimpo-nanny-rina-yang-1214",
+   "title": "Nanny, Nikyatu Jusu (fotografia de Rina Yang)",
+   "url": "https://tv.apple.com/movie/umc.cmc.7al39h8k45k1chez3u1u4i5mk",
+   "src": "Apple TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Rina Yang",
+    "Nikyatu Jusu",
+    "água"
+   ],
+   "sum": "Babá senegalesa em Nova York entre dois mundos de luz: o apartamento dos patrões em anamórfica e LED frio, a casa dela em tungstênio quente, e a água invadindo tudo em zoom longo.",
+   "onde": "Apple TV, Prime Video",
+   "ts": 1797265403415,
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/8kFCvhmgRAm1TtIHfiJZ9w/1200x675.jpg"
+  },
+  {
+   "id": "garimpo-his-house-1214",
+   "title": "His House, Remi Weekes",
+   "url": "https://media.netflix.com/en/only-on-netflix/81231197",
+   "src": "Netflix",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Remi Weekes",
+    "Tell No One",
+    "deslocamento"
+   ],
+   "sum": "Casal de refugiados do Sudão do Sul numa casa popular de uma cidade inglesa, onde o terror mora nas paredes e na memória da travessia; estreia em longa de metade da dupla Tell No One.",
+   "onde": "Netflix",
+   "ts": 1797265403414,
+   "img": "https://dnm.nflximg.net/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSA3Rp4v7h0EZDJFUq9DQAe6xogK832ghkjlgqw82qp4XV-oV8htbs0-eqrH2a3B9fekFEExQ1VCnYK48Wpcm63sNBUZPj8QVfgD.jpg?r=61f"
+  },
+  {
+   "id": "garimpo-metamorphosis-titian-1214",
+   "title": "National Gallery, Metamorphosis (Titian 2012), Tell No One",
+   "url": "https://motionographer.com/2012/07/13/metamorphosis-by-tell-no-one/",
+   "src": "Motionographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Tell No One",
+    "Ticiano",
+    "Anna Friel",
+    "pintura"
+   ],
+   "sum": "Diana e Actéon recontados sem palavras numa casa de campo inglesa: sala de jantar, quarto de papel florido sob abajures quentes, banheira na névoa e chão de floresta escuro, com Anna Friel e um homem de chifres.",
+   "onde": "",
+   "ts": 1797265403413
+  },
+  {
+   "id": "garimpo-sotetsu-train-of-memories-1214",
+   "title": "Sotetsu, A Train of Memories, Show Yanagisawa",
+   "url": "https://lbbonline.com/work/92564",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Show Yanagisawa",
+    "Sotetsu",
+    "plano único"
+   ],
+   "sum": "Doze anos de um pai e uma filha no mesmo trem, num plano único dentro do vagão, com cerca de 50 atores trocando de idade no balanço do trem até ela seguir sozinha para Tóquio.",
+   "onde": "",
+   "ts": 1797265403412,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/work_audio_thumbnail/Work_A-Train-Of-Memories_LBB_620x360.png"
+  },
+  {
+   "id": "garimpo-m83-wait-1214",
+   "title": "M83, Wait, Fleur & Manu (Fleur Fortuné)",
+   "url": "https://vimeo.com/55030013",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Fleur Fortuné",
+    "M83",
+    "ficção científica"
+   ],
+   "sum": "Capítulo final da trilogia que a dupla fez para o disco Hurry Up, We're Dreaming, ficção científica sem diálogo que acompanha a canção lenta até o fim.",
+   "onde": "",
+   "ts": 1797265403411,
+   "img": "https://i.vimeocdn.com/video/380770456-515da06762024fa3a0f9d62ee12814a374f164e50addb6ba4105de650044dde1-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-vox-lux-abertura-1214",
+   "title": "Vox Lux, abertura e créditos, Brady Corbet (títulos de Chris Taylor)",
+   "url": "https://www.artofthetitle.com/title/vox-lux/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Brady Corbet",
+    "Lol Crawley",
+    "35mm"
+   ],
+   "sum": "Créditos subindo em letra pequena sobre uma ambulância que leva uma menina ferida pela paisagem de inverno de Staten Island, em 35mm Kodak e janela 1.66.",
+   "onde": "",
+   "ts": 1797264535348,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/0b/2o/ik/2e/vl_t.jpg?k=6ebf30fcea"
+  },
+  {
+   "id": "garimpo-toni-morrison-abertura-1214",
+   "title": "Toni Morrison: The Pieces I Am, abertura, Mickalene Thomas e Perpetual Motion Graphics",
+   "url": "https://www.artofthetitle.com/title/toni-morrison-the-pieces-i-am/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Mickalene Thomas",
+    "colagem",
+    "mãos"
+   ],
+   "sum": "Mãos montam cacos de fotografias e papéis estampados, peça sobre peça, até formar um retrato de Toni Morrison.",
+   "onde": "",
+   "ts": 1797264535347,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/kj/oe/6v/r9/tm_tpia_t.jpg?k=d07b3cf85f"
+  },
+  {
+   "id": "garimpo-i-dreamt-of-loewe-1214",
+   "title": "Loewe, I Dreamt of Loewe, Luca Guadagnino e Jonathan Anderson",
+   "url": "https://wallpaper.com/fashion-beauty/loewe-luca-guadagnino-short-film",
+   "src": "Wallpaper*",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Luca Guadagnino",
+    "Loewe",
+    "Franz West"
+   ],
+   "sum": "Um modelo adormece num sofá da galeria David Zwirner em Nova York, entre as esculturas de Franz West, e acorda num transe em que os outros vestem a coleção.",
+   "onde": "",
+   "ts": 1797264535346,
+   "img": "https://cdn.mos.cms.futurecdn.net/MwZF9fh3Vwd3vMTrs8j6yT-1540-80.jpg"
+  },
+  {
+   "id": "garimpo-jil-sander-the-lake-restaurant-1214",
+   "title": "Jil Sander, The Lake e Restaurant, Wim Wenders",
+   "url": "https://shots.net/news/view/95523-jil-sander-the-lake-restaurant",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Wim Wenders",
+    "Franz Lustig",
+    "Jil Sander"
+   ],
+   "sum": "Dois episódios rodados em Berlim e arredores com fotografia de Franz Lustig: cenas levemente fora do lugar que Wenders corta antes de se explicarem.",
+   "onde": "",
+   "ts": 1797264535345,
+   "img": "https://images.slatecdn.net/DM5cy-MtDVKDr3i_vTkj2LIl2cdrfQpMLR3-SOKUgXo/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9tZWRp/YS91cGxvYWRzL3Rl/bXBfd2ltd2VuZGVy/c18xODA0LnBuZw?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-myriam-de-lafforest-1214",
+   "title": "Myriam de Lafforest, Gasser Brothers",
+   "url": "https://directorslibrary.com/2024/latest/shorts/creative-shorts/myriam-de-lafforest/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Gasser Brothers",
+    "16mm",
+    "cerâmica"
+   ],
+   "sum": "Uma ceramista modela argila no pequeno ateliê no interior da Catalunha, filmada em 16mm por Nauzet Gaspar.",
+   "onde": "",
+   "ts": 1797264535344,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/11/Myriam-de-Lafforest-2.png"
+  },
+  {
+   "id": "garimpo-salam-give-up-the-ghost-1214",
+   "title": "Salam (Give Up The Ghost), Zain Duraie",
+   "url": "https://shortoftheweek.com/2020/06/25/salam",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Zain Duraie",
+    "Jordânia",
+    "câmera na mão"
+   ],
+   "sum": "Câmera na mão colada no rosto de Salam em close quase o filme todo, na Jordânia, sem nunca mostrar os pais dela.",
+   "onde": "",
+   "ts": 1797264535343,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2020/06/Give-Up-The-Ghost_FilmStills_02_300dpi.jpg"
+  },
+  {
+   "id": "garimpo-red-sea-makes-me-wanna-cry-1214",
+   "title": "The Red Sea Makes Me Wanna Cry, Faris Alrjoob",
+   "url": "https://www.shortoftheweek.com/2025/11/12/the-red-sea-makes-me-wanna-cry",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Faris Alrjoob",
+    "16mm",
+    "deslocamento"
+   ],
+   "sum": "Uma mulher de luto vaga por bares, hotéis e escritórios vazios de uma cidade portuária no Mar Vermelho, em 16mm com sol de deserto e silêncio.",
+   "onde": "",
+   "ts": 1797264535342,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2025/11/The-Red-Sea-Makes-Me-Wanna-Cry-01.jpg"
+  },
+  {
+   "id": "garimpo-el-guincho-bombay-1214",
+   "title": "El Guincho, Bombay, CANADA (Nicolás Méndez)",
+   "url": "https://www.nowness.com/picks/nowness-picks-nicolas-mendez-canada-el-guincho",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "CANADA",
+    "El Guincho",
+    "retrô"
+   ],
+   "sum": "Clipe de 2010 com cara de filme dos anos 70, montado como trailer de um longa inexistente com o mesmo nome e cheio de caos (contém nudez).",
+   "onde": "",
+   "ts": 1797264535341,
+   "img": "https://www.nowness.com/media/flil1bah/nowness-picks-nicolas-mendez-canada-el-guincho.png"
+  },
+  {
+   "id": "garimpo-nyt-your-world-to-understand-1214",
+   "title": "The New York Times, It's Your World to Understand, Camille Summers-Valli",
+   "url": "https://shots.net/news/view/camille-summers-valli-takes-her-times",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Camille Summers-Valli",
+    "Alexis Zabe",
+    "NYT"
+   ],
+   "sum": "A câmera se coloca por dentro das atividades do dia a dia que o jornal acompanha, com fotografia de Alexis Zabe e narração em voz baixa.",
+   "onde": "",
+   "ts": 1797264535340,
+   "img": "https://images.slatecdn.net/Zz4vGGfuF0PW_FSFtWyzvR9lc4ClFf83jdkJKgn3cDw/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy80NDJlNTgwZi1k/ZmYxLTQ1N2YtYjkx/YS1kMmRmNzgyNzE5/ZjcvaXQtcy15b3Vy/LXdvcmxkLXRvLXVu/ZGVyc3RhbmQuanBl/Zw?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-wsl-chaos-theory-1214",
+   "title": "World Surf League, Chaos Theory, Dan DiFelice",
+   "url": "https://directorslibrary.com/2016/latest/campaigns/chaos-theory-world-surf-league/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Dan DiFelice",
+    "Khalid Mohtaseb",
+    "surfe"
+   ],
+   "sum": "Fanning, Slater e Lakey Peterson se preparando e voando sobre as ondas do circuito de 2015, montados sobre a ideia do efeito borboleta, com fotografia de Khalid Mohtaseb.",
+   "onde": "",
+   "ts": 1797264535339,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2017-04-27-at-15.48.57.jpg"
+  },
+  {
+   "id": "garimpo-stadium-fill-the-stadium-1214",
+   "title": "Stadium, Fill The Stadium (Dir. cut), Philippe Tempelman",
+   "url": "https://vimeo.com/230813636",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Philippe Tempelman",
+    "Khalid Mohtaseb",
+    "treino"
+   ],
+   "sum": "Atletas suecas em rotina dura de treino, inclusive debaixo d'água, filmadas por Khalid Mohtaseb sobre o áudio de um debate de 2017 no Parlamento Europeu sobre igualdade salarial.",
+   "onde": "",
+   "ts": 1797264535338,
+   "img": "https://i.vimeocdn.com/video/651565440-6ec7e3a61b0cd87946705dc6ec48e3f8457e7232ba6344dbb11dcd98be2ab9a3-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-telenor-missed-calls-1214",
+   "title": "Telenor, Missed Calls, Natanael Ericsson",
+   "url": "https://shots.net/news/view/telenor-puts-an-end-to-missed-missed-calls",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Natanael Ericsson",
+    "Telenor",
+    "luto"
+   ],
+   "sum": "Um filho guarda o recado de voz em que a mãe morta pede leite, e o filme mostra essa mãe ao longo da vida, com fotografia de Niklas Johansson.",
+   "onde": "",
+   "ts": 1797264535337,
+   "img": "https://images.slatecdn.net/jXm0yuKi7L8F6sh5SSwjj2hatAuGFiD44SJzCcdjmv8/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy85ZWQwNWQwNS1m/MTYxLTQ4ZTUtYjlh/ZC01NzFiNTU2ZTU3/NGIvbWlzc2VkLWNh/bGxzLmpwZWc?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "form-space-chaos-shaaban-2026-12-14",
+   "title": "Form, Space and Chaos, Karim Shaaban",
+   "url": "https://vimeo.com/485368275",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "documentário",
+    "arquitetura",
+    "paisagem"
+   ],
+   "sum": "Curta documental de Karim Shaaban, fotografia de Fawzi Darwish: o Cairo sob uma chuva forte, bairro por bairro, enquanto a voz do pintor Salah Taher fala da cidade pelo rádio. Serve de referência de retrato de cidade: chuva como textura e como tema, e a voz em off de rádio costurando imagens soltas.",
+   "onde": "Vimeo: https://vimeo.com/485368275",
+   "ts": 1797263829737,
+   "img": "https://i.vimeocdn.com/video/1005152658-89757f76375c393e2fda4150b5f1d0167b5c76613b91162d26ce19c794aa7998-d?f=webp&region=us"
+  },
+  {
+   "id": "berry-pickers-skonare-2026-12-14",
+   "title": "Berry Pickers, Agnes Skonare Karlsson",
+   "url": "https://vimeo.com/865378384",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "curta",
+    "trabalho manual",
+    "paisagem",
+    "ficção"
+   ],
+   "sum": "Curta sueco de Agnes Skonare Karlsson, fotografia de Malin LQ: um trabalhador tailandês procura mirtilos numa floresta da Suécia num verão quente para pagar a volta para casa, enquanto a relação com o irmão mais velho se desgasta. Referência de paisagem e trabalho manual filmados com luz natural, deslocamento contado pelo corpo e pela floresta, não pelo diálogo.",
+   "onde": "Vimeo: https://vimeo.com/865378384",
+   "ts": 1797263829736,
+   "img": "https://i.vimeocdn.com/video/1726227795-d0c64ab8540044e5285a0f04338cfc9d5c9bc1d49187e56f530300927af61c15-d?f=webp&region=us"
+  },
+  {
+   "id": "sunnan-echoes-in-time-knapp-2026-12-14",
+   "title": "Sunnan, Echoes in Time, Nicolina Knapp",
+   "url": "https://atwoodmagazine.com/sunnan-spaghetti-soul-echoes-in-time-album-interview-music-video-premiere/",
+   "src": "Atwood Magazine",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "clipe",
+    "melancolia",
+    "noite",
+    "memória"
+   ],
+   "sum": "Clipe novo da sueca Nicolina Knapp para Sunnan, lançado em 10/12: a noite de um rapaz contada de trás para frente, do amanhecer em que ele está caído na chuva até o primeiro olhar numa festa. Serve como referência de estrutura: uma regra formal única (o tempo invertido) que transforma um gesto pequeno no peso da história.",
+   "onde": "YouTube: https://www.youtube.com/watch?v=rOwnUB9DIfM",
+   "ts": 1797263829735,
+   "img": "https://atwoodmagazine.com/wp-content/uploads/2026/12/Sunnan-SS2a.jpeg"
+  },
   {
    "id": "crawford-shop-class-as-soulcraft-2026-12-13",
    "title": "Shop Class as Soulcraft, Matthew B. Crawford",
