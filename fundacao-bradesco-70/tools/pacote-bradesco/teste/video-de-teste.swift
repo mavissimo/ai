@@ -1,4 +1,4 @@
-// Gera modelo/videos/teste.mp4: 10 s, 1280×720, H.264 + AAC, com o índice no início (faststart). swift video-de-teste.swift saida.mp4
+// Gera teste/teste.mp4 (só para os nossos testes; não vai no pacote): 10 s, 1280×720, H.264 + AAC, com o índice no início (faststart). swift video-de-teste.swift saida.mp4
 import AVFoundation
 import AppKit
 let out = URL(fileURLWithPath: CommandLine.arguments[1]); try? FileManager.default.removeItem(at: out)

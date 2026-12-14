@@ -40,7 +40,7 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <li>São duas páginas: o <b>mapa dos filmes</b> (pública) e o <b>controle dos filmes</b> (interna), onde se envia o vídeo de cada filme e se decide o que está no site.</li>
 <li>É um site estático: HTML, CSS, JavaScript, imagens e fontes. Não há banco de dados, etapa de compilação nem dependência para instalar. Para o upload, usa a gravação que o próprio servidor já oferece (WebDAV).</li>
 <li>Não se conecta a nenhum serviço de fora. Os vídeos ficam no próprio servidor.</li>
-<li>O pacote chega sem os filmes: todos aparecem como “Em breve” até serem publicados pelo controle.</li>
+<li>O pacote não traz nenhum vídeo: os filmes aparecem como “Em breve” até serem publicados pelo controle.</li>
 </ul>
 
 <h2 id="pacote">2. O que vem no pacote</h2>
@@ -53,7 +53,7 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <tr><td><code>site/assets/</code></td><td>Imagens e fontes (Sen e Literata, com licença aberta OFL, incluída).</td></tr>
 <tr><td><code>site/controle/</code></td><td>A página de controle. <b>Precisa de login</b> (item 5).</td></tr>
 <tr><td><code>site/dados/videos.json</code></td><td>Diz qual vídeo toca em cada filme e quais estão no site. É o único arquivo que muda no dia a dia.</td></tr>
-<tr><td><code>site/videos/</code></td><td>A pasta dos vídeos. Traz só <code>teste.mp4</code>, de 10 segundos, para testar a instalação.</td></tr>
+<tr><td><code>site/videos/</code></td><td>A pasta dos vídeos. Vai vazia.</td></tr>
 </table>
 
 <h2 id="requisitos">3. O que o servidor precisa ter</h2>
@@ -223,7 +223,7 @@ __LISTA__
 <p>Para vídeos em outro domínio, acrescente <code>https://esse-dominio</code> em <code>media-src</code>. O <code>blob:</code> permite conferir o vídeo no computador antes do upload. O <code>'unsafe-inline'</code> vale só para estilos (posições e cores do mapa); nenhum script é embutido nas páginas.</p>
 
 <h2 id="testes">10. Testes</h2>
-<p>O pacote traz um vídeo curto para testar o caminho inteiro antes da chegada dos filmes.</p>
+<p>Para testar a parte de vídeo, use qualquer arquivo <code>.mp4</code> curto, em H.264.</p>
 <h3>Instalação</h3>
 <ul class="testes">
 <li>O endereço abre com o selo dos 70 anos e chega à folha de rosto, com o botão “Explorar o mapa”.</li>
@@ -234,7 +234,7 @@ __LISTA__
 </ul>
 <h3>Vídeo</h3>
 <ul class="testes">
-<li>No controle, na linha Trailer, clique em Upload e escolha <code>teste.mp4</code> (está em <code>site/videos/</code>, no pacote). Aparece “Arquivo encontrado”.</li>
+<li>No controle, na linha Trailer, clique em Upload e escolha o arquivo de teste. Aparece “Arquivo encontrado”.</li>
 <li>“Testar” toca o vídeo, com som. Avançar e voltar na barra funciona.</li>
 <li>Ligue a chave do Trailer e publique. Aparece “Está no site”.</li>
 <li>No mapa, o botão Trailer toca o vídeo de teste, também no celular.</li>
@@ -242,8 +242,8 @@ __LISTA__
 <li>Faça o upload de um arquivo grande, de 1 GB ou mais, para conferir os limites do servidor, do proxy e do firewall.</li>
 </ul>
 <h3>Conferência técnica</h3>
-<p>A primeira resposta deve ser <code>206</code>; a segunda deve trazer <code>no-cache</code>; a terceira e a quarta, <code>401</code>, <code>403</code> ou um desvio para o login; a quinta, um erro (<code>401</code>, <code>403</code> ou <code>405</code>): ninguém grava pelo endereço público.</p>
-<pre><code>curl -sI -H "Range: bytes=0-99" https://seu-endereco/videos/teste.mp4
+<p>Faça depois do primeiro upload do Trailer. A primeira resposta deve ser <code>206</code>; a segunda deve trazer <code>no-cache</code>; a terceira e a quarta, <code>401</code>, <code>403</code> ou um desvio para o login; a quinta, um erro (<code>401</code>, <code>403</code> ou <code>405</code>): ninguém grava pelo endereço público.</p>
+<pre><code>curl -sI -H "Range: bytes=0-99" https://seu-endereco/videos/trailer.mp4
 curl -sI https://seu-endereco/dados/videos.json
 curl -sI https://seu-endereco/controle/
 curl -si -X PUT --data x https://seu-endereco/controle/gravar/videos/x.mp4
@@ -254,7 +254,7 @@ curl -si -X PUT --data x https://seu-endereco/videos/x.mp4</code></pre>
 <li>Publique os filmes pelo controle.</li>
 <li>Em <code>index.html</code>, apague a linha <code>&lt;meta name="robots" …&gt;</code>, que hoje pede aos buscadores para não mostrar o site. Mantenha a linha em <code>controle/index.html</code>.</li>
 <li>Em <code>index.html</code>, troque <code>assets/og.png</code> pelo endereço completo da imagem (<code>https://…/assets/og.png</code>). É a prévia que aparece ao compartilhar o link.</li>
-<li>Apague <code>videos/teste.mp4</code>.</li>
+<li>Apague da pasta <code>videos/</code> os arquivos usados nos testes.</li>
 </ol>
 
 <h2 id="problemas">12. Se algo der errado</h2>
@@ -276,7 +276,7 @@ curl -si -X PUT --data x https://seu-endereco/videos/x.mp4</code></pre>
 <h2 id="aberto">13. Conteúdo em aberto</h2>
 <p>Nada disto impede a instalação ou os testes.</p>
 <ul>
-<li><b>Filmes finais:</b> serão enviados pela Têmpora studio.</li>
+<li><b>Filmes:</b> não fazem parte deste pacote.</li>
 __ABERTO__
 </ul>
 <p>Dúvidas durante a instalação: fale com a Têmpora studio, pela pessoa que enviou este pacote.</p>

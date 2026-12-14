@@ -1,2 +1,1 @@
 Os arquivos dos filmes ficam nesta pasta, com os nomes da lista do LEIA-ME (ex.: documentario.mp4).
-teste.mp4 serve só para o teste da instalação; pode ser apagado depois.
