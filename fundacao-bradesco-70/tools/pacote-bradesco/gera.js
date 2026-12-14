@@ -12,6 +12,6 @@ const semBio = F.filter((f) => !f.bio), semEnd = E.filter((e) => !e.endereco), c
 if (semBio.length) aberto.push(`<li><b>Minibiografias</b> de ${semBio.length === F.length ? `todos os ${F.length}` : semBio.length} fotógrafos. Enquanto estiverem vazias em <code>data.js</code>, a seção “Sobre” não aparece.</li>`);
 if (semEnd.length) aberto.push(`<li><b>Endereço que falta:</b> ${nomes(semEnd)}. No site, a linha do endereço não aparece.</li>`);
 if (conf.length) aberto.push(`<li><b>Endereços para a Fundação conferir:</b> ${nomes(conf)}.</li>`);
-const troca = { __VERSAO__: versao, __TOTAL__: filmes.length, __LISTA__: filmes.map(([f, n]) => `<tr><td>${n}</td><td><code>${f.id}.mp4</code></td></tr>`).join("\n"), __ABERTO__: aberto.join("\n"), __HTACCESS__: h(le("htaccess.txt")), __CSP__: h(le("csp.txt")), __APACHE__: h(le("apache-gravacao.txt")), __NGINX__: h(le("nginx.txt")) };
+const troca = { __VERSAO__: versao, __TOTAL__: filmes.length, __LISTA__: filmes.map(([f, n]) => `<tr><td>${n}</td><td><code>${f.id}.mp4</code></td></tr>`).join("\n"), __ABERTO__: aberto.join("\n"), __HTACCESS__: h(le("htaccess.txt")), __CSP__: h(le("csp.txt")), __APACHE__: h(le("apache-gravacao.txt")), __NGINX__: h(le("nginx-filmes-70-anos.conf")) };
 fs.writeFileSync(path.join(pac, "LEIA-ME.html"), le("LEIA-ME.modelo.html").replace(/__[A-Z]+__/g, (k) => { if (!(k in troca)) throw new Error(k); return troca[k]; }));
 console.log(filmes.length, "filmes;", aberto.length, "itens em aberto");

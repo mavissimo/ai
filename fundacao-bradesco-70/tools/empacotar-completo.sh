@@ -12,6 +12,7 @@ for f in index.html app.js styles.css player.css player.js data.js brasil-path.j
 cp -R "$ORIG/assets" "$TMP/site/assets"
 cp -R "$P/modelo/." "$TMP/site/"
 mkdir -p "$TMP/site/dados"
+mkdir "$TMP/servidor"; cp "$P/nginx-filmes-70-anos.conf" "$P/conferir-instalacao.sh" "$TMP/servidor/"
 python3 -I "$P/adapta.py" "$TMP/site" "$DATA"
 node "$P/gera.js" "$TMP" "$(date +%d/%m/%Y)"
 for f in "$TMP"/site/*.js "$TMP"/site/controle/*.js; do node --check "$f"; done

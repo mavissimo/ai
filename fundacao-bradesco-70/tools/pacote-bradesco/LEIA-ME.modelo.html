@@ -47,6 +47,7 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <table>
 <tr><th>Caminho</th><th>O que é</th></tr>
 <tr><td><code>LEIA-ME.html</code></td><td>Este documento. Não precisa ir para o servidor.</td></tr>
+<tr><td><code>servidor/</code></td><td>A configuração pronta para Nginx e o script que confere a instalação (item 5). Não vai para a pasta pública.</td></tr>
 <tr><td><code>site/</code></td><td>Tudo o que vai para o servidor.</td></tr>
 <tr><td><code>site/index.html</code></td><td>O mapa dos filmes, com <code>app.js</code>, <code>filmes.js</code>, <code>player.js</code>, <code>brasil-path.js</code>, <code>styles.css</code> e <code>player.css</code>.</td></tr>
 <tr><td><code>site/data.js</code></td><td>Os textos: escolas, endereços, fotógrafos e créditos.</td></tr>
@@ -82,7 +83,7 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <p>Arquivo <code>.htaccess</code> na raiz do site, com o módulo <code>headers</code> ativo:</p>
 <pre><code>__HTACCESS__</code></pre>
 <h3>Exemplo para Nginx</h3>
-<p>O bloco completo, com o site, o login e a gravação, está no item 5.</p>
+<p>O bloco completo, com o site, o login e a gravação, está no <a href="#nginx">item 5</a>, com o passo a passo.</p>
 <h3>Exemplo para IIS</h3>
 <p>Referência para a equipe adaptar. Arquivo <code>web.config</code> na raiz do site.</p>
 <pre><code>&lt;configuration&gt;
@@ -121,16 +122,37 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 <li>Para usar outro caminho, mude <code>gravarEm</code> em <code>controle/config.js</code>.</li>
 </ul>
 <p><b>Sem essa liberação, o site funciona do mesmo jeito.</b> O upload fica desligado: a equipe copia os vídeos para a pasta <code>videos/</code>, e o botão Publicar baixa o <code>videos.json</code>, que entra na pasta <code>dados/</code> no lugar do atual. A página percebe sozinha qual é o caso.</p>
-<h3>Nginx na frente, IIS atrás</h3>
-<p>O site é feito só de arquivos: o caminho mais simples é deixá-lo <b>inteiro no Nginx</b>, sem passar pelo IIS. Referência para a equipe adaptar:</p>
+<h3 id="nginx">Nginx na frente, IIS atrás</h3>
+<p>O site é feito só de arquivos: o caminho mais simples é deixá-lo <b>inteiro no Nginx</b>, sem passar pelo IIS. A configuração vai pronta em <code>servidor/nginx-filmes-70-anos.conf</code> e foi testada com este pacote no Nginx 1.30, ao lado de um repasse para outro servidor. Em Linux, dentro da pasta do pacote, como administrador:</p>
+<ol>
+<li>Confira se o módulo de gravação está presente. O comando deve responder <code>http_dav_module</code>:
+<pre><code>nginx -V 2&gt;&amp;1 | grep -o http_dav_module</code></pre></li>
+<li>Copie o site e crie a pasta temporária dos envios:
+<pre><code>mkdir -p /var/www/filmes/temporario
+cp -R site /var/www/filmes/filmes-70-anos</code></pre></li>
+<li>Dê permissão de escrita só nas três pastas que recebem arquivos. O usuário do Nginx costuma ser <code>nginx</code> ou <code>www-data</code>:
+<pre><code>cd /var/www/filmes
+chown -R nginx filmes-70-anos/videos filmes-70-anos/dados temporario</code></pre></li>
+<li>Crie o usuário do controle. A senha é pedida na hora:
+<pre><code>printf 'equipe:%s\n' "$(openssl passwd -apr1)" &gt; /etc/nginx/filmes-70-anos.senhas
+chown root:nginx /etc/nginx/filmes-70-anos.senhas
+chmod 640 /etc/nginx/filmes-70-anos.senhas</code></pre></li>
+<li>Copie <code>nginx-filmes-70-anos.conf</code> para <code>/etc/nginx/filmes-70-anos.conf</code> e, dentro do <code>server { }</code> do site institucional (HTTPS), acrescente:
+<pre><code>include /etc/nginx/filmes-70-anos.conf;</code></pre></li>
+<li>Valide e recarregue, sem derrubar o site:
+<pre><code>nginx -t &amp;&amp; nginx -s reload</code></pre></li>
+<li>De volta à pasta do pacote, confira a instalação. O script só consulta, não muda nada no servidor:
+<pre><code>sh servidor/conferir-instalacao.sh https://seu-endereco/filmes-70-anos equipe</code></pre></li>
+</ol>
+<p>O conteúdo do arquivo:</p>
 <pre><code>__NGINX__</code></pre>
 <ul>
-<li><b>Módulo:</b> a gravação usa o <code>http_dav_module</code>. Confira com <code>nginx -V 2&gt;&amp;1 | grep -o http_dav_module</code>. Sem ele, retire o bloco <code>controle/gravar</code> inteiro: o site funciona, só o upload fica desligado.</li>
-<li><b>Login:</b> o exemplo usa usuário e senha do próprio Nginx. Para o login corporativo, troque as duas linhas <code>auth_basic</code> por <code>auth_request</code> ou pelo módulo que a equipe já usa.</li>
-<li><b>Permissão de escrita:</b> o usuário do Nginx precisa gravar em <code>videos/</code>, <code>dados/</code> e <code>temporario/</code>, e só nelas. Em servidores com SELinux, as três também precisam do contexto de escrita (<code>httpd_sys_rw_content_t</code>).</li>
+<li><b>Sem o <code>http_dav_module</code>:</b> retire do arquivo o bloco “upload e Publicar” inteiro. O site funciona, só o upload fica desligado.</li>
+<li><b>Login corporativo:</b> troque as duas linhas <code>auth_basic</code> por <code>auth_request</code> ou pelo módulo que a equipe já usa, e pule o passo 4.</li>
+<li><b>SELinux:</b> <code>videos/</code>, <code>dados/</code> e <code>temporario/</code> precisam do contexto de escrita (<code>httpd_sys_rw_content_t</code>); o resto do site, do de leitura (<code>httpd_sys_content_t</code>).</li>
 <li><b>Pasta temporária:</b> deixe no mesmo disco dos vídeos. O arquivo só aparece no site depois de chegar inteiro.</li>
 <li><b>Mais de um servidor Nginx:</b> <code>videos/</code> e <code>dados/</code> precisam ser uma pasta compartilhada entre eles. Senão, o vídeo enviado chega a um servidor só.</li>
-<li><b>Cabeçalhos de segurança:</b> se o site institucional já envia uma política CSP, use neste endereço a do item 9. Um <code>add_header</code> dentro de um bloco anula os herdados: repita nele os que a equipe exige.</li>
+<li><b>Firewall (WAF), proxy ou CDN na frente:</b> precisam deixar passar <code>PUT</code> de até 2 GB em <code>/filmes-70-anos/controle/gravar/</code>.</li>
 </ul>
 <p><b>Se o site precisar ficar no IIS</b>, siga a parte do IIS, abaixo. No Nginx, o repasse desse endereço precisa de <code>client_max_body_size 2g</code> e <code>proxy_request_buffering off</code>, além de deixar passar <code>PUT</code> e <code>HEAD</code>. Faça o login no Nginx ou com autenticação básica: a do Windows (NTLM) costuma falhar atrás de um proxy.</p>
 <h3>Apache</h3>
@@ -243,7 +265,7 @@ __LISTA__
 <li>Faça o upload de um arquivo grande, de 1 GB ou mais, para conferir os limites do servidor, do proxy e do firewall.</li>
 </ul>
 <h3>Conferência técnica</h3>
-<p>Faça depois do primeiro upload do Trailer. A primeira resposta deve ser <code>206</code>; a segunda deve trazer <code>no-cache</code>; a terceira e a quarta, <code>401</code>, <code>403</code> ou um desvio para o login; a quinta, um erro (<code>401</code>, <code>403</code> ou <code>405</code>): ninguém grava pelo endereço público.</p>
+<p>O script <code>servidor/conferir-instalacao.sh</code> faz estas conferências de uma vez e funciona com qualquer servidor (item 5). À mão, faça depois do primeiro upload do Trailer. A primeira resposta deve ser <code>206</code>; a segunda deve trazer <code>no-cache</code>; a terceira e a quarta, <code>401</code>, <code>403</code> ou um desvio para o login; a quinta, um erro (<code>401</code>, <code>403</code> ou <code>405</code>): ninguém grava pelo endereço público.</p>
 <pre><code>curl -sI -H "Range: bytes=0-99" https://seu-endereco/videos/trailer.mp4
 curl -sI https://seu-endereco/dados/videos.json
 curl -sI https://seu-endereco/controle/
