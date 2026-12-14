@@ -1,0 +1,8 @@
+AddType video/mp4 .mp4
+AddType application/json .json
+AddType font/woff2 .woff2
+AddType image/svg+xml .svg
+Options -Indexes
+<Files "videos.json">
+  Header set Cache-Control "no-cache"
+</Files>

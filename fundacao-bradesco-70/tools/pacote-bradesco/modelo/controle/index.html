@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Controle dos filmes · Fundação Bradesco 70 anos</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/selo-70-roxo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../player.css?v=__VERSAO__">
+  <link rel="stylesheet" href="controle.css?v=__VERSAO__">
+</head>
+<body>
+  <header class="topo">
+    <img class="selo" src="../assets/selo-70-roxo.svg" alt="Fundação Bradesco 70 anos">
+    <div>
+      <h1>Controle dos filmes</h1>
+      <p class="resumo" id="resumo" role="status">Carregando…</p>
+    </div>
+    <a class="bt" href="../" target="_blank" rel="noopener">Ver o site</a>
+  </header>
+
+  <p class="aviso" id="aviso" role="alert" hidden></p>
+
+  <div class="barra">
+    <input id="busca" type="search" placeholder="Buscar cidade, fotógrafo ou filme" aria-label="Buscar">
+    <div class="seg" role="group" aria-label="Mostrar">
+      <button type="button" data-filtro="" aria-pressed="true">Todos</button>
+      <button type="button" data-filtro="no" aria-pressed="false">No site</button>
+      <button type="button" data-filtro="breve" aria-pressed="false">Em breve</button>
+    </div>
+    <button class="bt" id="todos" type="button" hidden></button>
+  </div>
+
+  <main id="lista"></main>
+
+  <div class="publicar" id="publicar" hidden>
+    <span id="mudancas"></span>
+    <button type="button" class="desfaz" id="desfazer">Desfazer</button>
+    <button type="button" class="principal" id="bt-publicar">Publicar</button>
+  </div>
+
+  <dialog id="janela" aria-labelledby="j-titulo">
+    <h2 id="j-titulo"></h2>
+    <div id="j-corpo"></div>
+    <div class="j-pe" id="j-pe"></div>
+  </dialog>
+
+  <script src="../data.js?v=__VERSAO__"></script>
+  <script src="../player.js?v=__VERSAO__"></script>
+  <script src="config.js?v=__VERSAO__"></script>
+  <script src="controle.js?v=__VERSAO__"></script>
+</body>
+</html>

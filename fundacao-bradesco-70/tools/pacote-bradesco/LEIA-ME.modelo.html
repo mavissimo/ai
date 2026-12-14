@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LEIA-ME · Site dos filmes · Fundação Bradesco 70 anos</title>
+<style>
+@font-face { font-family: "Sen"; font-weight: 400; src: url("site/assets/fonts/sen-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Sen"; font-weight: 700; src: url("site/assets/fonts/sen-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Sen"; font-weight: 800; src: url("site/assets/fonts/sen-latin-800-normal.woff2") format("woff2"); }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 820px; padding: 48px 24px 96px; color: #2B2340; background: #fff; font: 400 16px/1.6 "Sen", system-ui, sans-serif; }
+h1, h2, h3 { color: #3E2475; line-height: 1.15; text-wrap: balance; }
+h1 { margin: 20px 0 8px; font-size: 38px; font-weight: 800; letter-spacing: -.02em; color: #613CAD; }
+h2 { margin: 52px 0 12px; padding-top: 22px; border-top: 1.5px solid #E6E0F0; font-size: 24px; font-weight: 800; }
+h3 { margin: 26px 0 6px; font-size: 17px; font-weight: 800; }
+p, li { text-wrap: pretty; } li { margin: 5px 0; } ol, ul { padding-left: 22px; }
+.selo { height: 92px; } .sub { margin: 0; color: #5D5670; }
+code { padding: 1px 6px; border-radius: 5px; background: #F5F2FA; font: 600 .88em ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+pre { padding: 14px 16px; border-radius: 10px; background: #F5F2FA; overflow: auto; font: 13px/1.55 ui-monospace, Menlo, Consolas, monospace; } pre code { padding: 0; background: none; font: inherit; overflow-wrap: normal; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { padding: 7px 10px 7px 0; text-align: left; vertical-align: top; border-bottom: 1px solid #E6E0F0; } th { color: #613CAD; }
+.sumario { columns: 2; margin: 28px 0 0; padding-left: 22px; } .sumario a, a { color: #613CAD; }
+.testes { list-style: none; padding: 0; } .testes li { position: relative; padding-left: 30px; } .testes li::before { content: ""; position: absolute; left: 0; top: 4px; width: 15px; height: 15px; border: 1.5px solid #613CAD; border-radius: 4px; }
+@media (max-width: 600px) { .sumario { columns: 1; } }
+@media print { body { padding: 0; font-size: 11pt; } h2 { break-after: avoid; } pre, tr { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<img class="selo" src="site/assets/selo-70-roxo.svg" alt="Fundação Bradesco 70 anos">
+<h1>Site dos filmes: instalação e uso</h1>
+<p class="sub">De geração em geração · Fundação Bradesco 70 anos<br>Pacote de __VERSAO__ · Produção: Têmpora studio</p>
+
+<ol class="sumario">
+<li><a href="#resumo">Em resumo</a></li><li><a href="#pacote">O que vem no pacote</a></li><li><a href="#requisitos">O que o servidor precisa ter</a></li><li><a href="#instalar">Instalar</a></li><li><a href="#acesso">Proteger a página de controle</a></li><li><a href="#videos">Colocar os vídeos</a></li><li><a href="#controle">Usar o controle dos filmes</a></li><li><a href="#direto">Publicar direto (opcional)</a></li><li><a href="#seguranca">Segurança e privacidade</a></li><li><a href="#testes">Testes</a></li><li><a href="#lancamento">Lançamento</a></li><li><a href="#problemas">Se algo der errado</a></li><li><a href="#aberto">Conteúdo em aberto</a></li>
+</ol>
+
+<h2 id="resumo">1. Em resumo</h2>
+<ul>
+<li>São duas páginas: o <b>mapa dos filmes</b> (pública) e o <b>controle dos filmes</b> (interna), onde se define qual vídeo toca em cada filme.</li>
+<li>É um site estático: HTML, CSS, JavaScript, imagens e fontes. Não há banco de dados, programa no servidor, etapa de compilação nem dependência para instalar.</li>
+<li>Não se conecta a nenhum serviço de fora. Os vídeos ficam no próprio servidor.</li>
+<li>O pacote chega sem os filmes: todos aparecem como “Em breve” até serem publicados pelo controle.</li>
+</ul>
+
+<h2 id="pacote">2. O que vem no pacote</h2>
+<table>
+<tr><th>Caminho</th><th>O que é</th></tr>
+<tr><td><code>LEIA-ME.html</code></td><td>Este documento. Não precisa ir para o servidor.</td></tr>
+<tr><td><code>site/</code></td><td>Tudo o que vai para o servidor.</td></tr>
+<tr><td><code>site/index.html</code></td><td>O mapa dos filmes, com <code>app.js</code>, <code>filmes.js</code>, <code>player.js</code>, <code>brasil-path.js</code>, <code>styles.css</code> e <code>player.css</code>.</td></tr>
+<tr><td><code>site/data.js</code></td><td>Os textos: escolas, endereços, fotógrafos e créditos.</td></tr>
+<tr><td><code>site/assets/</code></td><td>Imagens e fontes (Sen e Literata, com licença aberta OFL, incluída).</td></tr>
+<tr><td><code>site/controle/</code></td><td>A página de controle. <b>Precisa de login</b> (item 5).</td></tr>
+<tr><td><code>site/dados/videos.json</code></td><td>Diz qual vídeo toca em cada filme e quais estão no site. É o único arquivo que muda no dia a dia.</td></tr>
+<tr><td><code>site/videos/</code></td><td>A pasta dos vídeos. Traz só <code>teste.mp4</code>, de 10 segundos, para testar a instalação.</td></tr>
+</table>
+
+<h2 id="requisitos">3. O que o servidor precisa ter</h2>
+<ul>
+<li>Qualquer servidor de arquivos estáticos (IIS, Apache, Nginx, CDN ou armazenamento de objetos), com <b>HTTPS</b>.</li>
+<li>Cerca de <b>5 GB</b> livres para os vídeos, no formato sugerido no item 6.</li>
+<li>Resposta a pedidos parciais (<b>HTTP Range</b>, código 206) nos arquivos <code>.mp4</code>. Sem isso, o vídeo pode não avançar nem tocar no iPhone.</li>
+<li>Método <code>HEAD</code> liberado na pasta <code>videos/</code>: é como o controle sabe que o arquivo chegou.</li>
+<li>Estes tipos de arquivo (MIME):<br><code>.mp4</code> video/mp4 · <code>.json</code> application/json · <code>.woff2</code> font/woff2 · <code>.svg</code> image/svg+xml</li>
+<li>Um modo de exigir login na pasta <code>controle/</code>.</li>
+</ul>
+<p>Navegadores: versões atuais de Chrome, Edge, Safari e Firefox, no computador e no celular.</p>
+
+<h2 id="instalar">4. Instalar</h2>
+<ol>
+<li>Copie <b>o conteúdo</b> da pasta <code>site/</code> para o endereço escolhido. Pode ser a raiz ou uma subpasta: todos os caminhos são relativos.</li>
+<li>Confira se <code>index.html</code> é o documento padrão, também dentro de <code>controle/</code>.</li>
+<li>Exija login na pasta <code>controle/</code> (item 5).</li>
+<li>Ajuste o cache: <code>dados/videos.json</code> precisa ser conferido a cada visita (<code>Cache-Control: no-cache</code>). Os outros arquivos podem seguir a regra do servidor. Se houver CDN na frente, vale a mesma exceção.</li>
+<li>Abra o endereço no navegador e siga os testes do item 10.</li>
+</ol>
+<p>Abrir <code>index.html</code> com dois cliques, sem servidor, mostra o mapa, mas não os vídeos: o navegador não deixa ler o arquivo de dados desse jeito.</p>
+
+<h3>Exemplo para Apache</h3>
+<p>Arquivo <code>.htaccess</code> na raiz do site, com o módulo <code>headers</code> ativo:</p>
+<pre><code>__HTACCESS__</code></pre>
+<h3>Exemplo para Nginx</h3>
+<p>Referência para a equipe adaptar:</p>
+<pre><code>location = /dados/videos.json { add_header Cache-Control "no-cache"; }
+location /controle/ {
+    auth_basic "Controle dos filmes";
+    auth_basic_user_file /etc/nginx/controle.htpasswd;
+}</code></pre>
+<h3>Exemplo para IIS</h3>
+<p>Referência para a equipe adaptar. Arquivo <code>web.config</code> na raiz do site. O login da pasta <code>controle</code> é configurado no Gerenciador do IIS, em Autenticação e Autorização.</p>
+<pre><code>&lt;configuration&gt;
+  &lt;system.webServer&gt;
+    &lt;staticContent&gt;
+      &lt;remove fileExtension=".json" /&gt;
+      &lt;mimeMap fileExtension=".json" mimeType="application/json" /&gt;
+      &lt;remove fileExtension=".woff2" /&gt;
+      &lt;mimeMap fileExtension=".woff2" mimeType="font/woff2" /&gt;
+      &lt;remove fileExtension=".mp4" /&gt;
+      &lt;mimeMap fileExtension=".mp4" mimeType="video/mp4" /&gt;
+    &lt;/staticContent&gt;
+  &lt;/system.webServer&gt;
+  &lt;location path="dados"&gt;
+    &lt;system.webServer&gt;
+      &lt;staticContent&gt;&lt;clientCache cacheControlMode="DisableCache" /&gt;&lt;/staticContent&gt;
+    &lt;/system.webServer&gt;
+  &lt;/location&gt;
+&lt;/configuration&gt;</code></pre>
+
+<h2 id="acesso">5. Proteger a página de controle</h2>
+<p>A página não tem senha própria. O acesso deve ser controlado pelo servidor, com o login corporativo (SSO), rede interna, VPN ou usuário e senha do próprio servidor. Proteja a pasta <code>controle/</code> inteira.</p>
+<p>As pastas <code>dados/</code> e <code>videos/</code> precisam continuar públicas: o mapa lê as duas. Por isso, quem souber o nome de um arquivo consegue abri-lo mesmo antes da publicação. Se um filme for sigiloso até o lançamento, envie o arquivo só na hora de publicar.</p>
+<p>Na configuração padrão, a página de controle não grava nada no servidor. Quem a abrir sem permissão não consegue alterar o site; mesmo assim, ela deve ficar restrita.</p>
+
+<h2 id="videos">6. Colocar os vídeos</h2>
+<p>Envie os arquivos para a pasta <code>videos/</code>. Com os nomes abaixo, o controle os encontra sozinho. Outros nomes funcionam, desde que sejam escritos no controle. Use letras minúsculas, sem acento nem espaço.</p>
+<h3>Formato sugerido</h3>
+<table>
+<tr><td>Arquivo</td><td>MP4, com o índice no início (“fast start” ou “web optimized”)</td></tr>
+<tr><td>Imagem</td><td>H.264, perfil High, 1920 × 1080, 8 a 10 Mb/s, cor Rec. 709</td></tr>
+<tr><td>Som</td><td>AAC estéreo, 48 kHz, 192 kb/s ou mais</td></tr>
+</table>
+<p>Nesse formato, o documentário fica perto de 1 GB, e cada pílula, entre 60 e 80 MB.</p>
+<h3>Nomes dos __TOTAL__ arquivos</h3>
+<table>
+<tr><th>Filme</th><th>Arquivo</th></tr>
+__LISTA__
+</table>
+
+<h2 id="controle">7. Usar o controle dos filmes</h2>
+<p>Endereço: <code>https://seu-endereco/controle/</code>. Os filmes aparecem agrupados por cidade e por fotógrafo.</p>
+<h3>Pôr um filme no site</h3>
+<ol>
+<li>Envie o arquivo para a pasta <code>videos/</code>. Ao abrir o controle, a linha do filme mostra “Arquivo encontrado”.</li>
+<li>Clique em <b>Testar</b> para assistir.</li>
+<li>Ligue a chave: de “Em breve” para <b>No site</b>. Com vários arquivos prontos, um botão no alto liga todos de uma vez.</li>
+<li>Clique em <b>Publicar</b>, na barra que aparece embaixo, e confira a lista de mudanças.</li>
+<li>Baixe o <code>videos.json</code> e coloque-o na pasta <code>dados/</code> do servidor, no lugar do atual, com esse nome exato.</li>
+<li>De volta ao controle, clique em <b>Conferir</b>. “Está no site” confirma que a mudança vale para todos.</li>
+</ol>
+<h3>Trocar um vídeo</h3>
+<p>Envie o novo arquivo com <b>outro nome</b> (ex.: <code>trailer-v2.mp4</code>), escreva esse nome no campo do filme e publique. O nome novo evita que visitantes recebam a versão antiga guardada no navegador ou na CDN.</p>
+<h3>Tirar um filme do site</h3>
+<p>Desligue a chave e publique. O filme volta a aparecer como “Em breve”; o arquivo continua na pasta.</p>
+<h3>Voltar atrás</h3>
+<p>Guarde uma cópia do <code>videos.json</code> antes de substituir. Para voltar, coloque a cópia no lugar.</p>
+<h3>Mudanças não publicadas</h3>
+<p>Ficam guardadas só no navegador de quem as fez, até publicar ou clicar em <b>Desfazer</b>.</p>
+<h3>Mudar textos</h3>
+<p>Endereços, nomes e minibiografias ficam em <code>data.js</code>, um arquivo de texto. Depois de editar, troque o número depois de <code>data.js?v=</code> em <code>index.html</code> e em <code>controle/index.html</code>, para os navegadores buscarem a versão nova. Não mude os <code>id</code>: são eles que ligam cada filme ao seu vídeo.</p>
+
+<h2 id="direto">8. Publicar direto (opcional)</h2>
+<p>Se a equipe preferir que o botão Publicar grave no servidor, sem baixar arquivo, basta oferecer um endereço que receba o novo <code>videos.json</code> e informá-lo em <code>controle/config.js</code>:</p>
+<pre><code>window.CONTROLE = { gravarEm: "/endereco-definido-pela-equipe" };</code></pre>
+<p>O que esse endereço precisa fazer:</p>
+<ul>
+<li>Receber <code>PUT</code> com <code>Content-Type: application/json</code>, no mesmo domínio do site.</li>
+<li>Exigir o mesmo login da pasta <code>controle/</code>. O navegador envia os cookies ou a autenticação junto.</li>
+<li>Aceitar só JSON válido, com no máximo 100 KB, no formato abaixo, e gravá-lo em <code>dados/videos.json</code>, de preferência guardando a versão anterior.</li>
+<li>Responder 200 ou 204 quando gravar; 401 ou 403 sem permissão; outro código de erro nos demais casos.</li>
+</ul>
+<pre><code>{
+  "atualizado": "2026-12-14T12:00:00.000Z",
+  "filmes": {
+    "trailer": { "video": "videos/trailer.mp4", "noSite": true },
+    "documentario": { "video": "", "noSite": false }
+  }
+}</code></pre>
+<p>Depois de gravar, a página lê o arquivo de volta e só então confirma a publicação.</p>
+
+<h2 id="seguranca">9. Segurança e privacidade</h2>
+<ul>
+<li>Nenhuma conexão com serviços de fora. Isso só muda se alguém escrever, no controle, o endereço <code>https://</code> de um vídeo hospedado em outro lugar.</li>
+<li>Sem cookies, contador de visitas ou coleta de dados pessoais. A página de controle guarda, no navegador de quem a usa, apenas as mudanças não publicadas.</li>
+<li>Política de segurança de conteúdo (CSP) testada com o site:</li>
+</ul>
+<pre><code>__CSP__</code></pre>
+<p>Para vídeos em outro domínio, acrescente <code>media-src 'self' https://esse-dominio</code>. O <code>'unsafe-inline'</code> vale só para estilos (posições e cores do mapa); nenhum script é embutido nas páginas.</p>
+
+<h2 id="testes">10. Testes</h2>
+<p>O pacote traz um vídeo curto para testar o caminho inteiro antes da chegada dos filmes.</p>
+<h3>Instalação</h3>
+<ul class="testes">
+<li>O endereço abre com o selo dos 70 anos e chega à folha de rosto, com o botão “Explorar o mapa”.</li>
+<li>No mapa, tocar em uma escola e em um fotógrafo abre o painel de cada um.</li>
+<li>Os filmes aparecem como “Em breve”.</li>
+<li>O mapa funciona também no celular.</li>
+<li><code>/controle/</code> pede login. Em uma janela anônima, não abre.</li>
+</ul>
+<h3>Vídeo</h3>
+<ul class="testes">
+<li>No controle, na linha Trailer, escreva <code>teste.mp4</code> e tecle Enter. Aparece “Arquivo encontrado”.</li>
+<li>“Testar” toca o vídeo, com som. Avançar e voltar na barra funciona.</li>
+<li>Ligue a chave do Trailer, publique e clique em “Conferir”. Aparece “Está no site”.</li>
+<li>No mapa, o botão Trailer toca o vídeo de teste, também no celular.</li>
+<li>Apague o campo do Trailer e publique de novo. No mapa, ele volta para “Em breve”.</li>
+</ul>
+<h3>Conferência técnica</h3>
+<p>A primeira resposta deve ser <code>206</code>; a segunda deve trazer <code>no-cache</code>; a terceira, <code>401</code>, <code>403</code> ou um desvio para o login.</p>
+<pre><code>curl -sI -H "Range: bytes=0-99" https://seu-endereco/videos/teste.mp4
+curl -sI https://seu-endereco/dados/videos.json
+curl -sI https://seu-endereco/controle/</code></pre>
+
+<h2 id="lancamento">11. Lançamento</h2>
+<ol>
+<li>Publique os filmes pelo controle.</li>
+<li>Em <code>index.html</code>, apague a linha <code>&lt;meta name="robots" …&gt;</code>, que hoje pede aos buscadores para não mostrar o site. Mantenha a linha em <code>controle/index.html</code>.</li>
+<li>Em <code>index.html</code>, troque <code>assets/og.png</code> pelo endereço completo da imagem (<code>https://…/assets/og.png</code>). É a prévia que aparece ao compartilhar o link.</li>
+<li>Apague <code>videos/teste.mp4</code>.</li>
+</ol>
+
+<h2 id="problemas">12. Se algo der errado</h2>
+<table>
+<tr><th>O que acontece</th><th>O que conferir</th></tr>
+<tr><td>Tudo aparece “Em breve” depois de publicar</td><td><code>dados/videos.json</code> abre no navegador? O nome está exato? O tipo <code>.json</code> está liberado? A CDN guarda uma cópia antiga?</td></tr>
+<tr><td>“Arquivo não encontrado”, mas o vídeo está lá</td><td>Maiúsculas e minúsculas no nome; tipo <code>.mp4</code> liberado; método <code>HEAD</code> permitido.</td></tr>
+<tr><td>O vídeo demora a começar</td><td>Arquivo sem “fast start” ou pesado demais (item 6).</td></tr>
+<tr><td>O vídeo não avança, ou não toca no iPhone</td><td>O servidor não responde 206 a pedidos parciais.</td></tr>
+<tr><td>Toca o vídeo antigo depois da troca</td><td>O arquivo novo foi enviado com o mesmo nome. Use outro nome (item 7).</td></tr>
+<tr><td>Letras com outra aparência</td><td>O tipo <code>.woff2</code> não está liberado.</td></tr>
+<tr><td>“Não consegui ler dados/videos.json”</td><td>O arquivo foi editado à mão e ficou inválido. Volte à cópia anterior.</td></tr>
+</table>
+
+<h2 id="aberto">13. Conteúdo em aberto</h2>
+<p>Nada disto impede a instalação ou os testes.</p>
+<ul>
+<li><b>Filmes finais:</b> serão enviados pela Têmpora studio.</li>
+__ABERTO__
+</ul>
+<p>Dúvidas durante a instalação: fale com a Têmpora studio, pela pessoa que enviou este pacote.</p>
+</body>
+</html>
