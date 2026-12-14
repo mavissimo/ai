@@ -143,7 +143,7 @@ chmod 640 /etc/nginx/filmes-70-anos.senhas</code></pre></li>
 <pre><code>include /etc/nginx/filmes-70-anos.conf;</code></pre></li>
 <li>Valide e recarregue, sem derrubar o site:
 <pre><code>nginx -t &amp;&amp; nginx -s reload</code></pre></li>
-<li>De volta à pasta do pacote, confira a instalação. O script só consulta, não muda nada no servidor:
+<li>De volta à pasta do pacote, confira a instalação. O script não mexe no site nem na lista de filmes:
 <pre><code>sh servidor/conferir-instalacao.sh https://seu-endereco/filmes-70-anos equipe</code></pre></li>
 </ol>
 <p>O conteúdo do arquivo:</p>
