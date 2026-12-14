@@ -9,17 +9,19 @@
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
+body:not(.pronta) > :not(.trancada) { visibility: hidden; } /* nada aparece antes de conferir o login */
 body { margin: 0 auto; max-width: 1100px; padding: 28px clamp(16px, 4vw, 32px) 120px; background: #fff; color: var(--ink); font: 400 15px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 :focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; }
 .topo { display: flex; align-items: center; gap: 24px; }
 .topo > div { flex: 1; min-width: 0; }
-.selo { height: 88px; width: auto; }
+.selo { height: 140px; width: auto; margin: -7px 0 -7px -7px; }
 h1 { margin: 0; font-size: clamp(26px, 4vw, 40px); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; color: var(--purple); text-wrap: balance; }
 .resumo { margin: 6px 0 0; color: var(--ink-2); font-weight: 600; }
 .bt { display: inline-flex; align-items: center; justify-content: center; height: 40px; padding: 0 18px; border-radius: 999px; background: var(--paper-2); color: var(--purple); font-size: 13.5px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: background .2s; }
 .bt:hover:not(:disabled) { background: #E7DFF7; }
 .bt:disabled { color: var(--ink-3); opacity: .55; cursor: default; }
+.trancada { max-width: 560px; margin: 12vh auto 0; text-align: center; } .trancada img { height: 170px; } .trancada h1 { margin: 24px 0 12px; } .trancada p { margin: 0 0 12px; color: var(--ink-2); text-wrap: balance; } .trancada code { font-weight: 700; color: var(--ink); }
 .aviso { margin: 20px 0 0; padding: 12px 16px; border-radius: 12px; background: #FEF7DC; font-weight: 600; }
 .abas { display: flex; gap: 26px; margin: 26px 0 0; border-bottom: 1.5px solid var(--line); }
 .abas button { margin-bottom: -1.5px; padding: 8px 0 12px; border-bottom: 3px solid transparent; font-size: 16px; font-weight: 800; color: var(--ink-3); transition: color .2s; }
@@ -97,7 +99,7 @@ dialog h2 { font-size: 22px; margin-bottom: 14px; }
 .j-pe .bt { height: 42px; }
 .j-pe { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin-top: 20px; }
 @media (max-width: 760px) {
-  .topo { flex-wrap: wrap; gap: 16px; } .selo { height: 64px; }
+  .topo { flex-wrap: wrap; justify-content: space-between; gap: 18px; } .topo > div { order: 3; flex: 1 0 100%; } .selo { height: 108px; margin: -5px 0 0 -5px; }
   .filme { grid-template-columns: minmax(0, 1fr) auto; }
   .nome { order: 1; } .chave { order: 2; } .campo { order: 3; grid-column: 1 / -1; } .enviar, .testar { order: 4; width: 100%; } .filme { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .chave { justify-self: end; }
 }

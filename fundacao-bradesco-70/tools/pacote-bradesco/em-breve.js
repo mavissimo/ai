@@ -1,4 +1,4 @@
-  // ── "Em breve": a arte que ocupa o lugar do filme enquanto ele não é publicado pelo controle ──
+  // ── "Em breve": a arte que ocupa o lugar do filme enquanto ele não está no site ──
   // Os anéis de pontos do selo dos 70 anos, ampliados, com as bolinhas coloridas do livro. O fundo é a cor
   // do fotógrafo, e o sorteio (fixo, pelo id) dá a cada filme um desenho próprio.
   const CORES_BREVE = ["#F5D775", "#4E9DBE", "#AB3438", "#E6AC5A", "#FDEED9"];

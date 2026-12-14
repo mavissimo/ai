@@ -177,7 +177,7 @@
   });
   $("#todos").addEventListener("click", () => { prontos().forEach((f) => liga(f.id, true)); desenha(); });
   $("#desfazer").addEventListener("click", () => { atual = completa(servidor.filmes); fotos = { ...servidor.fotografos }; desenha(); FILMES.forEach((f) => confere(f.id)); });
-  addEventListener("beforeunload", (e) => { if (total() || enviando) e.preventDefault(); });
+  addEventListener("beforeunload", (e) => { if (document.body.classList.contains("pronta") && (total() || enviando)) e.preventDefault(); });
 
   // ── upload: grava o arquivo em videos/, sempre com um nome livre (não apaga o que está no ar) ──
   const envio = {}; // id -> { texto, pct } enquanto envia, { erro } se falhou
@@ -405,8 +405,20 @@
     abreJanela("Está no site", `<p>As mudanças já valem para quem abrir o site agora.</p>`, [["Fechar", () => janela.close(), "principal"]]);
   }
 
+  // pergunta pela própria página sem mandar o login: se ela vier, qualquer pessoa consegue abrir
+  async function abertaAoPublico() {
+    if ((window.CONTROLE || {}).protegidoPorRede === true) return false;
+    try { return (await fetch(location.pathname, { credentials: "omit", cache: "no-store", redirect: "manual" })).ok; } catch { return false; }
+  }
+
   // ── início ──
   (async () => {
+    if (await abertaAoPublico()) {
+      document.body.innerHTML = `<div class="trancada"><img src="../assets/selo-70-roxo.svg" alt="Fundação Bradesco 70 anos"><h1>Página trancada</h1>
+        <p>Este endereço está abrindo sem login. A página só funciona depois que a equipe do servidor proteger esta pasta.</p><p>Instruções no <code>LEIA-ME</code>, item 5.</p></div>`;
+      return;
+    }
+    document.body.classList.add("pronta");
     servidor.filmes = completa({}); atual = completa({});
     try {
       servidor = await leServidor();

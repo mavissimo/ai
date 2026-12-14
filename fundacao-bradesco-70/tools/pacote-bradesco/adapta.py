@@ -87,16 +87,16 @@ p.t = p.t.replace(" (como no Vimeo/YouTube)", "").replace(", provisorio }", " }"
 p.troca(' + (v.provisorio ? " · versão provisória" : "")', "")
 p.salva()
 
-pc = Arq("player.css"); pc.troca("Usado no site e no cronograma.", "Usado no mapa e no controle."); pc.salva()
+pc = Arq("player.css"); pc.troca("Usado no site e no cronograma.", "Player dos filmes."); pc.salva()
 
 d = Arq("data.js")
-d.re(r"// VÍDEOS: preencha.*?(?=// ESCOLAS:)", "// VÍDEOS: não ficam aqui. Cada filme tem um `id`; o vídeo dele é definido em dados/videos.json,\n//   pela página de controle.\n")
+d.re(r"// VÍDEOS: preencha.*?(?=// ESCOLAS:)", "// VÍDEOS: não ficam aqui. Cada filme tem um `id`; o vídeo dele é definido em dados/videos.json.\n")
 d.troca('bio: "Minibiografia em breve.",', 'bio: "", // minibiografia: escreva aqui ou em cada fotógrafo acima; vazia, a seção "Sobre" não aparece')
 d.salva()
 
 c = Arq("styles.css")
 c.re(r"/\* site só com o mapa.*?\*/", "/* enquanto o documentário não está no site, \"Explorar o mapa\" é o botão principal */")
-c.t = c.t.replace(".sem-videos", ".doc-em-breve") + (aqui / "em-breve.css").read_text(encoding="utf-8"); c.salva()
+c.t = c.t.replace(".sem-videos", ".doc-em-breve") + (aqui / "em-breve.css").read_text(encoding="utf-8") + (aqui / "logo.css").read_text(encoding="utf-8"); c.salva()
 
 for f in raiz.rglob("*"):
     if f.suffix in (".js", ".html", ".css"):
@@ -107,5 +107,7 @@ for f in raiz.rglob("*"):
         f.write_text(t, encoding="utf-8")
         for x in ("mavissimo", "dropbox", "google", "vimeo.com/", "youtube-nocookie", "ipapi", "ipwho", "notion", "planilha", "cronograma", "registro.js", "fb_registro", "fb:registro", "SEM_VIDEOS", "VIDEO_STATUS", "__VERSAO__", "apps.script"):
             assert x.lower() not in t.lower(), (str(f.relative_to(raiz)), x)
+        # a parte pública não leva ao controle nem diz que ele existe
+        if "controle" not in f.relative_to(raiz).parts: assert not re.search(r"\bcontrole\b|\bgravar\b", t, re.I), (str(f.relative_to(raiz)), "cita o controle")
         fora = [u for u in re.findall(r"https?://[^\s\"'`)<>]+", t) if "www.w3.org" not in u and "seu-endereco" not in u]
         print(f.relative_to(raiz), "ok", fora or "")

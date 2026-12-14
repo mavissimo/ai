@@ -16,7 +16,7 @@ h1 { margin: 20px 0 8px; font-size: 38px; font-weight: 800; letter-spacing: -.02
 h2 { margin: 52px 0 12px; padding-top: 22px; border-top: 1.5px solid #E6E0F0; font-size: 24px; font-weight: 800; }
 h3 { margin: 26px 0 6px; font-size: 17px; font-weight: 800; }
 p, li { text-wrap: pretty; } li { margin: 5px 0; } ol, ul { padding-left: 22px; }
-.selo { height: 92px; } .sub { margin: 0; color: #5D5670; }
+.selo { height: 140px; margin-left: -7px; } .sub { margin: 0; color: #5D5670; }
 code { padding: 1px 6px; border-radius: 5px; background: #F5F2FA; font: 600 .88em ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
 pre { padding: 14px 16px; border-radius: 10px; background: #F5F2FA; overflow: auto; font: 13px/1.55 ui-monospace, Menlo, Consolas, monospace; } pre code { padding: 0; background: none; font: inherit; overflow-wrap: normal; }
 table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { padding: 7px 10px 7px 0; text-align: left; vertical-align: top; border-bottom: 1px solid #E6E0F0; } th { color: #613CAD; }
@@ -106,7 +106,9 @@ table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { pa
 
 <h2 id="acesso">5. Login e gravação no controle</h2>
 <h3>Login</h3>
+<p><b>O público não pode chegar ao controle.</b> O mapa não tem link para ele nem cita o endereço, e a página pede para não aparecer em buscadores. Mas o que protege de verdade é o login do servidor: não publique o site sem ele.</p>
 <p>A página não tem senha própria. O acesso deve ser controlado pelo servidor, com o login corporativo (SSO), rede interna, VPN ou usuário e senha do próprio servidor. Proteja a pasta <code>controle/</code> inteira.</p>
+<p>Como garantia, a página confere isso ao abrir: se perceber que abre sem login, fica trancada e não mostra nada. Se o acesso for limitado só pela rede interna ou VPN, sem login, mude <code>protegidoPorRede</code> para <code>true</code> em <code>controle/config.js</code>.</p>
 <p>As pastas <code>dados/</code> e <code>videos/</code> precisam continuar públicas, só para leitura: o mapa lê as duas. Por isso, quem souber o nome de um arquivo consegue abri-lo mesmo antes da publicação. Se um filme for sigiloso até o lançamento, envie o arquivo só na hora de publicar.</p>
 <h3>Gravação: o que faz o upload e o botão Publicar funcionarem</h3>
 <p>A página grava em um caminho próprio, dentro da área com login:</p>
@@ -237,6 +239,7 @@ __LISTA__
 <ul>
 <li>Nenhuma conexão com serviços de fora. Isso só muda se alguém escrever, no controle, o endereço <code>https://</code> de um vídeo hospedado em outro lugar.</li>
 <li>A gravação só existe dentro de <code>/controle/</code>, atrás do login, e limitada a <code>.mp4</code> e ao <code>videos.json</code>. Os arquivos do site não podem ser alterados por ela.</li>
+<li>O mapa público não tem link para o controle nem menção a ele no código. Sem login, a página de controle fica trancada (item 5).</li>
 <li>Os vídeos vão do navegador direto para o servidor da Fundação, sem passar por ninguém.</li>
 <li>Sem cookies, contador de visitas ou coleta de dados pessoais. A página de controle guarda, no navegador de quem a usa, apenas as mudanças não publicadas.</li>
 <li>Política de segurança de conteúdo (CSP) testada com o site:</li>
@@ -252,7 +255,7 @@ __LISTA__
 <li>No mapa, tocar em uma escola e em um fotógrafo abre o painel de cada um.</li>
 <li>No lugar dos filmes aparece a arte de “Em breve”.</li>
 <li>O mapa funciona também no celular.</li>
-<li><code>/controle/</code> pede login. Em uma janela anônima, não abre.</li>
+<li><code>/controle/</code> pede login. Em uma janela anônima, sem a senha, não abre.</li>
 </ul>
 <h3>Vídeo</h3>
 <ul class="testes">
@@ -286,6 +289,7 @@ curl -si -X PUT --data x https://seu-endereco/videos/x.mp4</code></pre>
 <tr><td>Tudo aparece “Em breve” depois de publicar</td><td><code>dados/videos.json</code> abre no navegador? O nome está exato? O tipo <code>.json</code> está liberado? A CDN guarda uma cópia antiga?</td></tr>
 <tr><td>“Arquivo não encontrado”, mas o vídeo está lá</td><td>Maiúsculas e minúsculas no nome; tipo <code>.mp4</code> liberado; método <code>HEAD</code> permitido.</td></tr>
 <tr><td>Vários erros 404 no console, ao abrir o controle</td><td>É normal: a página procura os 41 arquivos para saber quais já chegaram.</td></tr>
+<tr><td>“Página trancada” no controle</td><td>A pasta <code>controle/</code> está abrindo sem login. Ligue o login no servidor (item 5).</td></tr>
 <tr><td>“O upload ainda não foi ligado”</td><td><code>/controle/gravar/dados/videos.json</code> abre no navegador, com o login feito? Se não abre, falta o diretório virtual do item 5.</td></tr>
 <tr><td>O upload para com 413, ou cai sempre no mesmo ponto</td><td>Limite de tamanho ou de tempo no servidor, no proxy ou no firewall.</td></tr>
 <tr><td>O upload para com 403 ou 500</td><td>O usuário do servidor web não tem permissão de escrita em <code>videos/</code> e <code>dados/</code>, ou o firewall bloqueia <code>PUT</code>.</td></tr>

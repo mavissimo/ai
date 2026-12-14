@@ -1,4 +1,4 @@
-// Liga o mapa aos vídeos: lê dados/videos.json (o arquivo que a página de controle edita) e abre o site.
+// Liga o mapa aos vídeos: lê dados/videos.json e abre o site.
 // Filme com "noSite": true e um vídeo preenchido toca; qualquer outro aparece como "Em breve".
 // Se o arquivo faltar ou estiver com erro, o site abre normalmente, com todos os filmes em "Em breve".
 (() => {
@@ -26,7 +26,7 @@
         const url = f && f.noSite === true ? endereco(f.video) : "";
         if (url) window.VIDEO_LINKS[id] = url;
       });
-      // avatar trocado pelo controle (uma imagem pequena, guardada no próprio arquivo)
+      // avatar trocado (uma imagem pequena, guardada no próprio arquivo)
       window.FOTOGRAFOS.forEach((f) => {
         const foto = ((d && d.fotografos) || {})[f.id];
         if (/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(foto || "")) f.retrato = foto;

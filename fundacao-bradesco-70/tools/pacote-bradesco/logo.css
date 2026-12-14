@@ -1,0 +1,7 @@
+
+/* ── Logo da Fundação no mapa: maior, alinhado à margem, sem empurrar o mapa para baixo ── */
+.brand img { height: 104px; margin: -5px 0 0 -5px; }
+@media (min-width: 1000px) { .brand img { height: 164px; margin: -8px 0 -60px -8px; } }
+@media (orientation: landscape) and (max-height: 500px) { .map-screen .brand img { height: 64px; margin: -3px 0 0 -3px; } }
+/* no celular em pé, a dica fica abaixo do logo */
+@media (max-width: 999px) and (min-height: 501px) { .map-screen .map-hint { top: calc(124px + env(safe-area-inset-top, 0px)); } }
