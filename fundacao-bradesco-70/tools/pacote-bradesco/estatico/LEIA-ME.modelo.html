@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Têmpora studio">
+<title>LEIA-ME · Site dos filmes · Fundação Bradesco 70 anos</title>
+<style>
+@font-face { font-family: "Sen"; font-weight: 400; src: url("filmes-70-anos/assets/fonts/sen-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Sen"; font-weight: 700; src: url("filmes-70-anos/assets/fonts/sen-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Sen"; font-weight: 800; src: url("filmes-70-anos/assets/fonts/sen-latin-800-normal.woff2") format("woff2"); }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 820px; padding: 48px 24px 96px; color: #2B2340; background: #fff; font: 400 16px/1.6 "Sen", system-ui, sans-serif; }
+h1, h2, h3 { color: #3E2475; line-height: 1.15; text-wrap: balance; }
+h1 { margin: 20px 0 8px; font-size: 38px; font-weight: 800; letter-spacing: -.02em; color: #613CAD; }
+h2 { margin: 52px 0 12px; padding-top: 22px; border-top: 1.5px solid #E6E0F0; font-size: 24px; font-weight: 800; }
+h3 { margin: 26px 0 6px; font-size: 17px; font-weight: 800; }
+p, li { text-wrap: pretty; } li { margin: 5px 0; } ol, ul { padding-left: 22px; }
+.selo { height: 140px; margin-left: -7px; } .sub { margin: 0; color: #5D5670; }
+code { padding: 1px 6px; border-radius: 5px; background: #F5F2FA; font: 600 .88em ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+pre { padding: 14px 16px; border-radius: 10px; background: #F5F2FA; overflow: auto; font: 13px/1.55 ui-monospace, Menlo, Consolas, monospace; } pre code { padding: 0; background: none; font: inherit; overflow-wrap: normal; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; } th, td { padding: 7px 10px 7px 0; text-align: left; vertical-align: top; border-bottom: 1px solid #E6E0F0; } th { color: #613CAD; }
+.sumario { columns: 2; margin: 28px 0 0; padding-left: 22px; } a { color: #613CAD; }
+.arvore { line-height: 1.7; }
+.testes { list-style: none; padding: 0; } .testes li { position: relative; padding-left: 30px; } .testes li::before { content: ""; position: absolute; left: 0; top: 4px; width: 15px; height: 15px; border: 1.5px solid #613CAD; border-radius: 4px; }
+@media (max-width: 600px) { .sumario { columns: 1; } }
+@media print { body { padding: 0; font-size: 11pt; } h2 { break-after: avoid; } pre, tr { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<img class="selo" src="filmes-70-anos/assets/selo-70-roxo.svg" alt="Fundação Bradesco 70 anos">
+<h1>Site dos filmes: só arquivos</h1>
+<p class="sub">De geração em geração · Fundação Bradesco 70 anos<br>Pacote de __VERSAO__ · Criação, produção e desenvolvimento: Têmpora studio</p>
+
+<ol class="sumario">
+<li><a href="#resumo">Em resumo</a></li><li><a href="#pastas">As pastas</a></li><li><a href="#instalar">Instalar</a></li><li><a href="#videos">Pôr, trocar e tirar um filme</a></li><li><a href="#nomes">Nomes dos arquivos</a></li><li><a href="#fotografos">Fotos dos fotógrafos</a></li><li><a href="#testes">Testes</a></li><li><a href="#lancamento">Lançamento</a></li><li><a href="#problemas">Se algo der errado</a></li><li><a href="#aberto">Conteúdo em aberto</a></li>
+</ol>
+
+<h2 id="resumo">1. Em resumo</h2>
+<ul>
+<li>São só arquivos: HTML, CSS, JavaScript, imagens, fontes e os vídeos. <b>Nada roda no servidor</b>: não há sistema, banco de dados, login, upload nem gravação.</li>
+<li>Não se conecta a nenhum serviço de fora, não usa cookies e não coleta dados.</li>
+<li>Para administrar, basta copiar arquivos. <b>Um vídeo na pasta <code>videos/</code> é um filme no site.</b> Sem o arquivo, o filme aparece como “Em breve”.</li>
+</ul>
+
+<h2 id="pastas">2. As pastas</h2>
+<div class="arvore">
+<code>LEIA-ME.html</code> · este documento; não vai para o servidor<br>
+<code>filmes-70-anos/</code> · <b>vai inteira para o servidor</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>videos/</code> · os filmes, com os nomes do item 5. <b>É a pasta que muda.</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>fotografos/</code> · a foto redonda de cada fotógrafo no mapa (item 6)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>index.html</code>, <code>data.js</code>, <code>assets/</code> e o resto · o site; não precisa mexer
+</div>
+<p>O pacote não traz vídeos: eles chegam à parte, já com os nomes certos.</p>
+
+<h2 id="instalar">3. Instalar</h2>
+<ol>
+<li>Copie a pasta <code>filmes-70-anos/</code> para o servidor, no endereço escolhido. Pode ser a raiz ou uma subpasta: os caminhos são relativos.</li>
+<li>Confira se <code>index.html</code> é o documento padrão.</li>
+<li>Abra o endereço e siga os testes do item 7.</li>
+</ol>
+<h3>O que o servidor precisa ter</h3>
+<p>O que qualquer servidor de arquivos já faz (IIS, Nginx, Apache, CDN), com <b>HTTPS</b>:</p>
+<ul>
+<li>Responder a pedidos parciais (<b>HTTP Range</b>, código 206) nos <code>.mp4</code>. Sem isso, o vídeo não avança nem toca no iPhone. IIS e Nginx já fazem isso sem configurar nada.</li>
+<li>Responder a <code>HEAD</code> na pasta <code>videos/</code>. É como o site sabe quais filmes estão lá.</li>
+<li>Tipos de arquivo: <code>.mp4</code> video/mp4 · <code>.woff2</code> font/woff2 · <code>.svg</code> image/svg+xml.</li>
+<li>Cerca de <b>5 GB</b> para os vídeos.</li>
+</ul>
+<p>No IIS antigo, se as letras ou os vídeos não aparecerem, falta o tipo de arquivo. Um <code>web.config</code> na pasta resolve:</p>
+<pre><code>&lt;configuration&gt;
+  &lt;system.webServer&gt;
+    &lt;staticContent&gt;
+      &lt;remove fileExtension=".mp4" /&gt;
+      &lt;mimeMap fileExtension=".mp4" mimeType="video/mp4" /&gt;
+      &lt;remove fileExtension=".woff2" /&gt;
+      &lt;mimeMap fileExtension=".woff2" mimeType="font/woff2" /&gt;
+    &lt;/staticContent&gt;
+  &lt;/system.webServer&gt;
+&lt;/configuration&gt;</code></pre>
+<p>No Nginx, basta servir a pasta. Exemplo, dentro do <code>server</code> do site:</p>
+<pre><code>location ^~ /filmes-70-anos/ {
+    root /var/www;              # a pasta filmes-70-anos fica em /var/www
+    index index.html;
+    autoindex off;
+}</code></pre>
+<h3>Segurança (opcional)</h3>
+<p>Política de segurança de conteúdo (CSP) testada com o site:</p>
+<pre><code>__CSP__</code></pre>
+<p>O <code>'unsafe-inline'</code> vale só para estilos (posições e cores do mapa); nenhum script é embutido nas páginas.</p>
+
+<h2 id="videos">4. Pôr, trocar e tirar um filme</h2>
+<table>
+<tr><th>Para</th><th>Faça</th></tr>
+<tr><td><b>Pôr</b> um filme no site</td><td>Copie o arquivo para <code>videos/</code>, com o nome exato do item 5.</td></tr>
+<tr><td><b>Trocar</b> por uma versão nova</td><td>Substitua o arquivo, com o mesmo nome. Os visitantes recebem a versão nova.</td></tr>
+<tr><td><b>Tirar</b> do site</td><td>Apague o arquivo, ou tire-o da pasta. O filme volta a “Em breve”.</td></tr>
+</table>
+<p>Vale na hora, para quem abrir ou recarregar a página. Não há lista para editar nem nada para publicar.</p>
+<ul>
+<li>Se a cópia for demorada, copie com outro nome e renomeie no fim: um vídeo pela metade, com o nome certo, já aparece no site.</li>
+<li>Quem souber o nome de um arquivo consegue abri-lo. Um filme sigiloso até o lançamento só deve entrar na pasta no dia.</li>
+<li>Se houver CDN ou cache na frente, ela precisa aceitar a troca de um arquivo com o mesmo nome (ou ser limpa depois).</li>
+</ul>
+<p>Os vídeos são entregues prontos: MP4 com o índice no início (“fast start”), H.264 1920 × 1080 e som AAC. O documentário tem perto de 1 GB; cada pílula, entre 60 e 80 MB.</p>
+
+<h2 id="nomes">5. Nomes dos __TOTAL__ arquivos</h2>
+<p>Exatamente como na lista: minúsculas, sem acento nem espaço.</p>
+<table>
+<tr><th>Filme</th><th>Arquivo em <code>videos/</code></th></tr>
+__LISTA__
+</table>
+
+<h2 id="fotografos">6. Fotos dos fotógrafos</h2>
+<p>A pasta <code>fotografos/</code> tem a foto redonda de cada um no mapa, hoje um recorte da capa do livro. Para trocar, substitua o arquivo pelo novo, com o mesmo nome: JPG quadrado, 240 × 240 pixels ou maior, com o rosto no centro. Sem o arquivo, volta o recorte da capa.</p>
+
+<h2 id="testes">7. Testes</h2>
+<p>Para testar a parte de vídeo, use qualquer <code>.mp4</code> curto em H.264, com o nome <code>trailer.mp4</code>.</p>
+<ul class="testes">
+<li>O endereço abre com o selo dos 70 anos e chega à folha de rosto, com o botão “Explorar o mapa”.</li>
+<li>No mapa, tocar em uma escola e em um fotógrafo abre o painel de cada um.</li>
+<li>No lugar dos filmes aparece a arte de “Em breve”.</li>
+<li>Copie <code>trailer.mp4</code> para <code>videos/</code> e recarregue: o botão Trailer toca o vídeo, com som. Avançar e voltar na barra funciona, também no celular.</li>
+<li>Apague o arquivo e recarregue: o Trailer volta a “Em breve”.</li>
+<li>O mapa funciona no celular.</li>
+</ul>
+<p>Conferência técnica, com o trailer na pasta. A primeira resposta deve ser <code>206</code>, com <code>Content-Type: video/mp4</code>; a segunda, <code>200</code> com o mesmo tipo; a terceira, <code>404</code>:</p>
+<pre><code>curl -sI -H "Range: bytes=0-99" https://seu-endereco/filmes-70-anos/videos/trailer.mp4
+curl -sI https://seu-endereco/filmes-70-anos/videos/trailer.mp4
+curl -sI https://seu-endereco/filmes-70-anos/videos/nao-existe.mp4</code></pre>
+
+<h2 id="lancamento">8. Lançamento</h2>
+<ol>
+<li>Apague o arquivo de teste e copie os vídeos finais para <code>videos/</code>.</li>
+<li>Em <code>index.html</code>, apague a linha <code>&lt;meta name="robots" …&gt;</code>, que hoje pede aos buscadores para não mostrar o site.</li>
+<li>Em <code>index.html</code>, troque <code>assets/og.png</code> pelo endereço completo da imagem (<code>https://…/assets/og.png</code>). É a prévia que aparece ao compartilhar o link.</li>
+</ol>
+
+<h2 id="problemas">9. Se algo der errado</h2>
+<table>
+<tr><th>O que acontece</th><th>O que conferir</th></tr>
+<tr><td>Um filme segue “Em breve” com o arquivo na pasta</td><td>O nome está exato, em minúsculas, terminando em <code>.mp4</code>? O tipo <code>.mp4</code> está liberado? O <code>HEAD</code> responde 200?</td></tr>
+<tr><td>Vários erros 404 no console</td><td>É normal: o site procura os __TOTAL__ arquivos para saber quais estão lá.</td></tr>
+<tr><td>O vídeo não avança, ou não toca no iPhone</td><td>O servidor não responde 206 a pedidos parciais.</td></tr>
+<tr><td>Toca a versão antiga depois da troca</td><td>Cache ou CDN na frente guardando o arquivo antigo. Limpe o cache desse arquivo.</td></tr>
+<tr><td>Letras com outra aparência</td><td>O tipo <code>.woff2</code> não está liberado.</td></tr>
+<tr><td>Abrir <code>index.html</code> com dois cliques não mostra os vídeos</td><td>É normal: sem servidor, o navegador não deixa o site procurar os arquivos.</td></tr>
+</table>
+<p>Textos (endereços, nomes, minibiografias) ficam em <code>data.js</code>. Mudanças neles vêm da Têmpora em um pacote novo: é só substituir a pasta, mantendo <code>videos/</code> e <code>fotografos/</code>.</p>
+
+<h2 id="aberto">10. Conteúdo em aberto</h2>
+<p>Nada disto impede a instalação ou os testes.</p>
+<ul>
+<li><b>Filmes:</b> chegam à parte, com os nomes do item 5.</li>
+__ABERTO__
+</ul>
+<p>Dúvidas: fale com a Têmpora studio, pela pessoa que enviou este pacote.</p>
+</body>
+</html>
