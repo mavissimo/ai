@@ -1,6 +1,835 @@
 {
- "updated": "14/12 13:55",
+ "updated": "15/12 13:09",
  "items": [
+  {
+   "id": "pieper-leisure-lost-ascent-2026-12-15",
+   "title": "Leisure and the Lost Ascent, sobre Josef Pieper",
+   "url": "https://kirkcenter.org/reviews/leisure-and-the-lost-ascent/",
+   "src": "The University Bookman",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia",
+    "contemplação"
+   ],
+   "sum": "Ensaio de Catherine Contonio (2025) a partir de Lazer, Fundamento da Cultura, de Pieper: a cultura moderna transformou tudo em trabalho e perdeu o ócio contemplativo que os gregos viam como caminho para a verdade. Conversa direto com o Han da sociedade do cansaço que você salvou no Medium.",
+   "onde": "The University Bookman, Russell Kirk Center (online, gratuito)",
+   "ts": 1797350786598
+  },
+  {
+   "id": "barragan-capela-capuchinas-2026-12-15",
+   "title": "Luis Barragán, Capela das Capuchinas, Tlalpan (1954-1963)",
+   "url": "https://barragan-foundation.org/works/list/capuchin-convent-chapel",
+   "src": "Barragán Foundation",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "sagrado",
+    "luz natural",
+    "méxico"
+   ],
+   "sum": "O vitral amarelo de Mathias Goeritz joga luz que acende o laranja das paredes, e a cruz solta, pintada da mesma cor, quase some e só aparece pela luz. O sagrado feito de cor e luz natural, sem ornamento.",
+   "onde": "Capilla de las Capuchinas, Calle Miguel Hidalgo, 43, Tlalpan, Cidade do México (visita com agendamento).",
+   "ts": 1797350786597,
+   "img": "https://barragan-foundation.org/media/pages/works/list/capuchin-convent-chapel/bdb0494ded-1792574001/barragan-spf03433-1800x1000.jpg"
+  },
+  {
+   "id": "eugene-smith-country-doctor-2026-12-15",
+   "title": "W. Eugene Smith, Country Doctor (1948)",
+   "url": "https://www.magnumphotos.com/theory-and-practice/w-eugene-smith-master-of-the-photo-essay/",
+   "src": "Magnum Photos",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "magnum",
+    "trabalho manual"
+   ],
+   "sum": "Quatro semanas com o médico Ernest Ceriani em Kremmling, no Colorado, para a Life: Smith some na parede e monta o ensaio como uma peça, com foto de abertura e de fechamento. As cópias foram recusadas por serem escuras demais; vale olhar justamente essas sombras.",
+   "onde": "Publicado na Life em 20/9/1948; ensaio e fotos no site da Magnum.",
+   "ts": 1797350786596,
+   "img": "https://www.magnumphotos.com/wp-content/uploads/2016/05/cortex/par63429.jpg"
+  },
+  {
+   "id": "kertesz-on-reading-2026-12-15",
+   "title": "André Kertész, On Reading",
+   "url": "https://www.mocp.org/?p=23304",
+   "src": "Museum of Contemporary Photography",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro",
+    "presença"
+   ],
+   "sum": "Cinquenta anos de gente lendo, na Hungria, em Paris e em Nova York, em telhados, bancos e quartos. Olhe o recolhimento: cada foto é uma pessoa sozinha e inteira dentro de um livro, em preto e branco.",
+   "onde": "Fotolivro On Reading (W. W. Norton, reedição); 120 cópias no acervo do MoCP, Chicago, que expôs a série de 9/6 a 5/8/2006.",
+   "ts": 1797350786595,
+   "img": "https://www.mocp.org/wp-content/uploads/2021/09/Kertesz_Reading.jpg"
+  },
+  {
+   "id": "ishiuchi-miyako-mothers-2026-12-15",
+   "title": "Ishiuchi Miyako, Mother's (2000-2005)",
+   "url": "https://www.metmuseum.org/art/online-features/metcollects/ishiuchi-miyako",
+   "src": "The Met",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "japão",
+    "melancolia",
+    "matéria"
+   ],
+   "sum": "Ishiuchi começou fotografando de perto a pele e as cicatrizes da mãe aos 84 anos; depois da morte dela, passou a fotografar o que ficou: batons, sapatos, dentadura, escova. Olhe como o objeto vira retrato, luto feito de matéria e luz contra o vidro.",
+   "onde": "Acervo do Metropolitan Museum (cinco fotos da série); mostrada no pavilhão do Japão na Bienal de Veneza de 2005.",
+   "ts": 1797350786594,
+   "img": "https://www.metmuseum.org/-/media/images/art/online-features/metcollects/feature-images/2019/ep03_2018,-d-,570-4_ishiuchi_miyako/med_images/01a_rev_mc2_2018,-d-,570-4_16970-003.jpg?sc_lang=en"
+  },
+  {
+   "id": "sesc-parque-dom-pedro-ii-inauguracao-2026-12-15",
+   "title": "Sesc Parque Dom Pedro II abre no Centro neste fim de semana",
+   "url": "https://catracalivre.com.br/gira/sesc-parque-dom-pedro-ii-inaugura-no-centro-de-sp/",
+   "src": "Catraca Livre",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "arquitetura",
+    "são paulo",
+    "em cartaz",
+    "trabalho manual"
+   ],
+   "sum": "Prédio de 33 mil m² desenhado como uma grande proa triangular voltada para a cidade, com varandas-jardim inclinadas, espelhos d'água, terraço panorâmico e quase cem árvores da Mata Atlântica. Tem ateliês de cerâmica e marcenaria e abre com a exposição As Sete Voltas do Tamanduateí, sobre as curvas antigas do rio.",
+   "onde": "Sesc Parque Dom Pedro II, Praça São Vito, s/n, Centro (perto do Mercadão; metrô Pedro II a 800 m). Inauguração sábado 19 e domingo 20/12/2026, com programação gratuita.",
+   "ts": 1797350786593
+  },
+  {
+   "id": "garimpo-parallel-tales-farhadi-1215",
+   "title": "Parallel Tales, Asghar Farhadi",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/parallel-tales/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "asghar farhadi",
+    "guillaume deffontaines",
+    "vizinhos"
+   ],
+   "sum": "Trailer: uma romancista atrás de inspiração espiona os vizinhos do prédio em frente; janelas e olhar, fotografia de Guillaume Deffontaines.",
+   "onde": "Trailer no YouTube, no Directors' Library",
+   "ts": 1797350663473,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Parallel-Tales-1.jpg"
+  },
+  {
+   "id": "garimpo-are-we-there-yet-mercedes-1215",
+   "title": "Mercedes e Ottobock, Are We There Yet?, Fabio de Frel",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/are-we-there-yet-mercedes-ottobock/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "fabio de frel",
+    "35mm",
+    "estrada",
+    "le berg"
+   ],
+   "sum": "Em 35mm na Espanha, retrato do atleta Léon Gabriel Schaefer na estrada aberta, independência e prótese como parte da viagem; fotografia de Jake Gabbay.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350663472,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Are-We-There-Yet-Mercedes-Ottobock-1.jpg"
+  },
+  {
+   "id": "garimpo-pursuit-apashe-1215",
+   "title": "Apashe, Pursuit, Adrian Villagomez",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/pursuit-apashe/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "adrian villagomez",
+    "ucrânia",
+    "perseguição"
+   ],
+   "sum": "Perseguição filmada na Ucrânia em 1.66:1, Apashe correndo para proteger o que ama de uma força que quer trocar gente por código; fotografia de Borya Borysov.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350663471,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Pursuit-Apashe-1.jpg"
+  },
+  {
+   "id": "garimpo-the-audition-armani-1215",
+   "title": "Armani Beauty, The Audition, Riley Hart",
+   "url": "https://directorslibrary.com/2026/latest/shorts/branded-content/the-audition-armani-beauty/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "riley hart",
+    "35mm",
+    "armani",
+    "teste de elenco"
+   ],
+   "sum": "Em 35mm, a tensão crescendo dentro de um teste de elenco, filme de marca australiano com fotografia de Gabe Hanvey.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350663470,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/04/The-Audition-Armani-Beauty-1.jpg"
+  },
+  {
+   "id": "garimpo-lengua-jimenez-medina-1215",
+   "title": "Lengua, Tahiel Jimenez Medina",
+   "url": "https://directorslibrary.com/2026/latest/shorts/narrative-short/lengua/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "tahiel jimenez medina",
+    "4:3",
+    "imigração",
+    "infância"
+   ],
+   "sum": "Em 4:3, a angústia de um menino recém-chegado aos Estados Unidos na véspera do primeiro dia de escola; fotografia de Elisabeth Schifrin.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350663469,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/Lengua-Frames-2.jpg"
+  },
+  {
+   "id": "garimpo-storm-gener8ion-1215",
+   "title": "GENER8ION feat. Yung Lean, Storm, Romain Gavras",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/storm-gener8ion/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "romain gavras",
+    "iconoclast",
+    "yung lean"
+   ],
+   "sum": "Romain Gavras com Yung Lean para o projeto GENER8ION, fotografia de Lara Perrotte e Matias Boucard, produção Iconoclast.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350663468,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/04/Storm-GENER8ION-1-e1777313680976.jpg"
+  },
+  {
+   "id": "garimpo-promnesia-el-kadhi-1215",
+   "title": "Promnesia, Bilal El Kadhi",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/promnesia/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "bilal el kadhi",
+    "periferia",
+    "memória",
+    "frança"
+   ],
+   "sum": "Fragmentos visuais da periferia francesa defendem que a estética dominante nasce nas bordas da cidade, não no centro; fotografia de Benoît Soler.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350663467,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/04/Promnesia-1.jpg"
+  },
+  {
+   "id": "garimpo-birds-of-war-1215",
+   "title": "Birds Of War, Janay Boulos e Abd Alkader Habak",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/birds-of-war/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "síria",
+    "líbano",
+    "exílio",
+    "amor"
+   ],
+   "sum": "Trailer: treze anos de revolução, guerra e exílio vistos pela história de amor entre uma jornalista libanesa em Londres e um ativista e cinegrafista sírio, filmado pelos próprios dois.",
+   "onde": "Trailer no YouTube, no Directors' Library",
+   "ts": 1797350663466,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/06/Birds-Of-War-2-scaled.jpg"
+  },
+  {
+   "id": "garimpo-i-wait-ali-sethi-1215",
+   "title": "Ali Sethi e Gregory Rogove, I Wait, Haya Waseem",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/i-wait-ali-sethi-gregory-rogove/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "haya waseem",
+    "65mm",
+    "casamento",
+    "object & animal"
+   ],
+   "sum": "Uma festa de casamento sul-asiática filmada em 65mm, com inspiração no cinema de vanguarda; fotografia de Christopher Lew.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350663465,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/07/I-Wait-Ali-Sethi-Gregory-Rogove-1.jpg"
+  },
+  {
+   "id": "garimpo-illusions-common-saints-1215",
+   "title": "Common Saints, Illusions, Ben Harris",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/illusions-common-saints/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ben harris",
+    "4:3",
+    "fábrica",
+    "loop"
+   ],
+   "sum": "Em 4:3, um operário preso num loop dentro de um mundo orwelliano controlado; fábrica, repetição e fotografia de RJ Ong.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350663464,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/11/Illusions-Common-Saints-Frames-7.jpg"
+  },
+  {
+   "id": "garimpo-mind-reader-alice-phoebe-lou-1215",
+   "title": "Alice Phoebe Lou, Mind Reader, Jabu Nadia Newman",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/mind-reader-alice-phoebe-lou/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "jabu nadia newman",
+    "katie mlinek",
+    "amor"
+   ],
+   "sum": "Primeira parte de uma trilogia visual sobre a complexidade do amor, com Emma Fuente e Izzy Perez, fotografada por Katie Mlinek.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350663463,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/12/Mind-Reader-Alice-Phoebe-Lou-1.jpg"
+  },
+  {
+   "id": "garimpo-blank-slate-alaskan-tapes-1215",
+   "title": "Alaskan Tapes, Blank Slate, Open Space, Kyle Rose",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/blank-slate-open-space-alaskan-tapes/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "kyle rose",
+    "casa",
+    "mudança"
+   ],
+   "sum": "Ode aos lugares onde a gente mora e depois deixa: cômodos vazios e paisagem, um clipe sobre despedida de casa.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350663462,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/11/Blank-Slate-Open-Space-Alaskan-Tapes-1.jpg"
+  },
+  {
+   "id": "garimpo-when-i-grow-up-fotografiska-1215",
+   "title": "Fotografiska, When I Grow Up, Louise Wachtmeister",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/when-i-grow-up-fotografiska/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "louise wachtmeister",
+    "new land",
+    "infância"
+   ],
+   "sum": "Meninos respondem o que querem ser quando crescer, para o museu de fotografia Fotografiska; fotografia de Sara Dehlin, produção new—land.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350562525,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/When-I-Grow-Up-Fotografiska-1-1.jpg"
+  },
+  {
+   "id": "garimpo-waiting-for-vera-1215",
+   "title": "Waiting for Vera, Stephen Whipple",
+   "url": "https://directorslibrary.com/2026/latest/shorts/narrative-short/waiting-for-vera/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "stephen whipple",
+    "pintor",
+    "4:3",
+    "velhice"
+   ],
+   "sum": "Um pintor idoso e sozinho se prepara para começar uma tela nova; curta em 4:3 com fotografia de Jesse Schroeder.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350562524,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/04/Waiting-for-Vera-Frame-2.jpg"
+  },
+  {
+   "id": "garimpo-variations-on-a-theme-1215",
+   "title": "Variations on a Theme, Devon Delmar e Jason Jacobs",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/variations-on-a-theme/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "áfrica do sul",
+    "gray kotzé",
+    "variações"
+   ],
+   "sum": "Trailer: uma pastora de cabras idosa cai num golpe que promete indenização pelo serviço do pai na Segunda Guerra, num filme montado como variações visuais recorrentes; fotografia de Gray Kotzé.",
+   "onde": "Trailer no YouTube, no Directors' Library",
+   "ts": 1797350562523,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/Variations-on-a-Theme-1.jpg"
+  },
+  {
+   "id": "garimpo-refranero-tab-1215",
+   "title": "Refranero, Elsa Tab",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/refranero/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "elsa tab",
+    "35mm",
+    "4:3",
+    "espanha"
+   ],
+   "sum": "Ditados espanhóis revistos em pequenas histórias contemporâneas, em 35mm e 4:3, fotografia de Mariano Roz: uma regra formal clara que vira identidade.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350562522,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/09/Refranero-Frames-14.jpg"
+  },
+  {
+   "id": "garimpo-binnidxaba-1215",
+   "title": "BINNIDXABA, Amaury Barrera e Alejandra Kelly",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/binnidxaba/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "méxico",
+    "carnaval",
+    "mística",
+    "cicatriz"
+   ],
+   "sum": "A catarse e a mística do carnaval de San Martín Tilcajete, em Oaxaca, filmadas pelos próprios diretores: máscaras, diabos e rito.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350562521,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/09/BINNIDXABA-Frames-1.jpg"
+  },
+  {
+   "id": "garimpo-close-up-residentie-orkest-1215",
+   "title": "Residentie Orkest, Close Up, Remy Cats",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/close-up-residentie-orkest/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "remy cats",
+    "16mm",
+    "música de câmara",
+    "escuta"
+   ],
+   "sum": "Em 16mm e 4:3, closes de músicos de câmara se ouvindo e respondendo: o filme é sobre escuta e tempo, as ligações invisíveis da orquestra; fotografia de Yannick de Jager.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350562520,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Close-Up-Residentie-Orkest-1-e1793133395242.jpg"
+  },
+  {
+   "id": "garimpo-unbecoming-nuesch-1215",
+   "title": "(Un)Becoming, Nüesch Sisters",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/unbecoming/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nüesch sisters",
+    "suíça",
+    "manifesto"
+   ],
+   "sum": "Filme-manifesto suíço entre vulnerabilidade e desafio, sobre pressão social e raiva feminina; fotografia de Paula Muraira.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350562519,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/08/Unbecoming-Frames-8.jpg"
+  },
+  {
+   "id": "garimpo-twins-bodil-1215",
+   "title": "TWINS, Maria Bodil",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/twins/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "maria bodil",
+    "água",
+    "gêmeas",
+    "holanda"
+   ],
+   "sum": "Gêmeas idênticas nadam juntas como reflexos, ora perto ora longe, enquanto comparação e dúvida aparecem; fotografia de Kamiel Doens em 3:2.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350562518,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/09/TWINS-Frames-10.jpg"
+  },
+  {
+   "id": "garimpo-terrain-gofur-1215",
+   "title": "Terrain, Nina Gofur",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/terrain/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nina gofur",
+    "16mm",
+    "corpo",
+    "natureza"
+   ],
+   "sum": "Retrato em 16mm e 3:2 da atleta e modelo Bella Rojas Bauso, o corpo em continuidade com a paisagem; fotografia de Claire Halloran.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350562517,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Terrain-1-e1793050864749.jpg"
+  },
+  {
+   "id": "garimpo-shadows-aimnorth-1215",
+   "title": "Aimnorth, Shadows, Harry Barber",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/shadows-aimnorth/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "harry barber",
+    "4:3",
+    "atletas"
+   ],
+   "sum": "Em 4:3, os momentos privados longe dos holofotes que moldam um atleta, a obsessão menos visível; fotografia de Toby Goodger.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350562516,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/04/Shadows-Aimnorth-3.jpg"
+  },
+  {
+   "id": "garimpo-a-cowboy-song-kavanagh-1215",
+   "title": "Kean Kavanagh, A Cowboy Song, Kojaque e Robert Bass",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/a-cowboy-song-kean-kavanagh/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "kojaque",
+    "irlanda",
+    "conor hayes"
+   ],
+   "sum": "Clipe irlandês com Peter McGann e Pa Campion, fotografado por Conor Hayes, produção Roamer.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350562515,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/A-Cowboy-Song-Kean-Kavanagh-1.jpg"
+  },
+  {
+   "id": "garimpo-romancero-uboldi-1215",
+   "title": "Romancero, Nicolás Uboldi",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/romancero-uboldi/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nicolás uboldi",
+    "landia",
+    "buenos aires",
+    "sagrado"
+   ],
+   "sum": "Um cantor que se apresenta em velórios canta num subúrbio quente de Buenos Aires, e a canção abre passagem para o além; fotografia de Luciano Badaracco, produção Landia.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350562514,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/06/Romancero-Uboldi-1.jpg"
+  },
+  {
+   "id": "garimpo-where-do-we-go-rimon-1215",
+   "title": "Rimon, Where Do We Go, Gabriel Dugué",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/where-do-we-go-rimon/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "gabriel dugué",
+    "rimon",
+    "360 graus",
+    "amizade"
+   ],
+   "sum": "Câmera em giro contínuo de 360 graus acompanha a amizade de duas adolescentes, memória e passagem do tempo numa coreografia de câmera só; fotografia de Angelo Marques.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350562513,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/06/Where-Do-We-Go-Rimon-1.jpg"
+  },
+  {
+   "id": "garimpo-my-fathers-shadow-1215",
+   "title": "My Father's Shadow, Akinola Davies Jr.",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/my-fathers-shadow/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "akinola davies jr.",
+    "lagos",
+    "pai e filhos"
+   ],
+   "sum": "Trailer: dois irmãos atravessam Lagos com o pai ausente durante a crise eleitoral de 1993, a cidade enorme vista pelo olhar das crianças; fotografia de Jermaine Edwards.",
+   "onde": "Trailer no YouTube, no Directors' Library",
+   "ts": 1797350483325,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/My-Fathers-Shadow-1.jpg"
+  },
+  {
+   "id": "garimpo-flickers-son-lux-1215",
+   "title": "Son Lux, Flickers, Petr Vlček",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/flickers-son-lux/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "petr vlček",
+    "son lux",
+    "república tcheca"
+   ],
+   "sum": "Clipe tcheco com o ator Jiří Petržilka, fotografado por Mikuláš Hrdlička.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350483324,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/03/Flickers-Son-Lux-1.jpg"
+  },
+  {
+   "id": "garimpo-burn-nagahisa-1215",
+   "title": "Burn, Makoto Nagahisa",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/burn/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "makoto nagahisa",
+    "kabukicho",
+    "japão",
+    "juventude"
+   ],
+   "sum": "Trailer: uma adolescente fugida encontra abrigo entre jovens desajustados em Kabukicho até a traição virar prisão; fotografia de Hiroaki Takeda.",
+   "onde": "Trailer no YouTube, no Directors' Library",
+   "ts": 1797350483323,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/Burn-1.jpg"
+  },
+  {
+   "id": "garimpo-horses-aboulouafa-1215",
+   "title": "Meryem Aboulouafa, Horses, Théo Gottlieb",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/horses-meryem-aboulouafa/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "théo gottlieb",
+    "marrocos",
+    "cavalos"
+   ],
+   "sum": "Clipe filmado na França e no Marrocos pelo próprio diretor, um mundo onde emoção, instinto e tradição convivem.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350483322,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/Horses-Meryem-Aboulouafa-1.jpg"
+  },
+  {
+   "id": "garimpo-dakar-new-wave-1215",
+   "title": "Dakar New Wave, Amy Sarr",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/dakar-new-wave/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "amy sarr",
+    "dakar",
+    "moda",
+    "geração"
+   ],
+   "sum": "Conversa entre gerações sobre tradição e ruptura nas casas de moda novas de Dacar (Maison Kébé, Selly Raby Kane, Maison Detta), fotografada por Mamadou Conaré.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350483321,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Dakar-New-Wave-1.jpg"
+  },
+  {
+   "id": "garimpo-encounters-foy-1215",
+   "title": "Encounters, Graham Foy",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/encounters/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "graham foy",
+    "35mm",
+    "retrato",
+    "canadá"
+   ],
+   "sum": "Retratos curtos em 35mm e 1.85:1 de rituais íntimos de desconhecidos, momentos breves de graça inesperada filmados por John Ker.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350483320,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Encounters-2.jpg"
+  },
+  {
+   "id": "garimpo-chanel-25-gondry-1215",
+   "title": "Chanel, Chanel 25 Handbag, Michel Gondry",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/chanel-25-handbag-chanel/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "michel gondry",
+    "chanel",
+    "lachlan milne",
+    "loop"
+   ],
+   "sum": "Gondry revisita o próprio clipe Come Into My World, de 2001, com Margot Robbie e Kylie Minogue, fotografia de Lachlan Milne.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350483319,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/Chanel-25-Handbag-Chanel-1-e1774818990728.jpg"
+  },
+  {
+   "id": "garimpo-precision-in-motion-1215",
+   "title": "Loewe x On, Precision in Motion, Blackwall",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/precision-in-motion-loewe-x-on/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "blackwall",
+    "loewe",
+    "4:3",
+    "artesanato"
+   ],
+   "sum": "Filme em 4:3 sobre a tensão entre artesanato e inovação numa coleção feita para movimento, filmado na Espanha e na Suíça por Fraser Rigg.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350483318,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/Precision-in-Motion-1.jpg"
+  },
+  {
+   "id": "garimpo-shape-of-dreams-on-1215",
+   "title": "On, Shape of Dreams, Spike Jonze",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/shape-of-dreams-on/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "spike jonze",
+    "jasper wolf",
+    "on",
+    "coreografia"
+   ],
+   "sum": "Zendaya dança uma coreografia de Robbie Blue para Spike Jonze, com fotografia de Jasper Wolf, produção MJZ.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350483317,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/Shape-of-Dreams-On-2.jpg"
+  },
+  {
+   "id": "garimpo-generation-gucci-1215",
+   "title": "Gucci, Generation Gucci, Jonathan Glazer",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/generation-gucci/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "jonathan glazer",
+    "darius khondji",
+    "gucci",
+    "noite"
+   ],
+   "sum": "Um motel sob lua cheia, entre o real e o surreal, filmado por Darius Khondji para a primeira campanha de Demna na Gucci.",
+   "onde": "YouTube, no Directors' Library",
+   "ts": 1797350483316,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/04/Generation-Gucci-1.jpg"
+  },
+  {
+   "id": "garimpo-flicker-mrcy-1215",
+   "title": "MRCY, Flicker, Dumas Haddad",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/flicker-mrcy/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "dumas haddad",
+    "mrcy",
+    "courtney bennett"
+   ],
+   "sum": "Uma espiral vestida de canção: clipe londrino em 16:9 com fotografia de Courtney Bennett e direção de arte de Ranya El-Refaey.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350483315,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/06/Flicker-MRCY-1.jpg"
+  },
+  {
+   "id": "garimpo-solo-2-ceri-1215",
+   "title": "Ceri, Solo 2, Enea Colombi",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/solo-2-ceri/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "enea colombi",
+    "ceri",
+    "itália"
+   ],
+   "sum": "Clipe italiano sobre quem foi chamado de monstro e só quer não ser rejeitado, com fotografia de Alessandro Ubaldi e cor de Vincent Amor.",
+   "onde": "Vimeo, no Directors' Library",
+   "ts": 1797350483314,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/06/Solo-2-Ceri-3.png"
+  },
+  {
+   "id": "icaruss-fall-chavous-1215",
+   "title": "Icarus's Fall, Kandice Chavous",
+   "url": "https://www.nowness.com/picks/icaruss-fall",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "super 8",
+    "dança",
+    "nowness",
+    "kandice chavous"
+   ],
+   "sum": "Poema visual em Super 8 da fotógrafa e diretora Kandice Chavous, com a dançarina Somali Findlay: corpo, grão e queda, referência de como a película pequena dá peso e mito a um gesto simples.",
+   "onde": "NOWNESS",
+   "ts": 1797350468120,
+   "img": "https://www.nowness.com/media/0u1nxw42/icaruss-fall.jpg"
+  },
+  {
+   "id": "perhaps-we-nagler-1215",
+   "title": "perhaps/We, Solomon Nagler",
+   "url": "https://vimeo.com/75991382",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "experimental",
+    "memória",
+    "varsóvia",
+    "solomon nagler"
+   ],
+   "sum": "Filme cíclico de Solomon Nagler numa Varsóvia azul-aço, com imagens de cara de arquivo de uma senhora e de um cemitério judeu esquecido; memória e sagrado como textura de imagem, bom para pensar cor e ritmo de sonho.",
+   "onde": "Vimeo, filme completo",
+   "ts": 1797350468119,
+   "img": "https://i.vimeocdn.com/video/450695786-87813c656742451d6328b8f5adc8dc0a53443a7d8ae9316d52e1f74ad80a343e-d?f=webp&region=us"
+  },
+  {
+   "id": "whispers-in-may-dongnan-chen-1215",
+   "title": "Whispers in May, Dongnan Chen",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/whispers-in-may/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "china",
+    "rito",
+    "amizade"
+   ],
+   "sum": "Documentário de Dongnan Chen que entrou no Directors' Library em dezembro: nas montanhas de Liangshan, Qihuo, de 14 anos, procura com as amigas uma saia para o ritual de passagem. Rito, amizade e paisagem remota, com fotografia de Ming Xue e Xiao Xiao.",
+   "onde": "Trailer no Directors' Library (YouTube)",
+   "ts": 1797350045923,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Whispers-in-May-2.jpg"
+  },
+  {
+   "id": "hjartat-mortensen-1215",
+   "title": "Hjärtat (The Heart), Kajsa Mortensen",
+   "url": "https://www.shortoftheweek.com/2026/12/14/hjartat-the-heart/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "curta",
+    "suécia",
+    "som",
+    "kajsa mortensen"
+   ],
+   "sum": "Curta sueco de 13 minutos, escrito e dirigido por Kajsa Mortensen e destacado pelo Short of the Week em 14/12: Julia guarda um segredo enquanto cuida das crianças de uma família, e o coração acelerado vira a regra formal do filme. Serve de referência pelo som manipulado (abafado e amplificado) e pelo enquadramento de Christine Leuhusen, que põem o espectador dentro da personagem.",
+   "onde": "Shortverse: https://www.shortverse.com/films/26412",
+   "ts": 1797350045922,
+   "img": "https://media.shortverse.com/media/film/26412/1x1-W10=-8bcff8de6120c8aa2999460fdc7a1ec7.png"
+  },
   {
    "id": "look-misci-dama-do-interior-inverno-2026-2026-12-14",
    "title": "Misci, inverno 2026 (A Dama do Interior): Cinema Novo em tons de terra",
