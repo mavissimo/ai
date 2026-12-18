@@ -1,6 +1,875 @@
 {
- "updated": "17/12 13:40",
+ "updated": "18/12 13:42",
  "items": [
+  {
+   "id": "historia-casa-jose-silva-rio-2026-12-18",
+   "title": "Casa José Silva: o terno pronto que vestiu o Rio por 120 anos",
+   "url": "https://diariodorio.com/historias-do-rio-de-janeiro/2026/09/23/casa-jose-silva-a-maior-boutique-do-brasil-que-vestiu-o-rio-vendeu-radios-e-transformou-o-natal-carioca.html",
+   "src": "Diário do Rio",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "história",
+    "roupa pronta",
+    "rio de janeiro",
+    "alfaiates"
+   ],
+   "sum": "Fundada em 1879 por um imigrante português na Rua dos Ourives, a loja vendia ternos feitos em escala com cara de alfaiataria, camisas, gravatas e chapéus, chegou a 46 lojas no início dos anos 90 e faliu em 1999. Completa, com a Esplanada e a Casa Guaspari, o retrato de como o carioca trocou o alfaiate pela roupa pronta.",
+   "onde": "Diário do Rio, série Histórias do Rio de Janeiro (23/09/2026); a fachada art déco fica na Rua Miguel Couto, no Centro",
+   "ts": 1797611871882,
+   "img": "https://diariodorio.com/_midias/jpg/2026/09/15/696x464/1_494e3bc0_f502_4d93_a91b_d69b31849aa3-582272.jpg"
+  },
+  {
+   "id": "garimpo-connor-mcknight-2026-12-18",
+   "title": "Connor McKnight: casaco de caça e blazer revistos no Brooklyn",
+   "url": "https://www.wallpaper.com/fashion-beauty/connor-mcknight-rising-fashion-star-2026",
+   "src": "Wallpaper",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "garimpo",
+    "brooklyn",
+    "alfaiataria",
+    "casaco de caça"
+   ],
+   "sum": "Formado na Parsons e ex-designer da Bode, ele retrabalha clássicos masculinos como o casaco de caça, a jaqueta de pescador e o blazer, com alfaiataria solta e discreta de referência setentista; chama a linha de 'Black mundane'. Anunciou uma cápsula de alfaiataria e uma coleção completa em Paris para este ano.",
+   "onde": "connor-mcknight.com",
+   "ts": 1797611871881,
+   "img": "https://cdn.mos.cms.futurecdn.net/qy2rGPsVhQMnvz2YsaxfBa-2000-80.jpg"
+  },
+  {
+   "id": "look-esquire-tweed-campus-1946-2026-12-18",
+   "title": "Tweed no campus: Esquire, outono de 1946",
+   "url": "https://www.ivy-style.com/?p=10197",
+   "src": "Ivy Style",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "tweed",
+    "flanela",
+    "ivy"
+   ],
+   "sum": "Ilustração da Esquire com universitários no outono: paletó de tweed, oxford azul de botão, calça de flanela cinza cheia e de vinco fundo, mocassim norueguês e cachimbo. Observe a calça ampla e de cintura alta, que alonga a perna de quem é alto, e o jogo de três texturas (tweed, oxford, flanela) em terra e cinza sem nenhuma peça chamando atenção.",
+   "onde": "Ivy Style, post 'Tweeds On The Books, 1946'",
+   "ts": 1797611871880,
+   "img": "https://www.ivy-style.com/wp-content/uploads/2015/11/esky-1946.jpg"
+  },
+  {
+   "id": "look-agnelli-relogio-sobre-o-punho-2026-12-18",
+   "title": "Gianni Agnelli: o relógio sobre o punho e outros desvios calculados",
+   "url": "https://www.mrporter.com/journal/fashion/why-mr-gianni-agnelli-was-the-most-stylish-man-in-the-boardroom-507752",
+   "src": "Mr Porter",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "sprezzatura",
+    "agnelli",
+    "flanela"
+   ],
+   "sum": "Nove fotos de 1959 a 1990 que mostram a sprezzatura na prática: relógio por cima do punho da oxford azul, gravata por fora do suéter de decote V, bota de caminhada com terno e flanela pesada nos escritórios da Fiat em 1969. Observe que cada desvio se apoia numa base de alfaiataria impecável: o erro só funciona porque o resto está certo.",
+   "onde": "The Journal, Mr Porter (texto de 2018)",
+   "ts": 1797611871879,
+   "img": "https://www.mrporter.com/content/images/cms/ycm/resource/blob/507756/00f0d5c9cac0583c52bedc67304734fb/ffd720a3-22e3-4d65-9fb6-af164daacd34-data.jpg"
+  },
+  {
+   "id": "gautherot-congresso-sombra-1218",
+   "title": "Marcel Gautherot, Congresso Nacional com a sombra do fotógrafo (c. 1966)",
+   "url": "https://www.acervos.ims.com.br/index.php/Detail/objects/28276?lang=en_US",
+   "src": "Acervo IMS",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "arquitetura",
+    "brasil"
+   ],
+   "sum": "Gautherot fotografou Brasília inteira para Niemeyer, e nesta imagem deixou a própria sombra no chão diante das cúpulas. Olhe a escala: um homem e uma câmera contra a utopia de concreto recém-nascida, em negativo 6x6 preto e branco.",
+   "onde": "Acervo de fotografia do Instituto Moreira Salles, consultável online; o IMS guarda o arquivo completo de Marcel Gautherot.",
+   "ts": 1797611086410
+  },
+  {
+   "id": "kahn-salk-institute-1218",
+   "title": "Louis Kahn, Salk Institute, La Jolla (1959-1965)",
+   "url": "https://www.salk.edu/about/about-salk-architecture/",
+   "src": "Salk Institute",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "matéria",
+    "luz natural",
+    "sagrado"
+   ],
+   "sum": "Dois blocos espelhados de concreto e teca em volta de um pátio de travertino vazio, com um fio de água que corre até o Pacífico. Olhe o pátio ao pôr do sol: a matéria crua e a luz fazem de um laboratório um lugar de silêncio quase monástico.",
+   "onde": "Salk Institute for Biological Studies, La Jolla, Califórnia. Visitas guiadas e tour virtual de arquitetura pelo site do instituto.",
+   "ts": 1797611086410
+  },
+  {
+   "id": "morson-dostoievski-credo-1218",
+   "title": "O credo de Dostoiévski, por Gary Saul Morson",
+   "url": "https://firstthings.com/dostoevskys-credo/",
+   "src": "First Things",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia",
+    "dostoiévski"
+   ],
+   "sum": "Morson, um dos maiores leitores de Dostoiévski, mostra que para ele a fé é busca e não posse, e que a dúvida mora dentro dela. Conversa com o que você salvou sobre morte e sentido: a liberdade como condição para a vida ter peso.",
+   "onde": "First Things, ensaio de 18/2/2025, leitura aberta no site da revista (em inglês).",
+   "ts": 1797611086410,
+   "img": "https://firstthings.com/wp-content/uploads/2025/02/Леонид_О._Пастернак_-_Ночь_накануне_экзамена_1895-e1739292439671.jpg"
+  },
+  {
+   "id": "panorama-mam-reabertura-1218",
+   "title": "39º Panorama da Arte Brasileira no MAM reaberto: últimas três semanas",
+   "url": "https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/",
+   "src": "MAM São Paulo",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "exposição",
+    "em cartaz",
+    "artes visuais",
+    "são paulo"
+   ],
+   "sum": "O MAM voltou a abrir sob a marquise do Ibirapuera depois de dois anos fechado para reforma, e o Panorama, com curadoria de Diane Lima, ocupa o museu renovado com 33 artistas, entre eles Lita Cerqueira, Rodrigo Cass e Carolina Cordeiro. A mostra termina antes do que se imagina: vale ir no fim de semana para ver o prédio de volta e a exposição.",
+   "onde": "MAM São Paulo, Av. Pedro Álvares Cabral, s/n, Parque Ibirapuera. De 12/9/2026 a 10/1/2027 (data do site oficial do MAM, conferida em 18/12/2026). Terça a domingo, 10h às 18h. Ingressos pela Eventim.",
+   "ts": 1797611086410,
+   "img": "https://mam.org.br/wp-content/uploads/2025/11/captura-de-tela-2026-05-19-as-114154.png"
+  },
+  {
+   "id": "robert-frank-the-americans-1218",
+   "title": "Robert Frank, The Americans (1955-1957)",
+   "url": "https://nga.gov/features/robert-frank/the-guggenheim-trip-1955-57.html",
+   "src": "National Gallery of Art",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro",
+    "deslocamento"
+   ],
+   "sum": "Um suíço atravessa os Estados Unidos de carro com uma Leica e uma bolsa Guggenheim, e de mais de 20 mil quadros guarda 83. Olhe o mapa da viagem e as cópias de trabalho: o olhar do estrangeiro sobre jukebox, bandeira e estrada vazia, com grão, desfoque e melancolia.",
+   "onde": "Livro The Americans (primeira edição francesa de 1958, americana de 1959, com reedições em livrarias); acervo Robert Frank na National Gallery of Art, Washington, com o percurso da viagem e as cópias de trabalho online.",
+   "ts": 1797611086410
+  },
+  {
+   "id": "sokurov-mae-e-filho-1218",
+   "title": "Mãe e Filho, Aleksandr Sokurov (1997)",
+   "url": "https://www.sensesofcinema.com/2017/soviet-cinema/mother-and-son/",
+   "src": "Senses of Cinema",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "melancolia",
+    "morte",
+    "paisagem"
+   ],
+   "sum": "Um filho carrega a mãe que está morrendo por uma paisagem que parece pintura romântica alemã. Olhe como a imagem foi feita: lentes anamórficas que esticam o quadro e cenas filmadas no reflexo de espelhos pintados à mão. Luto e paisagem como uma coisa só.",
+   "onde": "Filme de 1997, lançado em DVD pela Kino nos EUA. Disponibilidade em streaming no Brasil varia; confira no JustWatch.",
+   "ts": 1797611086410
+  },
+  {
+   "id": "zurbaran-agnus-dei-1218",
+   "title": "Francisco de Zurbarán, Agnus Dei (c. 1640)",
+   "url": "https://www.museodelprado.es/en/easy-to-read/agnus-dei-francisco-de-zurbaran/63c8b071-2b38-549b-4008-e3f29535fd5e",
+   "src": "Museo del Prado",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "sagrado",
+    "matéria",
+    "presença"
+   ],
+   "sum": "Um cordeiro de patas amarradas sobre uma mesa, contra o escuro total. Olhe a lã, os cílios e o focinho úmido: a natureza-morta vira sacrifício sem nenhum gesto, só luz sobre matéria.",
+   "onde": "Museo del Prado, Madri, no acervo de pintura espanhola do século XVII (confira no site do museu se está em exposição).",
+   "ts": 1797611086410
+  },
+  {
+   "id": "garimpo-how-we-look-at-the-things-1218",
+   "title": "Museumnacht, How we look at the things we look at, Caroline Koning",
+   "url": "https://www.maff.tv/watch/how-we-look-at-the-things-we-look-at",
+   "src": "MAFF",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Caroline Koning",
+    "Museumnacht",
+    "HALAL",
+    "o olhar"
+   ],
+   "sum": "Filme de 2020 para a Museumnacht sobre a arte de olhar, produzido pela HALAL.",
+   "onde": "",
+   "ts": 1797610771347,
+   "img": "https://pub-bc9815021edb4bf98b2c9e9d672d5192.r2.dev/posters/gaomlil8rria2ohwqrvi.png"
+  },
+  {
+   "id": "garimpo-marc-o-polo-its-on-us-1218",
+   "title": "Marc O'Polo, It's on Us, Jonas Lindstroem",
+   "url": "https://www.maff.tv/watch/marc-o-polo-its-on-us",
+   "src": "MAFF",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jonas Lindstroem",
+    "Marc O'Polo",
+    "2021"
+   ],
+   "sum": "Fashion film de 2021 para a Marc O'Polo, dirigido pelo fotógrafo e diretor teuto-sueco Jonas Lindstroem.",
+   "onde": "",
+   "ts": 1797610771346,
+   "img": "https://pub-bc9815021edb4bf98b2c9e9d672d5192.r2.dev/posters/jukc0tn4bjccjyeofuak.jpg"
+  },
+  {
+   "id": "garimpo-rimowa-x-adwoa-1218",
+   "title": "RIMOWA x ADWOA, Jonas Lindstroem",
+   "url": "https://www.maff.tv/watch/rimowa-x-adwoa",
+   "src": "MAFF",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jonas Lindstroem",
+    "Rina Yang",
+    "RIMOWA",
+    "Iconoclast"
+   ],
+   "sum": "Fashion film de um minuto para a RIMOWA com Adwoa, fotografado por Rina Yang e produzido pela Iconoclast em 2019.",
+   "onde": "",
+   "ts": 1797610771345,
+   "img": "https://pub-bc9815021edb4bf98b2c9e9d672d5192.r2.dev/posters/duvukwcslmbumi26krnb.jpg"
+  },
+  {
+   "id": "garimpo-skaura-perfection-is-a-lie-1218",
+   "title": "Skaura, Perfection is a Lie, Bianca Poletti",
+   "url": "https://www.onepointfour.co/entries/bianca-poletti-skaura-perfection-is-a-lie/",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Bianca Poletti",
+    "Skaura",
+    "Eleven Films"
+   ],
+   "sum": "Fashion film produzido pela Eleven Films, na shortlist de moda dos prêmios 1.4 de 2026.",
+   "onde": "",
+   "ts": 1797610771344,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2026/03/bbc1c498-80dc-4093-a747-88a892de4c24-1.jpg"
+  },
+  {
+   "id": "garimpo-guinness-paint-the-town-black-1218",
+   "title": "Guinness, Paint The Town Black, Daniel Wolfe",
+   "url": "https://directorslibrary.com/2012/latest/campaigns/paint-the-town-black-guinness/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Daniel Wolfe",
+    "Guinness",
+    "2012"
+   ],
+   "sum": "Filme de 2012 da Guinness dirigido por Daniel Wolfe, o diretor de Catch Me Daddy.",
+   "onde": "",
+   "ts": 1797610771343,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/01/Screen-Shot-2016-12-11-at-20.41.08.jpg"
+  },
+  {
+   "id": "garimpo-bose-its-beautiful-up-here-1218",
+   "title": "Bose, It's Beautiful Up Here, Ian Pons Jewell",
+   "url": "https://directorslibrary.com/2019/latest/campaigns/its-beautiful-up-here-bose/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ian Pons Jewell",
+    "Bose",
+    "Grey",
+    "Reset"
+   ],
+   "sum": "Filme de 2019 da Bose pela Grey, produzido pela Reset e montado por Tobias Suhm.",
+   "onde": "",
+   "ts": 1797610771342,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Screenshot-2019-12-23-at-18.43.49.jpg"
+  },
+  {
+   "id": "garimpo-adidas-70-years-1218",
+   "title": "Adidas, 70 Years, Salomon Ligthelm",
+   "url": "https://directorslibrary.com/2019/latest/campaigns/70-years-adidas/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Salomon Ligthelm",
+    "Adidas",
+    "DIVISION",
+    "aniversário"
+   ],
+   "sum": "Filme de 2019 pelos 70 anos da Adidas, da 72andSunny com produção da DIVISION.",
+   "onde": "",
+   "ts": 1797610771341,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Screenshot-2019-10-17-at-18.31.01.jpg"
+  },
+  {
+   "id": "garimpo-lufthansa-allegris-1218",
+   "title": "Lufthansa, Allegris, Alan Masferrer",
+   "url": "https://directorslibrary.com/2024/latest/campaigns/allegris-lufthansa/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Alan Masferrer",
+    "Albert Salas",
+    "Lufthansa",
+    "Berlim"
+   ],
+   "sum": "Filme da nova cabine Allegris da Lufthansa rodado em Berlim, com fotografia de Albert Salas.",
+   "onde": "",
+   "ts": 1797610771340,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/08/Allegris-Lufthansa-1.png"
+  },
+  {
+   "id": "garimpo-loewe-on-the-breath-1218",
+   "title": "LOEWE e On, The Breath, rubberband.",
+   "url": "https://directorslibrary.com/2024/latest/campaigns/the-breath-loewe-on/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "rubberband.",
+    "Evan Prosofsky",
+    "LOEWE",
+    "coreografia"
+   ],
+   "sum": "Filme coreografado por Ash Rucker para a parceria LOEWE e On, com direção criativa de Jonathan Anderson e fotografia de Evan Prosofsky.",
+   "onde": "",
+   "ts": 1797610771339,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/08/The-Breath-LOEWE-On-2.png"
+  },
+  {
+   "id": "garimpo-zeiss-mona-1218",
+   "title": "Zeiss, Mona, Miles Jay",
+   "url": "https://directorslibrary.com/2024/latest/campaigns/mona-zeiss/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Miles Jay",
+    "Kasper Tuxen",
+    "Zeiss",
+    "uma vida inteira"
+   ],
+   "sum": "Uma vida inteira contada pelos olhos de uma mulher, com fotografia de Kasper Tuxen e som de Nicolas Becker.",
+   "onde": "",
+   "ts": 1797610771338,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/05/Mona-Zeiss-1.png"
+  },
+  {
+   "id": "garimpo-nike-watch-where-were-going-1218",
+   "title": "Nike, Watch Where We're Going, Vellas",
+   "url": "https://directorslibrary.com/2024/latest/campaigns/watch-where-were-going-nike/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Vellas",
+    "Farhad Ghaderi",
+    "Nike",
+    "Equipe Olímpica de Refugiados"
+   ],
+   "sum": "Filme da Nike com W+K Amsterdam sobre a Equipe Olímpica de Refugiados, fotografado por Farhad Ghaderi.",
+   "onde": "",
+   "ts": 1797610771337,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/08/Watch-Where-Were-Going-Nike-1.png"
+  },
+  {
+   "id": "garimpo-forsvarsmakten-amelie-1218",
+   "title": "Försvarsmakten, Vad ska du göra? (Amelie), Marcus Ibanez",
+   "url": "https://vimeo.com/566568737",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Marcus Ibanez",
+    "Forças Armadas da Suécia",
+    "Stellan Runge",
+    "New Land"
+   ],
+   "sum": "Episódio Amelie da campanha O que você vai fazer? das Forças Armadas da Suécia, produzido pela New Land com fotografia de Stellan Runge.",
+   "onde": "",
+   "ts": 1797610217675,
+   "img": "https://i.vimeocdn.com/video/1171445470-4be7497ff3b39e103a367f7b254e0aa7cf1e44253b39e4669b52cb44ae4f18ac-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-a-holiday-from-mourning-1218",
+   "title": "A Holiday from Mourning, Zara Dwinger",
+   "url": "https://www.shortoftheweek.com/2024/06/06/a-holiday-from-mourning/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Zara Dwinger",
+    "Holanda",
+    "luto",
+    "neon"
+   ],
+   "sum": "Uma adolescente que perdeu a mãe vai a uma cidade de festa em Portugal, e o filme passa das cores apagadas do luto para o neon da noite em menos de um minuto.",
+   "onde": "",
+   "ts": 1797610217674,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2024/06/A-Holiday-from-Mourning-Header-02.jpg"
+  },
+  {
+   "id": "garimpo-david-se-va-1218",
+   "title": "David Se Va, Joel Villegas Saldaña",
+   "url": "https://www.shortoftheweek.com/2024/09/18/david-se-va/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Joel Villegas Saldaña",
+    "16mm",
+    "tela dividida",
+    "Tijuana"
+   ],
+   "sum": "Em 16mm entre Los Angeles e Tijuana, com fotografia de Justin Moore, tela dividida que põe lado a lado a infância de David e a volta dele ao México depois da morte do pai.",
+   "onde": "",
+   "ts": 1797610217673,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2024/09/David-Se-Va-Short-Film-03.jpg"
+  },
+  {
+   "id": "garimpo-north-1218",
+   "title": "North, Phil Sheerin",
+   "url": "https://www.shortoftheweek.com/2017/08/12/north/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Phil Sheerin",
+    "16mm",
+    "fazenda",
+    "luto"
+   ],
+   "sum": "Numa fazenda isolada, um adolescente assiste à mãe doente escolher morrer, em 16mm de luz natural e sombra, com a câmera avançando sobre o rosto dele.",
+   "onde": "",
+   "ts": 1797610217672,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2017/08/NORTH_banner.jpg"
+  },
+  {
+   "id": "garimpo-feist-the-bad-in-each-other-1218",
+   "title": "Feist, The Bad in Each Other, Martin de Thurah",
+   "url": "https://vimeo.com/35945623",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Martin de Thurah",
+    "Feist",
+    "Kasper Tuxen",
+    "multidão"
+   ],
+   "sum": "Rodado no México com fotografia de Kasper Tuxen, olha para Feist e para o modo como as pessoas se relacionam no meio de uma multidão.",
+   "onde": "",
+   "ts": 1797610217671,
+   "img": "https://i.vimeocdn.com/video/246167240-b5238ae5ed7be9dd83419a01d9f2fdefd8b43eb3bb77139401f6652d86785a2e-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-louis-vuitton-spirit-of-travel-1218",
+   "title": "Louis Vuitton, The Spirit of Travel 2018, Gordon von Steiner",
+   "url": "https://vimeo.com/260451379",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Gordon von Steiner",
+    "Louis Vuitton",
+    "Emma Stone",
+    "Stuart Winecoff"
+   ],
+   "sum": "Campanha de viagem da Louis Vuitton com Emma Stone, fotografia de Stuart Winecoff, styling de Marie-Amélie Sauvé e cenografia de Piers Hanmer.",
+   "onde": "",
+   "ts": 1797610217670,
+   "img": "https://i.vimeocdn.com/video/689187658-53a78023dc5cd6d5c1c49f38b1a73a4d9654752bdfceaa72063ed9c8da2c1187-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-whateverest-1218",
+   "title": "Whateverest, Kristoffer Borgli",
+   "url": "https://vimeo.com/58444378",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kristoffer Borgli",
+    "Todd Terje",
+    "Bacon",
+    "retrato"
+   ],
+   "sum": "Documentário curto sobre Marius Solem Johansen, músico fracassado de uma cidade pequena da Noruega que dança e grava vídeos para o YouTube, com fotografia de Håvard Byrkjeland e música de Todd Terje.",
+   "onde": "",
+   "ts": 1797610217669,
+   "img": "https://i.vimeocdn.com/video/704543546-6d3ec55d1b62f969636e4ce87bfaa7c41eb1979296550ae03596d04d9591547f-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-the-shins-its-only-life-1218",
+   "title": "The Shins, It's Only Life, Hiro Murai",
+   "url": "https://www.promonews.tv/videos/2012/07/12/shins-its-only-life-hiro-murai/13981",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "The Shins",
+    "subúrbio vazio"
+   ],
+   "sum": "Um menino explora um subúrbio deserto de Portland enquanto James Mercer é levado por uma criatura, o coelho da capa de Port of Morrow.",
+   "onde": "",
+   "ts": 1797610217668,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/The-Shins-Its-Only-Life-by-Hiro-Murai.jpg?itok=4z5NV7Qr"
+  },
+  {
+   "id": "garimpo-tribe-called-quest-dis-generation-1218",
+   "title": "A Tribe Called Quest, Dis Generation, Hiro Murai",
+   "url": "https://www.promonews.tv/videos/2017/03/31/tribe-called-quest-dis-generation-hiro-murai/47103",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "A Tribe Called Quest",
+    "preto e branco",
+    "plano-sequência"
+   ],
+   "sum": "Preto e branco conduzido por um travelling contínuo, com elementos que se repetem e se transformam, um Q-Tip gigante e Busta Rhymes enfrentando a si mesmo.",
+   "onde": "",
+   "ts": 1797610217667,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Tribe%20Called%20Quest%20%27Dis%20Generation%27%20by%20Hiro%20Murai.jpg?itok=dc58oWs4"
+  },
+  {
+   "id": "garimpo-coach-the-audition-1218",
+   "title": "Coach, The Audition, Camille Summers-Valli",
+   "url": "https://lbbonline.com/work/122183",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Camille Summers-Valli",
+    "Coach",
+    "Stuart Winecoff"
+   ],
+   "sum": "Filme de 2024 da Coach produzido pela Love Song, com fotografia de Stuart Winecoff; a página traz só o vídeo e os créditos.",
+   "onde": "",
+   "ts": 1797610217666,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/work_audio_thumbnail/coach_elle_1.1.21.jpg"
+  },
+  {
+   "id": "garimpo-foals-exits-1218",
+   "title": "Foals, Exits, Albert Moya (CANADA)",
+   "url": "https://www.promonews.tv/videos/2019/01/24/foals-exits-albert-moya/56976",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Albert Moya",
+    "CANADA",
+    "Foals",
+    "distopia"
+   ],
+   "sum": "Narrativa distópica rodada na Espanha e na Hungria, com um menino e uma menina adolescentes atravessando cenas encenadas de crueldade autoritária.",
+   "onde": "",
+   "ts": 1797610217665,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/FOALS%20%27Exit%27.jpg?itok=yJW3R0wJ"
+  },
+  {
+   "id": "garimpo-arlo-parks-weightless-1218",
+   "title": "Arlo Parks, Weightless (Director's Cut), Marc Oller (CANADA)",
+   "url": "https://www.promonews.tv/videos/2023/03/02/arlo-parks-weightless-directors-cut-marc-oller/80238",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Marc Oller",
+    "CANADA",
+    "Arlo Parks",
+    "película"
+   ],
+   "sum": "Rodado em película na Sérvia com fotografia de Zach Spiger, segue um casal se desfazendo: Arlo Parks num carro sem motorista, uma casa que se parte e um cavalo solto pela cidade.",
+   "onde": "",
+   "ts": 1797610217664,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/ARLO_FRAMES.005.jpeg?itok=oRKiAa_o"
+  },
+  {
+   "id": "garimpo-renault-kilometers-of-love-1218",
+   "title": "Renault, Kilometers of Love, Pantera",
+   "url": "https://onepointfour.co/entries/pantera-renault-kilometers-of-love",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Pantera",
+    "Renault",
+    "paisagem",
+    "estrada"
+   ],
+   "sum": "Pantera atravessa décadas e paisagens abertas na estrada para marcar a passagem da Renault para o elétrico, produzido pela mexicana Madrefoca.",
+   "onde": "",
+   "ts": 1797609556283
+  },
+  {
+   "id": "garimpo-the-weeknd-open-hearts-1218",
+   "title": "The Weeknd, Open Hearts, Anton Tammi",
+   "url": "https://imvdb.com/video/the-weeknd/open-hearts",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "The Weeknd",
+    "noite",
+    "ambulância"
+   ],
+   "sum": "Continuação de Dancing in the Flames: depois do acidente, The Weeknd segue ferido dentro de uma ambulância cortando a noite, sob luz fria e vermelha das sirenes.",
+   "onde": "",
+   "ts": 1797609556282,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/566953624383-the-weeknd-open-hearts_music_video_ov.jpg?v=2"
+  },
+  {
+   "id": "garimpo-is-tropical-the-greeks-1218",
+   "title": "Is Tropical, The Greeks, Megaforce",
+   "url": "https://imvdb.com/video/is-tropical/the-greeks",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "Is Tropical",
+    "infância",
+    "guerra"
+   ],
+   "sum": "Crianças brincam de guerra num bairro e a brincadeira vira, na imagem, combate de verdade com explosões e corpos no chão.",
+   "onde": "",
+   "ts": 1797609556281,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/155230494605-is-tropical-the-greeks_music_video_ov.jpg"
+  },
+  {
+   "id": "garimpo-the-history-of-concrete-1218",
+   "title": "The History of Concrete, John Wilson",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/the-history-of-concrete/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "John Wilson",
+    "Nellie Kluz",
+    "Nova York",
+    "ensaio"
+   ],
+   "sum": "John Wilson usa o que aprendeu numa oficina de roteiro de filme da Hallmark para tentar vender um documentário sobre concreto, narrando por cima das imagens de rua que filma sozinho.",
+   "onde": "",
+   "ts": 1797609556280,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/08/The-History-of-Concrete-3.jpg"
+  },
+  {
+   "id": "garimpo-long-line-of-ladies-1218",
+   "title": "Long Line of Ladies, Shaandiin Tome e Rayka Zehtabchi",
+   "url": "https://static.shortoftheweek.com/2022/12/09/long-line-of-ladies",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Rayka Zehtabchi",
+    "Sam Davis",
+    "película",
+    "rito"
+   ],
+   "sum": "Uma menina karuk e sua comunidade se preparam para o rito de passagem Ihuk, em planos abertos de floresta filmados em película com câmera de observação.",
+   "onde": "",
+   "ts": 1797609556279
+  },
+  {
+   "id": "garimpo-searching-for-beira-1218",
+   "title": "Searching For Beira: The Goddess of Winter, Charlie Wild",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/searching-for-beira-the-goddess-of-winter/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Charlie Wild",
+    "16mm",
+    "neve",
+    "4:3"
+   ],
+   "sum": "Um homem atravessa a pé uma passagem de montanha nos Cairngorms em pleno inverno, entre duas saunas feitas à mão, em 16mm e quadro 4:3.",
+   "onde": "",
+   "ts": 1797609556278,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/06/Searching-For-Beira-The-Goddess-of-Winter-Stills-5.jpg"
+  },
+  {
+   "id": "garimpo-heart-of-the-valley-1218",
+   "title": "Heart of the Valley, Carlos Jaramillo",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/heart-of-the-valley/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Carlos Jaramillo",
+    "Willy Chavarria",
+    "16mm",
+    "4:3"
+   ],
+   "sum": "Willy Chavarria volta a Huron, na Califórnia, e a comunidade hispânica da cidade aparece em 16mm no quadro quase quadrado 1.375:1, entre fé, trabalho e festa.",
+   "onde": "",
+   "ts": 1797609556277,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/06/Heart-of-the-Valley-1.jpg"
+  },
+  {
+   "id": "garimpo-congo-boy-rafiki-fariala-1218",
+   "title": "Congo Boy, Rafiki Fariala",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/congo-boy/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Rafiki Fariala",
+    "Adrien Lallau",
+    "música",
+    "guerra"
+   ],
+   "sum": "Robert, 17 anos, tenta viver de música enquanto a guerra civil atravessa a República Democrática do Congo, filmado por Adrien Lallau.",
+   "onde": "",
+   "ts": 1797609556276,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Congo-Boy-1.jpg"
+  },
+  {
+   "id": "garimpo-josephine-beth-de-araujo-1218",
+   "title": "Josephine, Beth de Araújo",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/josephine/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Beth de Araújo",
+    "Greta Zozula",
+    "infância",
+    "San Francisco"
+   ],
+   "sum": "Uma menina de oito anos vê uma agressão no Golden Gate Park e o filme fica no rosto e no comportamento dela enquanto o medo muda a casa inteira, com fotografia de Greta Zozula.",
+   "onde": "",
+   "ts": 1797609556275,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Josephine-1.jpg"
+  },
+  {
+   "id": "garimpo-the-wire-abertura-1218",
+   "title": "The Wire, abertura, Karen L. Thorson",
+   "url": "https://artofthetitle.com/title/the-wire",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Karen L. Thorson",
+    "HBO",
+    "Baltimore",
+    "montagem"
+   ],
+   "sum": "Montagem de imagem ao vivo e câmeras de vigilância das ruas de Baltimore cortada sobre \"Way Down in the Hole\" na voz dos Blind Boys of Alabama.",
+   "onde": "",
+   "ts": 1797609556274,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/ow/zi/73/m1/thewire_t.jpg?k=f87e71008b"
+  },
+  {
+   "id": "garimpo-boardwalk-empire-abertura-1218",
+   "title": "Boardwalk Empire, abertura, Imaginary Forces (Karin Fong e Michelle Dougherty)",
+   "url": "https://www.artofthetitle.com/title/boardwalk-empire/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Imaginary Forces",
+    "Karin Fong",
+    "HBO",
+    "mar"
+   ],
+   "sum": "Nucky caminha até a beira do mar de Atlantic City enquanto as estações passam em time-lapse e milhares de garrafas de bebida chegam com as ondas, sob céu azul, luz dourada e um brilho rosado no horizonte.",
+   "onde": "",
+   "ts": 1797609556273,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/3t/xm/x7/yq/be_t.jpg?k=491cf7606a"
+  },
+  {
+   "id": "garimpo-enter-the-void-abertura-1218",
+   "title": "Enter the Void, abertura, Tom Kan (filme de Gaspar Noé)",
+   "url": "https://www.artofthetitle.com/title/enter-the-void",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Tom Kan",
+    "Gaspar Noé",
+    "tipografia",
+    "neon"
+   ],
+   "sum": "Créditos em dezenas de tipografias tiradas de flyers e letreiros de neon, cortados quadro a quadro no ritmo de metralhadora de \"Freak\" do LFO até o clímax.",
+   "onde": "",
+   "ts": 1797609556272,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/zi/yz/8u/0m/enter_the_void_t.jpg?k=7d4ac61b39"
+  },
+  {
+   "id": "the-red-stain-rodrigo-saavedra-1218",
+   "title": "The Red Stain, Rodrigo Saavedra",
+   "url": "https://www.shortoftheweek.com/2018/01/22/the-red-stain",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "curta",
+    "ficção",
+    "velhice",
+    "ofício"
+   ],
+   "sum": "Curta de 2018 do brasileiro Rodrigo Saavedra, branded content da vinícola de Francis Ford Coppola que estreou em Sundance: um casal de velhos italianos numa lavanderia inventa histórias para uma mancha vermelha numa camisa. Serve de referência de marca contada por personagem, com Alexa Mini e lentes Canon K35 dando um registro clássico de cinema.",
+   "onde": "Shortverse: https://www.shortverse.com/films/549",
+   "ts": 1797609329315,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2018/01/The-Red-Stain-Rodrigo-Saavedra-01.jpg"
+  },
+  {
+   "id": "une-fugue-agnes-patron-1218",
+   "title": "Une Fugue (To The Woods), Agnès Patron",
+   "url": "https://www.shortoftheweek.com/2026/12/17/une-fugue-to-the-woods/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "curta",
+    "memória",
+    "luto",
+    "noite"
+   ],
+   "sum": "Curta francês de animação de Agnès Patron, pintado sobre tela, em que uma irmã revisita as noites que dividia com o irmão perdido. Referência de estrutura poética, sem trama: um quadro escorre para o outro como viagem, e a paleta carrega a melancolia sozinha.",
+   "onde": "Shortverse: https://www.shortverse.com/films/22231",
+   "ts": 1797609329314,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2026/12/STILL7_UF_clair-1024x768.jpg"
+  },
+  {
+   "id": "carnan-you-me-and-time-bibo-1218",
+   "title": "Carnan, You, Me and Time, BIBO",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/you-me-and-time-carnan/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "16mm",
+    "brasil",
+    "encontro"
+   ],
+   "sum": "Filme da Carnan dirigido por BIBO, com produção da The Youth e fotografia de Yuri Maranhão e Marcos Ribas, rodado em 16mm no Brasil, sobre encontros breves que parecem escritos antes de acontecer. Vale pela textura da película e por tratar a roupa como pretexto para o gesto e o encontro, não como vitrine.",
+   "onde": "Directors' Library (player Vimeo na página)",
+   "ts": 1797609329313,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/You-Me-and-Time-Carnan-Frame-1.jpg"
+  },
   {
    "id": "pascal-tedio-word-on-fire-1217",
    "title": "O problema e a oportunidade espiritual do tédio, com Pascal",
