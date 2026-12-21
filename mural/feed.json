@@ -1,6 +1,849 @@
 {
- "updated": "20/12 13:39",
+ "updated": "21/12 13:55",
  "items": [
+  {
+   "id": "look-gentlemans-journal-poder-e-gloria-aw26-2026-12-21",
+   "title": "Gentleman's Journal, O Poder e a Glória: alfaiataria do outono-inverno 2026 em Mayfair",
+   "url": "https://www.thegentlemansjournal.com/pt/article/o-poder-e-a-gloria/",
+   "src": "The Gentleman's Journal",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "savile row",
+    "terno",
+    "ombro estruturado"
+   ],
+   "sum": "Editorial fotografado por Noah Sapon nas ruas perto de Savile Row, com Henry Poole, Huntsman, P. Johnson, Thom Sweeney e Brioni, sapatos Crockett & Jones e Church's. Observe a volta do ombro estruturado e da linha marcada, o terno como peça central e como o comprimento do paletó equilibra a silhueta de um homem alto.",
+   "onde": "thegentlemansjournal.com; Henry Poole e Huntsman, Savile Row, Londres",
+   "ts": 1797872027354,
+   "img": "https://cdn.sanity.io/images/vxy259ii/production/182cc303427bc605832850ed1c458180446608f6-2700x1800.png?rect=0,151,2700,1411&w=1200&h=627&fit=crop&auto=format"
+  },
+  {
+   "id": "garimpo-aries-linen-2026-12-21",
+   "title": "Aries Linen: camisaria de linho entre Brasil e Portugal",
+   "url": "https://elle.com.br/moda/4-marcas-brasileiras-de-moda-masculina",
+   "src": "ELLE Brasil",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "garimpo",
+    "linho",
+    "camisa",
+    "marca brasileira"
+   ],
+   "sum": "Marca pequena nascida em 2023, sócio André Ribeiro, que faz só camisas de linho com corte atemporal e aposta em durabilidade, não em estação. É o tipo de peça que ele usa aberta sobre camiseta; vale checar se a manga tem comprimento para 1,89 m.",
+   "onde": "Instagram @aries.linen",
+   "ts": 1797872027353
+  },
+  {
+   "id": "look-elle-men-wagner-moura-wolfenson-2026-12-21",
+   "title": "ELLE Men Volume 05: Wagner Moura por Bob Wolfenson e Felca de Dod Alfaiataria",
+   "url": "https://elle.com.br/moda/wagner-moura-e-felca-na-elle-men-brasil-volume-05",
+   "src": "ELLE Brasil",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "editorial",
+    "dod alfaiataria",
+    "retrato"
+   ],
+   "sum": "Edição masculina da ELLE dedicada à alfaiataria: Wagner Moura de blazer, camisa e calça Dior em retrato de Bob Wolfenson, e Felca de blazer e calça da paulistana Dod Alfaiataria. Vale olhar como a alfaiataria aparece sem gravata e sem rigidez, e comparar o caimento da calça da Dod com o da Dior.",
+   "onde": "ELLE Men Brasil Volume 05 (ago. 2025); Dod Alfaiataria, Pinheiros, São Paulo",
+   "ts": 1797872027352,
+   "img": "https://images.elle.com.br/2025/08/ELLE-MEN_WAGNER-MOURA-1-1240x1680.jpg"
+  },
+  {
+   "id": "chopra-dread-aeon-1221",
+   "title": "Samir Chopra, A angústia me acompanha, mas não sem consolo",
+   "url": "https://aeon.co/essays/dread-accompanies-me-through-life-but-it-is-not-without-consolation",
+   "src": "Aeon",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia",
+    "kierkegaard"
+   ],
+   "sum": "Um professor de filosofia do Brooklyn College conta a ansiedade que o acompanha desde menino e que piorou com a morte dos pais, e argumenta, com Kierkegaard, Pascal e Nietzsche, que ela é fonte de autoconhecimento e não só sintoma a apagar. Fala com o que você salvou sobre morte e sentido. Leitura de 15 minutos, em inglês.",
+   "onde": "Aeon, ensaio de 21/2/2018, gratuito online.",
+   "ts": 1797871504124,
+   "img": "https://images.aeonmedia.co/images/c1149103-7959-4326-9dee-8e665e92104f/essay-august_macke_001.jpg?width=1200&quality=75&format=jpeg"
+  },
+  {
+   "id": "bergman-luz-de-inverno-1221",
+   "title": "Luz de Inverno, Ingmar Bergman (1963)",
+   "url": "https://www.criterion.com/films/569-winter-light",
+   "src": "The Criterion Collection",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "sagrado",
+    "preto e branco",
+    "luz natural"
+   ],
+   "sum": "Um pastor sem fé celebra a comunhão numa igrejinha do interior da Suécia, num domingo de inverno, enquanto um pescador lhe pede uma razão para viver. Fotografia de Sven Nykvist com a luz cinza e baixa de janela: olhe os rostos na grade do altar e como a luz quase não muda, igual ao silêncio de Deus.",
+   "onde": "Criterion Channel (streaming nos EUA) e Blu-ray da Criterion, nas caixas A Film Trilogy by Ingmar Bergman e Ingmar Bergman's Cinema. Não encontrei streaming confirmado no Brasil hoje.",
+   "ts": 1797871504123,
+   "img": "https://images.criterion.com/films/615a2701a468f8fe623d2263f828f9ae/XD9sCchJ9xSddcTuSfcjt9jLrobYC4_original.jpg"
+  },
+  {
+   "id": "dieste-igreja-atlantida-1221",
+   "title": "Eladio Dieste, Igreja de Cristo Obrero, Atlántida, Uruguai (1960)",
+   "url": "https://whc.unesco.org/ES/list/1612",
+   "src": "UNESCO Patrimônio Mundial",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "sagrado",
+    "trabalho manual",
+    "matéria"
+   ],
+   "sum": "Um engenheiro uruguaio que recusou salário fez uma igreja de tijolo aparente em que as paredes e o teto ondulam como tecido, com abóbadas de cerâmica armada. A luz entra só por cima e pelo ônix das portas: olhe o tijolo, matéria humilde e trabalho de pedreiro, virando onda e silêncio.",
+   "onde": "Estación Atlántida, Uruguai, a 45 km de Montevidéu. Igreja ativa, Patrimônio Mundial da UNESCO desde 2021. Fotos na galeria do site da UNESCO.",
+   "ts": 1797871504122,
+   "img": "https://whc.unesco.org/uploads/thumbs/site_1612_0011-500-500-20190409102311.webp"
+  },
+  {
+   "id": "geraldo-de-barros-fotoforma-masp-1221",
+   "title": "Geraldo de Barros, Fotoforma (1951)",
+   "url": "https://masp.org.br/acervo/obra/formas-ou-fotoforma",
+   "src": "MASP, acervo",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "brasil",
+    "arquitetura"
+   ],
+   "sum": "Da série Fotoformas (1947-1951), que começou por acaso, quando ele esqueceu de avançar o filme e duas imagens se sobrepuseram no negativo. Grades, sombras e arquitetura moderna viram composição abstrata em preto e branco, feita no laboratório fotográfico do próprio MASP: olhe como a luz desenha a estrutura.",
+   "onde": "Acervo do MASP, em comodato do Foto Cine Clube Bandeirante (inventário C.00076), Av. Paulista, 1578, São Paulo. A obra pode ser vista na página do acervo online; exposição dela depende da montagem do museu.",
+   "ts": 1797871504121,
+   "img": "https://nyc3.digitaloceanspaces.com/masp/uploads/temp/WEB_EO_C_00076_01.jpg"
+  },
+  {
+   "id": "elsken-love-on-the-left-bank-1221",
+   "title": "Ed van der Elsken, Love on the Left Bank (1954)",
+   "url": "https://aperture.org/editorial/photobook-lust-sean-ohagan-ed-van-der-elsken-love-left-bank/",
+   "src": "Aperture",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro",
+    "deslocamento"
+   ],
+   "sum": "Fotolivro que inventa uma história de amor encenada com gente real da boemia de Saint-Germain no começo dos anos 1950, tendo a pintora australiana Vali Myers como Ann. É ficção e documento ao mesmo tempo, quase um filme em fotos: repare no grão, nos olhos pintados de Vali e na noite de café em café.",
+   "onde": "Livro publicado em 1954 pela André Deutsch, Londres, com reedições posteriores (procure em livreiros de fotolivro). Cópias de época estão no acervo do Stedelijk Museum, Amsterdã. Ensaio de Sean O'Hagan na Aperture.",
+   "ts": 1797871504120,
+   "img": "https://aperture.org/wp-content/uploads/2020/06/Featured-2.jpg"
+  },
+  {
+   "id": "scianna-feste-religiose-1221",
+   "title": "Ferdinando Scianna, Feste religiose in Sicilia",
+   "url": "https://www.magnumphotos.com/collections/ferdinando-scianna",
+   "src": "Magnum Photos",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "magnum",
+    "sagrado"
+   ],
+   "sum": "Procissões de Páscoa em Enna e Collesano, peregrinos subindo a Santa Rosalia, a festa de São José em Misilmeri: o sagrado da Sicília dos anos 1960 em preto e branco duro, com o povo inteiro dentro do quadro. Olhe como Scianna põe o rito e o cansaço no mesmo rosto, e os capuzes e velas cortando a luz do sol.",
+   "onde": "Livro Feste religiose in Sicilia, com ensaio de Leonardo Sciascia, Prix Nadar de 1966 (procure em sebos e livreiros de fotolivro). As fotos estão no arquivo online da Magnum, na página do fotógrafo e no ensaio Feste Religiose in Sicilia.",
+   "ts": 1797871504119,
+   "img": "https://www.magnumphotos.com/wp-content/uploads/2016/04/cortex/scf4302.jpg"
+  },
+  {
+   "id": "panorama-mam-reabertura-1218",
+   "title": "39º Panorama da Arte Brasileira no MAM reaberto: em cartaz até 24/1",
+   "url": "https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/",
+   "src": "MAM São Paulo",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "exposição",
+    "em cartaz",
+    "artes visuais",
+    "são paulo"
+   ],
+   "sum": "O MAM voltou a abrir sob a marquise do Ibirapuera depois de dois anos fechado para reforma, e o Panorama, com curadoria de Diane Lima, ocupa o museu renovado com 33 artistas, entre eles Lita Cerqueira, Rodrigo Cass e Carolina Cordeiro. A mostra termina antes do que se imagina: vale ir no fim de semana para ver o prédio de volta e a exposição.",
+   "onde": "MAM São Paulo, Av. Pedro Álvares Cabral, s/n, Parque Ibirapuera. De 12/9/2026 a 24/1/2027 (data da página oficial do MAM, conferida em 21/12/2026; antes constava 10/1/2027). Terça a domingo, 10h às 18h. Ingressos pela Eventim.",
+   "ts": 1797871263167,
+   "img": "https://mam.org.br/wp-content/uploads/2025/11/captura-de-tela-2026-05-19-as-114154.png"
+  },
+  {
+   "id": "garimpo-invisible-light-1221",
+   "title": "Scissor Sisters, Invisible Light, CANADA (Nicolás Méndez)",
+   "url": "https://imvdb.com/video/scissor-sisters/invisible-light",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "CANADA",
+    "Scissor Sisters",
+    "Marc Gómez del Moral",
+    "ritual"
+   ],
+   "sum": "Pesadelo erótico em montagem de cara vintage, com nudez dourada, purpurina no rosto, dentes caindo e ecos de Rosemary's Baby e Vertigo, fotografado por Marc Gómez del Moral.",
+   "onde": "",
+   "ts": 1797870759383,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/241725530908-scissor-sisters-invisible-light_music_video_ov.jpg?v=2"
+  },
+  {
+   "id": "garimpo-creating-feeling-gehry-1221",
+   "title": "Creating Feeling with Frank Gehry, Emile Rafael",
+   "url": "https://vimeo.com/280153844",
+   "src": "Vimeo (NOWNESS)",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "NOWNESS",
+    "Frank Gehry",
+    "arquitetura"
+   ],
+   "sum": "Retrato de Frank Gehry diante da Fondation Louis Vuitton em Paris, com a câmera seguindo as curvas e velas de vidro do prédio como se estivessem em movimento.",
+   "onde": "",
+   "ts": 1797870759382,
+   "img": "https://i.vimeocdn.com/video/713567162-b969561a4d2a86266c36d1485e7dfe229d22bd0fb93a35d08664877e9c2ffbab-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-funambulist-dream-1221",
+   "title": "The Funambulist Dream, Yuri Pirondi e Ines von Bonhorst",
+   "url": "https://vimeo.com/287257012",
+   "src": "Vimeo (NOWNESS)",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "NOWNESS",
+    "equilibrista",
+    "Bagnoregio"
+   ],
+   "sum": "Retrato de Andrea, equilibrista doutor em filosofia, caminhando no arame sobre Bagnoregio, a cidade onde Fellini filmou La Strada, com o fio como metáfora da vida.",
+   "onde": "",
+   "ts": 1797870759381,
+   "img": "https://i.vimeocdn.com/video/722355214-ceccd5ba5d650185555d29a3f2e16f68d781fd22e30b4af46d19c8c57b4ab9b0-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-s7-i-am-you-1221",
+   "title": "S7 Airlines, I Am You, Salomon Ligthelm",
+   "url": "https://lbbonline.com/news/stinks-salomon-ligthelms-scenic-spot-for-s7-airlines-brings-photos-to-life",
+   "src": "LBB Online",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Salomon Ligthelm",
+    "S7 Airlines",
+    "viagem"
+   ],
+   "sum": "Primeira metade em cinemagraphs, boomerangs e curtidas, cortada por uma tela preta; a segunda transforma essas fotos em cenas vivas de viagem, amizade e amor filmadas em vários países.",
+   "onde": "",
+   "ts": 1797870759380,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news_hero/Untitled_design_3_qiyNdEG.jpg"
+  },
+  {
+   "id": "garimpo-giveon-lost-me-1221",
+   "title": "Giveon, Lost Me, Salomon Ligthelm",
+   "url": "https://prettybird.co/eu/talent/creators/salomon-ligthelm/music-video/giveon-lost-me/",
+   "src": "Prettybird",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Salomon Ligthelm",
+    "Giveon",
+    "dança"
+   ],
+   "sum": "Giveon parado canta para uma mulher enquanto um grupo dança ao redor dele, trocando de locação a cada bloco da música.",
+   "onde": "",
+   "ts": 1797870759379,
+   "img": "https://api.prettybird.co/wp-content/uploads/2021/03/loop-01.jpg"
+  },
+  {
+   "id": "garimpo-senorita-1221",
+   "title": "Vince Staples, Señorita, Ian Pons Jewell",
+   "url": "https://directorsnotes.com/2015/05/29/ian-pons-jewell-senorita/",
+   "src": "Director's Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ian Pons Jewell",
+    "Vince Staples",
+    "preto e branco",
+    "steadicam"
+   ],
+   "sum": "Preto e branco sob céu nublado de Los Angeles e fumaça de fábrica, steadicam percorrendo um zoológico humano com pregador tatuado, executivo de capacete e polícia em torres.",
+   "onde": "",
+   "ts": 1797870759378,
+   "img": "https://directorsnotes.com/wp-content/uploads/2015/05/Ian-Pons-Jewell-Vince-Staples-Music-Video-05.jpg"
+  },
+  {
+   "id": "garimpo-nimmo-my-only-friend-1221",
+   "title": "Nimmo, My Only Friend, Ian Pons Jewell",
+   "url": "https://vimeo.com/169714352",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ian Pons Jewell",
+    "Nimmo",
+    "Borja Lopez Diaz",
+    "Sófia"
+   ],
+   "sum": "Uma casa em Sófia cheia de desconhecidos sentados no chão, câmera que vaga em planos longos com luz inspirada em Last Days, até uma tempestade com relâmpagos cortados no ritmo.",
+   "onde": "",
+   "ts": 1797870759377,
+   "img": "https://i.vimeocdn.com/video/576746335-73a4b66c9f70a8972c159c24e335843b4279aa076aa0cbbbd2c520294c65eefa-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-naughty-boy-home-1221",
+   "title": "Naughty Boy com Sam Romans, Home (Director's Cut), Ian Pons Jewell",
+   "url": "https://vimeo.com/101016146",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ian Pons Jewell",
+    "Naughty Boy",
+    "Ivan Abel",
+    "câmera na mão"
+   ],
+   "sum": "Nova York vista da altura de um cachorro, câmera na mão com uma lente só, indo de um estúdio clínico aos bairros gastos até reencontrar o dono, com piscadas marcando os cortes.",
+   "onde": "",
+   "ts": 1797870759376,
+   "img": "https://i.vimeocdn.com/video/482818018-77202e0e990710a3e85d718a62bccb9cf1b6411bc9b18fd83703601780093261-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-if-i-leave-1221",
+   "title": "Mitski, If I Leave, Jared Hogan",
+   "url": "https://imvdb.com/video/mitski/if-i-leave",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jared Hogan",
+    "Mitski",
+    "Andy Catarisano",
+    "casa assombrada"
+   ],
+   "sum": "Mitski e a banda tocam pelos cômodos de uma casa antiga em penumbra, indiferentes a sinais macabros que a luz baixa deixa entrever, com fotografia de Andy Catarisano.",
+   "onde": "",
+   "ts": 1797870759375,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/139759312627-mitski-if-i-leave_music_video_ov.jpg?v=2"
+  },
+  {
+   "id": "garimpo-slow-dancing-in-the-dark-1221",
+   "title": "Joji, Slow Dancing in the Dark, Jared Hogan",
+   "url": "https://imvdb.com/video/joji/slow-dancing-in-the-dark",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jared Hogan",
+    "Joji",
+    "Isaac Bauman",
+    "noturno"
+   ],
+   "sum": "Joji de smoking branco, com uma flecha nas costas, cambaleia por ruas molhadas ao luar e tosse sangue deitado numa pista de dança iluminada, em contraste duro de luz e sombra.",
+   "onde": "",
+   "ts": 1797870759374,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/303341930521-joji-slow-dancing-in-the-dark_music_video_ov.jpg?v=2"
+  },
+  {
+   "id": "garimpo-young-man-falling-1221",
+   "title": "Young Man Falling (Ung mand falder), Martin de Thurah",
+   "url": "https://dfi.dk/en/node/43522",
+   "src": "Danish Film Institute",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Martin de Thurah",
+    "adolescência",
+    "onírico"
+   ],
+   "sum": "Média-metragem de 45 minutos em registro de sonho: Hue, 17 anos, estuda para a prova de francês enquanto objetos do quarto parecem interferir e a paixão por Irene o desloca.",
+   "onde": "",
+   "ts": 1797870759373
+  },
+  {
+   "id": "garimpo-limit-to-your-love-1221",
+   "title": "James Blake, Limit to Your Love, Martin de Thurah",
+   "url": "https://imvdb.com/video/james-blake/limit-to-your-love",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Martin de Thurah",
+    "James Blake",
+    "Kasper Tuxen",
+    "nuca"
+   ],
+   "sum": "Muitos planos da nuca de James Blake intercalados com eletrodomésticos caindo num buraco no chão, tudo em ritmo lento e ocorrências estranhas e calmas.",
+   "onde": "",
+   "ts": 1797870759372,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/274137027551-james-blake-limit-to-your-love_music_video_ov.jpg?v=2"
+  },
+  {
+   "id": "garimpo-what-else-is-there-1221",
+   "title": "Röyksopp, What Else Is There?, Martin de Thurah",
+   "url": "https://imvdb.com/video/r%C3%B6yksopp/what-else-is-there",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Martin de Thurah",
+    "Röyksopp",
+    "Kasper Tuxen",
+    "céu escuro"
+   ],
+   "sum": "Casas se desprendem do chão e flutuam como fantasmas sobre paisagens desoladas sob céu enegrecido, com fotografia de Kasper Tuxen Andersen.",
+   "onde": "",
+   "ts": 1797870759371,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/164528104364-r%C3%B6yksopp-what-else-is-there_music_video_ov.jpg?v=3"
+  },
+  {
+   "id": "garimpo-at-the-edge-of-russia-1221",
+   "title": "At the Edge of Russia, Michał Marczak",
+   "url": "https://dafilms.com/film/12788-at-the-edge-of-russia",
+   "src": "DAFilms",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Michał Marczak",
+    "Radosław Ładczuk",
+    "Ártico"
+   ],
+   "sum": "Um recruta de 19 anos chega a um posto militar isolado no Ártico russo e é testado por cinco soldados veteranos numa rotina árida e absurda; fotografia de Radosław Ładczuk (2010).",
+   "onde": "DAFilms",
+   "ts": 1797870403562,
+   "img": "https://dafilms.com/media/gallery/2021/03/14/At_the_Edge_of_Russia_3.jpg?v=1615735898"
+  },
+  {
+   "id": "garimpo-perfect-perfect-person-1221",
+   "title": "The Most Perfect Perfect Person, Paul Trillo",
+   "url": "https://www.shortoftheweek.com/2026/05/08/perfect-perfect-person/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Paul Trillo",
+    "Rob Witt",
+    "ficção científica"
+   ],
+   "sum": "Cópias de Poppy se multiplicam e desabam em sequência, com transições de morph que falham de propósito; fotografia de Rob Witt (2024).",
+   "onde": "",
+   "ts": 1797870403561,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2026/04/Poppy1.jpg"
+  },
+  {
+   "id": "garimpo-a-love-supreme-1221",
+   "title": "John Coltrane, A Love Supreme Pt. I: Acknowledgement, AG Rojas",
+   "url": "https://www.c41magazine.com/video-of-the-week-a-love-supreme",
+   "src": "C41 Magazine",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "AG Rojas",
+    "Coltrane",
+    "16mm",
+    "Shawn Peters"
+   ],
+   "sum": "Em 16mm, a câmera sobe uma alameda arborizada e entra no estúdio de Rudy Van Gelder vazio, entre instrumentos e equipamento de gravação; fotografia de Shawn Peters (2026).",
+   "onde": "",
+   "ts": 1797870403560,
+   "img": "https://www.c41magazine.com/wp-content/uploads/2026/03/John-Coltrane-A-Love-Supreme-Pt.-I-–-Acknowledgement-1.00_00_48_01.Still001.png"
+  },
+  {
+   "id": "garimpo-face-the-future-1221",
+   "title": "Vogue Italia, Face the Future, Gordon von Steiner",
+   "url": "https://www.yatzer.com/FACE-THE-FUTURE-Gordon-Von-Steiner-VOGUE-Italia",
+   "src": "Yatzer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Gordon von Steiner",
+    "Steven Meisel",
+    "Carolyn Murphy"
+   ],
+   "sum": "Filme de bastidores do ensaio de Steven Meisel para a Vogue Italia de setembro de 2012, com Carolyn Murphy, olhares gelados e uma beleza de fachada plástica.",
+   "onde": "",
+   "ts": 1797870403559,
+   "img": "https://media.yatzer.com/thumb-161-1400x866.jpg"
+  },
+  {
+   "id": "garimpo-apple-data-auction-1221",
+   "title": "Apple, Data Auction, Ivan Zacharias",
+   "url": "https://stinkfilms.com/project/data-auction",
+   "src": "Stink Films",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ivan Zacharias",
+    "Apple",
+    "leilão"
+   ],
+   "sum": "Ellie entra numa sala de leilão onde corretores excêntricos dão lances por seus e-mails e compras, até explodirem em nuvens de fumaça colorida (2022).",
+   "onde": "",
+   "ts": 1797870403558
+  },
+  {
+   "id": "garimpo-honda-impossible-dream-1221",
+   "title": "Honda, Impossible Dream, Ivan Zacharias",
+   "url": "https://stinkfilms.com/project/impossible-dream-2",
+   "src": "Stink Films",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ivan Zacharias",
+    "Honda",
+    "Jan Velicky"
+   ],
+   "sum": "Um homem de capacete passa de minimoto a carro e lancha, salta das cataratas do Iguaçu e reaparece num balão, cantando Impossible Dream de Andy Williams; fotografia de Jan Velicky (2005).",
+   "onde": "",
+   "ts": 1797870403557
+  },
+  {
+   "id": "garimpo-f5-refresh-titles-1221",
+   "title": "F5 RE:FRESH, abertura, Dvein",
+   "url": "https://motionographer.com/2025/02/20/the-secret-sauce-of-f5s-opening-titles-part-1-dvein-a-dream-you-cant-wake-up-from/",
+   "src": "Motionographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Dvein",
+    "F5",
+    "title sequence",
+    "animais"
+   ],
+   "sum": "Formiga, peixe, abelha e uma buldogue francesa filmados de verdade recebem camadas digitais numa abertura de festival que flui como sonho, com som de Antfood (2025).",
+   "onde": "",
+   "ts": 1797870403556,
+   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2025/02/rita-30-1570-ezgif.com-optimize-1.gif?fit=600%2C338&ssl=1"
+  },
+  {
+   "id": "garimpo-the-vein-magma-1221",
+   "title": "The Vein, Magma, Dvein",
+   "url": "https://vimeo.com/64542506",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Dvein",
+    "The Vein",
+    "3D",
+    "lava"
+   ],
+   "sum": "Rostos de dois atores se fundem com relevo topográfico e gráficos de lava derretida, mistura de live action e escultura digital em ZBrush (2013).",
+   "onde": "",
+   "ts": 1797870403555,
+   "img": "https://i.vimeocdn.com/video/438279294-6ea42706490ac87f19f29106fe146e9e4bacf8388a22f8c2422dc5fd57f1b7a7-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-barry-chapter-five-1221",
+   "title": "Barry, Chapter Five: Do Your Job (T1, ep. 5), Hiro Murai",
+   "url": "https://hbo.com/barry/season-1/5-chapter-five-do-your-job",
+   "src": "HBO",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Barry",
+    "azul escuro"
+   ],
+   "sum": "Um matador segue Sally até o carro com uma faca, vê o distintivo da detetive e foge; o tiroteio na rua acontece num quadro banhado de azul escuro (2018).",
+   "onde": "HBO Max",
+   "ts": 1797870403554
+  },
+  {
+   "id": "garimpo-baauer-day-ones-1221",
+   "title": "Baauer com Novelist e Leikeli47, Day Ones, Hiro Murai",
+   "url": "https://www.stereogum.com/1860336/baauer-day-ones-feat-novelist-leikeli47-video/video/",
+   "src": "Stereogum",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Baauer",
+    "surreal"
+   ],
+   "sum": "Soldados da Guerra de Independência invadem uma rua vazia de cidade americana, Novelist canta no capô de um sedã e o tiroteio estilhaça lustres suspensos no ar, em luz turva (2016).",
+   "onde": "",
+   "ts": 1797870403553,
+   "img": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2016/02/Baauer-Day-Ones-video.jpg"
+  },
+  {
+   "id": "garimpo-ysl-black-opium-1221",
+   "title": "YSL Beauty, Black Opium com Zoë Kravitz, Anton Tammi",
+   "url": "https://fela.tv/artists/live-action/anton-tammi/ysl-black-opium/",
+   "src": "Fela",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "YSL",
+    "Zoë Kravitz",
+    "noite"
+   ],
+   "sum": "Zoë Kravitz atravessa a cidade à noite, entra num clube e dança ao som de Moth to a Flame, com o frasco preto brilhando na luz (2023).",
+   "onde": "",
+   "ts": 1797870403552,
+   "img": "https://api.fela.tv/wp-content/uploads/2026/08/2023-US-YSL-BO-ZOE-KRAVITZ-DC.mp4.00_00_51_08.Still001.jpg"
+  },
+  {
+   "id": "garimpo-alpine-a290-1221",
+   "title": "Alpine, A290, Anton Tammi",
+   "url": "https://fela.tv/artists/live-action/anton-tammi/alpine-a290/",
+   "src": "Fela",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "Alpine",
+    "estrada de montanha"
+   ],
+   "sum": "O hatch elétrico desliza por estradas dos Alpes franceses em filme de lançamento de 2024, feito para as 24 Horas de Le Mans.",
+   "onde": "",
+   "ts": 1797870403551,
+   "img": "https://api.fela.tv/wp-content/uploads/2026/08/ALPINE-A290-DC.00_00_00_00.Still001.jpg"
+  },
+  {
+   "id": "garimpo-apple-quiet-the-noise-1221",
+   "title": "Apple AirPods Pro, Quiet the Noise, Megaforce",
+   "url": "https://vimeo.com/815161473",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "Apple",
+    "cidade suspensa"
+   ],
+   "sum": "Pedaços da cidade flutuam acima do horizonte, um operário com britadeira, carros, cães e um desfile, até que alguém liga o cancelamento de ruído e tudo desce de volta ao chão; fotografia de Mathias Boucard, 2023.",
+   "onde": "",
+   "ts": 1797869679831,
+   "img": "https://i.vimeocdn.com/video/1649468195-d118a8fba654d4a45e979ef806a1b16c821aa4f39c66a36b7a94c67e3b301308-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-home-with-you-1221",
+   "title": "Home With You, Nicolina Knapp",
+   "url": "https://www.onepointfour.co/entries/nicolina-knapp-home-with-you",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Nicolina Knapp",
+    "B-Reel",
+    "dança",
+    "sincronia"
+   ],
+   "sum": "Mulheres dançam em movimentos sincronizados e contidos, quase sem sair do lugar no quadro, diante de uma massa pastel que pulsa; fotografia de Tim Lorentzen, 2021.",
+   "onde": "",
+   "ts": 1797869679830,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2021/11/706f04a6-0e12-ec11-aaaa-06685e255467.jpg"
+  },
+  {
+   "id": "garimpo-ordinary-victories-ii-1221",
+   "title": "Jacques, Ordinary Victories II: Pocket Sounds, Pantera",
+   "url": "https://vimeo.com/678704105",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Pantera",
+    "Jacques",
+    "absurdo"
+   ],
+   "sum": "Segunda parte da série com o músico Jacques: oito ou nove filmes curtíssimos dirigidos e montados por Pato Martinez e Francisco Canton, com fotografia de Konstantin Mazov.",
+   "onde": "",
+   "ts": 1797869679829,
+   "img": "https://i.vimeocdn.com/video/1375963891-11e987278041b1540d47cfee875cab6cc957247ce2dcd61df29da3a32d2d0e4d-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-raury-friends-1221",
+   "title": "Raury, Friends, Duncan Winecoff (fotografia de Stuart Winecoff)",
+   "url": "https://vimeo.com/138873608",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Stuart Winecoff",
+    "Raury",
+    "estrada",
+    "deslocamento"
+   ],
+   "sum": "Raury atravessa os Estados Unidos sem rumo e vai sendo acolhido por desconhecidos pelo caminho; road movie de 2015 fotografado por Stuart Winecoff.",
+   "onde": "",
+   "ts": 1797869679828,
+   "img": "https://i.vimeocdn.com/video/534429960-3da8cbbc4b611c8f07d05e208dc8f1eb449692e1053a64fa77c9cfcb5a3b3b3a-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-the-fire-inside-1221",
+   "title": "The Fire Inside, Rachel Morrison (fotografia de Rina Yang)",
+   "url": "https://britishcinematographer.co.uk/rina-yang-bsc-and-rachel-morrison-asc-the-fire-inside/",
+   "src": "British Cinematographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Rina Yang",
+    "Rachel Morrison",
+    "boxe",
+    "Flint"
+   ],
+   "sum": "Boxe em 2.39:1 com Panaspeeds amaciadas para flare quente e halação; Flint de 2012 iluminada com tungstênio para parecer analógica, em contraste com a Xangai colorida, e a primeira luta resolvida num plano-sequência.",
+   "onde": "",
+   "ts": 1797869679827,
+   "img": "https://britishcinematographer.co.uk/wp-content/uploads/2025/02/TFI_FPref_004740_R.jpg"
+  },
+  {
+   "id": "garimpo-sitting-in-limbo-1221",
+   "title": "Sitting in Limbo, Stella Corradi (fotografia de Rina Yang)",
+   "url": "https://onepointfour.co/2020/07/09/winds-of-change",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Stella Corradi",
+    "Rina Yang",
+    "Windrush",
+    "prisão"
+   ],
+   "sum": "Telefilme da BBC sobre o escândalo Windrush: um homem que vive há décadas em Londres é detido para deportação, e a câmera vai da casa da família à prisão de The Verne, num penhasco sobre o mar em Portland.",
+   "onde": "BBC iPlayer",
+   "ts": 1797869679826,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2020/07/sittinginlimbo.jpg"
+  },
+  {
+   "id": "garimpo-mother-mary-1221",
+   "title": "Mother Mary (trailer), David Lowery",
+   "url": "https://nofilmschool.com/mother-mary-trailer",
+   "src": "No Film School",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "David Lowery",
+    "Rina Yang",
+    "A24",
+    "iconografia religiosa"
+   ],
+   "sum": "Anne Hathaway como estrela pop em crise e Michaela Coel como a estilista com quem ela rompeu; o trailer mistura palco, um celeiro isolado e iconografia religiosa com horror do corpo. Fotografia de Rina Yang e Andrew Droz Palermo, A24, 2026.",
+   "onde": "",
+   "ts": 1797869679825,
+   "img": "https://nofilmschool.com/media-library/image.webp?id=62264229&width=1200&height=600&coordinates=0%2C629%2C0%2C630"
+  },
+  {
+   "id": "garimpo-jitrois-guide-to-intimacy-1221",
+   "title": "Jitrois, Guide to Intimacy, Camille Summers-Valli",
+   "url": "https://vimeo.com/246718271",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Camille Summers-Valli",
+    "Jitrois",
+    "Super 16",
+    "DV"
+   ],
+   "sum": "Campanha da grife de couro Jitrois filmada em Super 16, DV e webcam, alternando o grão da película com a textura crua do vídeo doméstico.",
+   "onde": "",
+   "ts": 1797869679824,
+   "img": "https://i.vimeocdn.com/video/760604153-27f8aac1ce11b10f4d7bc65e13a1f22aeedb878ea370f7b1845efdcb58143bcb-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-on-dream-on-1221",
+   "title": "On, Dream On, Camille Summers-Valli",
+   "url": "https://vimeo.com/1021117831",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Camille Summers-Valli",
+    "On",
+    "Zendaya",
+    "montanha"
+   ],
+   "sum": "Zendaya em filmagem de montanha na Suíça para a On, com fotografia de Anne Gryczka e produção da Division: corpo em movimento contra a paisagem aberta.",
+   "onde": "",
+   "ts": 1797869679823,
+   "img": "https://i.vimeocdn.com/video/2062274310-0ac69979a9b52bc0dcb1fa900f05fd4401390b5525d0514013a8612e22031843-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-jackie-down-the-line-1221",
+   "title": "Fontaines D.C., Jackie Down The Line, Hugh Mulhern",
+   "url": "https://lbbonline.com/news/delve-into-a-punk-rock-wonderland-for-fontaines-dcs-latest-track",
+   "src": "LBB Online",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hugh Mulhern",
+    "Fontaines D.C.",
+    "teatro",
+    "fábula"
+   ],
+   "sum": "Rodado no Catford Theatre em cores quentes e abafadas: pretendentes de chapéu levam rosas a uma figura chamada Jackie e sereias os atraem para a violência, como num conto popular de três décadas atrás; fotografia de Eoin McLoughlin, 2022.",
+   "onde": "",
+   "ts": 1797869679822,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/Jackie_Down_the_Line.png"
+  },
+  {
+   "id": "garimpo-a-heros-death-1221",
+   "title": "Fontaines D.C., A Hero's Death, Hugh Mulhern",
+   "url": "https://promonews.tv/videos/2020/07/06/fontaines-dc-heros-death-hugh-mulhern/65548",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hugh Mulhern",
+    "Fontaines D.C.",
+    "Aidan Gillen",
+    "repetição"
+   ],
+   "sum": "Aidan Gillen, de terno azul e gola alta vinho, é um apresentador de TV que revive em loop os minutos antes de entrar no ar, e cada encontro com a banda no camarim sai pior; fotografia de Eoin McLoughlin, 2020.",
+   "onde": "",
+   "ts": 1797869679821
+  },
+  {
+   "id": "sirat-oliver-laxe-mauro-herce-2026-12-21",
+   "title": "Sirāt, Óliver Laxe (fotografia de Mauro Herce)",
+   "url": "https://britishcinematographer.co.uk/mauro-herce-sirat/",
+   "src": "British Cinematographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "16mm",
+    "paisagem",
+    "luz natural",
+    "película"
+   ],
+   "sum": "Longa de Óliver Laxe, prêmio do júri em Cannes 2025: um pai e o filho procuram a filha desaparecida pelas raves do deserto marroquino, com ravers reais no elenco. Mauro Herce filmou em 16mm (Arri 416, Ultra Prime) quase só com sol, domado com grandes quadros, rebatedores e fumaça; a tempestade de areia é real. Referência de paisagem como personagem e de como tirar escala de cinema de uma bitola pequena.",
+   "onde": "Apple TV (compra e aluguel); estreou nos cinemas do Brasil em fevereiro de 2026",
+   "ts": 1797868658993,
+   "img": "https://britishcinematographer.co.uk/wp-content/uploads/2026/01/Sirat-header.jpg"
+  },
+  {
+   "id": "without-kelly-lovisa-siren-2026-12-21",
+   "title": "Without Kelly (Utan Kelly), Lovisa Sirén",
+   "url": "https://www.labiennale.org/en/cinema/2025/orizzonti/utan-kelly-without-kelly",
+   "src": "Vimeo Staff Picks, Best of the Year 2026",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "curta",
+    "família",
+    "noite",
+    "rosto"
+   ],
+   "sum": "Curta sueco de Lovisa Sirén (sic film, SVT, Film Stockholm), entrou na seleção Best of the Year 2026 da Vimeo Staff Picks em 17/12. Uma jovem mãe deixa a bebê com o pai pela primeira vez e atravessa a noite de Estocolmo atrás de contato; serve de referência a fotografia de Christine Leuhusen, que filma a bebê de verdade sem dirigi-la e usa a luz do verão nórdico, quente e clara na casa do pai e escurecendo na casa dela, até a luz real da manhã na saída do bar.",
+   "onde": "Vimeo: https://vimeo.com/1233690981 (seleção Best of the Year 2026 da Vimeo Staff Picks)",
+   "ts": 1797868658992,
+   "img": "https://static.labiennale.org/cdn/ff/OqjWDT2NXJThNNTJitJ3QuAhqX8lpbQ_2E28h9eWeIU/1797451868/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Orizzonti/utan_kelly.jpg?itok=M-4MVUx-"
+  },
   {
    "id": "philosophy-now-morte-moldura-1220",
    "title": "A morte como moldura da vida, de Joshua Clements",
@@ -1580,24 +2423,6 @@
    "onde": "First Things, ensaio de 18/2/2025, leitura aberta no site da revista (em inglês).",
    "ts": 1797611086410,
    "img": "https://firstthings.com/wp-content/uploads/2025/02/Леонид_О._Пастернак_-_Ночь_накануне_экзамена_1895-e1739292439671.jpg"
-  },
-  {
-   "id": "panorama-mam-reabertura-1218",
-   "title": "39º Panorama da Arte Brasileira no MAM reaberto: últimas três semanas",
-   "url": "https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/",
-   "src": "MAM São Paulo",
-   "ch": "cultura",
-   "tipo": "noticia",
-   "tags": [
-    "exposição",
-    "em cartaz",
-    "artes visuais",
-    "são paulo"
-   ],
-   "sum": "O MAM voltou a abrir sob a marquise do Ibirapuera depois de dois anos fechado para reforma, e o Panorama, com curadoria de Diane Lima, ocupa o museu renovado com 33 artistas, entre eles Lita Cerqueira, Rodrigo Cass e Carolina Cordeiro. A mostra termina antes do que se imagina: vale ir no fim de semana para ver o prédio de volta e a exposição.",
-   "onde": "MAM São Paulo, Av. Pedro Álvares Cabral, s/n, Parque Ibirapuera. De 12/9/2026 a 10/1/2027 (data do site oficial do MAM, conferida em 18/12/2026). Terça a domingo, 10h às 18h. Ingressos pela Eventim.",
-   "ts": 1797611086410,
-   "img": "https://mam.org.br/wp-content/uploads/2025/11/captura-de-tela-2026-05-19-as-114154.png"
   },
   {
    "id": "robert-frank-the-americans-1218",
