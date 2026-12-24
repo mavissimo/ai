@@ -1,6 +1,733 @@
 {
- "updated": "23/12 14:06",
+ "updated": "24/12 15:25",
  "items": [
+  {
+   "id": "the-place-of-beauty-jonathan-gaisman-1224",
+   "title": "The place of beauty, Jonathan Gaisman",
+   "url": "https://engelsbergideas.com/essays/the-place-of-beauty/",
+   "src": "Engelsberg Ideas",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia",
+    "sagrado"
+   ],
+   "sum": "Gaisman percorre de Platão a Kant a pergunta sobre onde mora a beleza e defende, com Scruton no centro, que ela é real e está na relação entre quem olha e o que é olhado. O ensaio liga beleza, arquitetura, casa e sagrado como portas para o mesmo espaço.",
+   "onde": "Engelsberg Ideas, ensaio publicado em 20/11/2026, em inglês, leitura on-line gratuita.",
+   "ts": 1798130748301,
+   "img": "https://engelsbergideas.com/wp-content/uploads/2026/11/Caspar-David-Friedrich.jpg"
+  },
+  {
+   "id": "eduardo-chillida-peine-del-viento-xv-1224",
+   "title": "Eduardo Chillida, Peine del Viento XV (1977)",
+   "url": "https://sansebastianturismoa.eus/en/what-to-do/open-air-sculptures/peine-del-viento/",
+   "src": "San Sebastián Turismo",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "escultura",
+    "matéria",
+    "sugestão"
+   ],
+   "sum": "Três peças de aço corten de mais de nove toneladas cada, cravadas nas rochas onde a cidade termina e o mar começa, com a praça de granito rosa de Luis Peña Ganchegui. Vá num dia de mar bravo: as ondas batem entre os pentes e a água sobe pelos furos do chão.",
+   "onde": "Ponta do Monte Igueldo, no fim da praia de Ondarreta, San Sebastián (País Basco, Espanha); ao ar livre, acesso livre.",
+   "ts": 1798130748300,
+   "img": "https://sansebastianturismoa.eus/wp-content/uploads/2025/05/1503Donostia_13-min.webp"
+  },
+  {
+   "id": "miguel-fisac-igreja-do-teologado-de-1224",
+   "title": "Miguel Fisac, Igreja do Teologado de San Pedro Mártir dos Dominicanos, Madri (1955-60)",
+   "url": "https://www.metalocus.es/es/noticias/el-conjunto-del-teologado-de-san-pedro-martir-de-los-padres-dominicos-por-miguel-fisac",
+   "src": "Metalocus",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "sagrado",
+    "luz natural"
+   ],
+   "sum": "A nave é feita de duas curvas em hipérbole que se estreitam no altar, onde cai uma luz zenital forte, enquanto os vitrais laterais mudam de tom ao longo das paredes de tijolo e concreto. Olhe como se entra por um espaço escuro e se caminha para a luz.",
+   "onde": "Avenida de Burgos, 204, Madri, junto à autovia A-1; igreja paroquial em funcionamento, aberta nos horários de missa.",
+   "ts": 1798130748299,
+   "img": "https://www.metalocus.es/sites/default/files/styles/mopis_fullslider_desktop/public/lead-images/iglesia-de-los-dominicos-fisac-07-sg1670_4471-2p.jpg?itok=2DEnkz9p"
+  },
+  {
+   "id": "maureen-bisilliat-serie-guimaraes-rosa-1963-1224",
+   "title": "Maureen Bisilliat, série Guimarães Rosa (1963-68)",
+   "url": "https://acervos.ims.com.br/index.php/Detail/objects/359859?lang=en_US",
+   "src": "Acervo IMS",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "sugestão",
+    "literatura"
+   ],
+   "sum": "Bisilliat percorreu o sertão de Minas atrás dos lugares e das pessoas de Grande Sertão: Veredas, e fez dessas imagens o livro A João Guimarães Rosa (1969). Olhe a boiada atravessando o rio ao pé da Serra das Araras: a literatura vira matéria, água, poeira e luz rasante.",
+   "onde": "Acervo online do Instituto Moreira Salles, que guarda o arquivo de Maureen Bisilliat (busque pela série Guimarães Rosa); o livro A João Guimarães Rosa circula em sebos.",
+   "ts": 1798130748298
+  },
+  {
+   "id": "bernard-plossu-vamonos-bernard-plossu-in-1224",
+   "title": "Bernard Plossu, ¡Vamonos! Bernard Plossu in Mexico",
+   "url": "https://store.aperture.org/products/vamonos-bernard-plossu-in-mexico",
+   "src": "Aperture",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "fotolivro",
+    "deslocamento"
+   ],
+   "sum": "Mais de 300 fotos, quase todas em preto e branco, das quatro viagens de Plossu ao México entre 1965 e 1981, com o célebre Le Voyage mexicain no centro. Repare na lente normal e no desfoque: é a fotografia de quem está de passagem, estrada, poeira e gente vista de relance.",
+   "onde": "Fotolivro publicado pela Aperture (2014, 336 páginas, capa dura), à venda na loja da editora; a série Le Voyage mexicain (7 cópias em gelatina e prata, 1966) está na coleção da Fondation Cartier, em Paris.",
+   "ts": 1798130748297,
+   "img": "https://store.aperture.org/cdn/shop/files/11296_1_a83c31a6-10a4-480e-bbd2-6314189325ca.jpg?v=1761262063&width=2048"
+  },
+  {
+   "id": "claudia-andujar-marcados-1981-83-1224",
+   "title": "Claudia Andujar, Marcados (1981-83)",
+   "url": "https://www.inhotim.org.br/en/item-do-acervo/claudia-andujar/",
+   "src": "Inhotim",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "sugestão",
+    "sagrado"
+   ],
+   "sum": "Retratos em preto e branco de Yanomami fotografados durante uma campanha de vacinação, cada um com um número pendurado no peito porque não revelavam seus nomes. Olhe os rostos contra a placa: Andujar, filha de um pai morto em campo nazista, via ali a marca de quem estava sendo salvo, não condenado.",
+   "onde": "Galeria Claudia Andujar, Instituto Inhotim, Rua B, 20, Brumadinho (MG), pavilhão permanente dedicado ao trabalho dela com os Yanomami; horários no site do Inhotim. A série também está no acervo do IMS.",
+   "ts": 1798130748296,
+   "img": "https://www.inhotim.org.br/wp-content/uploads/2021/04/inhotim_acervos_artista_claudia_andujar_1-1.jpg"
+  },
+  {
+   "id": "o-sentido-da-vida-de-ryusuke-1224",
+   "title": "O Sentido da Vida, de Ryusuke Hamaguchi, estreia nos cinemas em 21 de janeiro",
+   "url": "https://rollingstone.com.br/cinema/o-sentido-da-vida-ryusuke-hamaguchi-data-de-estreia/",
+   "src": "Rolling Stone Brasil",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "lançamento",
+    "cinema",
+    "radar"
+   ],
+   "sum": "O novo filme do diretor de Drive My Car, exibido em Cannes, acompanha uma gestora de casa de repouso (Virginie Efira) e uma diretora de teatro com câncer terminal (Tao Okamoto) que decidem cuidar juntas do impossível. Um filme sobre morte, cuidado e presença, escolhido pelo Japão para o Oscar.",
+   "onde": "Nos cinemas brasileiros a partir de quinta, 21/1/2027, com distribuição da Vitrine Filmes (codistribuição Sato Company). Salas e horários ainda não divulgados; confira a grade do Belas Artes, Reserva Cultural e IMS Paulista na semana da estreia.",
+   "ts": 1798130748295,
+   "img": "https://rollingstone.com.br/wp-content/uploads/2026/11/O-Sentido-da-Vida-de-Ryusuke-Hamaguchi-ganha-data-de-estreia-nos-cinemas.jpg"
+  },
+  {
+   "id": "garimpo-parade-nuit-blanche-2014-1224",
+   "title": "Parade, Nuit Blanche 2014, Dpt. e Laurent Craste",
+   "url": "https://vimeo.com/111222487",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "dpt.",
+    "laurent craste",
+    "sombra",
+    "cerâmica"
+   ],
+   "sum": "Dentro de um cubo de madeira, uma luminária de trabalho balança e projeta a sombra de dois vasos de porcelana que parecem se mover na parede; registro da instalação na Nuit Blanche de Paris, filmado por Thomas Savary.",
+   "onde": "Vimeo",
+   "ts": 1798130130721,
+   "img": "https://i.vimeocdn.com/video/496622913-ab4f0b2186f828b74ad50c6ec817064e40fd5ee2b57ce36efec38a10696912fc-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-paris-est-a-nous-abertura-1224",
+   "title": "Paris est à nous, abertura, Nina-lou Giachetti",
+   "url": "https://artofthetitle.com/title/paris-est-a-nous",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nina-lou giachetti",
+    "elisabeth vogler",
+    "abstração",
+    "textura"
+   ],
+   "sum": "Formas granuladas e indefinidas sugerem um ombro, uma clavícula, duas bochechas, até virarem uma íris vermelha girando sobre um baixo pulsante, em diálogo com o Opus de Walter Ruttmann; abertura do longa de 2019.",
+   "onde": "Netflix",
+   "ts": 1798130130720,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/6c/rz/i2/2t/piu_t.jpg?k=65ca7452a2"
+  },
+  {
+   "id": "garimpo-3-mots-pour-paris-cokau-1224",
+   "title": "3 Mots Pour Paris, Cokau",
+   "url": "https://vimeo.com/161589585",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "cokau",
+    "gang films",
+    "paris",
+    "montagem generativa"
+   ],
+   "sum": "Filme gerativo em que três palavras escolhidas pelo público montam um curta a partir de 4.500 planos de Paris rodados em 90 dias e indexados por 90 mil palavras; coprodução associada da Gang Digital.",
+   "onde": "Vimeo",
+   "ts": 1798130130719,
+   "img": "https://i.vimeocdn.com/video/1732283834-3b23016fecc584b50db465b09a8154b674f7f3b211d6b50833ecca7df333abc7-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-christina-aguilera-beautiful-2022-version-1224",
+   "title": "Christina Aguilera, Beautiful (2022 Version), Fiona Jane Burgess",
+   "url": "https://www.promonews.tv/videos/2022/10/25/christina-aguilera-beautiful-2022-version-fiona-jane-burgess/78917",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "fiona jane burgess",
+    "smuggler",
+    "christina aguilera",
+    "infância"
+   ],
+   "sum": "Crianças encaram o celular com o olhar vazio e meninas se veem no espelho com marcas de cirurgia desenhadas no rosto, em quadros encenados, até terminar com amarelinha e subidas em árvore; releitura dos 20 anos da música.",
+   "onde": "Promonews",
+   "ts": 1798130130718,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/1412_xtina_beautiful_Edit%2018_Online_16x9_Fill_V1.00_03_27_19.Still018.png?itok=D3rHbSCs"
+  },
+  {
+   "id": "garimpo-eu-tu-eles-andrucha-waddington-1224",
+   "title": "Eu Tu Eles, Andrucha Waddington",
+   "url": "https://www.festival-cannes.com/f/eu-tu-eles/",
+   "src": "Festival de Cannes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "andrucha waddington",
+    "breno silveira",
+    "conspiração",
+    "sertão"
+   ],
+   "sum": "Em Russas, no sertão do Ceará, Darlene (Regina Casé) vive com três maridos e os filhos sob o sol branco fotografado por Breno Silveira; produção da Conspiração, menção especial no Un Certain Regard de 2000.",
+   "onde": "",
+   "ts": 1798130130717
+  },
+  {
+   "id": "garimpo-guaxuma-nara-normande-1224",
+   "title": "Guaxuma, Nara Normande",
+   "url": "https://vimeo.com/372750763",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nara normande",
+    "pedro sotero",
+    "areia",
+    "nordeste"
+   ],
+   "sum": "Animação em areia sobre a infância de Nara numa praia de Alagoas e a amiga com quem cresceu, até a volta adulta a um lugar mudado; coprodução Les Valseurs e Vilarejo Filmes, mais de 70 prêmios.",
+   "onde": "Vimeo",
+   "ts": 1798130130716,
+   "img": "https://i.vimeocdn.com/video/835979172-dc9713b4503548d2ac862bd8268eb675ef98b1d3c722bc0b82f8e7987d4c5b3e-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-philips-cinema-21-9-carousel-1224",
+   "title": "Philips Cinema 21:9, Carousel, Adam Berg",
+   "url": "https://www.promonews.tv/videos/2009/04/20/carousel-philips-cinema-219-tv-ad-adam-berg/2411",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "adam berg",
+    "stink",
+    "philips",
+    "plano congelado"
+   ],
+   "sum": "Um único travelling atravessa um tiroteio entre policiais e ladrões fantasiados de palhaço com tudo congelado no ar, vidro, balas e corpos, e fecha em loop sem emenda; música de Michael Fakesch, Titanium em Cannes 2009.",
+   "onde": "Promonews",
+   "ts": 1798130130715,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/philips_h2641.jpg?itok=euodlJU1"
+  },
+  {
+   "id": "garimpo-sony-bravia-balls-1224",
+   "title": "Sony Bravia, Balls, Nicolai Fuglsig",
+   "url": "https://shots.net/news/view/66364-shots-20th-2005-the-sony-spot-that-got-you-by-the-balls",
+   "src": "Shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nicolai fuglsig",
+    "mjz",
+    "sony",
+    "juan cabral"
+   ],
+   "sum": "Cerca de 250 mil bolinhas coloridas descem as ladeiras de São Francisco em câmera lenta, quicando entre carros, um sapo num cano e moradores parados, ao som de José González; roteiro do argentino Juan Cabral na Fallon London, 2005.",
+   "onde": "Shots",
+   "ts": 1798130130714,
+   "img": "https://images.slatecdn.net/0dtzoV5CvmnXwLwpCmuRjAg3-pSK6iDtjmmNRn_wufI/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9pbWFn/ZXMvdXBsb2FkZWQv/bmV3cy8xMDAwOXNt/LmpwZw?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-kenzo-world-spike-jonze-1224",
+   "title": "Kenzo World, Spike Jonze",
+   "url": "https://vimeo.com/180668935",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "spike jonze",
+    "hoyte van hoytema",
+    "kenzo",
+    "dança"
+   ],
+   "sum": "Margaret Qualley escapa de um jantar de gala e dança sozinha, em espasmos e caretas, pelos corredores e salões do teatro, com coreografia de Ryan Heffington e fotografia de Hoyte van Hoytema; produção MJZ.",
+   "onde": "Vimeo",
+   "ts": 1798130130713,
+   "img": "https://i.vimeocdn.com/video/588961985-b25abd82760207d1b11e0a894691c8fab1dfe7b4afd1c748f2818fb242505bf8-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-athena-romain-gavras-1224",
+   "title": "Athena, Romain Gavras",
+   "url": "https://www.labiennale.org/en/cinema/2022/venezia-79-competition/athena",
+   "src": "La Biennale di Venezia",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "romain gavras",
+    "iconoclast",
+    "plano-sequência"
+   ],
+   "sum": "Depois que o irmão caçula morre numa suposta abordagem policial, Abdel volta do front para um conjunto habitacional que vira fortaleza sitiada, entre o irmão que quer vingança e o que trafica; longa da Iconoclast na competição de Veneza 2022.",
+   "onde": "Netflix",
+   "ts": 1798130130712,
+   "img": "https://static.labiennale.org/cdn/ff/GiXmnO-lS2_6E96bcOqyc3gIZYFzVqp3i7xLyx7p1Uk/1797456556/public/styles/seo_thumbnail/public/cinema/2022/970x647/athena_.jpg?itok=U8k5Fk-S"
+  },
+  {
+   "id": "garimpo-burberry-highgrove-1224",
+   "title": "Burberry, Highgrove, Camille Summers-Valli",
+   "url": "https://mjz.com/directors/camille-summers-vali/work/burberry-highgrove/",
+   "src": "MJZ",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "camille summers-valli",
+    "burberry",
+    "highgrove",
+    "jardim"
+   ],
+   "sum": "Elizabeth McGovern, Laura Carmichael e Sope Dirisu circulam pela horta murada e pelos jardins de Highgrove, casa de campo do rei em Gloucestershire, com os cães Pixie e Smudge, para a coleção de 2025 com direção criativa de Daniel Lee.",
+   "onde": "MJZ",
+   "ts": 1798129415618,
+   "img": "https://cms.mjz.com/wp-content/uploads/2025/05/Burberry.jpg"
+  },
+  {
+   "id": "garimpo-a-funeral-for-lightning-emily-1224",
+   "title": "A Funeral For Lightning, Emily Kai Bock",
+   "url": "https://epochfilms.com/movie/a-funeral-for-lightning/",
+   "src": "Epoch Films",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "emily kai bock",
+    "evan prosofsky",
+    "tennessee",
+    "maternidade"
+   ],
+   "sum": "Mandy, grávida de sete meses, começa a desconfiar das promessas do marido que insiste em viver fora do sistema no interior do Tennessee; 23 minutos com fotografia de Evan Prosofsky, estreia no TIFF 2016.",
+   "onde": "Epoch Films",
+   "ts": 1798129415617
+  },
+  {
+   "id": "garimpo-i-remember-a-film-about-1224",
+   "title": "I Remember: A Film About Joe Brainard, Matt Wolf",
+   "url": "https://mattwolf.info/I-Remember",
+   "src": "Matt Wolf (site do diretor)",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "matt wolf",
+    "epoch films",
+    "joe brainard",
+    "arquivo"
+   ],
+   "sum": "Montagem de arquivo em 24 minutos com gravações de Joe Brainard lendo seu livro I Remember, fotos e vídeos da infância e dos anos em Nova York, costurados por entrevista com o poeta Ron Padgett.",
+   "onde": "Criterion Channel e Vimeo",
+   "ts": 1798129415616,
+   "img": "https://freight.cargo.site/w/586/i/1c7a1a0f365a61c340dd760d7ba2829e7c4fdf149607db591d78683154730569/joeweb.jpg"
+  },
+  {
+   "id": "garimpo-bayard-me-matt-wolf-1224",
+   "title": "Bayard & Me, Matt Wolf",
+   "url": "https://mattwolf.info/Bayard-Me",
+   "src": "Matt Wolf (site do diretor)",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "matt wolf",
+    "epoch films",
+    "bayard rustin",
+    "memória"
+   ],
+   "sum": "Walter Naegle relembra como Bayard Rustin, organizador da Marcha sobre Washington, o adotou nos anos 1980 para garantir os direitos de um casamento; 16 minutos com fotografia de Pete Sillen, estreia em Sundance 2017.",
+   "onde": "Vimeo (embed no site do diretor)",
+   "ts": 1798129415615,
+   "img": "https://freight.cargo.site/w/1200/i/65985f232f26745706874518c17e00bd611d315d565308c63e0f0235da17c383/Bayard-Me-alt.png"
+  },
+  {
+   "id": "garimpo-daughter-medicine-1224",
+   "title": "Daughter, Medicine, Salomon Ligthelm",
+   "url": "https://vimeo.com/213504158",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "salomon ligthelm",
+    "khalid mohtaseb",
+    "daughter",
+    "velhice"
+   ],
+   "sum": "Terry e Becky, casal real de idosos (ela é cega), reencenam episódios da própria vida em Lone Pine, na Califórnia, de Becky tentando se ver no espelho a ela dirigindo uma picape; fotografia de Khalid Mohtaseb, ouro no Young Director Award 2017.",
+   "onde": "Vimeo",
+   "ts": 1798129415614,
+   "img": "https://i.vimeocdn.com/video/629774384-7c10f49e5865304a47fd7f4aaec2228f5bf11845493ad2869c5c5be9047b3182-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-he-gets-us-more-1224",
+   "title": "He Gets Us, More, Salomon Ligthelm",
+   "url": "https://vimeo.com/1164082322",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "salomon ligthelm",
+    "lol crawley",
+    "he gets us",
+    "35mm"
+   ],
+   "sum": "Filme de Super Bowl da campanha cristã He Gets Us rodado em película Kodak 35 mm de quatro perfurações, com fotografia de Lol Crawley e produção da Prettybird.",
+   "onde": "Vimeo",
+   "ts": 1798129415613,
+   "img": "https://i.vimeocdn.com/video/2120593899-785bab20b23019fe574d31be3e35902a6d22bb9c2329e459b1e720d5e81b9051-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-into-thin-air-marc-oller-1224",
+   "title": "Into Thin Air, Marc Oller",
+   "url": "https://vimeo.com/727788057",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "marc oller",
+    "canada",
+    "zack spiger",
+    "tóquio"
+   ],
+   "sum": "Em Tóquio, a jovem Momo (Satsuki Azuma) revisita momentos do namoro depois que o namorado de um ano some sem explicação, curta sobre ghosting produzido pela CANADA com fotografia de Zack Spiger.",
+   "onde": "Vimeo",
+   "ts": 1798129415612,
+   "img": "https://i.vimeocdn.com/video/1465020519-0ae1ab893203baa24f192b16488a75cd6a5ec6659d9a92b4a3acdbda85f21d74-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-how-to-be-a-mermaid-1224",
+   "title": "How To Be A Mermaid, Nur Casadevall",
+   "url": "https://vimeo.com/311263132",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nur casadevall",
+    "canada",
+    "sereia",
+    "fantasia"
+   ],
+   "sum": "Filme pessoal da fotógrafa e diretora catalã da CANADA que parte da sua obsessão de infância por sereias, com a modelo Oleksandra Sukhetska no papel da criatura.",
+   "onde": "Vimeo",
+   "ts": 1798129415611,
+   "img": "https://i.vimeocdn.com/video/782174407-029dbb30376a68f63c64cbc4921383de26fdf3e64057f487888d43066c9862eb-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-nowness-beyond-native-1224",
+   "title": "NOWNESS, Beyond Native, Nur Casadevall",
+   "url": "https://vimeo.com/223584214",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nur casadevall",
+    "canada",
+    "nowness",
+    "dança"
+   ],
+   "sum": "Retrato para a NOWNESS de um grupo de jovens artistas de dança, música e artes visuais que se juntam num mesmo espetáculo para falar de casa e identidade entre culturas.",
+   "onde": "Vimeo e NOWNESS",
+   "ts": 1798129415610,
+   "img": "https://i.vimeocdn.com/video/642420448-0b2850c733bfe187d733ee7ee385e2eb6761eb72ddf98c8046792ba69e6e7937-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-on-to-chase-a-dream-1224",
+   "title": "On, To Chase A Dream, J.M. Harper e Hector Aponysus",
+   "url": "https://parkpictures.com/video/on-to-chase-a-dream",
+   "src": "Park Pictures",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "j.m. harper",
+    "hector aponysus",
+    "on",
+    "refúgio"
+   ],
+   "sum": "Nove minutos com Dominic Lobalu, órfão que fugiu da guerra no Sudão do Sul, passou pelo time de atletas refugiados e virou campeão europeu dos 10.000 m pela Suíça; episódio final da trilogia olímpica Dream Together da On, de 2024.",
+   "onde": "Park Pictures",
+   "ts": 1798129415609,
+   "img": "https://parkpictures.com/uploads/_1200x630_crop_center-center_82_none/On-To-Chase-A-Dream.jpeg?mtime=1723479200"
+  },
+  {
+   "id": "garimpo-plongeurs-hector-aponysus-1224",
+   "title": "Plongeurs, Hector Aponysus",
+   "url": "https://parkpictures.com/video/plongeurs",
+   "src": "Park Pictures",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "hector aponysus",
+    "park pictures",
+    "marselha",
+    "mergulho"
+   ],
+   "sum": "Documentário curto sobre os rapazes de Marselha que saltam de viadutos, falésias e prédios no Mediterrâneo, muitos filhos de imigrantes pobres, na passagem da adolescência para a vida adulta; ouro em Documentário no 1.4 On The Cusp.",
+   "onde": "Park Pictures",
+   "ts": 1798129415608,
+   "img": "https://parkpictures.com/uploads/_1200x630_crop_center-center_82_none/PLONGEURS_STILL-1_38920003892.jpg?mtime=1707739348"
+  },
+  {
+   "id": "garimpo-20-000-days-on-earth-1224",
+   "title": "20,000 Days on Earth, Iain Forsyth e Jane Pollard",
+   "url": "https://tv.apple.com/us/movie/umc.cmc.1ejck33lq1ey7vkrz6y1kf76o",
+   "src": "Apple TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "forsyth e pollard",
+    "nick cave",
+    "erik wilson",
+    "pulse films"
+   ],
+   "sum": "Um dia encenado na vida de Nick Cave, com sessão de psicanálise, conversas no carro com velhos parceiros e o processo de uma canção até o palco da Sydney Opera House, misturando documentário e ficção na fotografia de Erik Wilson.",
+   "onde": "Apple TV (aluguel e compra)",
+   "ts": 1798128608426,
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/e8/fd/ec/e8fdeca6-e1c2-4989-cd99-a1c57c7a475b/pr_source.png/1200x675.jpg"
+  },
+  {
+   "id": "garimpo-american-honey-andrea-arnold-1224",
+   "title": "American Honey, Andrea Arnold",
+   "url": "https://www.festival-cannes.com/en/films/american-honey",
+   "src": "Festival de Cannes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "andrea arnold",
+    "robbie ryan",
+    "pulse films",
+    "4:3"
+   ],
+   "sum": "Uma adolescente foge de casa com uma trupe que vende assinaturas de revista de porta em porta pelo Meio-Oeste americano, filmada por Robbie Ryan em janela 4:3 com câmera na mão e toda fonte de luz aproveitada, do sol de estrada aos vaga-lumes e à chama de um poço de petróleo.",
+   "onde": "Plataformas de aluguel; produção da Pulse Films, prêmio do júri em Cannes 2016",
+   "ts": 1798128608425,
+   "img": "https://d27csu38upkiqd.cloudfront.net/eyJidWNrZXQiOiJmZGMtc2l0ZXB1YmxpYy1tZWRpYS1wcm9kIiwia2V5IjoidXBsb2Fkc1wvMjAyM1wvMDNcLzUyMTIyLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTYwMCwiZml0IjoiY292ZXIifX19"
+  },
+  {
+   "id": "garimpo-holi-jonathan-bregel-e-khalid-1224",
+   "title": "Holi, Jonathan Bregel e Khalid Mohtaseb",
+   "url": "https://vimeo.com/81306682",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "khalid mohtaseb",
+    "variable",
+    "phantom flex",
+    "câmera lenta"
+   ],
+   "sum": "Peça visual sobre o festival Holi filmada em altíssima velocidade com uma Phantom Flex e lentes protótipo Angénieux, com trilha e desenho de som de Salomon Ligthelm e pós-produção da The Mill.",
+   "onde": "Vimeo",
+   "ts": 1798128608424,
+   "img": "https://i.vimeocdn.com/video/457472880-8b5fde97a8bcff5464359ce2a2ddca5ff12983c8d5261e1702fa1b6f5e36b06b-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-the-wolf-hour-alistair-banks-1224",
+   "title": "The Wolf Hour, Alistair Banks Griffin (fotografia de Khalid Mohtaseb)",
+   "url": "https://tv.apple.com/us/movie/the-wolf-hour/umc.cmc.7d0gaghey67gz816x41j2h5w9",
+   "src": "Apple TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "khalid mohtaseb",
+    "naomi watts",
+    "bronx 1977",
+    "locação única"
+   ],
+   "sum": "Naomi Watts vive uma escritora trancada no apartamento abafado e entulhado da avó no South Bronx, no verão de 1977, com a cidade em chamas visível pelas janelas; quase todo o filme acontece entre essas paredes, com fotografia de Khalid Mohtaseb.",
+   "onde": "Apple TV (aluguel e compra)",
+   "ts": 1798128608423,
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/20/da/5b/20da5b54-6333-7588-c4e5-68b0e893f020/pr_source.jpg/1200x675.jpg"
+  },
+  {
+   "id": "garimpo-latimmier-positions-of-power-1224",
+   "title": "Latimmier, Positions of Power, Anton Tammi",
+   "url": "https://www.dazeddigital.com/fashion/article/61390/1/latimmiers-new-short-film-celebrates-demolishing-your-office-dress-codes",
+   "src": "Dazed",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anton tammi",
+    "latimmier",
+    "helsinque",
+    "alfaiataria"
+   ],
+   "sum": "Em um minuto, modelos de terno quadrado com canetas vermelhas presas na gola atravessam as ruas de Helsinque entre arranha-céus, enquanto funcionários com café e jornal se contorcem em volta deles e folhas de papel voam em enxame.",
+   "onde": "Dazed",
+   "ts": 1798128608422,
+   "img": "https://images-prod.dazeddigital.com/669/708-103-669-446/azure/dazed-prod/1360/1/1361327.jpg"
+  },
+  {
+   "id": "garimpo-magliano-maglianic-1224",
+   "title": "Magliano, Maglianic, Tom Hardiman",
+   "url": "https://www.onepointfour.co/entries/tom-hardiman-magliano-maglianic/",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "tom hardiman",
+    "somesuch",
+    "magliano",
+    "balsa"
+   ],
+   "sum": "Sete minutos numa balsa durante uma noite com cara de sonho: a câmera vaga pelos salões entre conversas e pequenos rituais de personagens excêntricos e termina ao amanhecer, com o elenco no convés dentro da névoa da manhã.",
+   "onde": "1.4 (onepointfour.co)",
+   "ts": 1798128608421,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2026/03/VS-YouTube-MAGLIANICdirectedbyThomasHardiman-113-e1772565048599.jpg"
+  },
+  {
+   "id": "garimpo-home-daniel-mulloy-1224",
+   "title": "Home, Daniel Mulloy",
+   "url": "https://vimeo.com/165445935",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "daniel mulloy",
+    "somesuch",
+    "jack o'connell",
+    "refugiados"
+   ],
+   "sum": "Uma família inglesa confortável, com Jack O'Connell e Holliday Grainger, faz uma viagem que vira a rota de quem tenta chegar à Europa; produção da Somesuch, fotografia de Victor Seguin premiada em Tacoma, BAFTA de melhor curta britânico em 2017.",
+   "onde": "Vimeo",
+   "ts": 1798128608420,
+   "img": "https://i.vimeocdn.com/video/588263596-934d4bf3fa678ba1c989e604514ba3b1a0350ed793490ff59f1d85be2ea17c6f-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-gq-sports-ball-people-1224",
+   "title": "GQ Sports, Ball People, Scott Lazer",
+   "url": "https://vimeo.com/877734203",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "scott lazer",
+    "taylor mcintosh",
+    "gq sports",
+    "bastidores"
+   ],
+   "sum": "Curta documental que segue a equipe de boleiros do US Open, os jovens que correm atrás das bolas e as entregam aos tenistas, tirando da margem da quadra quem nunca aparece na transmissão; fotografia de Taylor McIntosh.",
+   "onde": "Vimeo",
+   "ts": 1798128608419,
+   "img": "https://i.vimeocdn.com/video/1743609185-7fe6c9c5a0af80cccce475f02ba7436a24ff45a40b1fde2794f6d9eea2daaff9-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-west-by-god-scott-lazer-1224",
+   "title": "West by God, Scott Lazer",
+   "url": "https://vimeo.com/727110374",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "scott lazer",
+    "taylor mcintosh",
+    "virgínia ocidental",
+    "verão"
+   ],
+   "sum": "Primeiro encontro desajeitado entre Nelly e o traficante Dane numa cidadezinha dos Apalaches, filmado por Taylor McIntosh entre o parque aquático, o lago, a piscina municipal e o interior do carro, onde os dois finalmente baixam a guarda.",
+   "onde": "Vimeo (Staff Pick) e Short of the Week",
+   "ts": 1798128608418,
+   "img": "https://i.vimeocdn.com/video/1463793864-4fa2dd0c2ba8501525b74eff74cd1d2e47a31ebf8d5c5de8c2143653aa9cf4b5-d?f=webp&region=us"
+  },
+  {
+   "id": "tatami-nattiv-ebrahimi-20261224",
+   "title": "Tatami, Guy Nattiv e Zar Amir Ebrahimi",
+   "url": "https://www.labiennale.org/it/cinema/2023/orizzonti/tatami",
+   "src": "La Biennale di Venezia",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "todd martin",
+    "guy nattiv",
+    "preto e branco"
+   ],
+   "sum": "Uma judoca iraniana recebe ordem de fingir lesão no mundial; Todd Martin filma em preto e branco, quadro fechado, sombras grandes e corredores de ginásio que se fecham em volta dela. Referência de como o formato aperta o personagem.",
+   "onde": "Streaming e aluguel digital (varia por país)",
+   "ts": 1798127929968,
+   "img": "https://static.labiennale.org/cdn/ff/0fet5puXSyzoP-TaJa-fJEdv6LFiV7CcYx2irD1D8sU/1797462358/public/styles/seo_thumbnail/public/cinema/2023/Schede_film/970x647/Orizzonti/tatami.jpg?itok=Ynav-Nww"
+  },
+  {
+   "id": "sam-fender-people-watching-20261224",
+   "title": "Sam Fender, People Watching, Stuart A. McIntyre",
+   "url": "https://www.promonews.tv/videos/2025/01/30/sam-fender-people-watching-stuart-mcintyre/89857",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "max goldman",
+    "sam fender",
+    "16mm",
+    "andrew scott"
+   ],
+   "sum": "Andrew Scott atravessa sozinho o oeste americano sem dizer uma palavra, em 16mm de Max Goldman, até dançar consigo mesmo no clímax enquanto a imagem se desfoca. Referência de rosto, solidão e câmera que acompanha sem pressa.",
+   "onde": "YouTube, canal oficial de Sam Fender",
+   "ts": 1798127929967,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Sam%20Fender%20%27People%20Watching%27%20by%20Stuart%20A.%20McIntyre.png?itok=AjX67GrU"
+  },
+  {
+   "id": "don-toliver-lets-get-back-20261224",
+   "title": "Don Toliver, Let's Get Back, Jordan Hemingway",
+   "url": "https://www.promonews.tv/videos/2026/12/18/don-toliver-let%E2%80%99s-get-back-jordan-hemingway/97310",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "jordan hemingway",
+    "eponine momenceau",
+    "don toliver",
+    "fundição"
+   ],
+   "sum": "Clipe de Jordan Hemingway pela Division, com fotografia de Eponine Momenceau: Don Toliver de branco dentro de uma fundição, entre metal derretido e faíscas. Vale pela luz dura e pela textura do ferro no ritmo arrastado da faixa.",
+   "onde": "Promonews e canais oficiais do artista",
+   "ts": 1798127929966,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Promonews01.jpg?itok=fhO7XSZD"
+  },
+  {
+   "id": "mccartney-chelsea-boots-20261224",
+   "title": "Paul McCartney, Chelsea Boots, The Reids",
+   "url": "https://www.promonews.tv/videos/2026/12/10/paul-mccartney-chelsea-boots-reids/97224",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "the reids",
+    "paul mccartney",
+    "película",
+    "arquivo"
+   ],
+   "sum": "Os irmãos Will e Ed Reid, pela Anonymous Content, filmam em Kodak um falso cinejornal da Pathé dos anos 60: gente de roupa da época correndo entre sessão de fotos, loja e discoteca, até McCartney aparecer no fim olhando para a câmera. Serve de referência de regra formal clara: o pastiche de arquivo vira a identidade do filme.",
+   "onde": "Promonews; faixa bônus da edição especial de The Boys Of Dungeon Lane",
+   "ts": 1798127929965,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Paul%20McCartney%20%27Chelsea%20Boots%27%20by%20The%20Reids.png?itok=2jepLnQC"
+  },
   {
    "id": "garimpo-fera-countrywear-2026-12-23",
    "title": "Fera: roupa de campo inglesa feita por dois jovens de Wiltshire",
