@@ -1,6 +1,917 @@
 {
- "updated": "24/12 15:25",
+ "updated": "25/12 13:54",
  "items": [
+  {
+   "id": "camisaria-progresso-rio-20261225",
+   "title": "Camisaria Progresso: a camisaria da Praça Tiradentes, 1898",
+   "url": "https://diariodorio.com/camisaria-progresso-a-loja-da-praca-tiradentes-que-vestiu-o-rio-pegou-fogo-no-reveillon-e-renasceu-em-11-meses/index.html",
+   "src": "Diário do Rio",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "história",
+    "camisaria",
+    "rio de janeiro",
+    "roupa pronta"
+   ],
+   "sum": "Fundada em 1898 pelo português Augusto de Castro Lopes Brandão, com fábrica própria na Rua do Senado, vendia camisas, chapéus e gabardines no Centro do Rio. Pegou fogo no réveillon de 1957, reabriu 11 meses depois e sumiu nos anos 1970: um retrato de quando a camisa era feita e vendida na mesma cidade.",
+   "onde": "Diário do Rio, série Histórias do Rio de Janeiro",
+   "ts": 1798217421257,
+   "img": "https://diariodorio.com/wp-content/uploads/2026/08/IMG_2521.jpeg"
+  },
+  {
+   "id": "misci-avarandado-20261225",
+   "title": "Misci, Avarandado: desfile na Casa Domschke de Vilanova Artigas",
+   "url": "https://forbes.com.br/forbes-life/2026/11/misci-revisita-a-propria-historia-e-atualiza-seus-codigos-na-colecao-avarandado/",
+   "src": "Forbes Brasil",
+   "ch": "moda",
+   "tipo": "noticia",
+   "tags": [
+    "look",
+    "misci",
+    "vilanova artigas",
+    "alfaiataria"
+   ],
+   "sum": "Segundo desfile da Misci em 2026, em 17/11, numa casa de Artigas de 1974 no Alto da Boa Vista: alfaiataria entre clássico e esportivo, com elementos da casa brasileira virando roupa (cortina de contas, crochê de centro de mesa, treliça de cadeira) e couro plissado. Vale olhar a galeria para separar os looks masculinos.",
+   "onde": "Misci (loja em São Paulo e misci.com.br); galeria de 43 fotos na Forbes",
+   "ts": 1798217421256,
+   "img": "https://forbes.com.br/wp-content/uploads/2026/11/misci-1200x675.jpg"
+  },
+  {
+   "id": "beerbohm-dandies-and-dandies-20261225",
+   "title": "Dandies and Dandies, de Max Beerbohm: Brummell como artista",
+   "url": "https://standardebooks.org/ebooks/max-beerbohm/the-works-of-max-beerbohm/text/dandies-and-dandies",
+   "src": "Standard Ebooks",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "história",
+    "dandismo",
+    "brummell",
+    "ensaio"
+   ],
+   "sum": "Ensaio de 1896 que trata o dandismo como arte decorativa com leis próprias, contra Carlyle e Barbey d'Aurevilly, e Brummell como artista que compunha a si mesmo todo dia. A tese que interessa: o efeito máximo vem dos meios menos extravagantes (corte escuro, linho impecável, luva justa), e o adorno é vulgar. Bom ponto de partida para um vídeo sobre moda e filosofia.",
+   "onde": "Texto integral gratuito na Standard Ebooks (The Works of Max Beerbohm)",
+   "ts": 1798217421255
+  },
+  {
+   "id": "sunspel-fall-2026-20261225",
+   "title": "Sunspel outono 2026: chocolate, aveia e bordô",
+   "url": "https://www.thefashionisto.com/?p=1523970",
+   "src": "The Fashionisto",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "veludo cotelê",
+    "paleta terra",
+    "camurça"
+   ],
+   "sum": "Paleta tirada das gravuras em linóleo de Sybil Andrews dos anos 1930: overshirt de camurça e de lã xadrez, calça de veludo cotelê, polo de manga longa em algodão Sea Island e malha de merino. Observe a camiseta por dentro da calça de alfaiataria e o overshirt abotoado até a gola: casual sem perder a linha.",
+   "onde": "Sunspel (sunspel.com, envia ao Brasil); fotos na The Fashionisto",
+   "ts": 1798217421254,
+   "img": "https://www.thefashionisto.com/wp-content/uploads/2026/09/sunspel-fall-2026.jpg"
+  },
+  {
+   "id": "dunhill-fw26-snowdon-20261225",
+   "title": "Dunhill outono-inverno 2026: o guarda-roupa de Lord Snowdon",
+   "url": "https://www.thefashionisto.com/collection/dunhill-fall-2026/",
+   "src": "The Fashionisto",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "flanela",
+    "tweed",
+    "gola alta"
+   ],
+   "sum": "Simon Holloway parte do fotógrafo Lord Snowdon, entre salão e quarto escuro: flanela Super 150s, tweed windowpane, gola alta de caxemira sob o paletó e casaco de alpaca, em marrom de inverno, camelo e grafite. Observe a alfaiataria estruturada no ombro e solta no bolso, e a gola alta no lugar da gravata.",
+   "onde": "Dunhill (dunhill.com e lojas próprias); fotos na The Fashionisto",
+   "ts": 1798217421253,
+   "img": "https://www.thefashionisto.com/wp-content/uploads/2026/01/Dunhill-Fall-Winter-2026-SM.jpg"
+  },
+  {
+   "id": "rowan-williams-heaven-meets-earth-1225",
+   "title": "Heaven Meets Earth, de Rowan Williams",
+   "url": "https://www.plough.com/articles/heaven-meets-earth",
+   "src": "Plough",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "teologia",
+    "sagrado"
+   ],
+   "sum": "Ensaio de Natal do ex-arcebispo de Cantuária: o nascimento de Cristo como o fim da ilusão de autossuficiência, com Agostinho e Milton no caminho. Leitura curta para hoje, na linha de Weil e Kierkegaard: humildade e dependência como forma de reencontro.",
+   "onde": "Plough, publicado em 6/12/2026, em inglês, cerca de 7 minutos de leitura.",
+   "ts": 1798216762281,
+   "img": "https://cdn.prod.website-files.com/675475da8b1bc1cfa37674fa/6a7bbc98bb67f9d115d8a8b0_69b9bf99b7a54052d0ade881_38rwilliamssocial.jpeg"
+  },
+  {
+   "id": "ronchamp-le-corbusier-1225",
+   "title": "Le Corbusier, Capela Notre-Dame du Haut, Ronchamp (1950-1955)",
+   "url": "https://www.fondationlecorbusier.fr/en/work-architecture/achievements-notre-dame-du-haut-chapel-ronchamp-france-1950-1955/",
+   "src": "Fondation Le Corbusier",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "sagrado",
+    "luz natural",
+    "matéria"
+   ],
+   "sum": "Capela de concreto no alto de uma colina de peregrinação, erguida no lugar de uma igreja bombardeada em 1944. Olhe a parede sul cheia de aberturas de vidro colorido e o teto curvo que parece flutuar: a luz é o material principal.",
+   "onde": "Colina de Bourlémont, Ronchamp, Haute-Saône, França. Patrimônio da Unesco desde 2016. Para contraponto, a resenha de Le Corbusier, o arquiteto desonesto, que estava na sua lista do Medium.",
+   "ts": 1798216762280
+  },
+  {
+   "id": "koudelka-gypsies-1225",
+   "title": "Josef Koudelka, Gypsies (1962-1971)",
+   "url": "https://www.magnumphotos.com/newsroom/society/josef-koudelka-gypsies/",
+   "src": "Magnum Photos",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "magnum",
+    "preto e branco",
+    "deslocamento"
+   ],
+   "sum": "A série que veio antes de Exiles: a vida das comunidades ciganas na Tchecoslováquia, Romênia, Hungria, França e Espanha, feita por um Koudelka que viajava só com o equipamento e dormia ao relento. Preto e branco duro, gente em grupo, ritos, cavalos, lama; o deslocamento como modo de vida.",
+   "onde": "Fotolivro Gypsies (Aperture). Série no site da Magnum.",
+   "ts": 1798216762279,
+   "img": "https://www.magnumphotos.com/wp-content/uploads/2016/05/cortex/par65667.jpg"
+  },
+  {
+   "id": "ordet-dreyer-1225",
+   "title": "A Palavra (Ordet), Carl Theodor Dreyer (1955)",
+   "url": "https://www.criterion.com/films/441-ordet",
+   "src": "The Criterion Collection",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "sagrado",
+    "preto e branco",
+    "luz natural"
+   ],
+   "sum": "Uma família de fazendeiros dinamarqueses dividida pela fé: um filho se acha Cristo, outro se diz agnóstico, e o filme caminha para um milagre filmado sem nenhum truque. Fotografia de Henning Bendtsen: planos longos, paredes brancas, luz de janela, a câmera que desliza devagar pela casa.",
+   "onde": "Criterion Collection (Blu-ray e Criterion Channel, fora do Brasil). 125 min.",
+   "ts": 1798216762278,
+   "img": "https://images.criterion.com/films/24fa6e0762f08d4196a28e5b2164f6ee/CFhiLjYq4wsUPR2sZ29sKvsMOTZggq_original.jpg"
+  },
+  {
+   "id": "piero-natividade-1225",
+   "title": "Piero della Francesca, A Natividade (início dos anos 1480)",
+   "url": "https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-nativity",
+   "src": "National Gallery, Londres",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "sagrado",
+    "luz natural",
+    "presença"
+   ],
+   "sum": "Um dos últimos quadros de Piero: o menino deitado no chão, anjos cantando de pé como um coro de aldeia, José sentado na sela do burro e a paisagem de Sansepolcro ao fundo. Olhe a luz parada e o silêncio entre as figuras; a restauração de 2022 devolveu boa parte da pintura.",
+   "onde": "National Gallery, Londres, sala 66 (NG908). Imagem em alta na página do museu.",
+   "ts": 1798216762277
+  },
+  {
+   "id": "museus-sp-natal-ano-novo-1225",
+   "title": "Natal e Ano Novo: o que abre e fecha nos museus de São Paulo",
+   "url": "https://viva.com.br/cultura-e-lazer/natal-e-ano-novo-o-que-abre-e-fecha-em-museus-teatros-e-espacos-culturais.html",
+   "src": "Viva (Governo de SP)",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "são paulo",
+    "exposição",
+    "radar"
+   ],
+   "sum": "Para não dar com a porta fechada nas exposições que estão na sua lista. Quase tudo fecha hoje e em 31/12 e 1/1; sábado e domingo (26 e 27) reabre.",
+   "onde": "MASP e MAM: fechados 24, 25, 31/12 e 1/1; abrem 26/12. Itaú Cultural: fechado 24, 25, 31/12 e 1/1. IMS: fechado 24, 25, 31/12 e 1/1. Pinacoteca e Museu da Língua Portuguesa: fechados 24 e 25; abrem 26 e 27. Instituto Tomie Ohtake: fechado de 24 a 28/12 e 31/12 a 1/1. Sala São Paulo sem programação até 3/1/2027. Lista da Viva de 23/12/2026, com confirmação nos sites do IMS e do Tomie Ohtake.",
+   "ts": 1798216762276
+  },
+  {
+   "id": "mostra-pitanga-ccbb-sp-1225",
+   "title": "Mostra Pitanga no CCBB SP: Barravento, Câncer e A Idade da Terra em 35 mm",
+   "url": "https://ccbb.com.br/sao-paulo/programacao/mostra-pitanga/",
+   "src": "CCBB São Paulo",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "cinema",
+    "em cartaz",
+    "são paulo",
+    "película"
+   ],
+   "sum": "A maior retrospectiva já feita de Antonio Pitanga atravessa o Cinema Novo pelo corpo de um ator. Vale marcar A Idade da Terra, de Glauber, em 35 mm: em 30/1 passa com os rolos trocados, como o diretor queria.",
+   "onde": "CCBB São Paulo, Cinema 11, Rua Álvares Penteado, 112, Centro (metrô São Bento). De 6/1 a 5/2/2027, todos os dias exceto terça. Destaques: Barravento 8/1 18h30; Câncer 16/1 15h30 (com Pedro Paulo Rocha) e 22/1 16h; A Idade da Terra 24/1 16h30 e 30/1 16h (rolos trocados). Grátis, na bilheteria ou em bb.com.br/cultura.",
+   "ts": 1798216762275,
+   "img": "https://ccbbstg.blob.core.windows.net/site-2025/2026/11/Leandro-Tumenas-55.jpg"
+  },
+  {
+   "id": "garimpo-massimo-dutti-shape-of-color-1225",
+   "title": "Massimo Dutti, Shape of Color, Nur Casadevall",
+   "url": "https://vimeo.com/242552146",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "nur casadevall",
+    "massimo dutti",
+    "cor"
+   ],
+   "sum": "Fashion film de Nur Casadevall para a Massimo Dutti, com fotografia de Oriol Barcelona, cor de Yulia Bulashenko e música de Ezra Axelrod; produção Malditos Produce.",
+   "onde": "Vimeo",
+   "ts": 1798216117855,
+   "img": "https://i.vimeocdn.com/video/666654528-99eede7fdf16e72e049f6a4630064e5682ca7d7bfe1c6311cdb1c17ede51f29c-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-rammstein-adieu-1225",
+   "title": "Rammstein, Adieu, Specter Berlin",
+   "url": "https://vimeo.com/775728067",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "khalid mohtaseb",
+    "rammstein",
+    "curta longo"
+   ],
+   "sum": "Quase nove minutos de clipe em registro de cinema, a banda atuando com um grande elenco de condenados; fotografia de Khalid Mohtaseb, produção Dissidence, 2022.",
+   "onde": "Vimeo",
+   "ts": 1798216117854,
+   "img": "https://i.vimeocdn.com/video/1556671720-d85f22352265f2d90a8d32a8ffd7770549b25608226c4bced88a0e6a77a7e9cd-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-tom-misch-water-baby-1225",
+   "title": "Tom Misch com Loyle Carner, Water Baby, Georgia Hudson",
+   "url": "https://vimeo.com/256410920",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "georgia hudson",
+    "tom misch",
+    "inverno"
+   ],
+   "sum": "Paisagem de inverno, Tom Misch cantando calmo boiando sob o gelo de um lago congelado, Loyle Carner e bailarinos contorcionistas; fotografia de Ben Fordesman, 2018.",
+   "onde": "Vimeo",
+   "ts": 1798216117853,
+   "img": "https://i.vimeocdn.com/video/684071509-da4fa7b1eb8052809ca26b8307795223374708a50174028ad04acc76da20e043-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-leica-100-1225",
+   "title": "Leica, 100, Jones+Tino",
+   "url": "https://vimeo.com/107689519",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "bjorn charpentier",
+    "leica",
+    "fotografias recriadas"
+   ],
+   "sum": "Fotografias célebres do século recriadas e ligadas umas às outras com câmera em movimento humano, sem steadicam, rodado em Montevidéu com lentes Cooke Speed Panchro; fotografia de Bjorn Charpentier, Leão de Ouro de fotografia em Cannes 2015.",
+   "onde": "Vimeo",
+   "ts": 1798216117852,
+   "img": "https://i.vimeocdn.com/video/491162324-70c3caf4ec9f0e3ea954a851865af1fdf28dc2c416ce845ba4e1d135bb63c38d-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-vogue-i-love-new-york-1225",
+   "title": "Vogue, I Love New York, Bardia Zeinali",
+   "url": "https://vimeo.com/458698330",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "chayse irvin",
+    "vogue",
+    "nova york"
+   ],
+   "sum": "Filme da Vogue para as coleções de outono de 2020, escrito pelo dramaturgo Jeremy O. Harris, com fotografia de Chayse Irvin.",
+   "onde": "Vimeo",
+   "ts": 1798216117851,
+   "img": "https://i.vimeocdn.com/video/958699434-9f539d864f793628bb4af61f8f9d034977b76cbf1d0e661240940998155b9f62-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-zara-woman-ss16-1225",
+   "title": "Zara Woman SS16, Gordon von Steiner",
+   "url": "https://vimeo.com/155401363",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "gordon von steiner",
+    "zara",
+    "steadicam"
+   ],
+   "sum": "Quatro modelos sob steadicam, com direção e fotografia do próprio von Steiner, cenografia de Philipp Haemmerle e trilha original de Daniel Bensi e Saunder Jurriaans.",
+   "onde": "Vimeo",
+   "ts": 1798216117850,
+   "img": "https://i.vimeocdn.com/video/556152268-5d7fbc43bffaacd8bb829fbe95f2c9386b89f38c0a651afe92f2876200527e77-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-rosalia-de-aqui-no-sales-1225",
+   "title": "Rosalía, De Aquí No Sales (Cap.4: Disputa), Diana Kunst e Mau Morgó",
+   "url": "https://www.promonews.tv/videos/2019/01/23/rosal%C3%AD-de-aqu%C3%AD-no-sales-cap4-disputa-diana-kunst-mau-morgo/56969",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "diana kunst",
+    "rosalía",
+    "road movie"
+   ],
+   "sum": "Um moinho destruído e depois road movie noturno: Rosalía de moto seguida pela turma em caminhões, até uma dança final; pouco mais de dois minutos.",
+   "onde": "Promonews",
+   "ts": 1798216117849,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Screenshot%202019-01-24%20at%2015.45.07.png?itok=KsQCeUI_"
+  },
+  {
+   "id": "garimpo-barefoot-in-the-park-1225",
+   "title": "James Blake com Rosalía, Barefoot in the Park, Diana Kunst e Mau Morgó",
+   "url": "https://vimeo.com/329113591",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "diana kunst",
+    "james blake",
+    "rosalía"
+   ],
+   "sum": "Abre num carro em chamas, segue as versões crianças de Rosalía e James Blake até a vida adulta e volta ao acidente do começo; produção Object & Animal, 2019.",
+   "onde": "Vimeo",
+   "ts": 1798216117848,
+   "img": "https://i.vimeocdn.com/video/773842956-f8513dc1440f26d8331e79e95a4ced6bbd4a4cd507a1d948eaa0449703fac0af-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-de-beers-i-do-1225",
+   "title": "De Beers, I Do, Jonas Lindstroem",
+   "url": "https://vimeo.com/653614490",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "jonas lindstroem",
+    "de beers",
+    "paisagem"
+   ],
+   "sum": "Casais e pessoas sozinhas em floresta, campo aberto e mar, cada vinheta um tipo de compromisso; Lindstroem dirigiu e fotografou a campanha, produção Iconoclast, 2021.",
+   "onde": "Vimeo",
+   "ts": 1798216117847,
+   "img": "https://i.vimeocdn.com/video/1319233549-dca3332461b92eb684ed17a695689fa58016a963d96272ee26d7ddf9d66e91cb-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-instax-giving-story-1225",
+   "title": "Fujifilm Instax, Giving Story, Sara Dunlop",
+   "url": "https://vimeo.com/376218995",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "monika lenczewska",
+    "instax",
+    "foto impressa"
+   ],
+   "sum": "Director's cut: jovens no meio do dia fazem fotos instantâneas e entregam a cópia impressa aos amigos; fotografia de Monika Lenczewska, produção The Corner Shop.",
+   "onde": "Vimeo",
+   "ts": 1798216117846,
+   "img": "https://i.vimeocdn.com/video/1169469680-773f609aaa831b893131c8af3125c3dae0cf497f4021de5f40133a70daa46fd7-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-nick-hakim-cuffed-1225",
+   "title": "Nick Hakim, Cuffed, Daniel Kaufman",
+   "url": "https://vimeo.com/240911491",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "adam newport-berra",
+    "nick hakim",
+    "ritual"
+   ],
+   "sum": "Rio e campos de Catskill, Nova York: Nick Hakim e bailarinos do FlucT num ritual em seis partes, mergulhado em água gelada, terra e pó branco; steadicam e fotografia de Adam Newport-Berra.",
+   "onde": "Vimeo",
+   "ts": 1798216117845,
+   "img": "https://i.vimeocdn.com/video/664339642-b0bd3d07e4ed57d6b87e9728621926c8b990e8a0e76b7e4962b1599a88ea0e3d-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-late-of-the-pier-heartbeat-1225",
+   "title": "Late of the Pier, Heartbeat, Megaforce",
+   "url": "https://motionographer.com/2008/07/09/megaforce-late-of-the-pier-heartbeat",
+   "src": "Motionographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "megaforce",
+    "late of the pier",
+    "truque de câmera"
+   ],
+   "sum": "Clipe de 2008 montado com truques de câmera resolvidos no set, um atrás do outro, com fotografia de Mathieu Plaimfosse e um plano que lembra A Montanha Sagrada de Jodorowsky.",
+   "onde": "Link para o vídeo no Fubiz, a partir da página do Motionographer",
+   "ts": 1798216117844,
+   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2008/07/megaforce-heartbeat.jpg?fit=468%2C256&quality=89&ssl=1"
+  },
+  {
+   "id": "garimpo-adidas-faster-than-benjamin-1225",
+   "title": "Adidas, Faster Than (Benjamin), Marcus Ibanez",
+   "url": "https://vimeo.com/431452880",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "marcus ibanez",
+    "adidas",
+    "retrato"
+   ],
+   "sum": "Um dos retratos de corredor da campanha Faster Than, que tratava velocidade como sensação pessoal; produção New Land e montagem de Georg Bungard.",
+   "onde": "Vimeo",
+   "ts": 1798216117843,
+   "img": "https://i.vimeocdn.com/video/912720174-8b1a659386a65873e1491557bb7763b55f3455ac06f84dde50f7329799f0986a-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-water-from-another-time-1225",
+   "title": "Water from Another Time, Richard Kane e Dillon Bustin",
+   "url": "https://psyche.co/videos/after-years-of-hard-work-three-elders-practise-the-arts-of-everyday-life",
+   "src": "Psyche",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "richard kane",
+    "dillon bustin",
+    "1982"
+   ],
+   "sum": "Três idosos e as artes do cotidiano, filmado em 1982; um violinista de olhos fechados toca ao ar livre no meio do verde.",
+   "onde": "Psyche",
+   "ts": 1798215446167,
+   "img": "https://images.aeonmedia.co/images/1b369e6d-c514-42d9-9bc4-6ebacd1fef51/original.jpg?top=21&left=0&cropWidth=2000&cropHeight=1125&width=1200&quality=75&format=jpeg"
+  },
+  {
+   "id": "garimpo-marias-way-anne-milne-1225",
+   "title": "Maria's Way, Anne Milne",
+   "url": "https://aeon.co:443/videos/marias-life-work-is-counting-the-pilgrims-passing-by-on-spains-camino-de-santiago",
+   "src": "Aeon",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anne milne",
+    "caminho de santiago",
+    "retrato"
+   ],
+   "sum": "Uma senhora de cardigã azul e avental conta os peregrinos que passam pela sua banca no Caminho de Santiago; a câmera fica atrás da banca, no ponto de vista dela.",
+   "onde": "Aeon",
+   "ts": 1798215446166,
+   "img": "https://images.aeonmedia.co/images/76315161-5809-48cb-9628-f4d490f531cc/marias-way-landscape-5.jpg?width=1200&quality=75&format=jpeg"
+  },
+  {
+   "id": "garimpo-ani-olivia-gorham-1225",
+   "title": "Ani, Olivia Gorham",
+   "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+   "src": "Aeon",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "olivia gorham",
+    "mosteiro",
+    "himalaia"
+   ],
+   "sum": "Religiosos de manto vermelho carregam feno ao lado de um templo colorido num mosteiro do Himalaia; 12 minutos em que trabalho e oração viram o mesmo gesto.",
+   "onde": "Aeon",
+   "ts": 1798215446165,
+   "img": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=jpeg"
+  },
+  {
+   "id": "garimpo-genesis-designed-for-your-mind-1225",
+   "title": "Genesis, Designed For Your Mind, Anton Tammi",
+   "url": "https://jojx.netlify.app/directors/jojx/antontammi/genesis/",
+   "src": "JOJX",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anton tammi",
+    "genesis",
+    "movimento"
+   ],
+   "sum": "Anton Tammi trata o carro elétrico como uma visualização meditativa do movimento, com foco em controle e clareza, nas palavras da produtora JOJX.",
+   "onde": "JOJX",
+   "ts": 1798215446164,
+   "img": "https://api.jojx.co/wp-content/uploads/2026/02/GENESIS-V3.jpg"
+  },
+  {
+   "id": "garimpo-sweatpants-hiro-murai-1225",
+   "title": "Childish Gambino com Problem, Sweatpants, Hiro Murai",
+   "url": "https://www.promonews.tv/videos/2014/04/15/childish-gambino-ft-problem-sweatpants-hiro-murai/25552",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "hiro murai",
+    "childish gambino",
+    "loop"
+   ],
+   "sum": "Um dia que se repete dentro de uma lanchonete, cada volta mais estranha; Murai usa o loop como estrutura e a repetição para desorientar.",
+   "onde": "YouTube",
+   "ts": 1798215446163,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Childish%20Gambino%20ft%20Problem%20%27Sweatpants%27%20by%20Hiro%20Murai.jpg?itok=HMW9nRxf"
+  },
+  {
+   "id": "garimpo-seed-naomi-kawase-1225",
+   "title": "Seed, Naomi Kawase",
+   "url": "https://www.wonderlandmagazine.com/2016/02/16/miu-miu-womens-tales-seed/",
+   "src": "Wonderland",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "naomi kawase",
+    "sakura ando",
+    "miu miu women's tales"
+   ],
+   "sum": "Sakura Ando como uma criatura quase fada que sai da natureza de Nara para a multidão de Tóquio; o contraste entre mata e cidade organiza o filme.",
+   "onde": "YouTube (Miu Miu), embutido na página",
+   "ts": 1798215446162,
+   "img": "https://media.wonderlandmagazine.com/uploads/2016/02/Screenshot-5421.jpg"
+  },
+  {
+   "id": "garimpo-les-3-boutons-agnes-varda-1225",
+   "title": "Les 3 Boutons, Agnès Varda",
+   "url": "https://thefilmstage.com/watch-agnes-vardas-venice-short-les-3-boutons",
+   "src": "The Film Stage",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "agnès varda",
+    "paris",
+    "miu miu women's tales"
+   ],
+   "sum": "Varda filma no próprio bairro, o 14º de Paris, uma menina que troca o conto de fadas pela rua; começa com cara de documentário e deixa o fantástico entrar aos poucos.",
+   "onde": "YouTube, embutido na página (com o making of)",
+   "ts": 1798215446161,
+   "img": "https://thefilmstage.com/wp-content/uploads/2015/09/Les-3-Boutons-Agnès-Varda.png"
+  },
+  {
+   "id": "garimpo-de-djess-alice-rohrwacher-1225",
+   "title": "De Djess, Alice Rohrwacher",
+   "url": "https://www.wonderlandmagazine.com/2015/02/20/miu-miu-womens-tales-9/",
+   "src": "Wonderland",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "alice rohrwacher",
+    "alba rohrwacher",
+    "miu miu women's tales"
+   ],
+   "sum": "A protagonista é um vestido que chega ao mundo e procura dona num hotel cercado de paparazzi; fábula com língua inventada e Alba Rohrwacher no elenco.",
+   "onde": "YouTube (Miu Miu), embutido na página",
+   "ts": 1798215446160,
+   "img": "https://media.wonderlandmagazine.com/uploads/2015/02/Screen-Shot-2015-02-20-at-12.12.34.jpg"
+  },
+  {
+   "id": "garimpo-muta-lucrecia-martel-1225",
+   "title": "Muta, Lucrecia Martel",
+   "url": "https://mubi.com/films/muta",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "lucrecia martel",
+    "miu miu women's tales",
+    "navio"
+   ],
+   "sum": "Mulheres de rosto escondido por óculos de tartaruga saem de escotilhas de um navio ancorado num mar tropical e falam por cliques e vibrações, como uma colônia de insetos.",
+   "onde": "MUBI",
+   "ts": 1798215446159,
+   "img": "https://images.mubicdn.net/images/film/93128/cache-47160-1745490932/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-brigitte-lynne-ramsay-1225",
+   "title": "Brigitte, Lynne Ramsay",
+   "url": "https://mubi.com/films/brigitte",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "lynne ramsay",
+    "brigitte lacombe",
+    "miu miu women's tales"
+   ],
+   "sum": "Lynne Ramsay filma a fotógrafa Brigitte Lacombe numa fábrica hidráulica em Londres enquanto ela faz um retrato de si mesma; conversa e processo de trabalho dividem o quadro.",
+   "onde": "MUBI",
+   "ts": 1798215446158,
+   "img": "https://images.mubicdn.net/images/film/244594/cache-469456-1745496362/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-in-the-space-between-ages-1225",
+   "title": "In The Space Between Ages, Travis Lee Ratcliff",
+   "url": "https://shortoftheweek.com/2018/11/13/in-the-space-between-ages",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "travis lee ratcliff",
+    "escultura",
+    "ofício"
+   ],
+   "sum": "O escultor irlandês Dony Mac Manus trabalhando à maneira renascentista, em cenas longas e ininterruptas no ateliê, com ritmo lento e estrutura fora do convencional.",
+   "onde": "Short of the Week (Shortverse)",
+   "ts": 1798215446157,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2018/11/Screen-Shot-2018-11-13-at-09.06.44-copy.jpg"
+  },
+  {
+   "id": "garimpo-i-think-about-birds-1225",
+   "title": "I Think About Birds, Johanna Gustin",
+   "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
+   "src": "Psyche",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "johanna gustin",
+    "ensaio",
+    "found footage"
+   ],
+   "sum": "Ensaio de 13 minutos que monta vídeos de YouTube da machosfera contra imagens de pássaros em corte, com a voz da diretora pensando o próprio casamento.",
+   "onde": "Psyche",
+   "ts": 1798215446156,
+   "img": "https://images.aeonmedia.co/images/bf65d95f-11a2-4220-994e-e204ec1db2e6/i-think-about-birds-landscape-full-size-v2.jpg?top=51&left=135&cropWidth=2368&cropHeight=1332&width=1200&quality=75&format=jpeg"
+  },
+  {
+   "id": "garimpo-tomi-lebrero-take-away-show-1225",
+   "title": "Tomi Lebrero, Take Away Show #104, Vincent Moon",
+   "url": "https://vimeo.com/10039576",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "vincent moon",
+    "blogothèque",
+    "buenos aires"
+   ],
+   "sum": "Uma noite num apartamento de Buenos Aires em que Tomi Lebrero toca para amigos; Vincent Moon filma, grava o som e monta sozinho, guardando uma única canção daquela noite.",
+   "onde": "Vimeo",
+   "ts": 1798215446155,
+   "img": "https://i.vimeocdn.com/video/68064232-4f19bca6077936f50851f6c19a9b78188e6157de86d08a8f7d337d54954e2731-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-kong-nay-take-away-show-1225",
+   "title": "Kong Nay, Take Away Show #111, Vincent Moon",
+   "url": "https://vimeo.com/15075854",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "vincent moon",
+    "blogothèque",
+    "câmera na mão"
+   ],
+   "sum": "Kong Nay, mestre cego do chapei que sobreviveu ao Khmer Vermelho, tocando em casa em Phnom Penh; Vincent Moon filma a visita com câmera na mão e o som do próprio cômodo.",
+   "onde": "Vimeo",
+   "ts": 1798215446154,
+   "img": "https://i.vimeocdn.com/video/90184605-c287ec36a47d6552bb0de731e560e24993a7320d47c05754a32cdd984bbb5ccd-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-battles-ice-cream-1225",
+   "title": "Battles com Matias Aguayo, Ice Cream, CANADA",
+   "url": "https://motionographer.com/2011/06/01/canada-on-how-to-deconstruct-ice-cream",
+   "src": "Motionographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "canada",
+    "battles",
+    "cor saturada"
+   ],
+   "sum": "Gotas de sorvete em água quente, garotas desmaiando em cor saturada e uma menina correndo no bosque com uma casquinha gigante de morango, sob luz mediterrânea forte; fotografia de Marc Gómez del Moral.",
+   "onde": "https://www.youtube.com/watch?v=3FsvMyQeC-Q",
+   "ts": 1798214800794,
+   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2011/05/BattlesPhoto.jpeg?fit=1200%2C675&quality=89&ssl=1"
+  },
+  {
+   "id": "garimpo-nike-new-girl-1225",
+   "title": "Nike, New Girl, Caroline Koning",
+   "url": "https://www.wk.com/work/nike-new-girl",
+   "src": "Wieden+Kennedy",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "caroline koning",
+    "nike",
+    "japão"
+   ],
+   "sum": "Uma família japonesa reage à chegada de uma bebê menina, primeiro com expectativas antigas, depois inspirada por atletas; tem cena num ringue de sumô que só um dono aceitou abrir para mulheres.",
+   "onde": "",
+   "ts": 1798214800793,
+   "img": "https://images.ctfassets.net/ckso4uqg4vio/1a7H699YpB6JAIMznDOe76/49835352eac5028d93894fe88b58984b/16_9.jpg?w=1200&h=630&fm=jpg"
+  },
+  {
+   "id": "garimpo-loewe-love-is-enough-1225",
+   "title": "Loewe x i-D, Love Is Enough, Caroline Koning",
+   "url": "https://www.maff.tv/watch/love-is-enough",
+   "src": "MAFF",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "caroline koning",
+    "loewe",
+    "william morris"
+   ],
+   "sum": "Filme de 2018 sobre a modernidade de William Morris, com o poeta James Massiah lendo a Canção II de Love Is Enough sobre imagens de tom natural e caprichoso.",
+   "onde": "MAFF",
+   "ts": 1798214800792,
+   "img": "https://pub-bc9815021edb4bf98b2c9e9d672d5192.r2.dev/posters/3n4r7462wwgpdigvxt3l.jpg"
+  },
+  {
+   "id": "garimpo-coldplay-champion-of-the-world-1225",
+   "title": "Coldplay, Champion of the World, Cloé Bailly",
+   "url": "https://www.promonews.tv/videos/2020/02/27/coldplay-champion-world-cloé-bailly/63514",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "cloé bailly",
+    "coldplay",
+    "caviar"
+   ],
+   "sum": "Chris Martin vive um menino solitário que, na imaginação, faz os valentões sumirem e os carros voarem sobre a rua de subúrbio; luz clara de E.T. com invenção à Gondry.",
+   "onde": "",
+   "ts": 1798214800791,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Coldplay%20Champion%20Of%20The%20World.jpg?itok=-Lpk3HVJ"
+  },
+  {
+   "id": "garimpo-qash-1225",
+   "title": "Qash, Aisultan Seitov",
+   "url": "https://mubi.com/en/us/films/qash",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "aisultan seitov",
+    "cazaquistão",
+    "anos 1930"
+   ],
+   "sum": "No Cazaquistão soviético dos anos 1930, entre a coletivização forçada e a fome, um coveiro chamado Isatay encara uma escolha; o longa deu a Seitov o prêmio de direção em Xangai.",
+   "onde": "MUBI",
+   "ts": 1798214800790,
+   "img": "https://images.mubicdn.net/images/film/360771/cache-827844-1745500606/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-ford-on-the-prowl-1225",
+   "title": "Ford, On the Prowl, Pantera",
+   "url": "https://lbbonline.com/work/135690",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "pantera",
+    "ford",
+    "noite"
+   ],
+   "sum": "O Puma Gen E elétrico ronda a cidade à noite como um felino, cruzando com gatos pelas ruas, ao som de Ev'rybody Wants to Be a Cat; fotografia de Daniel F. Abelló.",
+   "onde": "",
+   "ts": 1798214800789,
+   "img": "https://d36n87jdkoqgg2.cloudfront.net/resized/300/682f4ece7455bd001abaa085/frame_0002.png"
+  },
+  {
+   "id": "garimpo-mercedes-valet-guys-1225",
+   "title": "Mercedes-Benz, Valet Guys, Pantera",
+   "url": "https://smugglersite.com/europe/commercial/directors/pantera/mercedes-benz-valet-guys/",
+   "src": "Smuggler",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "pantera",
+    "mercedes-benz",
+    "nicolas karakatsanis"
+   ],
+   "sum": "Três manobristas fazem acrobacias com os carros dos clientes quando ninguém olha, até chegar um Classe S que estaciona sozinho; comédia com fotografia de Nicolas Karakatsanis.",
+   "onde": "",
+   "ts": 1798214800788,
+   "img": "https://api.smugglersite.com/wp-content/uploads/2025/02/Mercedes-Benz_ValetGuys_1920x1080.jpg"
+  },
+  {
+   "id": "garimpo-gant-attention-spam-1225",
+   "title": "Gant, Attention Spam, Matthew Frost",
+   "url": "https://onepointfour.co/entries/matthew-frost-gant-attention-spam",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "matthew frost",
+    "gant",
+    "matt dillon"
+   ],
+   "sum": "Matt Dillon faz ele mesmo, atravessando interrupções de marketing cada vez mais absurdas; Frost satiriza o próprio filme de marca que está fazendo.",
+   "onde": "",
+   "ts": 1798214800787,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2025/03/879740cd-e905-49fd-b588-bcc6316f9bf3.jpg"
+  },
+  {
+   "id": "garimpo-run-the-jewels-out-of-sight-1225",
+   "title": "Run The Jewels com 2 Chainz, Out of Sight, Ninian Doff",
+   "url": "https://www.onepointfour.co/entries/ninian-doff-run-the-jewels-ft-2-chainz-out-of-sight",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ninian doff",
+    "run the jewels",
+    "get duked"
+   ],
+   "sum": "Spin-off de Get Duked! com o mesmo elenco de garotos, o clipe devolve o longa à linguagem de onde Doff veio.",
+   "onde": "",
+   "ts": 1798214800786,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2021/11/RuntheJewels-scaled-1.jpg"
+  },
+  {
+   "id": "garimpo-chemical-brothers-weve-got-to-try-1225",
+   "title": "The Chemical Brothers, We've Got To Try, Ninian Doff",
+   "url": "https://www.promonews.tv/videos/2019/03/11/chemical-brothers-weve-got-try-ninian-doff/57711",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ninian doff",
+    "the chemical brothers",
+    "pulse films"
+   ],
+   "sum": "Uma jovem cientista resgata um cachorro de rua e o põe num programa secreto que o leva ao volante de um F1 numa pista de testes e depois ao comando de um foguete; absurdo contado a sério, com VFX.",
+   "onde": "",
+   "ts": 1798214800785,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/chemical_brothers_we%27ve_got.jpg?itok=J4aEu_kg"
+  },
+  {
+   "id": "garimpo-get-duked-1225",
+   "title": "Get Duked!, Ninian Doff",
+   "url": "https://tv.apple.com/no/movie/get-duked/umc.cmc.5obw4k96arqfiynnl8vwnbdu0",
+   "src": "Apple TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ninian doff",
+    "highlands",
+    "comédia de terror"
+   ],
+   "sum": "Estreia de Doff em longa (2019): quatro adolescentes num acampamento nas Highlands escocesas viram presa de caçadores, comédia de sobrevivência com a paisagem aberta como palco.",
+   "onde": "Apple TV",
+   "ts": 1798214800784,
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/UjE1bhrTZxzD4mTdicsYUg/1200x675.jpg"
+  },
+  {
+   "id": "eyimofe-esiri-20261225",
+   "title": "Eyimofe (This Is My Desire), Arie Esiri e Chuko Esiri",
+   "url": "https://www.criterion.com/films/32158-eyimofe-this-is-my-desire",
+   "src": "Criterion",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "longa",
+    "16mm",
+    "lagos",
+    "deslocamento"
+   ],
+   "sum": "Estreia dos gêmeos Esiri (Nigéria, 2020), rodada em 16mm por Arseni Khachaturan: um eletricista e uma cabeleireira de Lagos tentando chegar à Europa. Referência de grão, cor quente e câmera paciente no trabalho cotidiano, documento com tratamento de cinema.",
+   "onde": "Criterion Channel e Blu-ray/DVD da Criterion; também no Apple TV.",
+   "ts": 1798214095097,
+   "img": "https://images.criterion.com/films/dd2d3225ad2fb3a1df181de9320a8d0e/uTrhJxEvZeosCyfh0AdvsMrG9PZBZM_original.jpg"
+  },
+  {
+   "id": "christian-aid-home-new-light-20261225",
+   "title": "Christian Aid, Home in a New Light, Ozzie Pullin",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/home-in-a-new-light-christian-aid/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "publicidade",
+    "natal",
+    "deslocamento",
+    "luz"
+   ],
+   "sum": "Filme de Natal da Christian Aid dirigido por Ozzie Pullin (Just Upstairs, agência Don't Panic), fotografia de Carl Burke: cada luz em cena nasce do desenho de casa feito por uma criança refugiada. Vale pela regra formal simples, a luz como memória de um lugar perdido.",
+   "onde": "Directors' Library (vídeo incorporado do Vimeo), dezembro de 2026.",
+   "ts": 1798214095096,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Home-in-a-New-Light-Christian-Aid-1.jpg"
+  },
+  {
+   "id": "clarissa-esiri-20261225",
+   "title": "Clarissa, Arie Esiri e Chuko Esiri",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/clarissa/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "longa",
+    "35mm",
+    "adaptação",
+    "lagos"
+   ],
+   "sum": "Mrs Dalloway de Virginia Woolf levada para Lagos pelos gêmeos Esiri, com Sophie Okonedo e David Oyelowo, filmado em 35mm por Jonathan Bloom e trilha de Kelsey Lu. Referência de como transpor um romance interior para cidade, festa e memória sem perder o fluxo de consciência.",
+   "onde": "Trailer em https://www.youtube.com/embed/sJAqmdXaM8U. Estreou em Cannes (Quinzena dos Cineastas, maio de 2026); lançamento limitado nos EUA pela Neon em 11/12/2026. Sem data no Brasil.",
+   "ts": 1798214095095,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Clarissa-1.jpg"
+  },
   {
    "id": "the-place-of-beauty-jonathan-gaisman-1224",
    "title": "The place of beauty, Jonathan Gaisman",
@@ -936,7 +1847,7 @@
     "são paulo"
    ],
    "sum": "Primeira exposição de Martin Parr no Brasil: 45 fotos de Small World, a série sobre turismo de massa feita do fim dos anos 1980 ao começo dos 1990, com curadoria de João Kulcsár. É o Parr irônico e em cor saturada, o oposto da melancolia de Koudelka e Larrain, mas é um autor Magnum de primeira linha, de graça na Paulista, até abril.",
-   "onde": "Centro Cultural FIESP, Av. Paulista, 1313, Bela Vista (em frente ao metrô Trianon-Masp). De 15/10/2026 a 04/04/2027, terça a domingo, 10h às 20h. Entrada gratuita, sem agendamento. Datas da Catraca Livre (atualizada em 13/10/2026); o site da FIESP não foi conferido nesta rodada.",
+   "onde": "Centro Cultural FIESP, Galeria de Fotos e esplanada, Av. Paulista, 1313, Bela Vista (metrô Trianon-Masp). De 15/10/2026 a 4/4/2027, terça a domingo, 10h às 20h (datas da página oficial do Sesi-SP, conferida em 25/12/2026; a agenda não lista 25/12 nem 1/1). Entrada gratuita, sem reserva.",
    "ts": 1798044594703,
    "img": "https://catracalivre.com.br/i/bjfZOjNaO2l7iKiWdNG4_xvWzbPhQpqDtjMWl_vR-9I/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMC91bm5hbWVkLTIwMjYtMTAtMDV0MTczOTU5Nzc4LmpwZw"
   },
@@ -13931,7 +14842,7 @@
     "fotografia"
    ],
    "sum": "Centenário do fotógrafo e poeta surrealista português que se fixou em São Paulo: cerca de 400 objetos em 70 anos, com as fotografias de dupla exposição, desenhos, cartazes e design. Vale ir pelas fotos dos anos 1940, retratos que parecem sonhados.",
-   "onde": "IMS Paulista, Av. Paulista, 2424, São Paulo. Desde 19/9/2026. Data final divergente no site do IMS: a página em inglês da mostra e a da unidade indicam 2/2/2027; a página em português indicava 7/2/2027. Conte com 2/2 para não perder. Terça a domingo e feriados, 10h às 20h. Entrada gratuita.",
+   "onde": "IMS Paulista, Av. Paulista, 2424, São Paulo. De 19/9/2026 a 7/2/2027 (data da página oficial da mostra, conferida em 25/12/2026). Terça a domingo e feriados, 10h às 20h; fechado em 24, 25 e 31/12 e 1/1. Entrada gratuita.",
    "ts": 1796659162753,
    "img": "https://ims.com.br/wp-content/uploads/2026/08/0011_01_FL0045_A_s_1920x1080.jpg"
   },
