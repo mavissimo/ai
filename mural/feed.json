@@ -1,6 +1,726 @@
 {
- "updated": "25/12 13:54",
+ "updated": "26/12 13:41",
  "items": [
+  {
+   "id": "pessoa-inside-ourselves-20261226",
+   "title": "Inside Ourselves: as muitas vozes de Fernando Pessoa, por Geoffrey Hilsabeck",
+   "url": "https://poetryfoundation.org/articles/145096/inside-ourselves",
+   "src": "Poetry Foundation",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "literatura",
+    "melancolia"
+   ],
+   "sum": "Hilsabeck lê o Livro do Desassossego andando por Lisboa: um livro que no começo parece estranho e depois vira companhia, prosa que quer ser poesia, feita da insatisfação de querer ser outro. Sugestão na linha do que você salvou sobre sentido, morte e o infarto da alma.",
+   "onde": "Poetry Foundation, texto aberto (em inglês), publicado em 8/1/2018. Ele lê a edição americana da New Directions, tradução de Margaret Jull Costa; em português, o Livro do Desassossego está em várias editoras brasileiras.",
+   "ts": 1798302915472,
+   "img": "https://s3-us-east-2.amazonaws.com/cdn.poetryfoundation.org/content/images/_1200x630_crop_center-center_82_none/d5e959db915a10423397f0fb52a72392e26cde2c.jpeg?mtime=1717165786"
+  },
+  {
+   "id": "arvo-part-tabula-rasa-ecm-20261226",
+   "title": "Arvo Pärt, Tabula Rasa (ECM, 1984)",
+   "url": "https://ecmrecords.com/product/arvo-part-tabula-rasa-gidon-kremer-keith-jarrett-tatjana-grindenko-alfred-schnittke-the-12-cellists-of-the-berlin-philharmonic-orchestra-staatsorchester-stuttgart-dennis-russell-davies-lithuan/",
+   "src": "ECM Records",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "música erudita",
+    "sagrado",
+    "design"
+   ],
+   "sum": "O disco que apresentou Pärt ao Ocidente, com Gidon Kremer, Keith Jarrett, os 12 violoncelistas da Filarmônica de Berlim e a Lithuanian Chamber Orchestra. Ouça Silentium, o segundo movimento de Tabula Rasa, e o Cantus; repare na capa sóbria, que virou a cara da ECM.",
+   "onde": "ECM Records, lançado em 1/9/1984, gravações de 1977 a 1984; em disco no site da ECM e nas plataformas de streaming (Apple Music).",
+   "ts": 1798302915471
+  },
+  {
+   "id": "ozu-era-uma-vez-em-toquio-20261226",
+   "title": "Era uma Vez em Tóquio (Tokyo Story), Yasujiro Ozu (1953)",
+   "url": "https://criterionchannel.com/tokyo-story",
+   "src": "The Criterion Channel",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "presença",
+    "melancolia",
+    "japão"
+   ],
+   "sum": "Um casal de velhos viaja para ver os filhos em Tóquio e descobre que não cabe mais na vida deles; só a nora viúva, Setsuko Hara, tem tempo. Olhe a câmera baixa e parada, os corredores vazios entre as cenas e como Ozu filma a ausência depois que alguém sai do quadro.",
+   "onde": "The Criterion Channel, por assinatura (página conferida em 26/12/2026; a disponibilidade varia por país).",
+   "ts": 1798302915470,
+   "img": "https://cdn.jwplayer.com/v2/media/8J2knokR/images/hero_wide.webp?fallback=default_16x9&width=1200"
+  },
+  {
+   "id": "hamaya-yukiguni-20261226",
+   "title": "Hiroshi Hamaya, Yukiguni (Snow Land), Niigata (1940-1956)",
+   "url": "https://www.nybooks.com/online/2013/04/10/japan-beneath-snow/",
+   "src": "The New York Review of Books",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "sagrado",
+    "trabalho manual"
+   ],
+   "sum": "Hamaya passou invernos no norte do Japão fotografando aldeias sob a neve: plantio de arroz, rituais xintoístas, crianças cantando dentro de uma caverna de neve. Preto e branco, trabalho manual e o sagrado no cotidiano; olhe os rostos iluminados pela neve, sem nenhuma pose.",
+   "onde": "Livro Yukiguni (Snow Land), Mainichi Shinbunsha, Tóquio, 1956 (segundo a MoMA). Fotos no ensaio da NYRB, que acompanhou a mostra Japan's Modern Divide no Getty Museum, Los Angeles, em 2013.",
+   "ts": 1798302915469,
+   "img": "https://www.nybooks.com/wp-content/uploads/2013/04/Japan-plate-6.jpg"
+  },
+  {
+   "id": "zumthor-kolumba-20261226",
+   "title": "Peter Zumthor, Museu Kolumba, Colônia (2007)",
+   "url": "https://divisare.com/projects/349228-peter-zumthor-rasmus-hjortshoj-kolumba-museum",
+   "src": "Divisare",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "matéria",
+    "sagrado",
+    "luz natural"
+   ],
+   "sum": "O museu da Arquidiocese de Colônia nasce sobre as ruínas de uma igreja gótica bombardeada na guerra: tijolo cinza novo assenta sobre pedra antiga, e paredes vazadas deixam passar luz e ar sobre as escavações. Olhe como a luz entra filtrada, em pontos, na sala das ruínas.",
+   "onde": "Kolumba, museu de arte da Arquidiocese de Colônia, Alemanha, aberto à visitação. Fotos de Rasmus Hjortshøj no Divisare.",
+   "ts": 1798302915468,
+   "img": "https://images.divisare.com//image/upload/c_fit,f_jpg,q_80,w_1200/v1500893739/by1vssfcexjwupo1mlpz.jpg"
+  },
+  {
+   "id": "la-tour-madalena-chama-20261226",
+   "title": "Georges de La Tour, A Madalena com a Chama Fumegante (c. 1635-37)",
+   "url": "https://collections.lacma.org/node/238963",
+   "src": "LACMA",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "sagrado",
+    "luz natural",
+    "melancolia"
+   ],
+   "sum": "Uma vela, um crânio no colo e a mão pousada sobre ele: o quadro inteiro é a luz de uma só chama sobre o rosto que já deixou de olhar para fora. Olhe a fumaça subindo reta e o escuro que ocupa metade da tela.",
+   "onde": "LACMA, Los Angeles, em exposição nas David Geffen Galleries, galeria Drawn to Devotion: Piety in Practice (página do museu conferida em 26/12/2026). Óleo sobre tela, 117 x 92 cm.",
+   "ts": 1798302915467,
+   "img": "https://collections-images.lacma.org/images/30854/30854-1-primary.webp"
+  },
+  {
+   "id": "mubi-janeiro-kore-eda-ottinger-20261226",
+   "title": "MUBI em janeiro: Depois da Tempestade, de Kore-eda, A Caça, de Vinterberg, e a trilogia de Berlim de Ulrike Ottinger",
+   "url": "https://abcdoabc.com.br/mubi-estreias-janeiro-colecoes-especiais/",
+   "src": "ABCdoABC",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "streaming",
+    "lançamento",
+    "cinema"
+   ],
+   "sum": "O calendário de janeiro da MUBI traz Kore-eda sobre um pai que falha com a família, o Vinterberg mais duro, A Mulher Infiel de Chabrol e três filmes de Ottinger. Também entra o documentário David Lynch: A Vida de um Artista, sobre o pintor antes do cineasta.",
+   "onde": "MUBI Brasil (streaming). Depois da Tempestade, Kore-eda, e David Lynch: A Vida de um Artista em 1/1/2027; A Caça, Vinterberg, em 15/1; A Mulher Infiel, Chabrol, em 22/1; Teatro do Mundo, de Ulrike Ottinger, em 26/1. Datas do calendário publicado em 23/12/2026.",
+   "ts": 1798302915466,
+   "img": "https://cdn-imgs.s3.sa-east-1.amazonaws.com/wp-content/uploads/2026/12/mubi-2.webp"
+  },
+  {
+   "id": "garimpo-black-beauty-1226",
+   "title": "Black Beauty, Ashley Avis (fotografia de David Procter)",
+   "url": "https://britishcinematographer.co.uk/david-procter-black-beauty/",
+   "src": "British Cinematographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "David Procter",
+    "Ashley Avis",
+    "anamórfico",
+    "cavalos"
+   ],
+   "sum": "Anamórficas Optica Elite em 2.39 com flare e queda suave, luz natural motivada de amanhecer e entardecer curtos e câmera entre os cavalos em rig próprio, numa paleta pictórica baseada no Kodak 250D.",
+   "onde": "Disney+",
+   "ts": 1798302307818,
+   "img": "https://britishcinematographer.co.uk/wp-content/uploads/2021/04/1.13.20.jpg"
+  },
+  {
+   "id": "garimpo-turespana-summer-1226",
+   "title": "TurEspaña, Summer, Marc Oller (CANADA)",
+   "url": "https://lbbonline.com/news/spanish-tourisms-dreamy-film-reminds-us-of-the-joys-of-travel",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Marc Oller",
+    "CANADA",
+    "Mediterrâneo"
+   ],
+   "sum": "Verão no Mediterrâneo filmado a partir de roteiro simples e muita improvisação de planos em busca de momentos de verdade, com fotografia de Pepe Gay de Liébana.",
+   "onde": "",
+   "ts": 1798302307817,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news_hero/Sea_wJy51vA.png"
+  },
+  {
+   "id": "garimpo-salomon-speedverse-1226",
+   "title": "Salomon, Speedverse, Bleu Désert",
+   "url": "https://shots.net/news/view/salomons-teleporting-trainers",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Bleu Désert",
+    "Salomon",
+    "35mm",
+    "dança"
+   ],
+   "sum": "Em 35mm entre Paris e Montpellier, a bailarina Janina Sarantšina pega areia na praia e espalha na cidade, e praia, montanha e concreto se fundem em transições contínuas guiadas pelo corpo dela.",
+   "onde": "",
+   "ts": 1798302307816,
+   "img": "https://images.slatecdn.net/8FiQEw7IvGHSTTvZK3xhgWyiqY_nkMw5rZVB-5PnUWA/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy9hYzU0NjRlMy1j/Y2FlLTQ1ZTQtOThh/OS04MzIyZjg2ZmU2/NDgvNzcxM2Q2NGMt/MjRiNC00NzNhLWI5/YzctNDFiMjNmNGRj/OTkyLTEtMjAxLWEu/anBlZw?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-per-quelli-che-volano-1226",
+   "title": "Joris Poggioli, Per Quelli Che Volano, Bleu Désert",
+   "url": "https://shots.net/news/view/for-those-who-fly-use-joris-poggioli",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Bleu Désert",
+    "Joris Poggioli",
+    "35mm",
+    "Lanzarote"
+   ],
+   "sum": "35mm na hora azul em Lanzarote, formas de metal meio enterradas em areia, rocha vulcânica e mar escuro levitam e se desfazem na paisagem até planos quase monocromáticos, com tremulação feita na câmera.",
+   "onde": "",
+   "ts": 1798302307815,
+   "img": "https://images.slatecdn.net/ktBJp3xDA8xAtnqdO6qtetuVEtv1oa5rGyobgVRsjv0/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11cy13ZXN0LTEuYW1hem9uYXdzLmNvbS9tZWRpYS11cy13ZXN0c2xhdGVhcHBjb20vc2hvdHNtYWcvcHJvZHVjdGlvbi9jbGlwcy82OWI3MWViOC02YzQ5LTQyN2MtODNmYS02YTA2ZDE0NDQyYjMvcGVyLXF1ZWxsaS1jaGUtdm9sYW5vLXN0aWxsLTEuanBlZw?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-barry-chapter-six-1226",
+   "title": "Barry, Chapter Six: Listen with Your Ears, React with Your Face (T1, ep. 6), Hiro Murai",
+   "url": "https://www.avclub.com/barrys-world-starts-to-unravel-as-he-loses-control-of-h-1825641806",
+   "src": "The A.V. Club",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Bill Hader",
+    "azul noturno"
+   ],
+   "sum": "O episódio demora de propósito nas cenas do romance de Gene e Moss, como o café da manhã, até o confronto com Vacha, que Murai encharca de azuis escuros e encena junto com a ação num só fôlego.",
+   "onde": "HBO Max",
+   "ts": 1798302307814
+  },
+  {
+   "id": "garimpo-atlanta-the-big-bang-1226",
+   "title": "Atlanta, The Big Bang (T1, ep. 1), Hiro Murai",
+   "url": "https://en.wikipedia.org/wiki/The_Big_Bang_(Atlanta)",
+   "src": "Wikipedia",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Donald Glover",
+    "Atlanta"
+   ],
+   "sum": "Abre no meio do confronto noturno por um retrovisor arrancado, com Darius em déjà vu, volta ao começo do dia no aeroporto e termina no tiro e na prisão, filmado em locações da região de Atlanta.",
+   "onde": "FX, Disney+",
+   "ts": 1798302307813
+  },
+  {
+   "id": "garimpo-cadbury-bus-1226",
+   "title": "Cadbury, Bus, Frédéric Planchon",
+   "url": "https://lbbonline.com/news/cadburys-latest-work-shows-a-touching-moment-on-a-bus-in-spot-from-vccp-london",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Frédéric Planchon",
+    "Cadbury",
+    "gesto"
+   ],
+   "sum": "Num ônibus de volta para casa, um menino segura a barra que mandaram guardar, tenta se distrair, vê uma adolescente aflita no banco próximo e hesita antes de oferecer; um minuto em ritmo sem pressa.",
+   "onde": "",
+   "ts": 1798302307812,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news_hero/cad_VqqHS5h.jpg"
+  },
+  {
+   "id": "garimpo-the-novice-1226",
+   "title": "The Novice, Lauren Hadaway (fotografia de Todd Martin)",
+   "url": "https://www.postmagazine.com/Publications/Post-Magazine/2022/January-February-2022/Directors-Chair-Lauren-Hadaway-I-The-Novice-I-.aspx",
+   "src": "Post Magazine",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Todd Martin",
+    "Lauren Hadaway",
+    "remo"
+   ],
+   "sum": "Exteriores de remo em azul gelado e cinza frio contra interiores verdes e amarelos claustrofóbicos, a remadora observada como bicho de zoológico e a regata final com quadro balançado e trancos.",
+   "onde": "",
+   "ts": 1798302307811
+  },
+  {
+   "id": "garimpo-sudden-light-1226",
+   "title": "Sudden Light, Sophie Littman (fotografia de Nick Morris)",
+   "url": "https://www.kodak.com/en/motion/blog-post/sudden-light/",
+   "src": "Kodak",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Nick Morris",
+    "Sophie Littman",
+    "Super 16 4:3"
+   ],
+   "sum": "Super 16 em 4:3 com sol baixo de inverno e lente aberta em T1.3, grão fino no 50D superexposto e pântano ao entardecer em 250D puxado, de pretos esmagados e cor dessaturada.",
+   "onde": "Cannes 2020, competição de curtas",
+   "ts": 1798302307810,
+   "img": "https://www.kodak.com/content/blog-news/_1200x630_crop_center-center_82_none/sudden-light-12.jpg?mtime=1742608920"
+  },
+  {
+   "id": "garimpo-wren-boys-1226",
+   "title": "Wren Boys, Harry Lighton (fotografia de Nick Morris)",
+   "url": "https://www.kodak.com/en/motion/blog-post/wren-boys/",
+   "src": "Kodak",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Nick Morris",
+    "Harry Lighton",
+    "16mm 500T"
+   ],
+   "sum": "16mm 500T na mão com luz disponível rebatida em tecidos grandes de janelas ao norte, dia em paleta pastel de pretos macios e noite no pátio da prisão puxada para contraste e grão.",
+   "onde": "",
+   "ts": 1798302307809
+  },
+  {
+   "id": "garimpo-pillion-1226",
+   "title": "Pillion, Harry Lighton (fotografia de Nick Morris)",
+   "url": "https://britishcinematographer.co.uk/nick-morris-pillion/",
+   "src": "British Cinematographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Nick Morris",
+    "Harry Lighton",
+    "Alexa 35 e Canon K35"
+   ],
+   "sum": "Alexa 35 com lentes Canon K35 vintage de desfoque macio, câmera contida em dolly, tripé e Technocrane, a casa dos pais quente contra o apartamento cru de Ray sob spots duros vindos de cima.",
+   "onde": "Cannes, Un Certain Regard",
+   "ts": 1798302307808,
+   "img": "https://britishcinematographer.co.uk/wp-content/uploads/2026/02/pillion.jpg"
+  },
+  {
+   "id": "garimpo-watchmen-abertura-1226",
+   "title": "Watchmen, abertura, yU+co (Garson Yu) e Zack Snyder",
+   "url": "https://www.artofthetitle.com/title/watchmen",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "yU+co",
+    "Zack Snyder",
+    "Larry Fong",
+    "câmera lenta"
+   ],
+   "sum": "Quadros vivos em câmera superlenta, fotografados por Larry Fong, reencenam décadas de uma história americana alternativa ao som de The Times They Are a-Changin', com o texto sobre a cena.",
+   "onde": "",
+   "ts": 1798301839802,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/sz/dh/su/ql/watchmen_t.jpg?k=b9834639bf"
+  },
+  {
+   "id": "garimpo-aftersun-creditos-1226",
+   "title": "Aftersun, créditos, Version Industries (filme de Charlotte Wells)",
+   "url": "https://artofthetitle.com/title/aftersun",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Charlotte Wells",
+    "Version Industries",
+    "preto e branco"
+   ],
+   "sum": "Créditos no fim do filme em tipografia branca sobre preto, cartelas secas que fecham o filme sobre pai e filha.",
+   "onde": "",
+   "ts": 1798301839801,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/5w/wm/gc/a2/a_t.png?k=8677b1bebb"
+  },
+  {
+   "id": "garimpo-gucci-in-the-garden-1226",
+   "title": "Gucci, In the Garden, Fiona Jane Burgess",
+   "url": "https://shots.net/news/view/gucci-gets-down-and-dirty-in-the-garden",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Fiona Jane Burgess",
+    "Gucci",
+    "jardim"
+   ],
+   "sum": "Filme de 2021 para a Gucci passado num jardim, com roupas excêntricas, muita cor e tom brincalhão.",
+   "onde": "",
+   "ts": 1798301839800,
+   "img": "https://images.slatecdn.net/zCto4XM9lGrEFmfS_b6VYLp1GivjCMaIY8v2Bhevp7g/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy9lYjgyZjlmZC1m/OTFhLTRjZmQtOWRl/NC1kZTI3NzkyM2Uz/MDcvZ3VjY2ktaGVy/by5qcGc?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-revenant-documentario-1226",
+   "title": "O Regresso, documentário de 40 minutos, Eliot Rausch",
+   "url": "https://tv.booooooom.com/2016/01/24/portrait-of-a-determined-filmmaker/",
+   "src": "Booooooom TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Eliot Rausch",
+    "Iñárritu",
+    "paisagem"
+   ],
+   "sum": "Quarenta minutos acompanhando Alejandro G. Iñárritu nas filmagens de O Regresso, sobre a teimosia do diretor e a relação das pessoas com a terra.",
+   "onde": "",
+   "ts": 1798301839799,
+   "img": "https://tv.booooooom.com/wp-content/uploads/2016/01/revenant-unseen.jpg"
+  },
+  {
+   "id": "garimpo-what-i-have-to-offer-1226",
+   "title": "What I Have to Offer, Eliot Rausch",
+   "url": "https://www.lbbonline.com/news/what-i-have-to-offer",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Eliot Rausch",
+    "Charlie Kaufman",
+    "palestra"
+   ],
+   "sum": "Doc-curta de cinco minutos que monta imagens sobre trechos da palestra de Charlie Kaufman no BAFTA em 2011.",
+   "onde": "",
+   "ts": 1798301839798,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/eliot.jpg"
+  },
+  {
+   "id": "garimpo-the-pool-guy-1226",
+   "title": "The Pool Guy, Eliot Rausch",
+   "url": "https://lbbonline.com/news/eliot-rausch-directs-the-pool-guy",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Eliot Rausch",
+    "Matt B. Taylor",
+    "retrato"
+   ],
+   "sum": "Retrato curto de Peter Guinta, pai jovem que limpa piscinas que voltam a sujar toda segunda e acha sentido compondo canções para a família, com o discurso de Obama de 2012 ao fundo; fotografia de Matt B. Taylor.",
+   "onde": "",
+   "ts": 1798301839797,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/america.jpg"
+  },
+  {
+   "id": "garimpo-thorn-1226",
+   "title": "Thorn (Agkathi), Alexander Stamatiadis",
+   "url": "https://www.newwavemagazine.com/single-post/interview-with-alexander-stamatiadis-the-director-of-the-dance-film-thorn",
+   "src": "New Wave Magazine",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Alexander Stamatiadis",
+    "dança",
+    "Dimitris Lambridis",
+    "neve"
+   ],
+   "sum": "Curta de dança rodado no inverno gelado de Tebas, na Grécia: três estranhos se encontram num posto de gasolina velho e isolado, coreografia de Karim Khouader e fotografia de Dimitris Lambridis.",
+   "onde": "",
+   "ts": 1798301839796,
+   "img": "https://static.wixstatic.com/media/7e2d8e_cead383052cd4372b8da40ca8d551eb3~mv2.jpg"
+  },
+  {
+   "id": "garimpo-wrangler-new-west-1226",
+   "title": "Wrangler, Welcome to the New West, Caroline Koning",
+   "url": "https://lbbonline.com/news/wrangler-goes-back-to-its-roots-to-welcome-you-to-the-new-west",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Caroline Koning",
+    "Wrangler",
+    "Corey Waters",
+    "americana"
+   ],
+   "sum": "Filme de 90 segundos da coleção outono-inverno 2019 com fotografia de Corey Waters: paisagem americana deserta e crua, personagens seguidos antes e depois da cena em registro quase documental.",
+   "onde": "",
+   "ts": 1798301839795,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/wrangler.png"
+  },
+  {
+   "id": "garimpo-drinking-alone-moonlight-1226",
+   "title": "Drinking Alone in the Moonlight, Rodrigo Saavedra",
+   "url": "https://www.lbbonline.com/news/rodrigo-saavedra-passes-time-with-a-tipple-in-quarantine-short",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Rodrigo Saavedra",
+    "Li Bai",
+    "confinamento"
+   ],
+   "sum": "Curta de 2020 a partir do poema de Li Bai sobre beber com a lua e a própria sombra: pessoas filmadas em casa por amigos e parceiros giram e balançam sozinhas, num tom tragicômico.",
+   "onde": "",
+   "ts": 1798301839794,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/Rodrigo_SHithBa.png"
+  },
+  {
+   "id": "garimpo-pocket-1226",
+   "title": "Pocket, Mishka Kornai e Zach Wechter",
+   "url": "https://tv.booooooom.com/2019/03/19/pocket-mishka-kornai-zach-wechter/",
+   "src": "Booooooom TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Mishka Kornai",
+    "Zach Wechter",
+    "ponto de vista do celular"
+   ],
+   "sum": "Um ano na vida de um adolescente americano visto inteiro do ponto de vista do iPhone dele, câmera presa num rig impresso em 3D, feito para ser assistido no celular com fone.",
+   "onde": "",
+   "ts": 1798301839793,
+   "img": "https://tv.booooooom.com/wp-content/uploads/2019/03/pikpocket.jpg"
+  },
+  {
+   "id": "garimpo-shiseido-high-school-girl-1226",
+   "title": "Shiseido, High School Girl?, Show Yanagisawa",
+   "url": "https://prettybird.co/us/talent/creators/show-yanagisawa/brand-content/shiseido-high-school-girl/",
+   "src": "Prettybird",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Show Yanagisawa",
+    "Shiseido",
+    "plano único"
+   ],
+   "sum": "Um único plano contínuo, sem cortes, percorre uma sala de aula de colegiais e depois volta rebobinando para revelar que as meninas são meninos maquiados.",
+   "onde": "",
+   "ts": 1798301839792
+  },
+  {
+   "id": "garimpo-shiseido-party-bus-1226",
+   "title": "Shiseido, The Party Bus, Show Yanagisawa",
+   "url": "https://lbbonline.com/news/shiseidos-beautifully-ghoulish-romance-from-japan-takes-a-twist",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Show Yanagisawa",
+    "Shiseido",
+    "maquiagem animada"
+   ],
+   "sum": "Num ônibus de festa noturno o tempo para e a maquiagem ganha vida e dança sobre o rosto do ator, feita com CG mapeado na pele e time-lapse que dá um ar de stop-motion.",
+   "onde": "",
+   "ts": 1798301839791,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news_hero/party_bus_hero.jpg"
+  },
+  {
+   "id": "garimpo-a-song-of-grace-1226",
+   "title": "A Song of Grace, Arielle Knight",
+   "url": "https://tribecafilm.com/festival/archive/song-of-grace-2021",
+   "src": "Tribeca",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Arielle Knight",
+    "Alejandro Mejia",
+    "Queen Collective"
+   ],
+   "sum": "Onze minutos de retrato poético de uma mãe negra criando uma jovem artista, com fotografia de Alejandro Mejia.",
+   "onde": "",
+   "ts": 1798301212129,
+   "img": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/4748/medium_A-Song-of-Grace1_1920x1080.png"
+  },
+  {
+   "id": "garimpo-coach-the-date-1226",
+   "title": "Coach, The Date, Camille Summers-Valli",
+   "url": "https://socialsamosa.com/campaign-spot/elle-fanning-charles-melton-nazha-youngji-lee-selfexpress-coach-new-campaign-7072163",
+   "src": "Social Samosa",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Camille Summers-Valli",
+    "Coach",
+    "Charles Melton"
+   ],
+   "sum": "Charles Melton se arruma nervoso antes de um primeiro encontro até que um gesto de brincadeira com a mochila o solta e ele sai mais à vontade.",
+   "onde": "",
+   "ts": 1798301212128,
+   "img": "https://img-cdn.publive.online/fit-in/1200x675/socialsamosa/media/media_files/yq5M3fZa82sGJe3VYIp8.jpg"
+  },
+  {
+   "id": "garimpo-hero-journey-salah-1226",
+   "title": "Gucci e GQ, Mo Salah: A Hero's Journey, Anton Tammi",
+   "url": "https://lbbonline.com/work/84494",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "Gucci",
+    "Mo Salah",
+    "Erik Henriksson"
+   ],
+   "sum": "Retrato de Mohamed Salah fotografado por Erik Henriksson, em que ele lembra as nove horas diárias de ônibus até o treino em Nagrig e a vida em outros países.",
+   "onde": "",
+   "ts": 1798301212127,
+   "img": "https://d36n87jdkoqgg2.cloudfront.net/resized/300/6464e90f942a18001eb0070d/frame_0006.png"
+  },
+  {
+   "id": "garimpo-demons-1226",
+   "title": "Joji, Demons, Jared Hogan",
+   "url": "https://promonews.tv/videos/2018/03/26/joji-demons-jared-hogan-now-stink-films/52332",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jared Hogan",
+    "Joji",
+    "plano único"
+   ],
+   "sum": "Plano único: um homem dentro de uma fantasia peluda de monstro, acorrentado ao fundo de uma piscina vazia, dança uma coreografia trágica (Diego Ballesteros).",
+   "onde": "",
+   "ts": 1798301212126
+  },
+  {
+   "id": "garimpo-babys-got-the-blues-1226",
+   "title": "H.C. McEntire, Baby's Got the Blues, Jared Hogan",
+   "url": "https://lbbonline.com/news/jared-hogan-captures-striking-music-video-for-hc-mcentires-baby-got-the-blues",
+   "src": "LBB",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jared Hogan",
+    "H.C. McEntire",
+    "comunidade"
+   ],
+   "sum": "Narrativa poética sobre a depressão de todo dia, com a família e a comunidade da cantora diante da câmera, alternando luz e sombra como a canção.",
+   "onde": "",
+   "ts": 1798301212125,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/hc_30_5.jpg"
+  },
+  {
+   "id": "garimpo-i-went-too-far-1226",
+   "title": "Aurora, I Went Too Far, Arni & Kinski",
+   "url": "https://www.promonews.tv/videos/2016/07/06/aurora-i-went-too-far-arni-and-kinski/42327",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Arni & Kinski",
+    "Aurora",
+    "Islândia"
+   ],
+   "sum": "Uma escada comprida sobe do mar e de uma caverna de musgo na Islândia, com Aurora cantando entre pedra, água e névoa.",
+   "onde": "",
+   "ts": 1798301212124,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Aurora%20%27I%20Went%20Too%20Far%27%20by%20Arni%20%26%20Kinski.jpg?itok=1y6MrpdJ"
+  },
+  {
+   "id": "garimpo-no-light-no-light-1226",
+   "title": "Florence + the Machine, No Light, No Light, Arni & Kinski",
+   "url": "https://www.promonews.tv/videos/2011/11/22/florence-machine-no-light-no-light-arni-and-kinski/10932",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Arni & Kinski",
+    "Florence + the Machine",
+    "igreja"
+   ],
+   "sum": "Coro cantando numa igreja de Kilburn enquanto Florence, na beira de um arranha-céu, foge de uma figura de vodu em neon rosa, num visual pré-rafaelita com cara de anos 1930.",
+   "onde": "",
+   "ts": 1798301212123,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/florence.jpg?itok=XiPulk1G"
+  },
+  {
+   "id": "garimpo-rembihnutur-1226",
+   "title": "Sigur Rós, Rembihnútur, Arni & Kinski",
+   "url": "https://sigurros.com/film/rembihnutur/",
+   "src": "Sigur Rós",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Arni & Kinski",
+    "Sigur Rós",
+    "retrato"
+   ],
+   "sum": "Retratos simples de pessoas de todas as idades meditando no meio da rotina, quarto filme do Valtari Mystery Film Experiment.",
+   "onde": "",
+   "ts": 1798301212122,
+   "img": "https://sigurros.com/wp-content/uploads/2025/08/rembihnutur-arnikinski.jpg"
+  },
+  {
+   "id": "garimpo-fish-1226",
+   "title": "Fish, Heather Young",
+   "url": "https://nsi-canada.ca/2017/12/fish/",
+   "src": "NSI Canada",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Heather Young",
+    "híbrido",
+    "família"
+   ],
+   "sum": "Híbrido de documentário e ficção filmado ao longo de quatro anos com a prima da diretora, mãe solo de três crianças pequenas agarrada a um relacionamento que se desfaz.",
+   "onde": "",
+   "ts": 1798301212121
+  },
+  {
+   "id": "garimpo-murmur-1226",
+   "title": "Murmur, Heather Young",
+   "url": "https://seventh-row.com/2019/09/06/heather-young-murmur/",
+   "src": "Seventh Row",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Heather Young",
+    "Jeff Wheaton",
+    "4:3"
+   ],
+   "sum": "Quadro 4:3 com câmera sempre fixa, paleta cinza de concreto e pastéis lavados, e a protagonista ocupando o quadro entre o vidro e o plástico de um abrigo de animais.",
+   "onde": "",
+   "ts": 1798301212120,
+   "img": "https://seventh-row.com/wp-content/uploads/2019/09/murmuralt.jpg"
+  },
+  {
+   "id": "mimosas-laxe-20261226",
+   "title": "Mimosas, Óliver Laxe (fotografia de Mauro Herce)",
+   "url": "https://luxboxfilms.com/mimosas/",
+   "src": "Luxbox",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "longa",
+    "paisagem",
+    "sagrado",
+    "luz natural"
+   ],
+   "sum": "Longa de 2016 de Óliver Laxe, Grande Prêmio da Semana da Crítica em Cannes: uma caravana leva o corpo de um xeique pelo Atlas marroquino e dois andarilhos fingem saber o caminho. Antes de O Que Arde e Sirāt, a parceria com Mauro Herce já está inteira aqui: luz natural dura de montanha, figuras pequenas na paisagem e o sagrado tratado como western, sem explicar nada.",
+   "onde": "MUBI e Apple TV (catálogo varia por país)",
+   "ts": 1798300537168,
+   "img": "https://luxboxfilms.com/wp-content/uploads/2025/04/mimosas-still-1-scaled.jpg"
+  },
+  {
+   "id": "some-kind-of-refuge-20261226",
+   "title": "Some Kind of Refuge, Alexandra Kern",
+   "url": "https://vimeo.com/1252153244",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "paisagem",
+    "retrato",
+    "deslocamento"
+   ],
+   "sum": "Curta documental de Alexandra Kern (Sundance 2026, produção executiva da Motto Pictures), agora no Vimeo: os dois moradores mais antigos do Batture, palafitas entre o Mississippi e os diques de Nova Orleans, falam de uma comunidade de forasteiros que está acabando. Referência de documentário com tratamento de cinema: fotografia de Eric Vera que deixa o rio e as casas respirarem, rosto e paisagem no mesmo peso, piano econômico por baixo.",
+   "onde": "Vimeo (vimeo.com/1252153244)",
+   "ts": 1798300537168,
+   "img": "https://i.vimeocdn.com/video/2236734769-8dedc40cf0e991570efbf03d5ba863427039b644f2f47da18977f55577f7a3b2-d?f=webp&region=us"
+  },
   {
    "id": "camisaria-progresso-rio-20261225",
    "title": "Camisaria Progresso: a camisaria da Praça Tiradentes, 1898",
