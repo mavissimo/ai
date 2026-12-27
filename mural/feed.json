@@ -1,6 +1,750 @@
 {
- "updated": "26/12 13:41",
+ "updated": "27/12 14:05",
  "items": [
+  {
+   "id": "eliade-sagrado-e-profano-leitura-1227",
+   "title": "O Sagrado e o Profano, de Eliade, lido por Thomas D. Carroll",
+   "url": "https://people.bu.edu/wwildman/relexp/reviews/review_eliade01.htm",
+   "src": "Boston University",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "eliade",
+    "sagrado"
+   ],
+   "sum": "Resenha curta (umas 600 palavras) que resume o livro: Eliade parte do totalmente outro de Rudolf Otto, aplica ao espaço, ao tempo e aos objetos sagrados e chega à experiência religiosa disfarçada de quem não crê. Boa porta de entrada antes do livro.",
+   "onde": "No site de Wesley Wildman, Boston University; o livro sai no Brasil pela WMF Martins Fontes",
+   "ts": 1798388259819
+  },
+  {
+   "id": "turrell-live-oak-meeting-house-1227",
+   "title": "James Turrell, Live Oak Friends Meeting House, Houston (2000)",
+   "url": "https://art21.org/read/james-turrell-live-oak-friends-meeting-house/",
+   "src": "Art21",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "luz",
+    "sagrado"
+   ],
+   "sum": "Casa de reunião quaker desenhada por Turrell com a arquiteta Leslie Elkins: o teto se abre e o céu desce sobre os bancos voltados para dentro. Na entrevista, Turrell liga o silêncio quaker à luz que muda devagar no pôr do sol.",
+   "onde": "Live Oak Friends Meeting House, Houston, Texas; entrevista em vídeo e texto na Art21",
+   "ts": 1798388259818,
+   "img": "https://art21.org/wp-content/uploads/2016/10/turrell-spirituality-still-114.jpg"
+  },
+  {
+   "id": "alvarez-bravo-buena-fama-durmiendo-1227",
+   "title": "Manuel Álvarez Bravo, La buena fama durmiendo (1938-39)",
+   "url": "https://www.moma.org/collection/works/46296",
+   "src": "MoMA",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "méxico"
+   ],
+   "sum": "A fotografia mais famosa do mexicano: uma mulher deitada ao sol, entre faixas e cactos, feita para a exposição surrealista de 1940. Olhe como o mistério sai de coisas comuns e da luz chapada, sem truque.",
+   "onde": "Acervo do MoMA, Nova York (não está exposta agora); cópias também no Met, no Pompidou e na NGA",
+   "ts": 1798388259817,
+   "img": "https://www.moma.org/media/W1siZiIsIjE5NDg4NyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=87321323861c0d0a"
+  },
+  {
+   "id": "bill-brandt-a-night-in-london-1227",
+   "title": "Bill Brandt, A Night in London (1938)",
+   "url": "https://www.vam.ac.uk/articles/bill-brandt-setting-the-scene",
+   "src": "Victoria and Albert Museum",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro",
+    "londres"
+   ],
+   "sum": "Londres de noite atravessando as classes sociais, livro feito na trilha do Paris de Nuit de Brassaï. O V&A mostra como Brandt encenava: lâmpadas de tungstênio portáteis em vez de flash, dia virando noite no laboratório e a cidade do blecaute iluminada só pela lua.",
+   "onde": "Acervo do V&A, Londres; o livro original sai em sebos e livreiros de fotolivro",
+   "ts": 1798388259816,
+   "img": "https://assets-cdn.vam.ac.uk/2018/05/02/14/44/10/776d8f57-c0f9-4760-a849-ca012f5eae97/640.jpg"
+  },
+  {
+   "id": "pierre-verger-deuses-negros-1227",
+   "title": "Pierre Verger, os deuses negros entre a Bahia e o Benin (1946-1959)",
+   "url": "https://americansuburbx.com/2011/02/pierre-verger-black-gods-in-exile.html",
+   "src": "American Suburb X",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "sagrado",
+    "bahia"
+   ],
+   "sum": "Verger chegou a Salvador em 1946 e ficou cinquenta anos; fotografou o candomblé e o culto dos orixás dos dois lados do Atlântico, e em 1953 foi iniciado em Ketou com o nome Fatumbi. Olhe o retrato de perto, sem distância de etnógrafo, e a luz dura do meio-dia nas cerimônias.",
+   "onde": "Acervo da Fundação Pierre Verger, em Salvador; ensaio de Manfred Metzner e Michael M. Thoss na American Suburb X",
+   "ts": 1798388259815,
+   "img": "https://americansuburbx.com/wp-content/uploads/2011/02/cerimonia-nago-ouidah-benin-1948-1949-b-720x380.jpg"
+  },
+  {
+   "id": "leao-serva-xapiri-yanomami-mis-1227",
+   "title": "Últimos dias de Caleidoscópio Xapiri Yanomami, de Leão Serva, no MIS",
+   "url": "https://mis-sp.org.br/exposicao/caleidoscopio-xapiri-yanomam/",
+   "src": "MIS São Paulo",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "exposição",
+    "em cartaz",
+    "fotografia",
+    "sagrado"
+   ],
+   "sum": "Cerca de 30 fotografias feitas em Xihopi, na região do rio Demini, durante o ritual de trinta pajés nos 30 anos da homologação da Terra Yanomami. Leão Serva usou o celular com longa exposição e sobreposições: a dança vira rastro de luz, o sagrado registrado pela imperfeição da técnica.",
+   "onde": "MIS, Sala Maureen Bisilliat, Av. Europa, 158, Jardim Europa. Até 4/1/2027 (data do site oficial, conferida em 27/12/2026). Ter a sex 10h às 19h; sáb 10h às 20h; dom e feriados 10h às 18h. Grátis.",
+   "ts": 1798388259814,
+   "img": "https://mis-sp.org.br/wp-content/uploads/2026/10/folder-4-revisado_Pagina_2_Imagem_0001.jpg"
+  },
+  {
+   "id": "garimpo-color-book-1227",
+   "title": "Color Book, David Fortune",
+   "url": "https://directorslibrary.com/2025/latest/film-tv/color-book/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "david fortune",
+    "nikolaus summerer",
+    "pai e filho"
+   ],
+   "sum": "Um pai e o filho com síndrome de Down atravessam a cidade até o primeiro jogo de beisebol juntos; fotografia de Nikolaus Summerer presa ao gesto dos dois.",
+   "onde": "Trailer na página do Directors' Library",
+   "ts": 1798388106114,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/Color-Book-1.jpg"
+  },
+  {
+   "id": "garimpo-alpha-ducournau-1227",
+   "title": "Alpha, Julia Ducournau",
+   "url": "https://directorslibrary.com/2025/latest/film-tv/alpha/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "julia ducournau",
+    "ruben impens",
+    "cannes"
+   ],
+   "sum": "Uma menina de 13 anos que mora com a mãe volta da escola com uma tatuagem no braço e a vida das duas desaba; fotografia de Ruben Impens, com Golshifteh Farahani e Tahar Rahim.",
+   "onde": "Trailer na página do Directors' Library",
+   "ts": 1798388106113,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/Alpha-1.jpg"
+  },
+  {
+   "id": "garimpo-precioso-1227",
+   "title": "Precioso, Daniel M. Cox",
+   "url": "https://directorslibrary.com/2024/latest/shorts/creative-shorts/precioso/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "daniel m. cox",
+    "16mm",
+    "balé"
+   ],
+   "sum": "Carta de amor filmada em 16mm e 35mm por Theodore Hugonnier, com dois bailarinos da Ópera de Paris: dança, toque e grão.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388106112,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/10/Precioso-1.png"
+  },
+  {
+   "id": "garimpo-amateur-bozzelli-1227",
+   "title": "Amateur, Simone Bozzelli",
+   "url": "https://directorslibrary.com/2024/latest/shorts/narrative-short/amateur/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "simone bozzelli",
+    "filippo marzatico",
+    "itália",
+    "verão"
+   ],
+   "sum": "Numa tarde quente, uma intimidade inesperada surge entre Christopher e a amiga Serena; fotografia de Filippo Marzatico com calor de verão italiano e corpos próximos.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388106111,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/10/Amateur-1.jpg"
+  },
+  {
+   "id": "garimpo-khartoum-1227",
+   "title": "Khartoum, Rawia Alhag, Anas Saeed, Timeea Mohamed Ahmed, Philip Cox e Ibrahim Snoopy Ahmad",
+   "url": "https://directorslibrary.com/2025/latest/film-tv/documentary/khartoum/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "sudão",
+    "deslocamento",
+    "berlinale"
+   ],
+   "sum": "Cinco moradores de Cartum contam a guerra e o golpe que os fizeram fugir para países vizinhos; documento de deslocamento exibido na Berlinale e em Sundance.",
+   "onde": "Trailer na página do Directors' Library",
+   "ts": 1798388106110,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/Khartoum-1.jpg"
+  },
+  {
+   "id": "garimpo-below-the-line-kalk-bay-1227",
+   "title": "Below The Line, Faramarz Gosheh e Jodi Redelinghuys",
+   "url": "https://directorslibrary.com/2024/latest/shorts/documentary-short/below-the-line/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "faramarz gosheh",
+    "pescadores",
+    "áfrica do sul"
+   ],
+   "sum": "A vida de uma comunidade de pescadores em Kalk Bay, na África do Sul: barcos, mãos e mar, com trechos de animação de Hannah Håkansson.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388106109,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/10/Below-The-Line-2.png"
+  },
+  {
+   "id": "garimpo-norlys-unanswered-children-1227",
+   "title": "Norlys, The Unanswered Children, Per-Hampus Stålhandske",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/the-unanswered-children-norlys/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "per-hampus stålhandske",
+    "michał dymek",
+    "dinamarca"
+   ],
+   "sum": "Filme dinamarquês sobre presença e conexão na era digital, com fotografia de Michał Dymek, pela Accenture Song.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388106108,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/12/The-Unanswered-Children-Norlys-Frames-8.jpg"
+  },
+  {
+   "id": "garimpo-oysho-day-at-the-resort-1227",
+   "title": "Oysho, A Day at the Resort, Fabio de Frel",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/a-day-at-the-resort-oysho/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "fabio de frel",
+    "jake gabbay",
+    "neve"
+   ],
+   "sum": "Um dia num resort de inverno peculiar no alto de um vulcão nevado, filme de moda da Oysho com fotografia de Jake Gabbay.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388106107,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/A-Day-at-the-Resort-Oysho-1-e1747673298724.jpg"
+  },
+  {
+   "id": "garimpo-bather-do-you-love-me-1227",
+   "title": "Bather, Do You Love Me Like I Love You, Luke Nairn",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/do-you-love-me-like-i-love-you-bather/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "luke nairn",
+    "bather",
+    "romance"
+   ],
+   "sum": "Filme de inverno da Bather sobre a ansiedade e o encanto de se apaixonar; fotografia de Tristan Clarke-McMurchy, pela Felon Studios.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388106106,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/11/Do-You-Love-Me-Like-I-Love-You-Bather-1-e1764038155716.jpg"
+  },
+  {
+   "id": "garimpo-fullcount-pop-steeg-1227",
+   "title": "POP Trading Company e Fullcount, Steeg, Patrick Louwerse",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/fullcount-pop/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "patrick louwerse",
+    "skate",
+    "osaka",
+    "amsterdã"
+   ],
+   "sum": "Skatistas entre Osaka e Amsterdã, com pinturas foscas sobrepondo as ruas japonesas às holandesas; fotografia de Wietger Mosch.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388106105,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/11/Fullcount-POP-1.jpg"
+  },
+  {
+   "id": "garimpo-periphery-csalogany-1227",
+   "title": "Csalogány, Periphery (F3160), Péter Becz",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/periphery-f3160-csalogany/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "péter becz",
+    "marcell csillag",
+    "museu",
+    "dança"
+   ],
+   "sum": "Uma vigia de museu fica hipnotizada por uma pintura de cavalo e rompe numa dança que quebra a ordem das salas; fotografia de Marcell Csillag em planos simétricos.",
+   "onde": "YouTube, pela página do Directors' Library",
+   "ts": 1798388106104,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/02/Periphery-F3160-Csalogany.jpg"
+  },
+  {
+   "id": "garimpo-happy-hippie-gezan-1227",
+   "title": "GEZAN, Happy Hippie, Hideto Hotta",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/happy-hippie-gezan/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "hideto hotta",
+    "yuki ono",
+    "japão"
+   ],
+   "sum": "Clipe japonês para a banda GEZAN com fotografia de Yuki Ono: grupo em movimento, cor saturada e câmera na mesma energia da banda.",
+   "onde": "YouTube, pela página do Directors' Library",
+   "ts": 1798388106103,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/Happy-Hippie-GEZAN-2.jpg"
+  },
+  {
+   "id": "garimpo-wind-snow-heat-husky-1227",
+   "title": "Husky, Wind, Snow, and Heat, Evgenii Bakirov",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/wind-snow-and-heat-husky/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "evgenii bakirov",
+    "cazaquistão",
+    "preto e branco"
+   ],
+   "sum": "Sobrevivente de um desastre nuclear procura a família com um carrinho de controle remoto caseiro; o passado em cor e o futuro em preto e branco, estepe do Cazaquistão.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388038578,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/01/Wind-Snow-and-Heat-Husky-Frames-10.jpg"
+  },
+  {
+   "id": "garimpo-holocene-alaskan-tapes-1227",
+   "title": "Alaskan Tapes, Holocene, Andrew De Zen",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/holocene-alaskan-tapes/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "andrew de zen",
+    "cole graham",
+    "35mm"
+   ],
+   "sum": "Um casal jovem pesa se deve ter um filho num mundo que se desfaz; rodado em 35mm por Cole Graham, luz natural e o casal sempre pequeno na paisagem.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388038577,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/02/Holocene-Alaskan-Tapes-2-1.jpg"
+  },
+  {
+   "id": "garimpo-from-this-land-marko-roth-1227",
+   "title": "Al Horra, From This Land, Marko Roth",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/from-this-land-al-horra/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "marko roth",
+    "josua stäbler",
+    "marrocos",
+    "oliveiras"
+   ],
+   "sum": "Terra, trabalho e herança nos olivais antigos de Kalaa des Sraghna, no Marrocos; fotografia de Josua Stäbler em luz seca e rostos de trabalhadores.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388038576,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/From-This-Land-Al-Horra-1.jpg"
+  },
+  {
+   "id": "garimpo-my-sunshine-okuyama-1227",
+   "title": "My Sunshine, Hiroshi Okuyama",
+   "url": "https://directorslibrary.com/2025/latest/film-tv/my-sunshine/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "hiroshi okuyama",
+    "japão",
+    "inverno"
+   ],
+   "sum": "Numa ilha japonesa, um menino tímido começa a patinar no gelo com uma menina carismática para uma competição; Okuyama filma a amizade entre os dois no rinque, com Sosuke Ikematsu como treinador.",
+   "onde": "Trailer na página do Directors' Library",
+   "ts": 1798388038575,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/My-Sunshine-2.jpg"
+  },
+  {
+   "id": "garimpo-impulse-amara-abbas-1227",
+   "title": "Impulse, Amara Abbas",
+   "url": "https://directorslibrary.com/2025/latest/shorts/creative-shorts/impulse/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "amara abbas",
+    "amine berrada",
+    "fé",
+    "paquistão"
+   ],
+   "sum": "Meditação curta sobre fé e memória rodada no Paquistão: devoção filmada de perto por Amine Berrada, a fé como entrega e não como definição.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388038574,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/Impulse-2025.jpg"
+  },
+  {
+   "id": "garimpo-today-this-day-1227",
+   "title": "Today, This Day, James Marcus Haney",
+   "url": "https://directorslibrary.com/2025/latest/shorts/creative-shorts/today-this-day/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "james marcus haney",
+    "josua stäbler",
+    "berlim"
+   ],
+   "sum": "Um grupo de skinheads de Berlim passa um dia num lago sem saber se é o último juntos; fotografia de Josua Stäbler com luz de verão e corpos na água.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388038573,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/Today-This-Day-1.jpg"
+  },
+  {
+   "id": "garimpo-yachapa-andes-1227",
+   "title": "PAKA, Yachapa: Echo of the Andes, Sandra Winther",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/yachapa-echo-of-the-andes/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "sandra winther",
+    "joão de botelho",
+    "16mm",
+    "andes"
+   ],
+   "sum": "16mm no Vale Sagrado do Peru: mãos de tecelãs quíchuas e famílias de alpaqueiros, fotografia de João de Botelho em luz de altitude e textura de lã.",
+   "onde": "YouTube, pela página do Directors' Library",
+   "ts": 1798388038572,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/12/Yachapa-Echo-of-the-Andes-Frames-20.jpg"
+  },
+  {
+   "id": "garimpo-cox-london-alchemists-1227",
+   "title": "Cox London, The Alchemists, Matthieu Livingston",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/the-alchemists-cox-london/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "matthieu livingston",
+    "16mm",
+    "trabalho manual"
+   ],
+   "sum": "Retrato do ateliê de móveis e luminárias Cox London rodado em 16mm por Peter Bishop: metal, fogo e mãos, grão e luz de oficina.",
+   "onde": "YouTube, pela página do Directors' Library",
+   "ts": 1798388038571,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/11/The-Alchemists-Cox-London-Frames-16.jpg"
+  },
+  {
+   "id": "garimpo-loewe-craft-of-movement-1227",
+   "title": "LOEWE x On, The Craft of Movement, Blackwall",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/the-craft-of-movement-loewe-x-on/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "blackwall",
+    "loewe",
+    "ofício"
+   ],
+   "sum": "Ofício como movimento: mãos fazendo coisas e corpos treinando, em planos limpos e ritmo de gesto, com Mana Kimura Anderson e Daisuke Takahashi.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798388038570,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/05/The-Craft-of-Movement-LOEWE-x-On-1.jpg"
+  },
+  {
+   "id": "garimpo-chanel-metiers-gondry-1227",
+   "title": "CHANEL, Métiers d'art 2026, Michel Gondry",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/metiers-dart-2026-chanel/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "michel gondry",
+    "chanel",
+    "margaret qualley"
+   ],
+   "sum": "Gondry filma o desfile Métiers d'art de Nova York para a CHANEL de Matthieu Blazy, com Margaret Qualley e A$AP Rocky; artesanato de cena e trucagem de câmera à moda dele.",
+   "onde": "YouTube, pela página do Directors' Library",
+   "ts": 1798388038569,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/12/Metiers-dart-2026-CHANEL-1.jpg"
+  },
+  {
+   "id": "garimpo-armani-waiting-room-1227",
+   "title": "Giorgio Armani, Crossroads The Waiting Room, Celine Song",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/crossroads-the-waiting-room-giorgio-armani/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "celine song",
+    "shabier kirchner",
+    "armani"
+   ],
+   "sum": "Cinco mulheres, cinco encruzilhadas numa sala de espera: Celine Song dirige com fotografia de Shabier Kirchner, quadros calmos e rostos em silêncio, pela Iconoclast.",
+   "onde": "YouTube, pela página do Directors' Library",
+   "ts": 1798388038568,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/12/Crossroads-The-Waiting-Room-Giorgio-Armani-2.jpg"
+  },
+  {
+   "id": "garimpo-mujeres-lose-control-1227",
+   "title": "MUJERES, Lose Control, CANADA (Lope Serrano)",
+   "url": "https://creativepool.com/magazine/inspiration/lose-control-with-canada-london-in-new-mujeres-video.6654",
+   "src": "Creativepool",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "canada",
+    "lope serrano",
+    "mujeres",
+    "banda"
+   ],
+   "sum": "Clipe de 2015 da CANADA para o quarteto de Barcelona: retrato da banda em câmera solta e energia de garagem, a química entre produtora e músicos na imagem.",
+   "onde": "YouTube, pela página da Creativepool",
+   "ts": 1798388038567,
+   "img": "https://creativepool.com/files/magazine/images/full/_6654.gif"
+  },
+  {
+   "id": "garimpo-tictac-maria-arnal-1227",
+   "title": "Maria Arnal, Tictac, Celia Giraldo",
+   "url": "https://www.promonews.tv/videos/2026/03/25/maria-arnal-tictac-celia-giraldo/94500",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "celia giraldo",
+    "canada",
+    "maria arnal",
+    "surreal"
+   ],
+   "sum": "Clipe da CANADA para a compositora de Barcelona: ação ao vivo orgânica misturada a efeitos com contenção, cor tratada por Martí Somoza e Max Lainz, imagem estranha sem perder o corpo.",
+   "onde": "",
+   "ts": 1798388038566,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Maria%20Arnal%20%27Tictac%27%20by%20Celia%20Giraldo.png?itok=4AjY5Djx"
+  },
+  {
+   "id": "garimpo-asics-everything-disappears-1227",
+   "title": "ASICS e Kiko Kostadinov, Everything Disappears, It Remains, Toxine",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/everything-disappears-it-remains-asics-sportstyle/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "toxine",
+    "kiko kostadinov",
+    "azul"
+   ],
+   "sum": "Silhuetas azuis num estúdio de chroma tentam montar um comercial 3D de um tênis: o fundo azul vira a própria imagem. Curadoria do estúdio de Kiko Kostadinov.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798387918135,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/08/Everything-Disappears-It-Remains-Asics-Sportstyle-1.jpg"
+  },
+  {
+   "id": "garimpo-weight-of-a-dog-1227",
+   "title": "The Weight of a Dog, Lucy Sandler",
+   "url": "https://directorslibrary.com/2026/latest/shorts/narrative-short/the-weight-of-a-dog/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "lucy sandler",
+    "park pictures",
+    "mãe e filha"
+   ],
+   "sum": "Uma mulher recém-aposentada acompanha a filha adulta a um aborto e as duas se chocam; fotografia de Ryan Marie Helfant presa aos rostos, pela Park Pictures.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798387918134,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/The-Weight-of-a-Dog-1.jpg"
+  },
+  {
+   "id": "garimpo-polyphony-1227",
+   "title": "Polyphony, Ryan Charsville",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/polyphony/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ryan charsville",
+    "música",
+    "trabalho manual"
+   ],
+   "sum": "Charsville dirige e fotografa o músico Cameo Blush entre instrumentos acústicos e sintetizadores: mãos, teclas e cabos filmados de perto, ofício antes de pose.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798387918133,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/Polyphony-1.jpg"
+  },
+  {
+   "id": "garimpo-we-beg-to-differ-1227",
+   "title": "We Beg To Differ, Ruairí Bradley",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/we-beg-to-differ/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "ruairí bradley",
+    "belfast",
+    "comunidade"
+   ],
+   "sum": "Curta documental rodado em Belfast sobre uma turma apaixonada por diferenciais de carro; fotografia de Daniel Sedgwick próxima das pessoas, na rua e na garagem.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798387918132,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/08/We-Beg-To-Differ-2.jpg"
+  },
+  {
+   "id": "garimpo-rose-schleinzer-1227",
+   "title": "Rose, Markus Schleinzer",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/rose/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "markus schleinzer",
+    "sandra hüller",
+    "gerald kerkletz"
+   ],
+   "sum": "Guerra dos Trinta Anos: um soldado misterioso chega a uma aldeia protestante isolada. Sandra Hüller no centro, fotografia de Gerald Kerkletz em interiores escuros e campo aberto.",
+   "onde": "Trailer na página do Directors' Library",
+   "ts": 1798387918131,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/Rose-1.jpg"
+  },
+  {
+   "id": "garimpo-psycho-killer-mike-mills-1227",
+   "title": "Talking Heads, Psycho Killer, Mike Mills",
+   "url": "https://directorslibrary.com/2025/latest/music-videos/psycho-killer-talking-heads/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "mike mills",
+    "arseni khachaturan",
+    "saoirse ronan"
+   ],
+   "sum": "Mike Mills filma Saoirse Ronan sozinha num apartamento, corpo e rosto carregando a música; fotografia de Arseni Khachaturan pela MJZ.",
+   "onde": "YouTube, pela página do Directors' Library",
+   "ts": 1798387918130,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/06/Talking-Heads-1.jpg"
+  },
+  {
+   "id": "garimpo-maybach-welcome-to-beyond-1227",
+   "title": "Mercedes-Maybach, Welcome To Beyond, Marco Prestini",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/welcome-to-beyond-mercedes-maybach/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "marco prestini",
+    "erik henriksson",
+    "monólitos"
+   ],
+   "sum": "Monólitos de pedra flutuando sobre um horizonte sem fim, entre terra e céu; fotografia de Erik Henriksson com luz difusa e composição quase escultórica.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798387918129,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/08/Welcome-To-Beyond-Mercedes-Maybach-1.jpg"
+  },
+  {
+   "id": "garimpo-legends-of-dolomites-1227",
+   "title": "Dolomiti Superski, The Legends of Dolomites, Bellone+Consonni",
+   "url": "https://i-c.tv/film/bellone-consonni/the-legends-of-dolomites-dolomiti-superski/",
+   "src": "i-c.tv",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "bellone+consonni",
+    "dolomitas",
+    "montanha"
+   ],
+   "sum": "A dupla de Milão filma as Dolomitas como lenda: paredes de rocha, neve e figuras mínimas no quadro, com escala de cinema de montanha.",
+   "onde": "",
+   "ts": 1798387918128,
+   "img": "https://i-c.tv/wp-content/uploads/2026/02/IC-bellone-consonni-the-legends-of-dolomites-dolomiti-superski-.jpg"
+  },
+  {
+   "id": "garimpo-mercedes-federer-1227",
+   "title": "Mercedes-Benz, Roger Federer, Anton Tammi",
+   "url": "https://fela.tv/artists/live-action/anton-tammi/mercedes-benz-roger-federer/",
+   "src": "Fela",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anton tammi",
+    "mercedes-benz",
+    "retrato"
+   ],
+   "sum": "Director's cut de Tammi com Federer para a Mercedes-Benz: retrato contido, enquadramentos frontais e cor fria, mais gesto que esporte.",
+   "onde": "",
+   "ts": 1798387918127,
+   "img": "https://api.fela.tv/wp-content/uploads/2026/08/MERCEDES-BENZ-FEDERER-DC.mp4.00_00_09_09.Still001.jpg"
+  },
+  {
+   "id": "garimpo-north-face-wherever-1227",
+   "title": "The North Face, Wherever You Go, We Go, Anton Tammi",
+   "url": "https://fela.tv/artists/live-action/anton-tammi/the-north-face-wherever-you-go-we-go/",
+   "src": "Fela",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "anton tammi",
+    "the north face",
+    "paisagem"
+   ],
+   "sum": "Filme de 60 segundos de Tammi para a The North Face, de 2026: figuras pequenas contra paisagem aberta, luz de fim de tarde e cortes secos de quem fotografa movimento.",
+   "onde": "",
+   "ts": 1798387918126,
+   "img": "https://api.fela.tv/wp-content/uploads/2026/08/THE-NORTH-FACE-60s.00_00_00_00.Still001.jpg"
+  },
+  {
+   "id": "iran-e-man-naghmeh-pour-1227",
+   "title": "Pairi Daeza, Iran-e Man, Naghmeh Pour",
+   "url": "https://vimeo.com/813429481",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "naghmeh pour",
+    "película",
+    "irã",
+    "moda"
+   ],
+   "sum": "Filme curto de Naghmeh Pour para a coleção de lenços da Pairi Daeza, em apoio ao movimento Mulher, Vida, Liberdade, com fotografia de João de Botelho revelada em película (Focus Film). Retrato poético do Irã: vale pela textura do filme e pelo gesto das mulheres antes do produto.",
+   "onde": "Vimeo",
+   "ts": 1798387213056,
+   "img": "https://i.vimeocdn.com/video/1645060486-557485b4250ce9b67b6e99d1d82e0494cf3cd43fc5ce5e0edef4097ab6d3ad37-d?f=webp&region=us"
+  },
+  {
+   "id": "ghazali-elyanna-1227",
+   "title": "Elyanna, Ghazali, Naghmeh Pour",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/ghazali-elyanna/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "naghmeh pour",
+    "farhad ghaderi",
+    "clipe",
+    "ásia central"
+   ],
+   "sum": "Clipe da iraniana-dinamarquesa Naghmeh Pour pela new—land, rodado no Uzbequistão com fotografia de Farhad Ghaderi. Ghazali é gazela em árabe: o vídeo inverte a relação entre caçador e caça, e serve de referência pela paisagem da Ásia Central tratada como cinema e pela luz de Ghaderi.",
+   "onde": "Vimeo, pela página do Directors' Library",
+   "ts": 1798387213055,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Ghazali-Elyanna-1-1-e1794326674614.jpg"
+  },
   {
    "id": "pessoa-inside-ourselves-20261226",
    "title": "Inside Ourselves: as muitas vozes de Fernando Pessoa, por Geoffrey Hilsabeck",
