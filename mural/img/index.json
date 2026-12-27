@@ -67,6 +67,10 @@
 "ok": true,
 "src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/003_5.jpg?itok=5nyLint8"
 },
+"alvarez-bravo-buena-fama-durmiendo-1227": {
+"ok": true,
+"src": "https://www.moma.org/media/W1siZiIsIjE5NDg4NyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=87321323861c0d0a"
+},
 "alzheimers-society-natal-rachel-stubbings-2026-12-11": {
 "ok": true,
 "src": "https://www.adsoftheworld.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMHNRRkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f8f9d65e329d8fd1baf6b04fd80f2954d14bb6ce/Screenshot%202026-12-09%20080653.jpg"
@@ -93,7 +97,7 @@
 },
 "arvo-part-tabula-rasa-ecm-20261226": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "as-he-lay-falling-waugh-1216": {
 "ok": true,
@@ -137,7 +141,7 @@
 },
 "beerbohm-dandies-and-dandies-20261225": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "bergman-luz-de-inverno-1221": {
 "ok": true,
@@ -150,6 +154,10 @@
 "berry-pickers-skonare-2026-12-14": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/1726227795-d0c64ab8540044e5285a0f04338cfc9d5c9bc1d49187e56f530300927af61c15-d?f=webp&region=us"
+},
+"bill-brandt-a-night-in-london-1227": {
+"ok": true,
+"src": "https://assets-cdn.vam.ac.uk/2018/05/02/14/44/10/776d8f57-c0f9-4760-a849-ca012f5eae97/640.jpg"
 },
 "bill-viola-martyrs-st-pauls-2026-12-23": {
 "ok": true,
@@ -361,7 +369,7 @@
 },
 "dunhill-fw26-snowdon-20261225": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "dww-para-usar-no-outono-2026-11-27": {
 "ok": true,
@@ -374,6 +382,10 @@
 "eikoh-hosoe-kamaitachi-2026-12-13": {
 "ok": true,
 "src": "https://aperture.org/wp-content/uploads/2023/05/featured-Eikoh-Hosoe-Aperture-250-02.jpg"
+},
+"eliade-sagrado-e-profano-leitura-1227": {
+"ok": false,
+"tries": 1
 },
 "elsken-love-on-the-left-bank-1221": {
 "ok": true,
@@ -775,6 +787,10 @@
 "ok": true,
 "src": "https://images.mubicdn.net/images/film/135545/cache-126000-1745492635/image-w1280.jpg"
 },
+"garimpo-alpha-ducournau-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/05/Alpha-1.jpg"
+},
 "garimpo-alpine-a290-1221": {
 "ok": true,
 "src": "https://api.fela.tv/wp-content/uploads/2026/08/ALPINE-A290-DC.00_00_00_00.Still001.jpg"
@@ -782,6 +798,10 @@
 "garimpo-alt-j-3ww-1222": {
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2017/05/2-copy.jpg"
+},
+"garimpo-amateur-bozzelli-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/10/Amateur-1.jpg"
 },
 "garimpo-amazomania-grossman-1212": {
 "ok": true,
@@ -855,9 +875,17 @@
 "ok": true,
 "src": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/work_audio_thumbnail/2026-08/Screenshot-2026-05-27-at-13.03.29.UqYg141p.png"
 },
+"garimpo-armani-waiting-room-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/12/Crossroads-The-Waiting-Room-Giorgio-Armani-2.jpg"
+},
 "garimpo-ars-nova-napoli-1222": {
 "ok": true,
 "src": "https://blogotheque.net/cdn-sub/blogotheque/2022/02/21/7955f06492d6f518380884ec2d740a2d.png"
+},
+"garimpo-asics-everything-disappears-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/08/Everything-Disappears-It-Remains-Asics-Sportstyle-1.jpg"
 },
 "garimpo-at-the-edge-of-russia-1221": {
 "ok": true,
@@ -877,7 +905,7 @@
 },
 "garimpo-atlanta-the-big-bang-1226": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "garimpo-atlanta-three-slaps-1222": {
 "ok": true,
@@ -931,6 +959,10 @@
 "ok": true,
 "src": "https://img.pastemagazine.com/wp-content/avuploads/2024/05/15050443/logo-1200x675-1.png"
 },
+"garimpo-bather-do-you-love-me-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/11/Do-You-Love-Me-Like-I-Love-You-Bather-1-e1764038155716.jpg"
+},
 "garimpo-battles-ice-cream-1225": {
 "ok": true,
 "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2011/05/BattlesPhoto.jpeg?fit=1200%2C675&quality=89&ssl=1"
@@ -946,6 +978,10 @@
 "garimpo-bearcubs-underwaterfall-1209": {
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2018-05-22-at-11.45.04.jpg"
+},
+"garimpo-below-the-line-kalk-bay-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/10/Below-The-Line-2.png"
 },
 "garimpo-ben-howard-what-a-day-1219": {
 "ok": true,
@@ -1183,6 +1219,10 @@
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2026/03/Chanel-25-Handbag-Chanel-1-e1774818990728.jpg"
 },
+"garimpo-chanel-metiers-gondry-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/12/Metiers-dart-2026-CHANEL-1.jpg"
+},
 "garimpo-chase-status-blind-faith-1216": {
 "ok": true,
 "src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Screenshot%202022-05-17%20at%2011.09.32.png?itok=i9WGqhk-"
@@ -1233,7 +1273,7 @@
 },
 "garimpo-coach-the-date-1226": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "garimpo-coldplay-champion-of-the-world-1225": {
 "ok": true,
@@ -1242,6 +1282,10 @@
 "garimpo-colin-stetson-take-away-1213": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/120848773-8bfe15719ba8251d411a3c0f7e4c0713cb45699380da224358c3fa26b399d455-d?f=webp&region=us"
+},
+"garimpo-color-book-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/05/Color-Book-1.jpg"
 },
 "garimpo-color-me-1206": {
 "ok": true,
@@ -1270,6 +1314,10 @@
 "garimpo-cornerboy-1220": {
 "ok": true,
 "src": "https://directorsnotes.com/wp-content/uploads/2023/06/cornerboy_22.jpg"
+},
+"garimpo-cox-london-alchemists-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/11/The-Alchemists-Cox-London-Frames-16.jpg"
 },
 "garimpo-creating-feeling-gehry-1221": {
 "ok": true,
@@ -1325,7 +1373,7 @@
 },
 "garimpo-de-djess-alice-rohrwacher-1225": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "garimpo-de-plata-1219": {
 "ok": true,
@@ -1349,7 +1397,7 @@
 },
 "garimpo-demons-1226": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "garimpo-der-mann-und-sein-haus-1204": {
 "ok": true,
@@ -1545,7 +1593,7 @@
 },
 "garimpo-fish-1226": {
 "ok": false,
-"tries": 1
+"tries": 2
 },
 "garimpo-fishing-lessons-1206": {
 "ok": true,
@@ -1638,6 +1686,14 @@
 "garimpo-french-water-1207": {
 "ok": true,
 "src": "https://www.nowness.com/media/r0ihudvi/french-water-saint-laurent-summer-21-jim-jarmusch.jpg"
+},
+"garimpo-from-this-land-marko-roth-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/05/From-This-Land-Al-Horra-1.jpg"
+},
+"garimpo-fullcount-pop-steeg-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/11/Fullcount-POP-1.jpg"
 },
 "garimpo-funambulist-dream-1221": {
 "ok": true,
@@ -1783,6 +1839,10 @@
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2024/03/8db43c23-b692-ee11-ac6f-0606526c02ab-scaled.jpg"
 },
+"garimpo-happy-hippie-gezan-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/03/Happy-Hippie-GEZAN-2.jpg"
+},
 "garimpo-hard-rain-1203": {
 "ok": true,
 "src": "https://tv.booooooom.com/wp-content/uploads/2018/05/li.jpg"
@@ -1866,6 +1926,10 @@
 "garimpo-holi-jonathan-bregel-e-khalid-1224": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/457472880-8b5fde97a8bcff5464359ce2a2ddca5ff12983c8d5261e1702fa1b6f5e36b06b-d?f=webp&region=us"
+},
+"garimpo-holocene-alaskan-tapes-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/02/Holocene-Alaskan-Tapes-2-1.jpg"
 },
 "garimpo-home-daniel-mulloy-1224": {
 "ok": true,
@@ -1978,6 +2042,10 @@
 "garimpo-im-on-fire-michael-spiccia-1211": {
 "ok": true,
 "src": "https://tiranafilmfest.org/wp-content/uploads/2023/09/Im-on-Fire_Poster.jpg"
+},
+"garimpo-impulse-amara-abbas-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/05/Impulse-2025.jpg"
 },
 "garimpo-in-residence-ricardo-bofill-1209": {
 "ok": false,
@@ -2123,6 +2191,10 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/588961985-b25abd82760207d1b11e0a894691c8fab1dfe7b4afd1c748f2818fb242505bf8-d?f=webp&region=us"
 },
+"garimpo-khartoum-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/05/Khartoum-1.jpg"
+},
 "garimpo-kiss-of-the-rabbit-god-1208": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/798398858-04ea7a20248faadc35b307879112fa224430ff8cb08e989bccc1307a1f77424f-d?f=webp&region=us"
@@ -2223,6 +2295,10 @@
 "ok": true,
 "src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Leah%20Weller%20%27Strangers%27%20by%20Caroline%20Hajny.jpg?itok=dKjL6Zbt"
 },
+"garimpo-legends-of-dolomites-1227": {
+"ok": true,
+"src": "https://i-c.tv/wp-content/uploads/2026/02/IC-bellone-consonni-the-legends-of-dolomites-dolomiti-superski-.jpg"
+},
 "garimpo-leica-100-1225": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/491162324-70c3caf4ec9f0e3ea954a851865af1fdf28dc2c416ce845ba4e1d135bb63c38d-d?f=webp&region=us"
@@ -2302,6 +2378,10 @@
 "garimpo-lo-que-desaparece-1205": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/2039146466-765b385c7931d882b1c997344d8edfc3401d4055e51252edf60a5b67e6f395e6-d?f=webp&region=us"
+},
+"garimpo-loewe-craft-of-movement-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/05/The-Craft-of-Movement-LOEWE-x-On-1.jpg"
 },
 "garimpo-loewe-love-is-enough-1225": {
 "ok": true,
@@ -2451,6 +2531,10 @@
 "ok": true,
 "src": "https://imaginaryforces.com/images/pics/728_TyN66l_masters_of_the_air_still_04.jpg"
 },
+"garimpo-maybach-welcome-to-beyond-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/08/Welcome-To-Beyond-Mercedes-Maybach-1.jpg"
+},
 "garimpo-mediterranean-dream-1203": {
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2021/11/c2b59d8e-6a15-ec11-aaaa-06685e255467.jpg"
@@ -2462,6 +2546,10 @@
 "garimpo-mercedes-blowfish-1214": {
 "ok": false,
 "tries": 3
+},
+"garimpo-mercedes-federer-1227": {
+"ok": true,
+"src": "https://api.fela.tv/wp-content/uploads/2026/08/MERCEDES-BENZ-FEDERER-DC.mp4.00_00_09_09.Still001.jpg"
 },
 "garimpo-mercedes-valet-guys-1225": {
 "ok": true,
@@ -2539,6 +2627,10 @@
 "ok": true,
 "src": "https://is1-ssl.mzstatic.com/image/thumb/MqXaxn01rP_5W9fLOZgmGA/1200x675.jpg"
 },
+"garimpo-mujeres-lose-control-1227": {
+"ok": false,
+"tries": 1
+},
 "garimpo-murmur-1226": {
 "ok": true,
 "src": "https://seventh-row.com/wp-content/uploads/2019/09/murmuralt.jpg"
@@ -2570,6 +2662,10 @@
 "garimpo-my-sister-lola-1203": {
 "ok": true,
 "src": "https://www.onepointfour.co/wp-content/uploads/2022/11/ff07ee26-1635-ed11-aba9-063d7060e829.jpg"
+},
+"garimpo-my-sunshine-okuyama-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/05/My-Sunshine-2.jpg"
 },
 "garimpo-myriam-de-lafforest-1214": {
 "ok": true,
@@ -2651,9 +2747,17 @@
 "ok": true,
 "src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/florence.jpg?itok=XiPulk1G"
 },
+"garimpo-norlys-unanswered-children-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/12/The-Unanswered-Children-Norlys-Frames-8.jpg"
+},
 "garimpo-north-1218": {
 "ok": true,
 "src": "https://www.shortoftheweek.com/wp-content/uploads/2017/08/NORTH_banner.jpg"
+},
+"garimpo-north-face-wherever-1227": {
+"ok": true,
+"src": "https://api.fela.tv/wp-content/uploads/2026/08/THE-NORTH-FACE-60s.00_00_00_00.Still001.jpg"
 },
 "garimpo-novembre-cedric-jimenez-1211": {
 "ok": true,
@@ -2759,6 +2863,10 @@
 "ok": true,
 "src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/001.png?itok=tSK8s37d"
 },
+"garimpo-oysho-day-at-the-resort-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/05/A-Day-at-the-Resort-Oysho-1-e1747673298724.jpg"
+},
 "garimpo-pachinko-main-title-1204": {
 "ok": true,
 "src": "https://www.artofthetitle.com/assets/sm/upload/0k/qj/pf/sp/p_t.png?k=9d84305f92"
@@ -2800,8 +2908,8 @@
 "src": "https://www.onepointfour.co/wp-content/uploads/2022/11/Screenshot-2022-11-07-at-20.53.34.jpg"
 },
 "garimpo-per-quelli-che-volano-1226": {
-"ok": false,
-"tries": 1
+"ok": true,
+"src": "https://images.slatecdn.net/ktBJp3xDA8xAtnqdO6qtetuVEtv1oa5rGyobgVRsjv0/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy82OWI3MWViOC02/YzQ5LTQyN2MtODNm/YS02YTA2ZDE0NDQy/YjMvcGVyLXF1ZWxs/aS1jaGUtdm9sYW5v/LXN0aWxsLTEuanBl/Zw?v=1&quality=70&format=jpeg"
 },
 "garimpo-perfect-1219": {
 "ok": true,
@@ -2810,6 +2918,10 @@
 "garimpo-perfect-perfect-person-1221": {
 "ok": true,
 "src": "https://www.shortoftheweek.com/wp-content/uploads/2026/04/Poppy1.jpg"
+},
+"garimpo-periphery-csalogany-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/02/Periphery-F3160-Csalogany.jpg"
 },
 "garimpo-phantom-thread-1205": {
 "ok": true,
@@ -2847,6 +2959,10 @@
 "ok": true,
 "src": "https://tv.booooooom.com/wp-content/uploads/2019/03/pikpocket.jpg"
 },
+"garimpo-polyphony-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/03/Polyphony-1.jpg"
+},
 "garimpo-pompei-below-the-clouds-rosi-1212": {
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2026/05/Below-the-Clouds-1.jpg"
@@ -2867,6 +2983,10 @@
 "ok": true,
 "src": "https://www.highsnobiety.com/static-assets/dato/1784803105-prada-fw26-art-fashion-03-1.jpg"
 },
+"garimpo-precioso-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2024/10/Precioso-1.png"
+},
 "garimpo-precision-in-motion-1215": {
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2026/05/Precision-in-Motion-1.jpg"
@@ -2882,6 +3002,10 @@
 "garimpo-promnesia-el-kadhi-1215": {
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2026/04/Promnesia-1.jpg"
+},
+"garimpo-psycho-killer-mike-mills-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/06/Talking-Heads-1.jpg"
 },
 "garimpo-puma-blue-hounds-1222": {
 "ok": false,
@@ -3055,6 +3179,10 @@
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2026/05/Rose-of-Nevada-1.jpg"
 },
+"garimpo-rose-schleinzer-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/03/Rose-1.jpg"
+},
 "garimpo-rukh-1209": {
 "ok": true,
 "src": "https://images.ctfassets.net/adaoj5ok2j3t/2a9ZTBgFtHkNXVmu6D9fYN/8c1075d1768e8c009152a9fbc2201334/RFBH_1.4.3.jpg?w=1200&fm=jpg"
@@ -3105,7 +3233,7 @@
 },
 "garimpo-seed-naomi-kawase-1225": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "garimpo-senorita-1221": {
 "ok": true,
@@ -3635,6 +3763,10 @@
 "ok": true,
 "src": "https://www.shortoftheweek.com/wp-content/uploads/2018/04/Screen-Shot-2018-04-25-at-12.44.27-AM.jpg"
 },
+"garimpo-tictac-maria-arnal-1227": {
+"ok": true,
+"src": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Maria%20Arnal%20%27Tictac%27%20by%20Celia%20Giraldo.png?itok=4AjY5Djx"
+},
 "garimpo-tiger-loren-waters-1210": {
 "ok": true,
 "src": "https://www.shortoftheweek.com/wp-content/uploads/2026/03/Tiger-Loren-Waters-01.jpg"
@@ -3646,6 +3778,10 @@
 "garimpo-tnf-we-always-have-your-back-1219": {
 "ok": true,
 "src": "https://www.adsoftheworld.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNW5sQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--902d12916b792b98aa0aa4a33a08db2d3554451c/TNF_Anthem_60s_16x9_Web_Eng_11348.jpg"
+},
+"garimpo-today-this-day-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/05/Today-This-Day-1.jpg"
 },
 "garimpo-tom-misch-water-baby-1225": {
 "ok": true,
@@ -3847,6 +3983,10 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/531575229-309e27151ce24e92be3796a29621dc6e788035bb7784a794cc7946193a006498-d?f=webp&region=us"
 },
+"garimpo-we-beg-to-differ-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/08/We-Beg-To-Differ-2.jpg"
+},
 "garimpo-we-were-here-bhasin-1213": {
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2026/11/We-Were-Here-1.jpg"
@@ -3854,6 +3994,10 @@
 "garimpo-we-were-the-scenery-1205": {
 "ok": true,
 "src": "https://i.vimeocdn.com/video/2086771094-b817696264b33edc5e2bbb9c6c89607dfefdc3461fbdb4d44bc4def6b3fd608a-d?f=webp&region=us"
+},
+"garimpo-weight-of-a-dog-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/03/The-Weight-of-a-Dog-1.jpg"
 },
 "garimpo-were-all-going-to-die-1206": {
 "ok": true,
@@ -3915,6 +4059,10 @@
 "ok": true,
 "src": "https://i.vimeocdn.com/video/441065024-856699893b38130be2fa29e6f4a95d2a901bb9c916c4ee03733f2cbdfcee4d90-d?f=webp&region=us"
 },
+"garimpo-wind-snow-heat-husky-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/01/Wind-Snow-and-Heat-Husky-Frames-10.jpg"
+},
 "garimpo-wrangler-new-west-1226": {
 "ok": true,
 "src": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/wrangler.png"
@@ -3926,6 +4074,10 @@
 "garimpo-wsl-chaos-theory-1214": {
 "ok": true,
 "src": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2017-04-27-at-15.48.57.jpg"
+},
+"garimpo-yachapa-andes-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2025/12/Yachapa-Echo-of-the-Andes-Frames-20.jpg"
 },
 "garimpo-yardbird-michael-spiccia-1211": {
 "ok": true,
@@ -3994,6 +4146,10 @@
 "geraldo-de-barros-fotoforma-masp-1221": {
 "ok": true,
 "src": "https://nyc3.digitaloceanspaces.com/masp/uploads/temp/WEB_EO_C_00076_01.jpg"
+},
+"ghazali-elyanna-1227": {
+"ok": true,
+"src": "https://directorslibrary.com/wp-content/uploads/2026/11/Ghazali-Elyanna-1-1-e1794326674614.jpg"
 },
 "ghirri-kodachrome-2026-12-04": {
 "ok": true,
@@ -4119,6 +4275,10 @@
 "ok": true,
 "src": "https://m.itsnicethat.com/original_images/Julie_Joubert_Patria_Nostra_01.jpg?class=w1440"
 },
+"iran-e-man-naghmeh-pour-1227": {
+"ok": true,
+"src": "https://i.vimeocdn.com/video/1645060486-557485b4250ce9b67b6e99d1d82e0494cf3cd43fc5ce5e0edef4097ab6d3ad37-d?f=webp&region=us"
+},
 "ishiuchi-miyako-mothers-2026-12-15": {
 "ok": false,
 "tries": 3
@@ -4194,6 +4354,10 @@
 "le-quattro-volte-frammartino-2026-12-23": {
 "ok": true,
 "src": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2022-03/le-quattro-volte-2010-man-with-dog-and-flock.jpg/1200x630-cropped/le-quattro-volte-2010-man-with-dog-and-flock.jpg"
+},
+"leao-serva-xapiri-yanomami-mis-1227": {
+"ok": true,
+"src": "https://mis-sp.org.br/wp-content/uploads/2026/10/folder-4-revisado_Pagina_2_Imagem_0001.jpg"
 },
 "leitura-cohen-han-aeon-2026-12-10": {
 "ok": true,
@@ -4637,7 +4801,11 @@
 },
 "piero-natividade-1225": {
 "ok": false,
-"tries": 2
+"tries": 3
+},
+"pierre-verger-deuses-negros-1227": {
+"ok": false,
+"tries": 1
 },
 "pikionis-caminhos-acropole-2026-12-10": {
 "ok": true,
@@ -4685,7 +4853,7 @@
 },
 "ronchamp-le-corbusier-1225": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "rothko-chapel-2026-12-05": {
 "ok": false,
@@ -4833,7 +5001,7 @@
 },
 "sunspel-fall-2026-20261225": {
 "ok": false,
-"tries": 2
+"tries": 3
 },
 "szczyl-caught-up-in-my-eye-ganjalyan-szpak-2026-12-13": {
 "ok": true,
@@ -4906,6 +5074,10 @@
 "turin-horse-tarr-2026-12-09": {
 "ok": true,
 "src": "https://images.mubicdn.net/images/notebook/post_spotlight_images/3170/cache-3170-1647270339/images-w1280.jpg"
+},
+"turrell-live-oak-meeting-house-1227": {
+"ok": true,
+"src": "https://art21.org/wp-content/uploads/2016/10/turrell-spirituality-still-114.jpg"
 },
 "ueda-dunas-tottori-2026-12-10": {
 "ok": true,
