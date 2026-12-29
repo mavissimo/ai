@@ -1,6 +1,806 @@
 {
- "updated": "29/12 04:04",
+ "updated": "29/12 13:43",
  "items": [
+  {
+   "id": "han-contemplacao-church-life-1229",
+   "title": "Byung-Chul Han e o poder subversivo da contemplação, por Robert Wyllie",
+   "url": "https://churchlifejournal.nd.edu/articles/byung-chul-han-and-the-subversive-power-of-contemplation/",
+   "src": "Church Life Journal (Universidade de Notre Dame)",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia",
+    "teologia"
+   ],
+   "sum": "Ensaio que lê O Perfume do Tempo, A Sociedade do Cansaço e No Enxame juntos e leva Han para onde ele mesmo aponta: o sábado, o calendário litúrgico e a oração como resistência ao cansaço. Faz ponte com Kierkegaard, na linha do que você salvou no Medium sobre Han e Sêneca.",
+   "onde": "Church Life Journal, Universidade de Notre Dame, publicado em 9/7/2018, leitura gratuita online.",
+   "ts": 1798562310880,
+   "img": "https://churchlifejournal.nd.edu/assets/319131/1200x/dora_wheeler_merritt_chase_e1531515119532.jpg"
+  },
+  {
+   "id": "perriand-bambu-japao-1229",
+   "title": "Charlotte Perriand no Japão: a chaise longue de bambu (1941)",
+   "url": "https://pen-online.com/design/charlotte-perriand-and-japan/",
+   "src": "Pen",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "design",
+    "trabalho manual",
+    "japão"
+   ],
+   "sum": "Convidada pelo governo japonês em 1940, Perriand refez em bambu a chaise de aço de 1928, inspirada nas pinças de açúcar de Tóquio, para a mostra Selection, Tradition, Creation. Repare no encontro de desenho moderno e mão de artesão.",
+   "onde": "Exposição Selection, Tradition, Creation, Tóquio e Osaka, 1941. A retrospectiva Le Monde nouveau de Charlotte Perriand, na Fondation Louis Vuitton (Paris, 2019-2020), remontou essas peças; o texto da Pen conta a viagem.",
+   "ts": 1798562310870,
+   "img": "https://pen-online.com/fr/wp-content/uploads/2019/11/23070259/Charlotte_Perriand_Mobilier_et_scnographie_La_galerie_Steph_Simon_1956__Adagp_Paris_2019__Gaston_Karquel__AChP.jpg"
+  },
+  {
+   "id": "sally-mann-last-measure-1229",
+   "title": "Sally Mann, campos de batalha do Sul em colódio úmido (Last Measure, a partir de 2000)",
+   "url": "https://www.nybooks.com/online/2018/10/27/sally-manns-dark-diary-of-the-south/",
+   "src": "The New York Review of Books",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "melancolia",
+    "matéria"
+   ],
+   "sum": "Antietam, Manassas, Fredericksburg: Mann fotografa a terra onde morreram milhares com lentes antigas e placas de vidro, deixando poeira, riscos e vazamentos de luz na imagem. Olhe como a falha do processo vira a memória do lugar.",
+   "onde": "Livro e exposição A Thousand Crossings, que passou pela National Gallery of Art (Washington), Peabody Essex, Getty (16/11/2018 a 10/2/2019), MFA Houston, Jeu de Paume e High Museum. Resenha de Carole Naggar na NYRB.",
+   "ts": 1798562310860,
+   "img": "https://www.nybooks.com/wp-content/uploads/2018/10/sally-mann2.jpg"
+  },
+  {
+   "id": "meatyard-zen-1229",
+   "title": "Ralph Eugene Meatyard, série Zen (c. 1957-1964)",
+   "url": "https://fraenkelgallery.com/portfolios/ralph-eugene-meatyard-zen",
+   "src": "Fraenkel Gallery",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "presença"
+   ],
+   "sum": "O oculista de Kentucky que fotografava nas horas vagas apontou a câmera para galhos e ramos como quem medita: formas pretas sobre céu claro, pequenas cópias em prata. Veja como o quadro quase não tem assunto e mesmo assim pesa.",
+   "onde": "Fraenkel Gallery, São Francisco, que representa o espólio e mostra a série online. Meatyard está nos acervos do MoMA e do Met.",
+   "ts": 1798562310850,
+   "img": "https://fraenkelgallery.com/wp-content/uploads/2012/04/REM-0936.jpg"
+  },
+  {
+   "id": "kalatozov-eu-sou-cuba-1229",
+   "title": "Eu Sou Cuba (Soy Cuba), Mikhail Kalatozov (1964)",
+   "url": "https://www.criterion.com/films/33466-i-am-cuba",
+   "src": "The Criterion Collection",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "preto e branco",
+    "película"
+   ],
+   "sum": "A fotografia de Sergei Urusevsky é a razão de ver: plano-sequência que desce do terraço do hotel e entra na piscina, filme infravermelho que deixa as palmeiras brancas, câmera que flutua sobre o cortejo fúnebre. Preto e branco de grande angular, quase sem chão.",
+   "onde": "Criterion Channel e edição Criterion em Blu-ray e 4K UHD; também para alugar na Apple TV e no Prime Video (fora do Brasil, conforme a página da Criterion).",
+   "ts": 1798562310840,
+   "img": "https://images.criterion.com/films/df31b5be0bde2dad8042b5d56607dddf/1BHgE6ZqUn6yBc4Ds9Pq3VlfKLd8uT_original.jpg"
+  },
+  {
+   "id": "caravaggio-vocacao-sao-mateus-1229",
+   "title": "Caravaggio, A Vocação de São Mateus (1599-1600)",
+   "url": "https://smarthistory.org/caravaggio-calling-of-st-matthew/",
+   "src": "Smarthistory",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "sagrado",
+    "luz natural"
+   ],
+   "sum": "Uma taverna escura e uma luz que entra de fora do quadro, acima de Cristo, e corta a parede em diagonal até Mateus. Olhe o dedo dele apontando para si mesmo, e os outros à mesa que seguem contando moedas sem perceber nada.",
+   "onde": "Capela Contarelli, igreja de San Luigi dei Francesi, Roma, no lugar para onde foi pintada, junto com a Inspiração e o Martírio de São Mateus. A página da Smarthistory tem a imagem e uma aula em vídeo.",
+   "ts": 1798562310830
+  },
+  {
+   "id": "acossado-godard-4k-1229",
+   "title": "Acossado, de Godard, volta aos cinemas em cópia 4K em 21 de janeiro",
+   "url": "https://www.diariodepernambuco.com.br/viver/2026/12/11732525-acossado-classico-de-jean-luc-godard-volta-aos-cinemas-brasileiros-em-janeiro.html",
+   "src": "Diario de Pernambuco",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "cinema",
+    "em cartaz",
+    "película"
+   ],
+   "sum": "O filme de 1960 que abriu a Nouvelle Vague volta em restauração 4K: câmera na mão de Raoul Coutard, luz de rua de Paris e os jump cuts que mudaram a montagem. Chance rara de ver Belmondo e Jean Seberg em projeção.",
+   "onde": "Relançamento nos cinemas brasileiros a partir de 21/1/2027, iniciativa do Belas Artes Grupo, em versão restaurada 4K (Diario de Pernambuco, 26/12/2026). A lista de cinemas ainda não foi anunciada.",
+   "ts": 1798562310820,
+   "img": "https://www.diariodepernambuco.com.br/_midias/jpg/2026/12/26/1200x800/1_acossado_godard-1020882.jpg?20261226184440"
+  },
+  {
+   "id": "rose-schleinzer-estreia-brasil-1229",
+   "title": "Rose, de Markus Schleinzer, com Sandra Hüller, estreia no Brasil em 21 de janeiro",
+   "url": "https://rollingstone.com.br/cinema/rose-com-sandra-huller-data-de-estreia/",
+   "src": "Rolling Stone Brasil",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "cinema",
+    "lançamento",
+    "em cartaz"
+   ],
+   "sum": "Guerra dos Trinta Anos, um vilarejo protestante isolado e uma mulher que chega vestida de soldado para reclamar uma fazenda. Urso de Prata de atuação para Hüller em Berlim, representante da Áustria no Oscar e na pré-lista de fotografia: vale ver na tela grande.",
+   "onde": "Nos cinemas brasileiros a partir de quinta, 21/1/2027, distribuição MUBI e Imovision (segundo a Rolling Stone Brasil, 18/12/2026). Salas em São Paulo ainda não divulgadas.",
+   "ts": 1798562310810,
+   "img": "https://rollingstone.com.br/wp-content/uploads/2026/12/Rose-longa-com-Sandra-Huller-pre-indicado-ao-Oscar-2027-ganha-data-de-estreia-no-Brasil.jpg"
+  },
+  {
+   "id": "garimpo-miu-miu-l-ete-2026-1229",
+   "title": "Miu Miu, L'Été 2026, Jeano Edwards",
+   "url": "https://www.adsoftheworld.com/campaigns/l-ete-2026",
+   "src": "Ads of the World",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jeano Edwards",
+    "Miu Miu",
+    "beira-mar"
+   ],
+   "sum": "Campanha de verão à beira-mar em azul e areia: água e céu sob sol, camisas de popeline e chambray, chinos de lona e chapéus de vaqueiro, com styling de Lotta Volkova.",
+   "onde": "",
+   "ts": 1798561725567,
+   "img": "https://i.ytimg.com/vi/60RnTtEVROM/hqdefault.jpg"
+  },
+  {
+   "id": "garimpo-mothering-1229",
+   "title": "Mothering, Lucy Bridger",
+   "url": "https://vimeo.com/blog/post/lucy-bridger-mothering",
+   "src": "Vimeo Staff Picks",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Lucy Bridger",
+    "família adotiva",
+    "gesto"
+   ],
+   "sum": "Drama sobre a menina Mia e a avó adotiva Pauline contado mais por gestos e presença física do que por diálogo.",
+   "onde": "Vimeo",
+   "ts": 1798561725566,
+   "img": "https://f.vimeocdn.com/cms-images/2019/05/Mothering.jpeg"
+  },
+  {
+   "id": "garimpo-meantime-1229",
+   "title": "Meantime, Michael T Workman",
+   "url": "https://vimeo.com/blog/post/meantime-michael-t-workman",
+   "src": "Vimeo Staff Picks",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Michael T Workman",
+    "pai e filho",
+    "vídeo caseiro"
+   ],
+   "sum": "Retrato da própria família num inverno seco de Montana: conversa à mesa, pai e filho no trabalho e no teleférico, intercalados com os vídeos caseiros do pai digitalizados.",
+   "onde": "Vimeo",
+   "ts": 1798561725565,
+   "img": "https://i.vimeocdn.com/custom_asset/491fc2844ac38196b1f6681162ac46e6"
+  },
+  {
+   "id": "garimpo-apple-the-greatest-1229",
+   "title": "Apple, The Greatest, Kim Gehrig",
+   "url": "https://onepointfour.co/entries/kim-gehrig-apple-the-greatest",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kim Gehrig",
+    "Apple",
+    "acessibilidade"
+   ],
+   "sum": "Pessoas com deficiência usando os recursos de acessibilidade dos aparelhos no dia a dia, montado no ritmo da música como um número de musical.",
+   "onde": "",
+   "ts": 1798561725564,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2024/03/9e4381ed-33bc-ee11-ac6f-0606526c02ab-scaled.jpg"
+  },
+  {
+   "id": "garimpo-rabo-de-peixe-1229",
+   "title": "Rabo de Peixe (trailer da temporada final), Augusto Fraga",
+   "url": "https://about.netflix.com/pt_pt/news/netflix-presents-the-trailer-for-the-final-season-of-turn-of-the-tide",
+   "src": "Netflix",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Augusto Fraga",
+    "Netflix",
+    "Açores"
+   ],
+   "sum": "Série criada pelo diretor de publicidade açoriano: uma tonelada de cocaína chega à costa de uma vila de pescadores e vira a vida de quatro amigos, filmada na paisagem vulcânica dos Açores.",
+   "onde": "Netflix",
+   "ts": 1798561725563,
+   "img": "https://i.ytimg.com/vi/VhaswIoMrcs/hqdefault.jpg"
+  },
+  {
+   "id": "garimpo-pearl-abertura-1229",
+   "title": "Pearl, abertura, Neal Jonas",
+   "url": "https://www.artofthetitle.com/title/pearl/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Neal Jonas",
+    "Ti West",
+    "Technicolor"
+   ],
+   "sum": "Créditos do filme de Ti West feitos como os dos melodramas de estúdio antigos, letreiro clássico e cor saturada de Technicolor.",
+   "onde": "",
+   "ts": 1798561725562,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/56/me/m4/7p/pearl_t.png?k=09efbd6ffa"
+  },
+  {
+   "id": "garimpo-counterpart-abertura-1229",
+   "title": "Counterpart, abertura, Imaginary Forces (Karin Fong)",
+   "url": "https://www.artofthetitle.com/title/counterpart/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Karin Fong",
+    "Imaginary Forces",
+    "preto e branco"
+   ],
+   "sum": "Peças de Go em preto e branco, duas figuras pequenas atravessando uma Berlim brutalista e detalhes de escritório que viram paisagem por raccord, até uma grade de espelhos que multiplica as figuras.",
+   "onde": "",
+   "ts": 1798561725561,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/1g/l7/1v/q7/c_t.jpg?k=d89f50fef5"
+  },
+  {
+   "id": "garimpo-forrest-gump-grammys-1229",
+   "title": "Frank Ocean, Forrest Gump no Grammy 2013, Hiro Murai",
+   "url": "https://www.thefader.com/2013/02/12/behind-the-scenes-of-frank-oceans-grammys-performance-with-director-hiro-murai/",
+   "src": "The FADER",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Frank Ocean",
+    "projeção ao vivo"
+   ],
+   "sum": "Apresentação ao vivo dirigida por Murai: Ocean parado diante de uma projeção alta e de uma tela menor com as pernas dele correndo, a ilusão de corrida feita em cena.",
+   "onde": "",
+   "ts": 1798561725560,
+   "img": "https://res.cloudinary.com/thefader/image/upload/c_fill,g_face,h_246,q_auto:best,w_470/v1403224961/hu5k7tvi92vuh6hhjmbz.jpg?_a=BACAGSEv"
+  },
+  {
+   "id": "garimpo-bbhmm-1229",
+   "title": "Rihanna, Bitch Better Have My Money, Megaforce",
+   "url": "https://www.promonews.tv/videos/2015/07/03/rihanna-bitch-better-have-my-money-megaforce/35287",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "Rihanna",
+    "curta de vingança"
+   ],
+   "sum": "Sete minutos de filme de vingança codirigido por Rihanna: sequestro, cor saturada e violência encenada como cinema de gênero.",
+   "onde": "",
+   "ts": 1798561725559,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/rihanna%20bbhmm.jpg?itok=-Bu3SJGL"
+  },
+  {
+   "id": "garimpo-let-it-happen-1229",
+   "title": "Tame Impala, Let It Happen, David Wilson",
+   "url": "https://www.promonews.tv/videos/2015/08/18/tame-impala-let-it-happen-david-wilson/36173",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "David Wilson",
+    "Tame Impala",
+    "tempo deslocado"
+   ],
+   "sum": "Um executivo correndo para o voo desaba no aeroporto e o tempo e o lugar se embaralham até a queda do avião e a queda dele em direção à Terra.",
+   "onde": "",
+   "ts": 1798561725558,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Screen%20Shot%202015-08-18%20at%2012.17.34%20PM.jpg?itok=3EpXG1AS"
+  },
+  {
+   "id": "garimpo-build-me-up-1229",
+   "title": "Raffertie, Build Me Up, Vincent Haycock",
+   "url": "https://onepointfour.co/2013/06/03/brotherhood-of-mays",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Vincent Haycock",
+    "Raffertie",
+    "35mm preto e branco"
+   ],
+   "sum": "Curta em 35mm preto e branco sobre os três irmãos Mays, achados em casting de rua em Los Angeles, com narração em off e cara de documentário.",
+   "onde": "",
+   "ts": 1798561725557,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2013/06/Mays.jpg"
+  },
+  {
+   "id": "garimpo-what-kind-of-man-1229",
+   "title": "Florence + The Machine, What Kind of Man, Vincent Haycock",
+   "url": "https://www.promonews.tv/videos/2015/02/16/florence-machine-what-kind-man-vincent-haycock/31884",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Vincent Haycock",
+    "Florence + The Machine",
+    "coreografia"
+   ],
+   "sum": "Drama fora de ordem filmado no México: Florence cercada por uma massa de homens na coreografia de Ryan Heffington, até uma batida de carro filmada sem corte.",
+   "onde": "",
+   "ts": 1798561725556,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Florence%20%26%20The%20Machine%20%27What%20Kind%20Of%20Man%27%20by%20Vincent%20Haycock.jpg?itok=WKvEpdqG"
+  },
+  {
+   "id": "garimpo-banks-of-the-nile-1229",
+   "title": "Camille e Piers Faccini, Banks of the Nile (Take Away Show), La Blogothèque",
+   "url": "https://vimeo.com/6842360",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "La Blogothèque",
+    "Piers Faccini",
+    "igreja"
+   ],
+   "sum": "Camille e Piers Faccini cantam em diálogo, na igreja de Saint-Eustache em Paris, a balada de um soldado que parte para a guerra e da mulher que quer segui-lo ao Egito, filmados e montados por Jeremiah até a igreja fechar às 19h.",
+   "onde": "",
+   "ts": 1798561119133,
+   "img": "https://i.vimeocdn.com/video/27501659-7df8820cf2fb2d689795a2d47063070bb39f8373e8e85e6847a510c10fcdabab-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-f5-2009-abertura-1229",
+   "title": "F5 2009, abertura, Dvein",
+   "url": "https://vimeo.com/7943893",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Dvein",
+    "F5",
+    "abstrato"
+   ],
+   "sum": "Abertura de conferência feita sem orçamento a partir de cinco objetos indicados por cada palestrante, como turbinas eólicas, microscópios e fumaça, transformados em imagens abstratas, com som da Antfood misturando analógico e digital.",
+   "onde": "",
+   "ts": 1798561119132,
+   "img": "https://i.vimeocdn.com/video/174823840-ef42e85ba35434f9bc422f6665f9b0d495b2e382be5c3705e4c2a8f6ecca9f4c-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-le-donne-della-vucciria-1229",
+   "title": "Miu Miu Women's Tales #6, Le Donne della Vucciria, Hiam Abbass",
+   "url": "https://mubi.com/films/le-donne-della-vucciria",
+   "src": "MUBI",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiam Abbass",
+    "Miu Miu",
+    "Palermo"
+   ],
+   "sum": "Em Palermo, um casal trabalha lado a lado, ela costurando roupas em miniatura e ele montando as marionetes que vão vesti-las, enquanto uma festa com dança sincronizada e canto de soprano toma a praça da Vucciria sob a janela.",
+   "onde": "MUBI",
+   "ts": 1798561119131,
+   "img": "https://images.mubicdn.net/images/film/121339/cache-107537-1745492219/image-w1280.jpg"
+  },
+  {
+   "id": "garimpo-the-door-1229",
+   "title": "Miu Miu Women's Tales #5, The Door, Ava DuVernay",
+   "url": "https://www.miumiu.com/ae/en/miumiu-club/womens-tales/womens-tales-5.html",
+   "src": "Miu Miu",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ava DuVernay",
+    "Miu Miu",
+    "Gabrielle Union"
+   ],
+   "sum": "Abre num prédio azul e frio com uma mulher de vestido vermelho na sacada de vidro; amigas visitam Gabrielle Union depois de um divórcio, escolhem roupas com ela, e no fim ela tira a aliança, calça luvas de couro e sai pela porta.",
+   "onde": "",
+   "ts": 1798561119130
+  },
+  {
+   "id": "garimpo-pampas-1229",
+   "title": "Pampas, Jessica Bishopp",
+   "url": "https://www.nowness.com/picks/pampas-jessica-bishopp",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jessica Bishopp",
+    "Naomi Shimada",
+    "16mm"
+   ],
+   "sum": "Documentário em foco suave, misturando 16mm e digital, sobre o capim-dos-pampas nos jardins do subúrbio: Naomi Shimada encena uma anfitriã de jantar dos anos 1970 enquanto vozes de mulheres contam a fama do capim como sinal.",
+   "onde": "",
+   "ts": 1798561119129,
+   "img": "https://www.nowness.com/media/wsgfd1k2/pampas-jessica-bishopp.jpg"
+  },
+  {
+   "id": "garimpo-takuya-nakamura-live-1229",
+   "title": "Takuya Nakamura, A Live Performance, Ryan Ashley James",
+   "url": "https://www.nowness.com/films/takuya-nakamura-a-live-performance-ryan-ashley-james/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ryan Ashley James",
+    "Takuya Nakamura",
+    "16mm"
+   ],
+   "sum": "O trompetista Takuya Nakamura improvisa um solo num estúdio em Nova York, filmado em 16mm por Lawrence Hughes entre planos colados ao instrumento e planos distantes e abafados, com microfones espalhados para a sala soar como instrumento.",
+   "onde": "",
+   "ts": 1798561119128,
+   "img": "https://www.nowness.com/media/gnefoelk/screenshot-2026-12-01-at-183005.png"
+  },
+  {
+   "id": "garimpo-el-perfecto-david-1229",
+   "title": "El Perfecto David, Felipe Gómez Aparicio (fotografia de Adolpho Veloso)",
+   "url": "https://vimeo.com/567440750",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Adolpho Veloso",
+    "Felipe Gómez Aparicio",
+    "corpo"
+   ],
+   "sum": "Longa argentino (Tribeca 2021) sobre David, adolescente que treina o corpo até o extremo para virar fisiculturista sob o controle da mãe artista, enquanto os amigos o puxam para fora do treino.",
+   "onde": "Apple TV",
+   "ts": 1798561119127,
+   "img": "https://i.vimeocdn.com/video/1173541863-7f49b7fe284dd3330c5acfaea6d79ad8ba092d7a59151fde82e25c96aaa34fd0-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-miu-miu-more-1229",
+   "title": "Miu Miu, More, Gordon von Steiner",
+   "url": "https://vimeo.com/302079371",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Gordon von Steiner",
+    "Miu Miu",
+    "Stuart Winecoff"
+   ],
+   "sum": "Elle Fanning e cinco modelos num filme de fim de ano em cor caleidoscópica e cenas de fantasia, com fotografia de Stuart Winecoff.",
+   "onde": "",
+   "ts": 1798561119126,
+   "img": "https://i.vimeocdn.com/video/740780631-c50c9f772358aba305de5afe72ec0d2aac585fa7b18a05cb620162bf1baf8dec-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-going-out-is-going-in-1229",
+   "title": "Going Out Is Going In, Gasser Brothers",
+   "url": "https://onepointfour.co/entries/gasser-brothers-going-out-is-going-in",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Gasser Brothers",
+    "Norfolk",
+    "preto e branco"
+   ],
+   "sum": "Decca Faire corre ultramaratonas, caminha e nada em água gelada na costa de North Norfolk, em planos quase sempre fixos, como câmera escondida, entre dunas, charcos e praias abertas, alternando preto e branco e cor.",
+   "onde": "",
+   "ts": 1798561119125,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2024/03/eed85692-beba-ee11-ac6f-0606526c02ab.jpg"
+  },
+  {
+   "id": "garimpo-weval-eclipse-1229",
+   "title": "Weval, Eclipse, Gasser Brothers",
+   "url": "https://vimeo.com/429333240",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Gasser Brothers",
+    "Weval",
+    "luz e sombra"
+   ],
+   "sum": "Filme musical em que Yao Dapre Nicol (Oulouy) atravessa estados de consciência alternando luz e escuridão, movimento e paralisia, com cenas filmadas misturadas a imagens de arquivo lo-fi; fotografia de Fabio Gasser.",
+   "onde": "",
+   "ts": 1798561119124,
+   "img": "https://i.vimeocdn.com/video/1008267277-e51d4ab2614574609f5eda22365abced50805718026bcc534a3836e271c9e1e6-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-volvo-a-new-beginning-1229",
+   "title": "Volvo Cars, A New Beginning, Natanael Ericsson",
+   "url": "https://shots.net/news/view/volvo-says-power-to-the-pioneers",
+   "src": "Shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Natanael Ericsson",
+    "Volvo",
+    "espera"
+   ],
+   "sum": "Vinhetas de motoristas parados à espera do carro elétrico carregar, em horas e lugares inconvenientes, montadas sobre Non, Je Ne Regrette Rien de Edith Piaf com uma narração que agradece a quem acreditou cedo.",
+   "onde": "",
+   "ts": 1798561119123,
+   "img": "https://images.slatecdn.net/dDB_CsRRa6I1SWXJsiqa1VCnpC2sbAqEhPFDH4fHuE8/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11cy13ZXN0LTEuYW1hem9uYXdzLmNvbS9tZWRpYS11cy13ZXN0L3NsYXRlYXBwY29tL3Nob3RzbWFnL3Byb2R1Y3Rpb24vY2xpcHMvNGM4NzIyOWQtOWVhNS00ZTViLTllZjktY2IxMjQ5OGQ5ZjNhL2EtbmV3LWJlZ2lubmluZy1jcm9wcGVkLmpwZWc?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-the-english-patient-abertura-1229",
+   "title": "O Paciente Inglês, abertura, Deborah Ross",
+   "url": "https://www.artofthetitle.com/title/the-english-patient/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Deborah Ross",
+    "Anthony Minghella",
+    "pincel"
+   ],
+   "sum": "Um pincel pinta uma figura humana sobre papel áspero em tons de âmbar e a textura se funde às dunas do deserto vistas do alto, com os créditos sobre a imagem.",
+   "onde": "",
+   "ts": 1798560352737,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/8o/af/6d/12/tep_t.jpg?k=43e08a1fb2"
+  },
+  {
+   "id": "garimpo-stud-country-1229",
+   "title": "Stud Country, Alexandra Kern e Lina Abascal",
+   "url": "https://www.shortoftheweek.com/2024/08/01/stud-country/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Alexandra Kern",
+    "Kenny Suleimanagich",
+    "steadicam"
+   ],
+   "sum": "Noite de dança country num bar, com a steadicam de Luke Rihl colocando o espectador no meio da pista, fotografia de Kenny Suleimanagich.",
+   "onde": "",
+   "ts": 1798560352736,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2024/08/Stud-Country-Short-film-01.jpg"
+  },
+  {
+   "id": "garimpo-wild-magnolias-1229",
+   "title": "Wild Magnolias, Alexandra Kern",
+   "url": "https://www.shortoftheweek.com/2024/01/10/wild-magnolias/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Alexandra Kern",
+    "Mardi Gras Indians",
+    "bordado"
+   ],
+   "sum": "Os Mardi Gras Indians de Nova Orleans e o trabalho manual das fantasias, com câmera de movimentos suaves de Kern e Eric Vera.",
+   "onde": "",
+   "ts": 1798560352735,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2024/01/Wild-Magnolias-Documentary-02.jpg"
+  },
+  {
+   "id": "garimpo-my-kingdom-come-1229",
+   "title": "My Kingdom Come, Walter Stoehr (fotografia de Khalid Mohtaseb)",
+   "url": "https://directorslibrary.com/2020/latest/shorts/creative-shorts/my-kingdom-come/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Khalid Mohtaseb",
+    "Walter Stoehr",
+    "basquete"
+   ],
+   "sum": "A serpente do Gênesis como símbolo para um jogador de basquete diante de uma decisão difícil, em montagem rápida com fotografia de Khalid Mohtaseb.",
+   "onde": "",
+   "ts": 1798560352734,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Screenshot-2020-03-30-at-12.00.04-scaled-1.jpg"
+  },
+  {
+   "id": "garimpo-leave-a-message-1229",
+   "title": "Leave a Message, Joachim Spruijt e Sebastian Boon",
+   "url": "https://www.nowness.com/films/leave-a-message/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Joachim Spruijt",
+    "16mm",
+    "audição"
+   ],
+   "sum": "Artistas convidados a falar o que pensam passam de um mundo a outro, tudo em 16mm, com uma cena montada como audição de verdade.",
+   "onde": "",
+   "ts": 1798560352733,
+   "img": "https://www.nowness.com/media/wh2bq34d/leave-a-message.jpg"
+  },
+  {
+   "id": "garimpo-along-the-lines-1229",
+   "title": "Private View: Along the Lines, Pavel Buryak",
+   "url": "https://www.nowness.com/films/along-the-lines-masha-reva/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Pavel Buryak",
+    "Masha Reva",
+    "16mm"
+   ],
+   "sum": "Em 16mm pelas ruas de Kyiv, a artista Masha Reva mistura cores e risca linhas que viram painéis e tapetes feitos à mão.",
+   "onde": "",
+   "ts": 1798560352732,
+   "img": "https://www.nowness.com/media/lqgmzjsf/along-the-lines-masha-reva.jpg"
+  },
+  {
+   "id": "garimpo-them-1229",
+   "title": "Them, Adrien Landre",
+   "url": "https://www.nowness.com/films/them-adrien-landre/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Adrien Landre",
+    "refúgio",
+    "penumbra"
+   ],
+   "sum": "Mohammed Gardaya, sudanês de Darfur pedindo asilo na França, corre e rasteja por um espaço urbano na penumbra entre clarões e ecos de tiros.",
+   "onde": "",
+   "ts": 1798560352731,
+   "img": "https://www.nowness.com/media/hcvjvwcc/them-adrien-landre.jpg"
+  },
+  {
+   "id": "garimpo-here-with-me-1229",
+   "title": "Here With Me, Marcus Kartal",
+   "url": "https://www.nowness.com/films/here-with-me/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Marcus Kartal",
+    "16mm",
+    "Londres"
+   ],
+   "sum": "Uma noite em Londres revivida por alguém que já morreu, em 16mm de guerrilha com luz natural e a cidade vista como numa névoa.",
+   "onde": "",
+   "ts": 1798560352730,
+   "img": "https://www.nowness.com/media/fbrdr35q/here-with-me.jpg"
+  },
+  {
+   "id": "garimpo-under-the-indigo-moon-1229",
+   "title": "Natasha Khan, Under the Indigo Moon, Natasha Khan",
+   "url": "https://www.nowness.com/films/natasha-khan-under-the-indigo-moon/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Natasha Khan",
+    "16mm",
+    "sépia"
+   ],
+   "sum": "Viagem de carro pela Sunset Boulevard em 16mm, tom sépia e luz de sol, com estética de motel retrô.",
+   "onde": "",
+   "ts": 1798560352729,
+   "img": "https://www.nowness.com/media/fy3boxai/natasha-khan-under-the-indigo-moon.png"
+  },
+  {
+   "id": "garimpo-galope-1229",
+   "title": "Galope, Nur Casadevall",
+   "url": "https://vimeo.com/533199596",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Nur Casadevall",
+    "Thais Català",
+    "dança"
+   ],
+   "sum": "Filme de dança em Barcelona com o bailarino Gonzalo García, o corpo se voltando para a terra e para dentro, fotografia de Thais Català.",
+   "onde": "",
+   "ts": 1798560352728,
+   "img": "https://i.vimeocdn.com/video/1103764635-1ac68986616512d9227a6a2c6293132f63b703d64562b59cf76473e0de08e084-d_2400?region=us"
+  },
+  {
+   "id": "garimpo-nine-behind-1229",
+   "title": "Nine Behind, Sophy Romvari",
+   "url": "https://www.criterionchannel.com/short-films-by-sophy-romvari/season:1/videos/nine-behind",
+   "src": "Criterion Channel",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Sophy Romvari",
+    "memória",
+    "telefonema"
+   ],
+   "sum": "Uma mulher liga para o avô em Budapeste para perguntar sobre o cinema húngaro e a conversa escorrega para a história da família, em 11 minutos.",
+   "onde": "Criterion Channel",
+   "ts": 1798560352727,
+   "img": "https://cdn.jwplayer.com/v2/media/jzXSY83Y/images/hero_wide.webp?fallback=default_16x9&width=1200"
+  },
+  {
+   "id": "garimpo-ffern-pink-sky-at-night-1229",
+   "title": "Ffern, Pink Sky at Night, Naghmeh Pour",
+   "url": "https://www.onepointfour.co/2025/08/11/ffern-pink-sky-at-night/",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Naghmeh Pour",
+    "Ffern",
+    "16mm"
+   ],
+   "sum": "Dois irmãos numa van de sorvete por estradas verdes da Cornualha, em 16mm com sol estourado e céu rosa no fim do dia, fotografia de Ruben Woodin Dechamps.",
+   "onde": "",
+   "ts": 1798560352726,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2025/08/Lead-2-Screenshot-2025-08-07-at-18.01.49.jpg"
+  },
+  {
+   "id": "garimpo-complot-when-im-alone-1229",
+   "title": "Complot, When I'm Alone, Pantera",
+   "url": "https://vimeo.com/790959753",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Pantera",
+    "Complot",
+    "16mm"
+   ],
+   "sum": "Rodado em 16mm em Buenos Aires para a marca Complot, com o grão da película e a solidão do título como fio das imagens.",
+   "onde": "",
+   "ts": 1798560352725,
+   "img": "https://i.vimeocdn.com/video/1591406802-4da8840f55ae6f127130bc48f57474907c2d84f756789989160e046e7f9c62ae-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-expedia-nothing-1229",
+   "title": "Expedia, Nothing, Lope Serrano (CANADA)",
+   "url": "https://directorslibrary.com/2023/latest/campaigns/nothing-expedia/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "CANADA",
+    "Expedia",
+    "Tim Lorentzén"
+   ],
+   "sum": "Meditação sobre não fazer nada nas férias, filmada no México com fotografia de Tim Lorentzén: o tempo esticado e os corpos parados no lugar da ação.",
+   "onde": "",
+   "ts": 1798560352724,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Nothing-Expedia-4.png"
+  },
+  {
+   "id": "the-cost-of-flesh-palombi-29-12-2026",
+   "title": "Au prix de la chair (The Cost of Flesh), Tomas Palombi",
+   "url": "https://www.shortoftheweek.com/2026/07/20/the-cost-of-flesh/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "plano único",
+    "reflexo",
+    "ritual",
+    "família"
+   ],
+   "sum": "Curta francês de 9 minutos (Beamlight Films, o62, Creative Pepper; estreou em Tribeca) em que uma adolescente paralisada só se comunica pelos olhos, e os irmãos tentam um ritual para curá-la. O filme inteiro é um plano único enquadrado no reflexo do olho dela, sem efeito digital: uma regra formal que vira a identidade do filme e obriga a encenação a acontecer fora de quadro.",
+   "onde": "Shortverse: https://www.shortverse.com/films/29506",
+   "ts": 1798559753286,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2026/07/the-cost-of-flesh-horror-short-film.jpeg"
+  },
+  {
+   "id": "vimeo-best-of-the-year-2026-29-12-2026",
+   "title": "Vimeo Staff Picks, Best of the Year 2026",
+   "url": "https://vimeo.com/1255131199",
+   "src": "Vimeo Staff Picks",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "Staff Pick",
+    "curta",
+    "documentário"
+   ],
+   "sum": "A curadoria do Vimeo fechou o ano com os 10 melhores Staff Picks (Without Kelly, Stalin Boys, Ramón Who Speaks to Ghosts, Paper Trail de Don Hertzfeldt, We Were Here) e 10 criadores revelação. Vale como mapa: Alexandra Kern, Arielle Knight e Mars Verrone, que já passaram por aqui, estão na lista, e os outros nomes são os próximos a vigiar.",
+   "onde": "Vimeo: vimeo.com/bestoftheyear",
+   "ts": 1798559753285,
+   "img": "https://i.vimeocdn.com/video/2237156639-0e55f4879ba64fdc9f5cff9443ec2c1b47917e7952fbdceca1501c9ee72b2e0a-d?f=webp&region=us"
+  },
   {
    "id": "garimpo-brnc-bruno-colella-2026-12-29",
    "title": "BRNC, de Bruno Colella: alfaiataria sob medida num galpão da Vila Nova Conceição",
