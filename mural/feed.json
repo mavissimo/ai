@@ -1,6 +1,879 @@
 {
- "updated": "27/12 14:05",
+ "updated": "29/12 04:04",
  "items": [
+  {
+   "id": "garimpo-brnc-bruno-colella-2026-12-29",
+   "title": "BRNC, de Bruno Colella: alfaiataria sob medida num galpão da Vila Nova Conceição",
+   "url": "https://exame.com/casual/um-alfaiate-para-chamar-de-seu/",
+   "src": "Exame",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "garimpo",
+    "alfaiate",
+    "são paulo",
+    "sob medida"
+   ],
+   "sum": "Alfaiate paulistano da geração nova, com modelos clássicos, camisa e paletó ajustados e o hábito de misturar peças de ternos diferentes. Na reportagem, o terno sob medida partia de R$ 8.500; vale a visita para ver tecido e prova, e pedir calça de cintura mais alta e perna mais ampla que o padrão da casa.",
+   "onde": "BRNC, Vila Nova Conceição, São Paulo (brnc.com.br)",
+   "ts": 1798527519824,
+   "img": "https://classic.exame.com/wp-content/uploads/2019/11/moda_bruno-colella_2.jpg"
+  },
+  {
+   "id": "garimpo-aba-chapeu-panama-2026-12-29",
+   "title": "Aba: o último importador de chapéu Panamá legítimo do Brasil",
+   "url": "https://diariodorio.com/o-ultimo-importador-de-chapeu-panama-do-brasil/index.html",
+   "src": "Diário do Rio",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "garimpo",
+    "chapéu panamá",
+    "rio de janeiro",
+    "acessórios"
+   ],
+   "sum": "Marcelo Sarquis importa desde o começo dos anos 2000 chapéus tecidos à mão em Cuenca e Montecristi, no Equador, com selo do governo equatoriano. Na reportagem de 2020, os graus iam de regular (R$ 247) e semifino (R$ 380) a fino (R$ 1.000) e superfino (R$ 5.000); a diferença está na finura da trama.",
+   "onde": "chapeupanama.com.br; escritório no Rio de Janeiro",
+   "ts": 1798527519823,
+   "img": "https://www.diariodorio.com/wp-content/uploads/2020/09/WhatsApp-Image-2020-09-04-at-16.11.21.jpeg"
+  },
+  {
+   "id": "look-handred-spfw-n59-tapecaria-2026-12-29",
+   "title": "Handred, inverno 2025 (SPFW N59): a tapeçaria modernista na roupa de homem",
+   "url": "https://elle.com.br/desfiles/spfw-n59-handred-inverno-2025",
+   "src": "ELLE Brasil",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "handred",
+    "linho",
+    "tapeçaria"
+   ],
+   "sum": "André Namitala parte de tapeceiros como Jean Gillon, Genaro de Carvalho e Burle Marx e mistura os básicos da marca (camisa e calça de linho, alfaiataria relaxada) com peças sob medida bordadas, em lã, veludo, linho e algodão. Observe como a textura do tecido faz o papel do enfeite e a alfaiataria fica solta, sem estrutura.",
+   "onde": "Handred (marca carioca de André Namitala); desfile completo na ELLE Brasil",
+   "ts": 1798527519822,
+   "img": "https://images.elle.com.br/2025/04/handred_N59_lb1_013-1240x1680.jpg"
+  },
+  {
+   "id": "look-rubinacci-va-linho-espinha-de-peixe-2026-12-29",
+   "title": "Rubinacci no V&A: paletó de linho verde espinha de peixe e calça laranja",
+   "url": "https://collections.vam.ac.uk/item/O1324949",
+   "src": "Victoria and Albert Museum",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "nápoles",
+    "linho",
+    "rubinacci"
+   ],
+   "sum": "Conjunto sob medida feito em Nápoles em 2012 e guardado no acervo do V&A: paletó de linho verde em espinha de peixe cortado de um tecido antigo da casa (anterior a 1980), calça de algodão laranja, camisa azul, gravata de seda tecida, lenço e alfinete de lapela. Observe a ousadia da cor resolvida por tecidos foscos e texturizados; é sprezzatura napolitana em forma de museu.",
+   "onde": "Victoria and Albert Museum, Londres (acervo, peça O1324949)",
+   "ts": 1798527519821,
+   "img": "https://framemark.vam.ac.uk/collections/2017KF5517/full/!600,/0/default.jpg"
+  },
+  {
+   "id": "look-ivy-style-polo-rl-fantasy-island-2026-12-29",
+   "title": "Fantasy Island: as campanhas de primavera da Polo Ralph Lauren",
+   "url": "https://www.ivy-style.com/?p=11921",
+   "src": "Ivy Style",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "ralph lauren",
+    "linho",
+    "ivy"
+   ],
+   "sum": "Galeria de imagens de campanha da Polo de primavera e verão, quase todas de 2010 a 2013, com uma de tênis dos anos 80: raquete de madeira, carro antigo, paletó de espinha de peixe e sport coat de linho com algodão. Observe o paletó claro e macio sobre camisa aberta e a calça de cintura no lugar; é o Ralph Lauren que vende um mundo, não uma peça.",
+   "onde": "Ivy Style (ivy-style.com); peças no acervo vintage da Polo",
+   "ts": 1798527519820,
+   "img": "https://www.ivy-style.com/wp-content/uploads/2016/06/887105_10151364739236896_1823544832_o.jpg"
+  },
+  {
+   "id": "look-drakes-wyoming-outono-2025-2026-12-29",
+   "title": "Drake's no Wyoming, outono 2025: camisa western e terno de cotelê",
+   "url": "https://us.drakes.com/blogs/news/the-autumn-collection-in-wyoming",
+   "src": "Drake's",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "camisa western",
+    "veludo cotelê",
+    "drake's"
+   ],
+   "sum": "Lookbook fotografado em Jackson e no Grand Teton: camisa western de algodão moleskin e xadrez vichy, calça de carpinteiro, colete de shearling e o terno Games recortado com bolsos de faroeste, também em cotelê de cara vintage. Observe como a camisa western entra como peça de alfaiataria, por dentro da calça e sob paletó, sem virar fantasia.",
+   "onde": "drakes.com (Londres, Nova York e site)",
+   "ts": 1798527519819,
+   "img": "https://us.drakes.com/cdn/shop/articles/Autumn_25_b045ca3c-fab8-4d21-a936-fa927e7cd398_1200x1200.jpg?v=1758791270"
+  },
+  {
+   "id": "bottum-mass-man-ortega-1229",
+   "title": "The Mass Man, de Joseph Bottum, sobre Ortega y Gasset",
+   "url": "https://firstthings.com/the-mass-man/",
+   "src": "First Things",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia",
+    "ortega y gasset"
+   ],
+   "sum": "Releitura de A Rebelião das Massas: Bottum diz que o perigo apontado por Ortega não é o povo no poder, e sim uma civilização técnica que esqueceu as crenças que a sustentam. Texto curto, bom para ler ao lado de Han.",
+   "onde": "First Things, ensaio publicado em 24/7/2008, aberto no site da revista. O livro de Ortega sai no Brasil como A Rebelião das Massas.",
+   "ts": 1798526813877
+  },
+  {
+   "id": "aalto-igreja-tres-cruzes-1229",
+   "title": "Alvar Aalto, Igreja das Três Cruzes, Imatra (1955-58)",
+   "url": "https://visit.alvaraalto.fi/en/destinations/church-of-the-three-crosses-vuoksenniska-church/",
+   "src": "Alvar Aalto Foundation",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "sagrado",
+    "luz natural"
+   ],
+   "sum": "Igreja de fábrica na Finlândia, com nave branca dividida em três por paredes móveis e um campanário de concreto de 34 metros. Repare nas janelas duplas e nas curvas assimétricas que espalham a luz do norte pelo teto.",
+   "onde": "Ruokolahdentie 27, Imatra, Finlândia; em uso pela paróquia local (horários de visita no site da paróquia de Imatra).",
+   "ts": 1798526813876,
+   "img": "https://visit.alvaraalto.fi/app/uploads/2018/11/kolmen-ristin-kirkko-1956-58-vuoksenniska-imatra-sisaankaynnin-katos-ja-ulko-ovi-kuva-maija-holma-alvar-aalto-saatio.jpg"
+  },
+  {
+   "id": "kenna-hokkaido-1229",
+   "title": "Michael Kenna, Hokkaido (2006)",
+   "url": "https://www.michaelkenna.com/publication_detail.php?id=10",
+   "src": "Michael Kenna",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro",
+    "japão"
+   ],
+   "sum": "84 fotografias de inverno na ilha japonesa: uma árvore, uma cerca, um poste diante do branco quase total. Preto e branco de longa exposição, mais silêncio que paisagem. O livro é objeto: papel japonês sem revestimento e capa de tábuas finas de bordo.",
+   "onde": "Fotolivro Hokkaido, Nazraeli Press, 2006, introdução de Daido Moriyama, design de Hideyuki Taguchi; exposto no Tokyo Metropolitan Museum of Photography em 2006. Hoje em sebos e livreiros de fotolivro.",
+   "ts": 1798526813875
+  },
+  {
+   "id": "angelopoulos-paisagem-na-neblina-1229",
+   "title": "Paisagem na Neblina, Theo Angelopoulos (1988)",
+   "url": "https://mubi.com/films/landscape-in-the-mist",
+   "src": "MUBI",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "deslocamento",
+    "melancolia",
+    "paisagem"
+   ],
+   "sum": "Dois irmãos atravessam a Grécia de trem em busca de um pai que talvez não exista. Planos longos em estrada molhada, neve e névoa; espere a mão de pedra gigante sendo içada do mar.",
+   "onde": "Página do filme na MUBI (a página não confirma se ele está no catálogo brasileiro agora). Grécia e França, 1988.",
+   "ts": 1798526813874,
+   "img": "https://images.mubicdn.net/images/film/1438/cache-91249-1745491875/image-w1280.jpg"
+  },
+  {
+   "id": "salgado-gold-serra-pelada-1229",
+   "title": "Sebastião Salgado, Gold: Serra Pelada (1986)",
+   "url": "https://www.taschen.com/en/books/photography/05348/sebastiao-salgado-gold/",
+   "src": "TASCHEN",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro",
+    "trabalho manual"
+   ],
+   "sum": "Em setembro de 1986 Salgado entrou no garimpo a céu aberto de Serra Pelada, no Pará, e fotografou dezenas de milhares de homens subindo escadas de barro com sacos nas costas. Preto e branco de escala bíblica: veja a massa de corpos e, dentro dela, cada rosto.",
+   "onde": "Livro Sebastião Salgado. Gold, TASCHEN, capa dura, 208 páginas, 24,8 x 33 cm, edição em inglês, francês e alemão, à venda no site da editora e em livrarias.",
+   "ts": 1798526813873,
+   "img": "https://taschen.makaira.media/taschen/image/upload/v1672890053/products-live/8c052e01098f5109c5c76ca2acde8e4c.png"
+  },
+  {
+   "id": "bellini-sao-francisco-deserto-1229",
+   "title": "Giovanni Bellini, São Francisco no Deserto (c. 1475-80)",
+   "url": "https://www.frick.org/blogs/curatorial/mapping_provenance_bellinis_st_francis_desert",
+   "src": "The Frick Collection",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "sagrado",
+    "luz natural",
+    "presença"
+   ],
+   "sum": "O santo sai da cela de braços abertos e encara uma luz que vem de fora do quadro, no alto à esquerda; a paisagem inteira, pedra, louro, burro, cidade ao fundo, parece estar sendo acesa por ela. Olhe as mãos e a sombra longa no chão de pedra.",
+   "onde": "The Frick Collection, 1 East 70th Street, Nova York, acervo permanente (óleo sobre painel, 124,6 x 142 cm). A Frick publicou o livro In a New Light sobre a pintura.",
+   "ts": 1798526813872,
+   "img": "https://www.frick.org/sites/default/files/styles/responsive_300w/public/blogorchanian/2020/bellini-st-francis-19151003.jpg.webp?itok=Ep73KShp"
+  },
+  {
+   "id": "es-devlin-brasilia-e-sp-1229",
+   "title": "Es Devlin em dois lugares: últimas duas semanas na Casa Bradesco e versão gratuita em Brasília até março",
+   "url": "https://www.metropoles.com/vida-e-estilo/mostra-gratuita-de-es-devlin-vai-ate-2-de-marco-no-teatro-nacional-saiba-como-chegar",
+   "src": "Metrópoles",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "exposição",
+    "em cartaz",
+    "es devlin"
+   ],
+   "sum": "Sou o Outro do Outro tem uma segunda montagem, com curadoria de Marcello Dantas, no Teatro Nacional Claudio Santoro: seis instalações de luz, som, espelho e desenho, e entrada gratuita. Em São Paulo a mostra fecha em 10/1, então a janela para rever aqui é curta.",
+   "onde": "São Paulo: Casa Bradesco, Alameda Rio Claro, 190, Bela Vista, até 10/1/2027 (data confirmada no site da Casa Bradesco em 29/12/2026), ter a dom 12h às 20h, R$ 60 inteira e R$ 30 meia. Brasília: Teatro Nacional Claudio Santoro, Via N2, Asa Norte, de 2/12/2026 a 2/3/2027, grátis com retirada em souooutrodooutro.com; a partir de 28/12 abre também às segundas, 12h às 21h (dados do Metrópoles; o site oficial da montagem de Brasília não foi aberto).",
+   "ts": 1798526813871,
+   "img": "https://i.metroimg.com/wBtNj-OnIcwne8ZPxWqlB7aO9eCAg-XyHD7unJQKNXQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/es-devlin-no-teatro-nacional.jpg"
+  },
+  {
+   "id": "garimpo-methana-1228",
+   "title": "Craft Work: Methana, Danila Kostil (Kinopravda)",
+   "url": "https://www.nowness.com/films/methana-anna-pakosz-kinopravda/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Danila Kostil",
+    "Anna Pakosz",
+    "bordado"
+   ],
+   "sum": "Fios coloridos se cruzam numa tela bordada de olhos vendados, ao ar livre, na paisagem de Methana, na Grécia.",
+   "onde": "",
+   "ts": 1798526232332,
+   "img": "https://www.nowness.com/media/kuvc2cwl/methana-anna-pakosz-kinopravda.jpg"
+  },
+  {
+   "id": "garimpo-figures-in-thread-1228",
+   "title": "Craft Work: Figures in Thread, Pierfrancesco Carta",
+   "url": "https://www.nowness.com/films/figures-in-thread-sardinia/",
+   "src": "NOWNESS",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Pierfrancesco Carta",
+    "Sardenha",
+    "tear"
+   ],
+   "sum": "As últimas artesãs da Sardenha tecem em teares de madeira com técnicas atribuídas à era nurágica, acompanhadas pela artista têxtil Frances van Hasselt.",
+   "onde": "",
+   "ts": 1798526232331,
+   "img": "https://www.nowness.com/media/yhnnvt1f/figures-in-thread-sardinia.jpg"
+  },
+  {
+   "id": "garimpo-a-black-hole-near-kent-county-1228",
+   "title": "A Black Hole Near Kent County, Hannah Schierbeek",
+   "url": "https://www.shortoftheweek.com/2026/05/07/a-black-hole-near-kent-county",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hannah Schierbeek",
+    "16mm",
+    "inverno"
+   ],
+   "sum": "Mistério ambiental filmado em 16mm com luz quase só natural e câmera presa ao tripé, em cenas de um a três planos que guardam o frio e a cor do inverno no Meio-Oeste americano.",
+   "onde": "",
+   "ts": 1798526232330,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2026/05/Black-Hole_Still1.jpg"
+  },
+  {
+   "id": "garimpo-never-steady-never-still-1228",
+   "title": "Never Steady, Never Still (trailer), Kathleen Hepburn (fotografia de Norm Li)",
+   "url": "https://www.laemmle.com/film/260231/trailer",
+   "src": "Laemmle",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kathleen Hepburn",
+    "Norm Li",
+    "Shirley Henderson"
+   ],
+   "sum": "Uma mãe com Parkinson há quase vinte anos e o filho adolescente vivem isolados numa propriedade à beira do lago Stuart, cada um sozinho na paisagem fria, enquanto o pai empurra o rapaz para o trabalho no campo de petróleo.",
+   "onde": "",
+   "ts": 1798526232329,
+   "img": "https://www.laemmle.com/posters/17517.jpg?v=20261106"
+  },
+  {
+   "id": "garimpo-the-body-remembers-1228",
+   "title": "The Body Remembers When the World Broke Open (trailer), Elle-Máijá Tailfeathers e Kathleen Hepburn (fotografia de Norm Li)",
+   "url": "https://womenandhollywood.com/trailer-watch-a-crisis-brings-women-together-in-the-body-remembers-when-the-world-broke-open/",
+   "src": "Women and Hollywood",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Norm Li",
+    "Kathleen Hepburn",
+    "plano contínuo"
+   ],
+   "sum": "Duas mulheres indígenas se encontram numa calçada de East Vancouver sob chuva e a câmera as acompanha em tempo real, num plano contínuo em 16mm, da violência na rua até a casa de uma delas.",
+   "onde": "",
+   "ts": 1798526232328,
+   "img": "https://womenandhollywood.com/wp-content/uploads/2019/11/the-body-remembers-use.jpg"
+  },
+  {
+   "id": "garimpo-werwulf-1228",
+   "title": "Werwulf (trailer), Robert Eggers (fotografia de Jarin Blaschke)",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/werwulf/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Robert Eggers",
+    "Jarin Blaschke",
+    "folk horror"
+   ],
+   "sum": "Folk horror na Inglaterra do século 14, com Aaron Taylor-Johnson, Willem Dafoe e Lily-Rose Depp, sobre devoção, danação e o demônio de dentro, fotografado por Jarin Blaschke.",
+   "onde": "",
+   "ts": 1798526232327,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Werwulf-2.jpg"
+  },
+  {
+   "id": "garimpo-everytime-1228",
+   "title": "Everytime (trailer), Sandra Wollner (fotografia de Gregory Oke)",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/everytime/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Sandra Wollner",
+    "Gregory Oke",
+    "Birgit Minichmayr"
+   ],
+   "sum": "Depois de uma tragédia, uma mãe, a filha e um adolescente viajam a Tenerife para as férias em família que nunca aconteceram, e o trailer embaralha passado e presente.",
+   "onde": "",
+   "ts": 1798526232326,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Everytime-1.jpg"
+  },
+  {
+   "id": "garimpo-tamino-raven-1228",
+   "title": "Tamino, Raven, Thibaut Grevet",
+   "url": "https://www.promonews.tv/videos/2026/07/07/tamino-raven-thibaut-grevet/95527",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Thibaut Grevet",
+    "Tamino",
+    "Vicky Krieps"
+   ],
+   "sum": "Vicky Krieps atravessa imagens entre sonho e vigília feitas com truques de câmera, em que luz, movimento e corpo respondem à música no lugar de uma história.",
+   "onde": "",
+   "ts": 1798526232325,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Tamino%20%27Raven%27%20by%20Thibaut.jpg?itok=KUiSqZN1"
+  },
+  {
+   "id": "garimpo-maribou-state-all-i-need-1228",
+   "title": "Maribou State com Andreya Triana, All I Need, Giordano Maestrelli",
+   "url": "https://www.promonews.tv/videos/2025/06/12/maribou-state-all-i-need-giordano-maestrelli/91409",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Giordano Maestrelli",
+    "Maribou State",
+    "zootrópio",
+    "16mm"
+   ],
+   "sum": "Imagens em 16mm impressas em mais de 2.500 fotogramas e remontadas num zootrópio circular, quadro a quadro como em Muybridge, contam em fragmentos o passado de um casal enquanto o presente gira ao fundo.",
+   "onde": "",
+   "ts": 1798526232324,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/MaribouState_GiordanoMaestrelli_PRSelects_6.jpg?itok=PpezRbxA"
+  },
+  {
+   "id": "garimpo-wolf-alice-the-sofa-1228",
+   "title": "Wolf Alice, The Sofa, Fiona Jane Burgess (fotografia de Harry Wheeler)",
+   "url": "https://www.promonews.tv/videos/2025/07/15/wolf-alice-sofa-fiona-jane-burgess/91821",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Fiona Jane Burgess",
+    "Harry Wheeler",
+    "Wolf Alice",
+    "16mm"
+   ],
+   "sum": "Em 16mm, Ellie Rowsell deitada no sofá sai da sala num único plano feito na câmera e desliza por uma rua do norte de Londres sobre um trilho de 60 metros, cruzando um casamento, gente vendo futebol e crianças dançando num dia de calor.",
+   "onde": "",
+   "ts": 1798526232323,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Wolf%20Alice%20%27The%20Sofa%27%20by%20Fiona%20Jane%20Burgess.png?itok=W1TWOFb0"
+  },
+  {
+   "id": "garimpo-la-route-de-ma-vie-1228",
+   "title": "Sécurité Routière, La Route de ma Vie, Pantera",
+   "url": "https://directorslibrary.com/2019/latest/campaigns/la-route-de-ma-vie-securite-routiere/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Pantera",
+    "Sécurité Routière",
+    "crepúsculo"
+   ],
+   "sum": "A câmera desliza pela beira da estrada como de dentro de um carro, ao entardecer, passando por crianças brincando, um ônibus escolar antigo, futebol e um primeiro beijo atrás de um galpão, até a voz de um bombeiro revelar o acidente.",
+   "onde": "",
+   "ts": 1798526232322,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Screenshot-2019-02-24-at-23.22.48.jpg"
+  },
+  {
+   "id": "garimpo-citroen-the-astronaut-1228",
+   "title": "Citroën, The Astronaut (director's cut), Rune Milton",
+   "url": "https://onepointfour.co/entries/rune-milton-citroen-the-astronaut",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Rune Milton",
+    "Citroën",
+    "Phantasm",
+    "gravidade zero"
+   ],
+   "sum": "Viagem em gravidade zero no lançamento do Citroën C5X, produzida pela Phantasm, na versão do diretor.",
+   "onde": "",
+   "ts": 1798474983400,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2022/11/6f59cb79-af48-ed11-aba9-063d7060e829-scaled-1.jpg"
+  },
+  {
+   "id": "garimpo-roberto-cavalli-paradise-found-1228",
+   "title": "Roberto Cavalli, Paradise Found, Caroline Koning",
+   "url": "https://newland.tv/work/paradise-found/",
+   "src": "new—land",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Caroline Koning",
+    "Roberto Cavalli",
+    "Mariacarla Boscono"
+   ],
+   "sum": "Mariacarla Boscono e Marlon Teixeira num paraíso de verde e flores, cortados no ritmo de rock and roll, para o perfume de 2020.",
+   "onde": "",
+   "ts": 1798474983399,
+   "img": "https://www.datocms-assets.com/156916/1753713537-screenshot-2025-07-28-at-15-37-58.png?auto=format&fit=max&w=1200"
+  },
+  {
+   "id": "garimpo-black-sails-abertura-1228",
+   "title": "Black Sails, abertura, Imaginary Forces (Karin Fong e Michelle Dougherty)",
+   "url": "https://vimeo.com/84162805",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Imaginary Forces",
+    "Karin Fong",
+    "escultura",
+    "vanitas"
+   ],
+   "sum": "Esculturas barrocas de alabastro branco e bronze escuro formam batalhas congeladas em macro, com caveiras e uma noiva, enquanto o mar escuro sobe devagar, tudo em foco raso.",
+   "onde": "",
+   "ts": 1798474983398,
+   "img": "https://i.vimeocdn.com/video/460909907-69009e7ad5d9f4111c0072bdf76242f72d1fb728d1947ec262eb6fe89d03e4cf-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-the-keeper-1228",
+   "title": "The Keeper, Skyler Knutzen",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/the-keeper/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Skyler Knutzen",
+    "Nova York",
+    "trabalho manual"
+   ],
+   "sum": "Um apicultor alérgico a abelhas cuida de colmeias nos telhados dos arranha-céus de Manhattan, o ofício contra o fundo da cidade.",
+   "onde": "",
+   "ts": 1798474983397,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/The-Keeper-1.jpg"
+  },
+  {
+   "id": "garimpo-barbara-forever-1228",
+   "title": "Barbara Forever, Brydie O'Connor",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/barbara-forever/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Brydie O'Connor",
+    "Barbara Hammer",
+    "arquivo"
+   ],
+   "sum": "Documentário montado com material de arquivo sobre a vida e a obra de Barbara Hammer, pioneira do cinema experimental lésbico, com montagem de Matt Hixon.",
+   "onde": "",
+   "ts": 1798474983396,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Barbara-Forever-1.jpg"
+  },
+  {
+   "id": "garimpo-forever-your-maternal-animal-1228",
+   "title": "Forever Your Maternal Animal (trailer), Valentina Maurel",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/forever-your-maternal-animal/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Valentina Maurel",
+    "Nicolás Wong",
+    "Costa Rica",
+    "retorno"
+   ],
+   "sum": "Elsa, 28 anos, volta a San José da Costa Rica depois de anos na Europa e encontra a família rachada, filmada por Nicolás Wong.",
+   "onde": "",
+   "ts": 1798474983395,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Forever-Your-Maternal-Animal-1.jpg"
+  },
+  {
+   "id": "garimpo-paper-tiger-1228",
+   "title": "Paper Tiger (trailer), James Gray",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/paper-tiger/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "James Gray",
+    "Joaquín Baca-Asay",
+    "Adam Driver",
+    "família"
+   ],
+   "sum": "Dois irmãos atrás do sonho americano, Adam Driver e Miles Teller, presos num esquema da máfia russa que ameaça a família, na fotografia de Joaquín Baca-Asay.",
+   "onde": "",
+   "ts": 1798474983394,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Paper-Tiger-1.jpg"
+  },
+  {
+   "id": "garimpo-hot-chip-straight-to-the-morning-1228",
+   "title": "Hot Chip com Jarvis Cocker, Straight To The Morning, Réalité",
+   "url": "https://vimeo.com/471198409",
+   "src": "Vimeo · CANADA",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Réalité",
+    "CANADA",
+    "Hot Chip",
+    "Lucas Casanovas"
+   ],
+   "sum": "Um pai acha uma câmera digital e passa as fotos da festa do pijama das filhas: casacos de pele, Cheetos, guerra de colchões, vaso quebrado, prato de cerâmica rebatido como bola de beisebol e banda tocando na sala, tudo varrido antes de os pais voltarem.",
+   "onde": "",
+   "ts": 1798474983393,
+   "img": "https://i.vimeocdn.com/video/980465192-35e42a452c2a61ba9a1e1b5af1ab4a5fb20de3833a9bb291f1c19dad96ef57e7-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-houses-years-1228",
+   "title": "Houses, Years, Nick Roney",
+   "url": "https://vimeo.com/292410642",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Nick Roney",
+    "Houses",
+    "Arjun Prakash",
+    "ritual"
+   ],
+   "sum": "Curta em forma de clipe em que dois homens conduzem uma mulher à beira da morte por um ritual de passagem para o além, com fotografia de Arjun Prakash.",
+   "onde": "",
+   "ts": 1798474983392,
+   "img": "https://i.vimeocdn.com/video/729229229-9ccffbd59c72f3cb7d9c724bd209b3bf9b25b1027d958dc4bd3e8ea2da7be048-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-friends-mind-control-1228",
+   "title": "Friends, Mind Control, Hiro Murai",
+   "url": "https://vimeo.com/42601374",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Friends",
+    "Doomsday",
+    "retrofuturo"
+   ],
+   "sum": "Distopia de escritório no início dos anos 80: executivos de terno, relógios digitais de LED, gravadores de rolo e câmeras de vigilância enormes, até rostos que se abrem para revelar outros rostos.",
+   "onde": "",
+   "ts": 1798474983391
+  },
+  {
+   "id": "garimpo-the-weeknd-in-your-eyes-1228",
+   "title": "The Weeknd, In Your Eyes, Anton Tammi",
+   "url": "https://www.youtube.com/watch?v=dqRZDebPIGs",
+   "src": "YouTube",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "The Weeknd",
+    "Oliver Millar",
+    "neon"
+   ],
+   "sum": "Steadicam de Nick Muller persegue uma mulher que foge de The Weeknd armado de faca por uma Los Angeles noturna de sangue e neon, fotografada por Oliver Millar como slasher dos anos 80, até o final que inverte quem caça quem.",
+   "onde": "",
+   "ts": 1798474983390
+  },
+  {
+   "id": "garimpo-break-the-cycle-of-disadvantage-1228",
+   "title": "Stockholms Stadsmission, Break the Cycle of Disadvantage, Maceo Frost",
+   "url": "https://directorslibrary.com/2024/latest/campaigns/break-the-cycle-of-disadvantage/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "maceo frost",
+    "tim lorentzén",
+    "stockholms stadsmission"
+   ],
+   "sum": "Filme sobre a pobreza herdada entre gerações, com famílias e crianças que ficam para trás, na fotografia de Tim Lorentzén.",
+   "onde": "",
+   "ts": 1798474139833,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/12/Break-the-Cycle-of-Disadvantage-1.png"
+  },
+  {
+   "id": "garimpo-coldplay-all-my-love-1228",
+   "title": "Coldplay, All My Love, Spike Jonze e Mary Wigmore",
+   "url": "https://directorslibrary.com/2024/latest/music-videos/all-my-love-coldplay/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "spike jonze",
+    "coldplay",
+    "shabier kirchner",
+    "dick van dyke"
+   ],
+   "sum": "Dick Van Dyke, perto dos cem anos, no centro do clipe, filmado por Shabier Kirchner como um retrato de velhice e afeto.",
+   "onde": "",
+   "ts": 1798474139832,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/12/All-My-Love-Coldplay.png"
+  },
+  {
+   "id": "garimpo-silent-embrace-1228",
+   "title": "Silent Embrace, Luuk Walschot",
+   "url": "https://directorslibrary.com/2026/latest/shorts/dance-short/silent-embrace/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "luuk walschot",
+    "jasper de kloet",
+    "dança"
+   ],
+   "sum": "Curta de dança em que um jovem executivo tenta escapar do ritmo frio da cidade pelo corpo, com fotografia de Jasper De Kloet.",
+   "onde": "",
+   "ts": 1798474139831,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/Silent-Embrace-Frames-12.jpg"
+  },
+  {
+   "id": "garimpo-antropico-1228",
+   "title": "Antrópico, Matheo Fernandes (fotografia de Nicholas Bluff)",
+   "url": "https://directorslibrary.com/2026/latest/shorts/narrative-short/antropico/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "matheo fernandes",
+    "nicholas bluff",
+    "trabalho manual"
+   ],
+   "sum": "Maria, artesã afro-indígena de 80 anos, atravessa o luto pelo marido e a destruição da sua terra enquanto mantém o ofício com as mãos.",
+   "onde": "",
+   "ts": 1798474139830,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/Anthropical-Frames-10.jpg"
+  },
+  {
+   "id": "garimpo-the-tree-in-the-wind-1228",
+   "title": "The Tree In The Wind Shouldn't Think It Is Dancing, Sybren Ypma",
+   "url": "https://directorslibrary.com/2026/latest/shorts/creative-shorts/the-tree-in-the-wind-shouldnt-think-it-is-dancing/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "sybren ypma",
+    "wrister meiresonne",
+    "contemplação"
+   ],
+   "sum": "Ensaio sobre o desejo de entender tudo apagando a beleza das coisas, filmado por Wrister Meiresonne.",
+   "onde": "",
+   "ts": 1798474139829,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/05/TTITWSTIID-1.jpg"
+  },
+  {
+   "id": "garimpo-nuisance-bear-1228",
+   "title": "Nuisance Bear, Gabriela Osio Vanden e Jack Weisman",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/nuisance-bear/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "osio vanden e weisman",
+    "urso polar",
+    "paisagem"
+   ],
+   "sum": "A rota de migração de um urso polar passa por uma cidade habitada, e o filme acompanha o conflito entre o animal e os moradores.",
+   "onde": "",
+   "ts": 1798474139828,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Nuisance-Bear-2.jpg"
+  },
+  {
+   "id": "garimpo-the-quiet-beekeeper-1228",
+   "title": "The Quiet Beekeeper (trailer), Marcus Carlsson",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/the-quiet-beekeeper/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "marcus carlsson",
+    "antonio ikovic",
+    "luto"
+   ],
+   "sum": "Pai e filha tentam se reaproximar entre colmeias e natureza depois de uma perda, em fotografia de Antonio Ikovic.",
+   "onde": "",
+   "ts": 1798474139827,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/The-Quiet-Beekeeper-11.jpg"
+  },
+  {
+   "id": "garimpo-the-kingdom-le-royaume-1228",
+   "title": "The Kingdom (Le Royaume) (trailer), Julien Colonna",
+   "url": "https://directorslibrary.com/2024/latest/film-tv/movies/the-kingdom/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "julien colonna",
+    "antoine cormier",
+    "córsega"
+   ],
+   "sum": "O submundo da Córsega visto pelos olhos da filha de 15 anos de um chefe de clã, com fotografia de Antoine Cormier.",
+   "onde": "",
+   "ts": 1798474139826,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/12/The-Kingdom-1.png"
+  },
+  {
+   "id": "garimpo-sujo-1228",
+   "title": "Sujo (trailer), Astrid Rondero e Fernanda Valadez",
+   "url": "https://directorslibrary.com/2024/latest/film-tv/movies/sujo/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "rondero e valadez",
+    "ximena amann",
+    "méxico"
+   ],
+   "sum": "Um menino órfão de um pistoleiro de cartel cresce no interior do México sob a sombra do pai, em fotografia de Ximena Amann que acompanha a infância até a vida adulta.",
+   "onde": "",
+   "ts": 1798474139825,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/12/Sujo-1.png"
+  },
+  {
+   "id": "garimpo-i-see-buildings-fall-like-lightning-1228",
+   "title": "I See Buildings Fall Like Lightning (trailer), Clio Barnard",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/i-see-buildings-fall-like-lightning/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "clio barnard",
+    "simon tindall",
+    "amizade"
+   ],
+   "sum": "Cinco amigos de infância de um conjunto habitacional inglês se reencontram perto dos trinta anos, em realismo social com fotografia de Simon Tindall.",
+   "onde": "Quinzena dos Realizadores 2026",
+   "ts": 1798474139824,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/I-See-Buildings-Fall-like-Lightning-1.jpg"
+  },
+  {
+   "id": "garimpo-bottega-veneta-they-dance-too-1228",
+   "title": "Bottega Veneta, They Dance Too, Stephen Kidd",
+   "url": "https://theimpression.com/bottega-veneta-end-of-year-2026-campaign/",
+   "src": "The Impression",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "stephen kidd",
+    "bottega veneta",
+    "julianne moore",
+    "gelo"
+   ],
+   "sum": "Julianne Moore e bailarinos dançam ao som de Rhythm of the Night numa discoteca de montanha, entre campos de neve e uma gruta de gelo azul esverdeada, em homenagem ao final de Beau Travail.",
+   "onde": "",
+   "ts": 1798474139823,
+   "img": "https://theimpression.com/wp-content/uploads/2026/11/Bottega-Veneta-They-Dance-Too-End-of-Year-2026-ad-campaign-The-Impression-016-1.jpg"
+  },
+  {
+   "id": "garimpo-this-is-the-kit-spinney-1228",
+   "title": "This Is The Kit, Spinney (Take Away Show), La Blogothèque",
+   "url": "https://vimeo.com/16163092",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "la blogothèque",
+    "this is the kit",
+    "take away show",
+    "david ctiborsky"
+   ],
+   "sum": "A banda toca ao ar livre cercada de crianças que dançam improvisando, no formato ao vivo e sem palco dos Take Away Shows.",
+   "onde": "Vimeo",
+   "ts": 1798474139822,
+   "img": "https://i.vimeocdn.com/video/98530553-5cc1ee7c3c7ff44014368ccd9375f86ae672c07029262098b2f2701775d0f276-d?f=webp&region=us"
+  },
+  {
+   "id": "whispers-in-the-woods-munier-2026-12-28",
+   "title": "Whispers in the Woods, Vincent Munier",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/whispers-in-the-woods/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "paisagem",
+    "floresta",
+    "família",
+    "silêncio"
+   ],
+   "sum": "Documentário do fotógrafo de natureza Vincent Munier (Paprika Films, Kobalann, Le Bureau), que filma três gerações da família, o pai naturalista, ele e o filho, nas florestas dos Vosges à espreita de lince, cervo e tetraz. Vale pelo frame: espera, silêncio e luz de floresta tratados como presença, na linha de A Pantera das Neves.",
+   "onde": "Festivais (BFI London, IDFA, CPH:DOX, Zurique); trailer no YouTube pela página do Directors' Library",
+   "ts": 1798473428454,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Whispers-in-the-Woods-1.jpg"
+  },
+  {
+   "id": "colors-of-white-rock-2026-12-28",
+   "title": "Colors of White Rock, Khoroldorj Choijoovanchig",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/colors-of-white-rock/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "deserto",
+    "estrada",
+    "trabalho manual"
+   ],
+   "sum": "Longa documental mongol de Khoroldorj Choijoovanchig, que também assina a fotografia (Petite Maison), sobre Maikhuu, uma das poucas mulheres caminhoneiras do país, levando carvão pelo deserto de Gobi para sustentar a família. Referência de trabalho e paisagem: a estrada vira personagem e o rosto dela carrega o filme.",
+   "onde": "Trailer no YouTube pela página do Directors' Library; circuito de festivais",
+   "ts": 1798473428453,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Colors-of-White-Rock-1.jpg"
+  },
+  {
+   "id": "practicing-how-to-die-bingham-2026-12-28",
+   "title": "Practicing How To Die, Craig Bingham",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/practicing-how-to-die/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "japão",
+    "ritual",
+    "retrato"
+   ],
+   "sum": "Curta documental de Craig Bingham (Pint Sized Films, fotografia de Adric Watson) sobre o ator Tetsuro Shimaguchi revisitando o fascínio de infância pelo mito samurai e a ideia de uma morte gloriosa. Serve de referência pelo retrato que trata corpo e ritual com rigor de cinema, perto do sagrado sem virar ilustração.",
+   "onde": "Vimeo, embutido na página do Directors' Library",
+   "ts": 1798473428452,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Practicing-How-To-Die-1-e1797298286596.jpg"
+  },
   {
    "id": "eliade-sagrado-e-profano-leitura-1227",
    "title": "O Sagrado e o Profano, de Eliade, lido por Thomas D. Carroll",
