@@ -1,6 +1,904 @@
 {
- "updated": "29/12 13:43",
+ "updated": "30/12 14:01",
  "items": [
+  {
+   "id": "historia-freyre-modos-de-homem-2026-12-30",
+   "title": "Gilberto Freyre, Modos de Homem & Modas de Mulher",
+   "url": "https://www.martinsfontespaulista.com.br/modos-de-homem---modas-de-mulher-594349/p",
+   "src": "Martins Fontes Paulista",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "história",
+    "gilberto freyre",
+    "ensaio",
+    "livro"
+   ],
+   "sum": "Um dos últimos livros de Freyre lê a roupa como comportamento e estética que formaram o Brasil, com o olhar de sociólogo para hábito, clima e imitação da Europa. Ponto de partida brasileiro para pensar roupa e filosofia, ao lado de Loos e Castiglione. R$ 99 na 2ª edição da Global (2021).",
+   "onde": "Livro, Global Editora; à venda na Martins Fontes Paulista",
+   "ts": 1798649812163,
+   "img": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/849870-292-292/594349_detalhes.jpg?v=637264020148530000"
+  },
+  {
+   "id": "look-ricardo-almeida-pilares-matarazzo-2026-12-30",
+   "title": "Ricardo Almeida, Pilares (2025): tom sobre tom em chocolate, argila e camelo",
+   "url": "https://forbes.com.br/forbeslife/2025/09/ricardo-almeida-apresenta-nova-colecao-em-desfile-no-studio-cidade-matarazzo/",
+   "src": "Forbes Brasil",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "ricardo almeida",
+    "tom sobre tom",
+    "paleta terra"
+   ],
+   "sum": "Desfile na Cidade Matarazzo com lã, algodão e linho em cortes alongados e leves, paleta de marrom escuro, off-white, chocolate, argila, camelo e bege. Observe a gravata, a faixa e o paletó no mesmo tecido e cor da calça: o monocromático de terra que alonga a silhueta.",
+   "onde": "Studio Ricardo Almeida, Cidade Matarazzo, São Paulo",
+   "ts": 1798649812162,
+   "img": "https://forbes.com.br/wp-content/uploads/2025/09/0.Desfile-Pilares-por-Ricardo-Almeida-1200x675.jpg"
+  },
+  {
+   "id": "look-dod-alfaiataria-caicara-2026-12-30",
+   "title": "DOD Alfaiataria, Caiçara: o jaquetão de seis botões em verde de mata",
+   "url": "https://hypebeast.com/2024/11/dod-alfaiataria-editorial-brazilian-summer-2025-info",
+   "src": "Hypebeast",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "dod alfaiataria",
+    "jaquetão",
+    "paleta terra"
+   ],
+   "sum": "Editorial do verão 2025 da DOD, de Jubba Sam, inspirado nas praias do litoral paulista: o blazer Sam de seis botões em lã fria nacional, em tons terrosos e verdes da vegetação de restinga. Observe o jaquetão levado para o calor com camisa aberta e short, sem perder a estrutura.",
+   "onde": "Loja online da DOD Alfaiataria, São Paulo",
+   "ts": 1798649812161
+  },
+  {
+   "id": "historia-adolf-loos-bem-vestido-2026-12-30",
+   "title": "Adolf Loos: estar bem vestido é não ser notado",
+   "url": "https://putthison.com/?p=10876",
+   "src": "Put This On (Colin Marshall)",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "história",
+    "ensaio",
+    "adolf loos",
+    "filosofia"
+   ],
+   "sum": "Os ensaios de Loos sobre roupa masculina (Viena, 1898 a 1928) definem elegância como correção discreta, com Londres como centro, roupa durável contra a moda e a regra de que um material nunca deve imitar outro. É a ponte direta entre o Ornamento e Crime e a sprezzatura: material bom para um vídeo sobre moda e filosofia.",
+   "onde": "Livro Why a Man Should Be Well-Dressed (ensaios de Loos em inglês); resenha no Put This On",
+   "ts": 1798649812160
+  },
+  {
+   "id": "look-ralph-lauren-fronteira-mr-porter-2026-12-30",
+   "title": "Ralph Lauren, o homem da fronteira: campanhas Polo e RRL desde 1977",
+   "url": "https://www.mrporter.com/en-ie/journal/fashion/mr-ralph-lauren-fashions-frontiersman-421074",
+   "src": "Mr Porter Journal",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "ralph lauren",
+    "camisa western",
+    "arquivo"
+   ],
+   "sum": "Arquivo de campanhas Polo e RRL, com Bruce Weber no outono de 1985, em que o oeste americano aparece misturado ao clube de campo: tweed sobre denim, camisa western com gravata, smoking com jeans gasto. Observe o jogo de contraste entre peça formal e peça de trabalho, sempre na paleta de terra.",
+   "onde": "Mr Porter Journal; peças da linha RRL nas lojas Ralph Lauren",
+   "ts": 1798649812159,
+   "img": "https://www.mrporter.com/content/images/cms/ycm/resource/blob/421076/67761280d850465c08530a67752fc403/d33f73db-1548-4fbd-ad40-093ca4a68919-data.jpg"
+  },
+  {
+   "id": "look-cary-grant-intriga-internacional-kilgour-2026-12-30",
+   "title": "Cary Grant em Intriga Internacional (1959): o terno cinza da Kilgour",
+   "url": "https://bamfstyle.com/2012/09/26/north-by-northwest",
+   "src": "BAMF Style",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "cinema",
+    "calça de pregas",
+    "savile row"
+   ],
+   "sum": "Worsted leve cinza-azulado com xadrez Glen quase invisível, paletó sem abertura de lapela 3-rola-2 abotoado só no meio, e calça de cintura alta com pregas duplas, perna ampla e barra italiana de 5 cm. Observe como a calça alta e a perna cheia alongam a figura sem esforço: é a proporção que serve a quem tem 1,89 m.",
+   "onde": "Filme de Hitchcock (1959); análise peça por peça no BAMF Style",
+   "ts": 1798649812158,
+   "img": "https://bamfstyle.com/wp-content/uploads/2012/09/2016-09-09-08.32.15-pm.jpg"
+  },
+  {
+   "id": "kierkegaard-amor-engelsberg-1230",
+   "title": "Kierkegaard's philosophy of love, Zachary Hardman",
+   "url": "https://engelsbergideas.com/notebook/kierkegaards-philosophy-of-love/",
+   "src": "Engelsberg Ideas",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "filosofia"
+   ],
+   "sum": "Ensaio curto sobre como, em Kierkegaard, o desespero pode virar esperança pela via do amor ao próximo, entendido como ato de fé: ver o outro e ajudá-lo a se tornar ele mesmo. Liga com Gabriel Marcel e conversa com o que você guardou sobre Han, sentido e morte.",
+   "onde": "Engelsberg Ideas, online e gratuito, em inglês (publicado em 20/6/2025).",
+   "ts": 1798649265187,
+   "img": "https://engelsbergideas.com/wp-content/uploads/2025/06/Kierkegaard.jpg"
+  },
+  {
+   "id": "pawson-novy-dvur-1230",
+   "title": "Abadia de Nossa Senhora de Nový Dvůr, John Pawson (1999-2004)",
+   "url": "https://johnpawson.com/works/abbey-of-our-lady-of-novy-dvur",
+   "src": "John Pawson",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "sagrado",
+    "luz natural"
+   ],
+   "sum": "Mosteiro trapista na Boêmia em que Pawson partiu da planta cisterciense de São Bernardo: paredes brancas, abóbada, luz entrando por fendas. Veja a série de fotos da igreja e do claustro no site do escritório, a luz é o material principal.",
+   "onde": "Nový Dvůr, Boêmia, República Tcheca; mosteiro ativo, com hospedaria. Fotos no site do escritório John Pawson.",
+   "ts": 1798649265186,
+   "img": "https://www.johnpawson.com/images/2004-abbey-of-our-lady-of-nov-01-1280.jpg"
+  },
+  {
+   "id": "tichy-kyjov-1230",
+   "title": "Miroslav Tichý, fotografias de Kyjov (anos 1950 a 1980)",
+   "url": "https://www.metmuseum.org/art/collection/search/912528",
+   "src": "The Metropolitan Museum of Art",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "matéria",
+    "trabalho manual"
+   ],
+   "sum": "Pintor tcheco que saiu do circuito oficial depois de 1948 e passou décadas fotografando a cidade com câmeras feitas de papelão, latas e lentes de óculos. As cópias manchadas, tortas e retocadas a lápis são o assunto: imagem como resto e matéria. Em 2026 fez cem anos de nascimento.",
+   "onde": "Acervo do Met, Nova York (cópia em gelatina e prata, fora de exposição); também no ICP, no Centre Pompidou e na Kunsthaus Zürich. A fundação tichyocean, de Zurique, fez o programa Tichý 100 ao longo de 2026.",
+   "ts": 1798649265185,
+   "img": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/912528/2319544/thumbnail"
+  },
+  {
+   "id": "pasolini-evangelho-mateus-1230",
+   "title": "O Evangelho Segundo São Mateus, Pier Paolo Pasolini (1964)",
+   "url": "https://www.criterion.com/films/31440-the-gospel-according-to-st-matthew",
+   "src": "The Criterion Collection",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "sagrado",
+    "preto e branco",
+    "presença"
+   ],
+   "sum": "Um ateu marxista filma o Evangelho com camponeses do sul da Itália no lugar de atores e chega a um dos filmes mais sagrados do cinema. Olhe os rostos em close, de frente, quase sem falas, e a pedra das paisagens em preto e branco, com Bach por baixo.",
+   "onde": "Criterion Channel (streaming, EUA) e Blu-ray no box Pasolini 101 da Criterion.",
+   "ts": 1798649265184,
+   "img": "https://images.criterion.com/films/d0cfe3ec5085708fb61a84acff47cf3f/yHqekTzqeCB484N7ZbkrjVrD1FwNqA_original.jpg"
+  },
+  {
+   "id": "rembrandt-filho-prodigo-1230",
+   "title": "O Retorno do Filho Pródigo, Rembrandt (1663-1665)",
+   "url": "https://artsandculture.google.com/asset/return-of-the-prodigal-son-rembrandt-harmensz-van-rijn/5QFIEhic3owZ-A",
+   "src": "Google Arts & Culture / Hermitage",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "sagrado",
+    "melancolia"
+   ],
+   "sum": "O Rembrandt tardio, de pincelada larga, num quadro sobre perdão. Repare nas duas mãos do pai nas costas do filho, diferentes entre si, no pé descalço e na sandália gasta, e nas figuras que assistem da sombra sem entrar na luz.",
+   "onde": "Museu Hermitage, São Petersburgo. Zoom em alta resolução no Google Arts & Culture.",
+   "ts": 1798649265183,
+   "img": "https://lh3.googleusercontent.com/ci/AL18g_S_TEQBQCpGE0GI03rBz4-7o3iTfCBNOZAAF9Qj9dWuseD2eVCtGorKWyaaAp3vGSMehbqhjA"
+  },
+  {
+   "id": "vermeer-leiteira-1230",
+   "title": "A Leiteira, Johannes Vermeer (c. 1660)",
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2344",
+   "src": "Rijksmuseum",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "luz natural",
+    "trabalho manual",
+    "presença"
+   ],
+   "sum": "Trabalho manual como oração: só o fio de leite se move, o resto do quadro está parado. Olhe a luz da janela batendo no pão em pontinhos de tinta e a parede nua, com o prego e o furo deixados à vista.",
+   "onde": "Rijksmuseum, Amsterdã, Galeria de Honra (Eregalerij). Imagem em alta resolução na página da coleção.",
+   "ts": 1798649265182,
+   "img": "https://iiif.micr.io/QkOGy/39%2C447.1005859375%2C4541%2C2385.798828125/1024%2C538/0/default.webp"
+  },
+  {
+   "id": "tigre-de-papel-james-gray-1230",
+   "title": "Tigre de Papel, de James Gray, estreia nos cinemas em 7 de janeiro",
+   "url": "https://www.correiodamanha.com.br/cultura/2026/12/340904-james-gray-retorna-as-suas-origens.html",
+   "src": "Correio da Manhã",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "cinema",
+    "lançamento",
+    "em cartaz"
+   ],
+   "sum": "Gray volta ao drama de família à beira da tragédia, agora com Adam Driver e Miles Teller como irmãos acuados pela máfia russa em Nova York. Produção da RT Features, de Rodrigo Teixeira, que competiu em Cannes; vale pelo trabalho com atores e pela herança de Coppola, Kazan e Nicholas Ray.",
+   "onde": "Nos cinemas brasileiros a partir de quinta, 7/1/2027, distribuição Diamond Films (Omelete, 17/12/2026, e Correio da Manhã, 6/12/2026), com sessões antecipadas desde 25/12/2026. Salas de São Paulo não informadas nas fontes; confira a grade da semana.",
+   "ts": 1798649265181,
+   "img": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/04/adam_driver_em_tigre_de_papel-764284.jpg?20261206233919"
+  },
+  {
+   "id": "garimpo-a-beat-to-rest-1230",
+   "title": "A Beat to Rest, Dan Silver",
+   "url": "https://directorslibrary.com/2026/latest/shorts/narrative-short/a-beat-to-rest",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Dan Silver",
+    "Kevin Johnson",
+    "16mm",
+    "baterista"
+   ],
+   "sum": "Rodado em 16mm por Kevin Johnson, acompanha um baterista no fim da carreira, vivido por Luther Rix, aprendendo a aceitar a velhice.",
+   "onde": "",
+   "ts": 1798648532447,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/04/A-Beat-to-Rest-Frames-15.jpg"
+  },
+  {
+   "id": "garimpo-gentle-monster-bold-1230",
+   "title": "Gentle Monster, BOLD com Tilda Swinton, Mau Morgó",
+   "url": "https://vimeo.com/1112842144",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Mau Morgó",
+    "Tilda Swinton",
+    "Gentle Monster",
+    "brutalismo"
+   ],
+   "sum": "Na loja brutalista HAUS NOWHERE, em Seul, Tilda Swinton testa o microfone num trono, abre a multidão numa roda de pogo com um gesto e mergulha de volta nos braços dela, com fotografia de Mauro Chiarello.",
+   "onde": "Vimeo",
+   "ts": 1798648532446,
+   "img": "https://i.vimeocdn.com/video/2051207432-9c20e6d7a6d46aa1dfc1bdc5c10e6777a6cd98940a80af47b09d091bd4761d8b-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-hoka-birds-eye-1230",
+   "title": "HOKA, Bird's Eye, Jonas Lindstroem",
+   "url": "https://shots.net/news/view/enjoy-the-birds-eye-view-with-hoka",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jonas Lindstroem",
+    "Arseni Khachaturan",
+    "HOKA",
+    "aéreo"
+   ],
+   "sum": "Câmera aérea no ponto de vista de um pássaro, com fotografia de Arseni Khachaturan, acompanha corredores de trilha, caminhantes e corredores de rua do topo da montanha até o asfalto.",
+   "onde": "",
+   "ts": 1798648532445,
+   "img": "https://images.slatecdn.net/aLxqTaxmflKv7kTxtCB8qWdQrnijILqArA-uy19RmZI/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy81ZGRhYTlmYy0w/Yzg1LTQyNDUtODhi/ZC1jZDE0YzljOTFh/MWUvYmlyZC1zLWV5/ZS1zdGlsbC0xLmpw/ZWc?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-nikki-lorenzo-lista-1230",
+   "title": "Nikki Lorenzo, Lista, Bianca Poletti",
+   "url": "https://lbbonline.com/news/passion-peril-and-dance-unveiled-in-bianca-polettis-latest-music-film-lista",
+   "src": "LBB Online",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Bianca Poletti",
+    "Kayla Hoff",
+    "dança"
+   ],
+   "sum": "Filme musical em três danças coreografadas por Matilda Sakamoto e fotografadas por Kayla Hoff, em que Nikki Lorenzo e John Hawkes encenam um casal tóxico até o fim da relação.",
+   "onde": "",
+   "ts": 1798648532444,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/Lista.png"
+  },
+  {
+   "id": "garimpo-royal-marines-no-small-roles-1230",
+   "title": "Royal Marines, There Are No Small Roles, Martin Stirling",
+   "url": "https://shots.net/news/view/there-are-no-small-roles-in-the-royal-marines",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Martin Stirling",
+    "Carl Burke",
+    "Ártico",
+    "documental"
+   ],
+   "sum": "Uma única missão no Ártico norueguês, filmada por Carl Burke em registro documental com fuzileiros de verdade, mostra rádio, engenharia e navegação dependendo uma da outra.",
+   "onde": "",
+   "ts": 1798648532443,
+   "img": "https://images.slatecdn.net/hCjy4UF_9Nmgwqoss7ObjkaPrz39eRQOybTjyfmMvxo/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9uZXdz/L2Q4ZjAxNGRmLThh/MTAtNGU0YS1iZWMx/LWRjZjI3N2E1ODVl/Ni9zY3JlZW5zaG90/LTIwMjYtMDgtMTkt/YXQtMTIuMTYuMzgu/cG5n?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-estrella-damm-lo-mismo-de-siempre-1230",
+   "title": "Estrella Damm, Lo mismo de siempre, CANADA (Nicolás Méndez)",
+   "url": "https://www.reasonwhy.es/actualidad/anuncio-verano-estrella-damm-2025-quim-gutierrez",
+   "src": "Reason Why",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "CANADA",
+    "Nicolás Méndez",
+    "Estrella Damm",
+    "Mediterrâneo"
+   ],
+   "sum": "Cinco amigos voltam à mesma casa, à mesma praia e aos mesmos passeios de todo verão, numa ode à paisagem e à mesa mediterrâneas que faz da repetição o próprio assunto.",
+   "onde": "",
+   "ts": 1798648532442,
+   "img": "https://www.reasonwhy.es/media/cache/destacada/anuncio-verano-estrella-damm-2025.jpg"
+  },
+  {
+   "id": "garimpo-telefonica-neuron-1230",
+   "title": "Telefónica, Neuron, CANADA (Nicolás Méndez)",
+   "url": "https://shots.net/news/view/telefonicas-human-touch",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "CANADA",
+    "Nicolás Méndez",
+    "Telefónica",
+    "toque"
+   ],
+   "sum": "Abre com imagem microscópica de um neurônio e corta para cenas curtas de pessoas que se apoiam umas nas outras, do toque íntimo a comunidades inteiras, com fotografia de Dani Fernández Abelló.",
+   "onde": "",
+   "ts": 1798648532441,
+   "img": "https://images.slatecdn.net/zGGp8Ps1yTePdkqxwHWm9D0SgOTqNc9VMzAq1dUtrnk/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11cy13ZXN0LTEuYW1hem9uYXdzLmNvbS9tZWRpYS11cy13ZXN0c2xhdGVhcHBjb20vc2hvdHNtYWcvcHJvZHVjdGlvbi9jbGlwcy9jMzU3ZWYxNS02OWNkLTRmZjEtOTY2MS03YzkwOTYxODY2YjIvbmV1cm9uLWRjLmpwZWc?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-vogue-scandinavia-the-sun-and-i-1230",
+   "title": "Vogue Scandinavia, The Sun And I Can Do Our Best, Amanda Gylling",
+   "url": "https://newland.tv/work/the-sun-and-i-can-do-our-best/",
+   "src": "newland.tv",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Amanda Gylling",
+    "Vogue Scandinavia",
+    "absurdo"
+   ],
+   "sum": "Frank, um modelo mais velho, atravessa o dia numa stuga sueca trocando de figurino como num pequeno teatro, de galochas e cueca a terno largo, remando e regando plantas.",
+   "onde": "",
+   "ts": 1798648532440,
+   "img": "https://www.datocms-assets.com/156916/1771946389-screenshot-2026-02-24-at-15-17-30-edited.png?auto=format&fit=max&w=1200"
+  },
+  {
+   "id": "garimpo-twin-flame-1230",
+   "title": "Twin Flame, Amara Abbas",
+   "url": "https://tv.booooooom.com/?p=38390",
+   "src": "Booooooom TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Amara Abbas",
+    "Freddie Whitman",
+    "fogo"
+   ],
+   "sum": "Curta experimental fotografado por Freddie Whitman que usa o fogo como metáfora de um amor antigo, opondo chamas que queimam forte e apagam rápido a uma brasa baixa e lenta.",
+   "onde": "",
+   "ts": 1798648532439,
+   "img": "https://tv.booooooom.com/wp-content/uploads/2021/02/flame.jpg"
+  },
+  {
+   "id": "garimpo-gucci-gift-giving-1230",
+   "title": "Gucci, Gift Giving, Akinola Davies Jr.",
+   "url": "https://shots.net/news/view/guccis-ode-to-the-retro-office-party",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Akinola Davies Jr.",
+    "Gucci",
+    "anos 90"
+   ],
+   "sum": "Um escritório cinza dos anos 90 espera o relógio bater e vira pista na festa de fim de ano, com o carpete servindo de chão de boate, luzes piscando, karaokê e conga, em fotografia de Jeremy Valender.",
+   "onde": "",
+   "ts": 1798648532438,
+   "img": "https://images.slatecdn.net/fZ5X-F7WB3g57QZ2Y9Q4-qvtVbfHieZ84QZOnzcr8C4/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy9mN2NiODkyNC0y/MTIxLTRiOTAtODhk/MC05NDA3YTExZDU3/NjMvZ3VjY2ktaGVy/by5qcGc?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-chatgpt-school-day-1230",
+   "title": "ChatGPT, School Day, Megaforce",
+   "url": "https://www.adweek.com/creativity/openais-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-chatgpt/",
+   "src": "Adweek",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "OpenAI",
+    "35mm",
+    "trailer"
+   ],
+   "sum": "Em formato de trailer rodado em 35mm, com atores e locações reais, uma mãe descobre na porta da escola que a aula foi cancelada e transforma o dia numa ida à montanha-russa com a filha.",
+   "onde": "",
+   "ts": 1798648532437,
+   "img": "https://static-www.adweek.com/wp-content/uploads/2026/12/ChatGPTDec2026.png?w=600&h=315&crop=1"
+  },
+  {
+   "id": "garimpo-nike-winning-isnt-comfortable-1230",
+   "title": "Nike, Winning Isn't Comfortable, Megaforce",
+   "url": "https://lbbonline.com/news/nike-and-megaforce-show-winning-isnt-comfortable-in-3-new-spots",
+   "src": "LBB Online",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "Nike",
+    "James Laxton",
+    "corrida"
+   ],
+   "sum": "Quatro filmes curtos (Morning, Joy, Sunshine e Stairs), com fotografia de James Laxton, põem corredores diante do despertador, da chuva, do muro do cansaço e da escada depois da prova, com a trilha cantando o oposto do que a imagem mostra.",
+   "onde": "",
+   "ts": 1798648532436,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news_hero/NIKE_Winning_Isnt_Comfortable.png"
+  },
+  {
+   "id": "garimpo-straight-circle-trailer-1230",
+   "title": "Straight Circle (trailer), Oscar Hudson",
+   "url": "https://theplaylist.net/straight-circle-trailer-oscar-hudson-20260908/",
+   "src": "The Playlist",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Oscar Hudson",
+    "Christopher Ripley",
+    "deserto"
+   ],
+   "sum": "Dois soldados gêmeos de nações inimigas num posto de fronteira isolado no meio de um deserto sem fim, filmado na África do Sul com fotografia de Christopher Ripley.",
+   "onde": "",
+   "ts": 1798647772121,
+   "img": "https://cdn.theplaylist.net/wp-content/uploads/2026/09/08142144/Straight-Circle.jpg"
+  },
+  {
+   "id": "garimpo-dirty-projectors-little-bubble-1230",
+   "title": "Dirty Projectors, Little Bubble, David Longstreth e Adam Newport-Berra",
+   "url": "https://www.npr.org/2017/01/05/508230027/dirty-projectors-shares-another-heartbreaking-song-video",
+   "src": "NPR",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Adam Newport-Berra",
+    "Dirty Projectors",
+    "aéreas"
+   ],
+   "sum": "Planos aéreos passam de morros secos a vales verdes e cortam para Longstreth sozinho num descampado gelado, mexendo num emaranhado de fios e aparelhos.",
+   "onde": "",
+   "ts": 1798647772120
+  },
+  {
+   "id": "garimpo-haim-want-you-back-1230",
+   "title": "HAIM, Want You Back, Jake Schreier (fotografia de Adam Newport-Berra)",
+   "url": "https://promonews.tv/videos/2017/06/23/haim-want-you-back-jake-schreier/48381",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Adam Newport-Berra",
+    "Jake Schreier",
+    "HAIM",
+    "plano-sequência"
+   ],
+   "sum": "Um único plano de steadicam ao amanhecer na Ventura Boulevard quase vazia acompanha as três irmãs andando e cantando, com passos que mudam a cada parte da música.",
+   "onde": "",
+   "ts": 1798647772119
+  },
+  {
+   "id": "garimpo-heineken-the-match-1230",
+   "title": "Heineken, The Match, Fredrik Bond",
+   "url": "https://vimeo.com/119877335",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Fredrik Bond",
+    "Heineken",
+    "Roman Vasyanov"
+   ],
+   "sum": "Rodado em sete dias num cargueiro no Mar de Mármara, com helicópteros, mergulhadores e barcos de câmera, tudo resolvido em câmera, com movimento contínuo e nenhum plano travado.",
+   "onde": "",
+   "ts": 1798647772118,
+   "img": "https://i.vimeocdn.com/video/639734372-855b262996b343a6a1f73d49ffad8fe9a0b7592abdc8f06807b8ea12047ea840-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-atlanta-it-was-all-a-dream-1230",
+   "title": "Atlanta, It Was All a Dream (T4, ep. 10), Hiro Murai",
+   "url": "https://www.rottentomatoes.com/tv/atlanta/s04/e10",
+   "src": "Rotten Tomatoes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Atlanta",
+    "sonho"
+   ],
+   "sum": "Darius preso num tanque de privação sensorial atravessa sonhos em farmácia, spa e perseguição de carro, enquanto os outros comem num sushi com cara de porão chinoiserie e um Popeyes do lado de fora da janela; termina num Maserati rosa conversível.",
+   "onde": "",
+   "ts": 1798647772117
+  },
+  {
+   "id": "garimpo-atlanta-snipe-hunt-1230",
+   "title": "Atlanta, Snipe Hunt (T4, ep. 7), Hiro Murai",
+   "url": "https://www.rottentomatoes.com/tv/atlanta/s04/e07",
+   "src": "Rotten Tomatoes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Atlanta",
+    "noite na mata"
+   ],
+   "sum": "De dia, um rio barulhento abafa as conversas da família no acampamento; à noite, a barraca grande demais e torta, a caça no escuro onde mal se vê o bicho e uma tempestade no fim.",
+   "onde": "",
+   "ts": 1798647772116
+  },
+  {
+   "id": "garimpo-feud-capote-swans-abertura-1230",
+   "title": "Feud: Capote vs. The Swans, abertura, Prologue (Kyle Cooper)",
+   "url": "https://motionographer.com/quickie/prologue-kyle-cooper-feud-truman-capote-vs-the-swans-opening-credits",
+   "src": "Motionographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kyle Cooper",
+    "Prologue",
+    "Feud",
+    "recortes"
+   ],
+   "sum": "Imagens em espiral e recortes gráficos na linha do modernismo de Paul Rand e das colagens de Saul Bass, desenhando a sedução e o perigo do mundo de Capote.",
+   "onde": "",
+   "ts": 1798647772115,
+   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2024/12/Screenshot-2024-11-22-at-9.44.10%E2%80%AFAM-scaled-e1734179409260.jpg?fit=1200%2C617&quality=89&ssl=1"
+  },
+  {
+   "id": "garimpo-lessons-in-chemistry-abertura-1230",
+   "title": "Lessons in Chemistry, abertura, Elastic (Hazel Baird)",
+   "url": "https://motionographer.com/quickie/lessons-in-chemistry-elastic-hazel-baird",
+   "src": "Motionographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hazel Baird",
+    "Elastic",
+    "Apple TV+",
+    "lápis animados"
+   ],
+   "sum": "Lápis animados como personagens com emoções próprias percorrem um caderno que representa a cabeça de Elizabeth Zott, até a superfície de papel virar massa de bolo na parte da cozinha.",
+   "onde": "",
+   "ts": 1798647772114,
+   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2023/12/LIC_04-scaled.jpg?fit=1200%2C675&quality=89&ssl=1"
+  },
+  {
+   "id": "garimpo-catherine-the-great-abertura-1230",
+   "title": "Catherine the Great, abertura, Elastic (Lisa Bolan)",
+   "url": "https://www.stashmedia.tv/elastic-opens-catherine-great-hbo/",
+   "src": "Stash",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Elastic",
+    "Lisa Bolan",
+    "HBO",
+    "seda vermelha"
+   ],
+   "sum": "Seda vermelha escorre e cobre tudo, fazendo as vezes do sangue das guerras, dos mares cruzados e do poder da imperatriz se espalhando pela Rússia.",
+   "onde": "",
+   "ts": 1798647772113,
+   "img": "https://www.stashmedia.tv/wp-content/uploads/sig-28.png"
+  },
+  {
+   "id": "garimpo-mayfair-witches-abertura-1230",
+   "title": "Mayfair Witches, abertura, Elastic (Duncan Elms)",
+   "url": "https://vimeo.com/790685068",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Elastic",
+    "Duncan Elms",
+    "Art Nouveau",
+    "ilustração"
+   ],
+   "sum": "Camadas de ilustrações antigas de medicina, botânica e Art Nouveau, tiradas do papel de parede da casa da First Street, se desdobram em ornamentos que sugerem a árvore genealógica das bruxas.",
+   "onde": "",
+   "ts": 1798647772112,
+   "img": "https://i.vimeocdn.com/video/1590839847-e3e7f97e4ab3c85cdad301b48ac544edbafd8ccdd857096385b579428dce5495-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-carnival-row-abertura-1230",
+   "title": "Carnival Row, abertura, Elastic (Lisa Bolan)",
+   "url": "https://www.stashmedia.tv/elastic-opens-carnival-row-amazon/",
+   "src": "Stash",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Elastic",
+    "Lisa Bolan",
+    "Carnival Row",
+    "dioramas"
+   ],
+   "sum": "Museu de história natural com estudos de movimento à moda de Muybridge, etiquetas gravadas, asas de fadas presas por alfinetes de pérola, dioramas iluminados por trás e um zootrópio sobre piso giratório.",
+   "onde": "",
+   "ts": 1798647772111,
+   "img": "https://www.stashmedia.tv/wp-content/uploads/sig3.png"
+  },
+  {
+   "id": "garimpo-the-pits-1230",
+   "title": "The Pits, Quran Squire",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/the-pits/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Quran Squire",
+    "fotografia de Waleed Sokkar",
+    "automobilismo",
+    "velhice"
+   ],
+   "sum": "Um piloto de corrida de 77 anos ainda persegue a velocidade nas pistas, preso à passagem do tempo; prova de conceito do longa Burnout.",
+   "onde": "",
+   "ts": 1798646989028,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/02/The-Pits.jpg"
+  },
+  {
+   "id": "garimpo-ozark-renegades-1230",
+   "title": "Ozark Renegades, Stella Blackmon e Joe Ramos",
+   "url": "https://directorslibrary.com/2024/latest/shorts/documentary-short/ozark-renegades/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Stella Blackmon",
+    "Joe Ramos",
+    "rodeio",
+    "verão"
+   ],
+   "sum": "Um verão com uma equipe de rodeio de acrobacia a cavalo em Ozark, Missouri, filmado pelo próprio codiretor Joe Ramos.",
+   "onde": "",
+   "ts": 1798646989027,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/08/Ozark-Renegades-2.png"
+  },
+  {
+   "id": "garimpo-portrait-of-majamaja-1230",
+   "title": "A Portrait of Majamaja, Julien Pujol",
+   "url": "https://directorslibrary.com/2021/latest/shorts/documentary-short/a-portrait-of-majamaja/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Julien Pujol",
+    "arquitetura",
+    "arquipélago de Helsinque"
+   ],
+   "sum": "Retrato de Majamaja, casa fora da rede elétrica no arquipélago de Helsinque, com trilha de Tuomas Autio e Fabien Girard.",
+   "onde": "",
+   "ts": 1798646989026,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/A-Portrait-of-Majamaja-scaled.jpg"
+  },
+  {
+   "id": "garimpo-y3-wander-1230",
+   "title": "Y-3, Wander, Francis Plummer",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/wander-y-3/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Francis Plummer",
+    "Y-3",
+    "Adis Abeba",
+    "corrida"
+   ],
+   "sum": "A maratonista Tigist Assefa narra sua rotina de preparação para maratonas internacionais, filmada em Adis Abeba por Robbie Corral.",
+   "onde": "",
+   "ts": 1798646989025,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/03/Wander-Y-3-1.jpg"
+  },
+  {
+   "id": "garimpo-endurance-long-distance-rider-1230",
+   "title": "The Endurance of the Long Distance Rider, Jamie McCormack",
+   "url": "https://directorslibrary.com/2025/latest/shorts/documentary-short/the-endurance-of-the-long-distance-rider/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jamie McCormack",
+    "fotografia de Josh C. Fry",
+    "Moab",
+    "cavalo"
+   ],
+   "sum": "Retrato de Christof, cavaleiro de enduro e treinador de rosto curtido pelo tempo, em Moab, Utah.",
+   "onde": "",
+   "ts": 1798646989024,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/10/The-Endurance-of-the-Long-Distance-Rider-1.jpg"
+  },
+  {
+   "id": "garimpo-even-in-darkness-1230",
+   "title": "Even in Darkness, Kitalé Wilson",
+   "url": "https://directorslibrary.com/2025/latest/shorts/documentary-short/even-in-darkness/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kitalé Wilson",
+    "Richard Sandler",
+    "fotografia de rua",
+    "analógico"
+   ],
+   "sum": "O fotógrafo de rua Richard Sandler revê décadas de imagens das ruas de Nova York e fala de seguir analógico num mundo digital.",
+   "onde": "",
+   "ts": 1798646989023,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/11/Even-in-Darkness-2.jpg"
+  },
+  {
+   "id": "garimpo-burros-1230",
+   "title": "Burros, Jefferson Stein",
+   "url": "https://directorslibrary.com/2026/latest/shorts/narrative-short/burros/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jefferson Stein",
+    "fotografia de Cole Graham",
+    "deserto de Sonora",
+    "infância"
+   ],
+   "sum": "Uma menina indígena encontra no deserto de Sonora uma migrante latina da mesma idade, separada do pai, e as duas atravessam juntas a paisagem árida.",
+   "onde": "",
+   "ts": 1798646989022,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/09/Burros-Frames-15.jpg"
+  },
+  {
+   "id": "garimpo-tom-misch-sisters-with-me-1230",
+   "title": "Tom Misch, Sisters With Me, Juliet Klottrup",
+   "url": "https://www.promonews.tv/videos/2026/02/02/tom-misch-sisters-me-juliet-klottrup/93948",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Juliet Klottrup",
+    "CANADA",
+    "Tom Misch",
+    "retrato"
+   ],
+   "sum": "Retratos em registro de documentário de irmãs, irmãos e amigos reais, filmados nos campos do Yorkshire Dales e do Lake District.",
+   "onde": "",
+   "ts": 1798646989021,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Tom%20Misch%20thumbnail%20.jpeg?itok=BnM7i8hF"
+  },
+  {
+   "id": "garimpo-zalando-joy-is-ours-1230",
+   "title": "Zalando, Joy Is Ours, Savanah Leaf",
+   "url": "https://directorslibrary.com/2021/latest/campaigns/joy-is-ours-zalando/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Savanah Leaf",
+    "Zalando",
+    "fotografia de Mátyás Erdély",
+    "reencontro"
+   ],
+   "sum": "Filme de fim de ano sobre reencontros: famílias reunidas, velhos amigos e casais voltando a se ver nas festas, com fotografia de Mátyás Erdély.",
+   "onde": "",
+   "ts": 1798646989020,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Joy-Is-Ours-Zalando.png"
+  },
+  {
+   "id": "garimpo-belhaven-meridian-1230",
+   "title": "Shabazz Palaces, Belhaven Meridian, Kahlil Joseph",
+   "url": "https://directorslibrary.com/kahlil-joseph/belhaven-meridian-shabazz-palaces",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kahlil Joseph",
+    "Shabazz Palaces",
+    "35mm",
+    "plano-sequência"
+   ],
+   "sum": "Curta-clipe em plano-sequência rodado em 35mm preto e branco no bairro de Watts, em homenagem a Killer of Sheep, de Charles Burnett.",
+   "onde": "",
+   "ts": 1798646989019,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2017-04-23-at-21.34.18.jpg"
+  },
+  {
+   "id": "garimpo-kenzo-music-is-my-mistress-1230",
+   "title": "Kenzo, Music Is My Mistress, Kahlil Joseph",
+   "url": "https://directorslibrary.com/2017/latest/campaigns/music-is-my-mistress-kenzo/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kahlil Joseph",
+    "Kenzo",
+    "Los Angeles",
+    "preto e branco"
+   ],
+   "sum": "Jesse Williams cruza Los Angeles atrás de uma mulher de realeza africana, em imagens de sol e cor cortadas por trechos em preto e branco, palmeiras em infravermelho e silêncios súbitos.",
+   "onde": "",
+   "ts": 1798646989018,
+   "img": "https://directorslibrary.com/wp-content/uploads/2024/02/Screen-Shot-2017-04-23-at-22.31.29.jpg"
+  },
+  {
+   "id": "garimpo-hermes-ss26-teaser-1230",
+   "title": "Hermès, SS26 Show Teaser, Pantera",
+   "url": "https://vimeo.com/1129797915",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Pantera",
+    "Hermès",
+    "praia",
+    "fotografia de João de Botelho"
+   ],
+   "sum": "Angelina Kendall caminha pela praia da Camargue, cabelo e trench coat marrom soprados pelo vento, em tons quentes de couro e mar.",
+   "onde": "",
+   "ts": 1798646989017,
+   "img": "https://i.vimeocdn.com/video/2073286744-d6301096f28e4fe5cb19d0c3539cfbd3fddc555de9259dd4d2b695a1f59b991f-d?f=webp&region=us"
+  },
+  {
+   "id": "ramon-who-speaks-to-ghosts-2026-12-30",
+   "title": "Ramón Who Speaks to Ghosts, Shervin Kermani",
+   "url": "https://www.onepointfour.co/entries/shervin-kermani-ramon-who-speaks-to-ghosts/",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "documentário",
+    "luto",
+    "paisagem",
+    "curta"
+   ],
+   "sum": "Docuficção de 8 minutos de Shervin Kermani (La Selva Coop, fotografia de Karla Reyes), um dos melhores Staff Picks do ano no Vimeo: em La Palma, depois da erupção do Cumbre Vieja em 2021, Ramón sai com um microfone tentando falar com os mortos. Serve como regra formal que vira identidade: a tragédia contada de lado, pelo gesto de um homem escutando a paisagem de cinza.",
+   "onde": "Vimeo: vimeo.com/1249436870",
+   "ts": 1798646181257,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2026/03/20768145-f437-438f-ae61-29a2769e0b1f-1.jpg"
+  },
+  {
+   "id": "volvo-coming-home-tempelman-2026-12-30",
+   "title": "Volvo, Coming Home, Philippe Tempelman",
+   "url": "https://shots.net/news/view/all-roads-lead-to-home-for-volvo",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "publicidade",
+    "neve",
+    "família",
+    "memória"
+   ],
+   "sum": "Filme de Natal da Volvo Sueca dirigido por Philippe Tempelman (PINE, agência Qvennerstedt Eghammer Malm, fotografia de Tim Lorentzen), lançado em 24/12: Ludwig Göransson, Babba Riviera e Hildur Karlsson voltam para casa com as famílias, em vinhetas de memória sobre a neve sueca, e Göransson toca a sua versão de Gläns över sjö och strand. Referência de tom: o carro some atrás do retorno, da paisagem e do gesto doméstico.",
+   "onde": "shots Vault (trecho na página do shots)",
+   "ts": 1798646181256,
+   "img": "https://images.slatecdn.net/RhgahLbXW-WGh6_PHPMlyoZTeb50-Ufu7VC9wSnGwl0/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9uZXdz/LzBmMGU4MWMyLWFm/ZDUtNGI3Mi04ODAz/LTlmZjBlNzBmNTIw/MC9jb21pbmctaG9t/ZS5qcGVn?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "the-muse-wanda-nolan-2026-12-30",
+   "title": "The Muse, Wanda Nolan",
+   "url": "https://www.shortoftheweek.com/2026/12/29/the-muse/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "documentário",
+    "amizade",
+    "paisagem",
+    "estrada"
+   ],
+   "sum": "Curta documental de 18 minutos do NFB, dirigido por Wanda Nolan com fotografia de Stephanie Weber Biron, estreado no Short of the Week ontem: Robert Tilley, terra-novense de 74 anos, leva a fotógrafa Ting Ting Chen numa viagem de carro pela ilha e a amizade vira parceria criativa. Serve de referência pela estrutura: as fotos dela ficam escondidas até o fim, e o filme sobre a artista acaba sendo sobre o homem que a conduz.",
+   "onde": "Shortverse: shortverse.com/films/32111 (embed no Short of the Week)",
+   "ts": 1798646181255,
+   "img": "https://media.shortverse.com/media/film/32111/1x1-eyJtaW1lX3R5cGUiOiJpbWFnZVwvanBlZyJ9-62b45c986268636d43ab390a3701628c.jpg"
+  },
   {
    "id": "han-contemplacao-church-life-1229",
    "title": "Byung-Chul Han e o poder subversivo da contemplação, por Robert Wyllie",
@@ -6661,7 +7559,7 @@
   },
   {
    "id": "panorama-mam-reabertura-1218",
-   "title": "39º Panorama da Arte Brasileira no MAM reaberto: em cartaz até 24/1",
+   "title": "39º Panorama da Arte Brasileira no MAM reaberto: em cartaz até 10/1",
    "url": "https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/",
    "src": "MAM São Paulo",
    "ch": "cultura",
@@ -6673,7 +7571,7 @@
     "são paulo"
    ],
    "sum": "O MAM voltou a abrir sob a marquise do Ibirapuera depois de dois anos fechado para reforma, e o Panorama, com curadoria de Diane Lima, ocupa o museu renovado com 33 artistas, entre eles Lita Cerqueira, Rodrigo Cass e Carolina Cordeiro. A mostra termina antes do que se imagina: vale ir no fim de semana para ver o prédio de volta e a exposição.",
-   "onde": "MAM São Paulo, Av. Pedro Álvares Cabral, s/n, Parque Ibirapuera. De 12/9/2026 a 24/1/2027 (data da página oficial do MAM, conferida em 21/12/2026; antes constava 10/1/2027). Terça a domingo, 10h às 18h. Ingressos pela Eventim.",
+   "onde": "MAM São Paulo, Av. Pedro Álvares Cabral, s/n, Parque Ibirapuera. De 12/9/2026 a 10/1/2027 (data do cabeçalho e do serviço da página oficial do MAM, conferida em 30/12/2026; em 21/12 a página indicava 24/1/2027). Terça a domingo, 10h às 18h. Ingressos pela Eventim.",
    "ts": 1797871263167,
    "img": "https://mam.org.br/wp-content/uploads/2025/11/captura-de-tela-2026-05-19-as-114154.png"
   },
