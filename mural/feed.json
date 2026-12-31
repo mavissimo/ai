@@ -1,6 +1,848 @@
 {
- "updated": "30/12 14:01",
+ "updated": "31/12 13:51",
  "items": [
+  {
+   "id": "goeldi-chuva-1231",
+   "title": "Oswaldo Goeldi, Chuva (1953), xilogravura",
+   "url": "https://blog.nationalmuseum.ch/en/2020/10/goeldi/",
+   "src": "Museu Nacional Suíço (blog)",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "artes visuais",
+    "gravura",
+    "melancolia",
+    "trabalho manual"
+   ],
+   "sum": "O gravador do Rio noturno, que começou a talhar em madeira de móveis velhos e caixas de fruta, pôs pescadores, catadores e ruas vazias contra um país que se vendia solar. Em Chuva, olhe os riscos brancos arrancados da madeira: a luz é o que a goiva tira, e a cor entra só em pequenos golpes.",
+   "onde": "Texto e reproduções no blog do Museu Nacional Suíço, com imagens cedidas pelo Projeto Goeldi (oswaldogoeldi.org.br). Também ali: Pescador (c. 1928) e o portfólio 10 Gravuras em Madeira (1930).",
+   "ts": 1798735342328,
+   "img": "https://blog.nationalmuseum.ch/app/uploads/goeldi-titel.webp"
+  },
+  {
+   "id": "mizoguchi-contos-da-lua-vaga-1231",
+   "title": "Contos da Lua Vaga (Ugetsu), Kenji Mizoguchi (1953)",
+   "url": "https://www.criterion.com/current/posts/401-ugetsu-from-the-other-shore",
+   "src": "The Criterion Collection (ensaio de Phillip Lopate)",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "japão",
+    "preto e branco",
+    "melancolia"
+   ],
+   "sum": "Um oleiro e um camponês deixam a aldeia em guerra atrás de dinheiro e glória e encontram fantasmas. Olhe a travessia do lago Biwa na névoa, com o barco que surge do nada, e a grua de Kazuo Miyagawa, usada em cerca de 70% das filmagens, que mantém a câmera longe e quase sempre em movimento.",
+   "onde": "Edição da Criterion Collection, com ensaio de Phillip Lopate. Streaming no Brasil não confirmado nesta rodada.",
+   "ts": 1798735342328
+  },
+  {
+   "id": "narahara-domains-1231",
+   "title": "Ikko Narahara, Domains (1956-1958): o mosteiro trapista e a prisão de mulheres",
+   "url": "https://www.itsnicethat.com/articles/ikko-narahara-domains-photography-300519",
+   "src": "It's Nice That",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "fotolivro",
+    "sagrado"
+   ],
+   "sum": "Duas clausuras fotografadas pelo mesmo olho: Garden of Silence, com os monges trapistas de Tobetsu, em Hokkaido, e Within the Wall, numa prisão feminina em Wakayama. Olhe como o preto profundo e a rotina repetida fazem da disciplina uma forma de silêncio, ora escolhido, ora imposto.",
+   "onde": "Fotolivro Domains, reedição da Fukkan (2019, 208 páginas, 135 imagens, com fotos inéditas), à venda na shashasha. Original de 1956 a 1958.",
+   "ts": 1798735342328,
+   "img": "https://m.itsnicethat.com/original_images/5cefa52d7fa44cc1df000093.jpg?class=w1440"
+  },
+  {
+   "id": "rebanks-death-and-the-farmer-1231",
+   "title": "Death and the Farmer, de James Rebanks",
+   "url": "https://www.plough.com/articles/death-and-the-farmer",
+   "src": "Plough",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "ensaio",
+    "morte"
+   ],
+   "sum": "O agricultor e escritor inglês escreve que toda comida vem de alguma morte e que a moral da criação de animais precisa ser ecológica, não sentimental: cuidar da terra e viver dela ao mesmo tempo. Bom par para o que você salvou sobre a morte e sobre trabalho com sentido; aqui a morte é ofício e cuidado.",
+   "onde": "Plough, revista trimestral, seção What Is a Person? da edição de inverno de 2027. Leitura gratuita no site, em inglês.",
+   "ts": 1798735342328,
+   "img": "https://cdn.prod.website-files.com/675475da8b1bc1cfa37674fa/6b00a345e6455290df9e01f9_RebanksSocial.jpg"
+  },
+  {
+   "id": "tarkovsky-andrei-rublev-1231",
+   "title": "Andrei Rublev, Andrei Tarkovsky (1966)",
+   "url": "https://www.criterion.com/current/posts/43-andrei-rublev-an-icon-emerges",
+   "src": "The Criterion Collection (ensaio de J. Hoberman)",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "sagrado",
+    "preto e branco",
+    "trabalho manual"
+   ],
+   "sum": "A vida inventada do pintor de ícones russo, em preto e branco widescreen e planos longos que serpenteiam pela lama, pelo fogo e pela neve; censurado na URSS e só liberado lá em 1971. Hoberman diz que o filme é menos sobre um ícone do que um ícone em movimento: veja com isso na cabeça.",
+   "onde": "Edição da Criterion Collection, com o ensaio de J. Hoberman; trailer no Criterion Channel (fora do Brasil). Streaming no Brasil não confirmado nesta rodada.",
+   "ts": 1798735342328,
+   "img": "https://images.criterion.com/editorial_content_posts/hero/43-/pyXn3CgGB4HDnToh9v5H4xxBKEQRwR_original.jpg"
+  },
+  {
+   "id": "volpi-fachada-bandeiras-masp-1231",
+   "title": "Alfredo Volpi, Fachada com bandeiras (1959), têmpera no acervo do MASP",
+   "url": "https://masp.org.br/acervo/obra/fachada-com-bandeiras",
+   "src": "MASP, acervo",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "pintura",
+    "matéria",
+    "trabalho manual",
+    "são paulo"
+   ],
+   "sum": "Volpi preparava a própria têmpera e pintava fachadas e bandeirinhas de festa até virarem quase oração geométrica. Olhe a superfície de perto: a pincelada aparece, a cor é fosca e irregular, e a casa popular vira fachada de capela.",
+   "onde": "Acervo do MASP (MASP.01237, têmpera sobre tela, 115,5 x 72 cm, doação Ernest Wolf, 1990), Av. Paulista, 1578. A página não diz se a obra está exposta agora; a ficha e a imagem estão no acervo online.",
+   "ts": 1798735342328,
+   "img": "https://nyc3.digitaloceanspaces.com/masp/uploads/temp/WEB_JM_MASP_01237_01.jpg"
+  },
+  {
+   "id": "garimpo-saint-levant-exile-1231",
+   "title": "Saint Levant, Exile, Lyna Zerrouki",
+   "url": "https://www.promonews.tv/videos/2025/01/15/saint-levant-exile-lyna-zerrouki-0/89664",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Lyna Zerrouki",
+    "Saint Levant",
+    "azul-gelo"
+   ],
+   "sum": "O cantor sozinho num espaço vazio com fundo azul-gelo, imagem do exílio, até cantar com uma orquestra tocando debaixo de chuva.",
+   "onde": "",
+   "ts": 1798734736651,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Saint%20Levant%20%27EXILE%27%20by%20Lyna%20Zerrouki_0.png?itok=Q6SoG-RH"
+  },
+  {
+   "id": "garimpo-rift-1231",
+   "title": "RIFT, Asra & Kiljan",
+   "url": "https://directorslibrary.com/2026/latest/shorts/dance-short/rift/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Asra & Kiljan",
+    "Vilius Petrikas",
+    "Islândia",
+    "dança"
+   ],
+   "sum": "Um bailarino atravessa cinco paisagens islandesas, uma para cada estágio do luto, em scope 2.39:1 fotografado por Vilius Petrikas.",
+   "onde": "Vimeo, embutido no Directors' Library",
+   "ts": 1798734736650,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/RIFT-Frames-1.jpg"
+  },
+  {
+   "id": "garimpo-moncalvo-1231",
+   "title": "Moncalvo, Tanu Muiño e Nikita Kuzmenko",
+   "url": "https://directorslibrary.com/2025/latest/shorts/dance-short/moncalvo/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Tanu Muiño",
+    "Nikita Kuzmenko",
+    "Jacob Jonas",
+    "dança"
+   ],
+   "sum": "Filme de dança sobre dor e recuperação, coreografado por Jacob Jonas e filmado por Nikita Kuzmenko na Fundação Orsolina28, no interior da Itália.",
+   "onde": "Vimeo, embutido no Directors' Library",
+   "ts": 1798734736649,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/06/Moncalvo-1.jpg"
+  },
+  {
+   "id": "garimpo-farmers-1231",
+   "title": "FARMERS!?, Freddie Leyden",
+   "url": "https://directorsnotes.com/2026/07/06/freddie-leyden-farmers/",
+   "src": "Directors Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Freddie Leyden",
+    "dança",
+    "Irlanda"
+   ],
+   "sum": "Filme de dança em 2:1 rodado numa fazenda do condado de Clare: fazendeiros flutuam sobre o pasto e dançam no curral e na oficina, perto de uma árvore de espinheiro no morro, como forma do luto que eles não dizem.",
+   "onde": "YouTube, embutido no Directors Notes",
+   "ts": 1798734736648,
+   "img": "https://directorsnotes.com/wp-content/uploads/2026/07/farmers_04a.jpg"
+  },
+  {
+   "id": "garimpo-exquisite-gucci-1231",
+   "title": "Gucci, The Exquisite Gucci Campaign, Mert & Marcus",
+   "url": "https://shots.net/news/view/gucci-mines-the-kubrick-archive",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Mert & Marcus",
+    "Gucci",
+    "Kubrick"
+   ],
+   "sum": "Campanha que remonta cenas de 2001, Laranja Mecânica, De Olhos Bem Fechados, Barry Lyndon e O Iluminado com as roupas de Alessandro Michele.",
+   "onde": "",
+   "ts": 1798734736647,
+   "img": "https://images.slatecdn.net/RR-c5zVKZGDXi_M8AtRcFhbUJz4qYTL00gS20WwXRBY/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy8zZmY4OGY2OC00/OWU0LTRhODgtODgy/OS05MTNmZTI3MTI0/ODcvZ3VjY2ktaGVy/by5qcGc?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-who-is-sabato-de-sarno-1231",
+   "title": "Gucci, Who Is Sabato De Sarno?, Henry & Rel",
+   "url": "https://shots.net/news/view/gucci-reveals-the-man-behind-the-material",
+   "src": "shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Henry & Rel",
+    "Michael Simmonds",
+    "Gucci"
+   ],
+   "sum": "Filme de 20 minutos, narrado por Paul Mescal e fotografado por Michael Simmonds, que acompanha Sabato De Sarno, equipe e modelos montando o primeiro desfile dele nas ruas de Brera enquanto o tempo ameaça tudo.",
+   "onde": "",
+   "ts": 1798734736646,
+   "img": "https://images.slatecdn.net/eZTv59z6QFBX94xfWx2s0BGfTSippzy62WxHK6jTufg/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy9iNDFkZmM5NC03/ODFmLTRlN2EtOGY3/YS1mNzkyMWQyYWVk/NGEvd2hvLWlzLXNh/YmF0by1kZS1zYXJu/by1zdGlsbC0xLmpw/ZWc?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-everything-will-be-totally-fine-1231",
+   "title": "Everything Will Be Totally Fine, Sam Baron",
+   "url": "https://directorsnotes.com/2026/10/15/sam-baron-everything-will-be-totally-fine/",
+   "src": "Directors Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Sam Baron",
+    "luto",
+    "arquivo"
+   ],
+   "sum": "Em 2016 o diretor pediu a amigos e família previsões para 2026; a mãe morreu naquele ano, e o filme junta essas entrevistas, gravações da pandemia e fitas caseiras dos anos 90 feitas pelo pai, com a textura gasta da fita mantida.",
+   "onde": "Vimeo, embutido no Directors Notes",
+   "ts": 1798734736645,
+   "img": "https://directorsnotes.com/wp-content/uploads/2026/10/everything_will_be_totally_fine_03a.jpg"
+  },
+  {
+   "id": "garimpo-alchemy-of-david-1231",
+   "title": "The Alchemy of David, Nicholas Woytuk",
+   "url": "https://directorsnotes.com/2024/03/06/nicholas-woytuk-the-alchemy-of-david/",
+   "src": "Directors Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Nicholas Woytuk",
+    "Max Henderson",
+    "16mm P&B"
+   ],
+   "sum": "Retrato do fotógrafo David Michael Kennedy filmado em 16mm preto e branco por Max Henderson.",
+   "onde": "Vimeo, embutido no Directors Notes",
+   "ts": 1798734736644,
+   "img": "https://directorsnotes.com/wp-content/uploads/2024/02/the_alchemy_of_david_06.jpg"
+  },
+  {
+   "id": "garimpo-dogbite-1231",
+   "title": "Dogbite, Jared Hogan",
+   "url": "https://directorsnotes.com/2026/10/29/jared-hogan-dogbite/",
+   "src": "Directors Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jared Hogan",
+    "Corey C. Waters",
+    "4:3"
+   ],
+   "sum": "Curta de 25 minutos em 4:3, rodado em quatro dias sem roteiro: planos fixos e longos, um cachorro de rua que entra no quadro, Frank Mosley tomando sorvete e cantando karaokê.",
+   "onde": "Vimeo, embutido no Directors Notes",
+   "ts": 1798734736643,
+   "img": "https://directorsnotes.com/wp-content/uploads/2026/10/dogbite_jared_hogan_12.jpeg"
+  },
+  {
+   "id": "garimpo-forar-1231",
+   "title": "Forår (Spring), Pernille Kjær",
+   "url": "https://directorsnotes.com/2025/01/08/pernille-kjaer-spring/",
+   "src": "Directors Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Pernille Kjær",
+    "animação",
+    "preto e branco"
+   ],
+   "sum": "Animação desenhada à mão em preto e branco: numa casa de fazenda isolada numa ilha dinamarquesa, uma mulher deixa comida para um espírito doméstico, e luz e sombra fazem a passagem do inverno para a primavera.",
+   "onde": "Vimeo, embutido no Directors Notes",
+   "ts": 1798734736642,
+   "img": "https://directorsnotes.com/wp-content/uploads/2025/01/Spring-Pernille-Kjaer-03.jpeg"
+  },
+  {
+   "id": "garimpo-ella-1231",
+   "title": "Ella, Dan Chen",
+   "url": "https://shortoftheweek.com/2018/08/27/ella",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Dan Chen",
+    "Philips Shum",
+    "grande formato"
+   ],
+   "sum": "Dois jovens ásio-americanos numa cidade pequena do Meio-Oeste, filmados com lentes Hasselblad num adaptador de grande formato: sol estourado e foco raso que agigantam gestos pequenos.",
+   "onde": "Shortverse",
+   "ts": 1798734736641,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2018/08/Ellascreen.jpg"
+  },
+  {
+   "id": "garimpo-mykonos-1231",
+   "title": "Fleet Foxes, Mykonos, Sean Pecknold",
+   "url": "https://motionographer.com/2009/02/10/sean-pecknold-fleet-foxes-mykonos/",
+   "src": "Motionographer",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Sean Pecknold",
+    "Fleet Foxes",
+    "animação"
+   ],
+   "sum": "Animação artesanal de recortes em camadas, feita à mão por Sean Pecknold com arte de Jesse Brown, para a canção do irmão Robin.",
+   "onde": "Vimeo e YouTube",
+   "ts": 1798734736640
+  },
+  {
+   "id": "garimpo-mess-on-a-mission-1231",
+   "title": "Liars, Mess On A Mission, Luis Cerveró",
+   "url": "https://www.promonews.tv/videos/2014/04/08/liars-mess-mission-luis-cerver%c3%b3/25360",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Luis Cerveró",
+    "CANADA",
+    "Liars",
+    "motion control"
+   ],
+   "sum": "A banda repete o mesmo passo para trás e para cima diante de fundos e objetos que mudam a cada corte, feito com fundo verde e motion control, num tom de sonho que vira pesadelo.",
+   "onde": "",
+   "ts": 1798734736639,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Liars---Mess-On-A-Mission-Video.jpg?itok=oGpKjsBM"
+  },
+  {
+   "id": "garimpo-film-1-1231",
+   "title": "Film 1, Martin de Thurah",
+   "url": "https://directorsnotes.com/2011/02/24/film-1/",
+   "src": "Directors Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Martin de Thurah",
+    "Kasper Tuxen",
+    "experimental"
+   ],
+   "sum": "Curta experimental dinamarquês fotografado por Kasper Tuxen, com frases soltas ditas sobre a imagem, como 'sonhei que morria e estava tudo bem'.",
+   "onde": "Vimeo, embutido no Directors Notes",
+   "ts": 1798734736638,
+   "img": "https://directorsnotes.com/wp-content/uploads/2011/02/film_1_03.jpg"
+  },
+  {
+   "id": "garimpo-we-the-people-1231",
+   "title": "Nike e Chance the Rapper, We The People, Hiro Murai",
+   "url": "https://vimeo.com/177833573",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Larkin Seiple",
+    "preto e branco",
+    "Nike"
+   ],
+   "sum": "Em preto e branco, Chance the Rapper canta uma música feita para o filme enquanto imagens das seleções de basquete dos EUA são projetadas em casas e prédios; fotografia de Larkin Seiple.",
+   "onde": "Vimeo",
+   "ts": 1798734128763,
+   "img": "https://i.vimeocdn.com/video/600970678-c6e5a73d25dc8a43146c16e3537c84e3d9b3cdb934687258acfc7f0e22afd974-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-pueblos-1231",
+   "title": "Airbnb, Pueblos, Lope Serrano (CANADA)",
+   "url": "https://vimeo.com/1195260560",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Lope Serrano",
+    "CANADA",
+    "Dustin Lane",
+    "Espanha rural"
+   ],
+   "sum": "Vilarejos fora da rota turística, das Astúrias à Extremadura e aos Pirineus, com o mote de chegar mais perto em vez de ir mais longe; fotografia de Dustin Lane.",
+   "onde": "Vimeo",
+   "ts": 1798734128762,
+   "img": "https://i.vimeocdn.com/video/2161093139-7b78655a8fa6bcf8e22f7223083b8b4534ccee070d9ad1cdcce069a96f852fd5-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-mirage-1231",
+   "title": "Estúdio Carmine, Mirage, Matheo Fernandes",
+   "url": "https://directorslibrary.com/2025/latest/campaigns/mirage-estudio-carmine/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Matheo Fernandes",
+    "Nicholas Bluff",
+    "16mm",
+    "Curitiba"
+   ],
+   "sum": "As luminárias de um estúdio de Curitiba, herdeiro de cinco gerações de marceneiros e luthiers, viram dunas e água ondulando, num único rolo de 16mm em 1.66:1 fotografado por Nicholas Bluff.",
+   "onde": "Vimeo",
+   "ts": 1798734128761,
+   "img": "https://directorslibrary.com/wp-content/uploads/2025/10/Mirage-Estudio-Carmine-Frames-2.jpg"
+  },
+  {
+   "id": "garimpo-between-the-world-and-me-1231",
+   "title": "Between the World and Me, abertura, Elastic (Hazel Baird)",
+   "url": "https://www.artofthetitle.com/title/between-the-world-and-me/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hazel Baird",
+    "Elastic",
+    "colagem",
+    "stop-motion"
+   ],
+   "sum": "Papel rasgado em camadas, stop-motion e imagens documentais de arquivo se juntam a trechos do livro de Ta-Nehisi Coates e às pinturas de Calida Garcia Rawles, como um caderno de recortes.",
+   "onde": "HBO Max",
+   "ts": 1798734128760,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/3l/7d/dl/3a/btwam_t.jpg?k=cbe8e7608a"
+  },
+  {
+   "id": "garimpo-band-of-brothers-1231",
+   "title": "Band of Brothers, abertura, Imaginary Forces (Michelle Dougherty)",
+   "url": "https://www.artofthetitle.com/title/band-of-brothers/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Michelle Dougherty",
+    "Imaginary Forces",
+    "arquivo"
+   ],
+   "sum": "Colagem lenta de fotografias e imagens de arquivo com cenas da série, misturadas em 2D com cor lavada e tom de memória.",
+   "onde": "HBO Max",
+   "ts": 1798734128759,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/ba/82/h0/6u/bob_t.jpg?k=1e5f58f2a2"
+  },
+  {
+   "id": "garimpo-little-america-1231",
+   "title": "Little America, abertura, Teddy Blanks (CHIPS)",
+   "url": "https://www.artofthetitle.com/title/little-america/",
+   "src": "Art of the Title",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Teddy Blanks",
+    "CHIPS",
+    "tipografia",
+    "fotografia de arquivo"
+   ],
+   "sum": "Os créditos aparecem escritos dentro de fotos antigas da América de cidade pequena: outdoors de estrada, letreiros de loja, a lateral de uma carroça, a placa de um posto.",
+   "onde": "Apple TV+",
+   "ts": 1798734128758,
+   "img": "https://www.artofthetitle.com/assets/sm/upload/mi/xc/f6/ju/la_t.jpg?k=1e3724c13f"
+  },
+  {
+   "id": "garimpo-gloria-1231",
+   "title": "GLORIA (prova de conceito), Anton Tammi",
+   "url": "https://vimeo.com/1194075119",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "Erik Henriksson",
+    "Sarah Assbring"
+   ],
+   "sum": "Prova de conceito para um longa de Anton Tammi, escrito pelo irmão Aleksi Tammi, com Sarah Assbring, Harald Hamrell e Robin Nazari; fotografia de Erik Henriksson e música de Mechatok e Kamixlo.",
+   "onde": "Vimeo",
+   "ts": 1798734128757,
+   "img": "https://i.vimeocdn.com/video/2168230888-7db3a27729939f544ac1190a5a5c2d85d726ecde4fe41188fa1523df8bfa4bf4-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-primetime-1231",
+   "title": "Primetime (trailer), Lance Oppenheim",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/primetime/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Lance Oppenheim",
+    "David Bolen",
+    "Robert Pattinson"
+   ],
+   "sum": "Robert Pattinson faz Chris Hansen, apresentador de To Catch a Predator, em 2006, tentando fazer história na TV; estreia em ficção do documentarista Lance Oppenheim, com fotografia de David Bolen.",
+   "onde": "",
+   "ts": 1798734128756,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Primetime-2-e1790895412612.jpg"
+  },
+  {
+   "id": "garimpo-union-county-1231",
+   "title": "Union County (trailer), Adam Meeks",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/union-county/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Adam Meeks",
+    "Stefan Weinberger",
+    "Will Poulter",
+    "Ohio rural"
+   ],
+   "sum": "Will Poulter vive um homem num programa judicial de reabilitação no interior de Ohio, em meio à epidemia de opioides; fotografia de Stefan Weinberger.",
+   "onde": "",
+   "ts": 1798734128755,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Union-County-2.jpg"
+  },
+  {
+   "id": "garimpo-o-agente-secreto-1231",
+   "title": "O Agente Secreto (trailer), Kleber Mendonça Filho",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/the-secret-agent",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Kleber Mendonça Filho",
+    "Evgenia Alexandrova",
+    "Recife"
+   ],
+   "sum": "Um especialista em tecnologia foge de um passado obscuro e volta a Recife atrás de sossego; fotografia de Evgenia Alexandrova, filme de Cannes.",
+   "onde": "Cinema e streaming",
+   "ts": 1798734128754,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/03/The-Secret-Agent-1.jpg"
+  },
+  {
+   "id": "garimpo-we-will-always-have-london-1231",
+   "title": "Gucci, We Will Always Have London, Benoît Delhomme com Nan Goldin",
+   "url": "https://www.adsoftheworld.com/campaigns/we-will-always-have-london",
+   "src": "Ads of the World",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Benoît Delhomme",
+    "Nan Goldin",
+    "Gucci",
+    "Londres"
+   ],
+   "sum": "Ode a Londres com Kelsey Lu e Debbie Harry, filmada pelo diretor de fotografia Benoît Delhomme ao lado das fotos de Nan Goldin, com Heart of Glass do Blondie numa versão para a Gucci.",
+   "onde": "YouTube",
+   "ts": 1798734128753,
+   "img": "https://www.adsoftheworld.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOTdaRHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--da18de0a5584a4debc965196d941db4c67dd34f1/Guci6589.JPG"
+  },
+  {
+   "id": "garimpo-a24-meets-dior-1231",
+   "title": "Dior e A24, A24 Meets Dior, Aidan Zamiri",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/a24-meets-dior",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Aidan Zamiri",
+    "Dior",
+    "Josh O'Connor",
+    "James Beattie"
+   ],
+   "sum": "Curta surreal em que Sabrina Carpenter, Camille Cottin, Josh O'Connor, Drew Starkey e Sophie Wilde interpretam Jonathan Anderson, todos de camisa xadrez, jeans e tênis, em torno do Cherry Lane Theatre; fotografia de James Beattie.",
+   "onde": "YouTube",
+   "ts": 1798734128752,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/A24-Meets-Dior-1.jpg"
+  },
+  {
+   "id": "garimpo-permission-1231",
+   "title": "Bianca Saunders, Permission, Akinola Davies Jr",
+   "url": "https://vimeo.com/227179003",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Akinola Davies Jr",
+    "Bianca Saunders",
+    "masculinidade"
+   ],
+   "sum": "Homens negros entre amigos se apoiam e se tocam em gestos de confiança enquanto vestem a coleção Personal Politics, em ritmo lento e meditativo, com fotografia de Jack Wells.",
+   "onde": "Vimeo",
+   "ts": 1798734128751,
+   "img": "https://i.vimeocdn.com/video/646947239-7e1a6489d4ca04498103de53243907b326dfeb91f2e6bec55d4adee907489aab-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-other-side-of-the-sun-1231",
+   "title": "The Other Side of the Sun, Tawfik Sabouni",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/the-other-side-of-the-sun/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Tawfik Sabouni",
+    "Síria",
+    "Sameer Orabi",
+    "reencenação"
+   ],
+   "sum": "Cinco sobreviventes da prisão de Saidnaya voltam ao lugar depois da queda de Assad para reencenar o que viveram ali; fotografia de Sameer Orabi.",
+   "onde": "Trailer no YouTube",
+   "ts": 1798733336615,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/The-Other-Side-of-the-Sun-1.jpg"
+  },
+  {
+   "id": "garimpo-bunker-1231",
+   "title": "Bunker (trailer), Florian Zeller",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/movies/bunker/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Florian Zeller",
+    "Ben Smithard",
+    "Javier Bardem",
+    "arquitetura"
+   ],
+   "sum": "Um arquiteto de Londres pesa a encomenda de um bunker de sobrevivência para um bilionário da tecnologia, com Javier Bardem e Penélope Cruz e fotografia de Ben Smithard.",
+   "onde": "Trailer no YouTube",
+   "ts": 1798733336614,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/Bunker-2-e1794396402801.jpg"
+  },
+  {
+   "id": "garimpo-railroad-1231",
+   "title": "Johnnie Walker, Railroad, Ian Ruschel",
+   "url": "https://shots.net/news/view/93839-johnnie-walker-railroad",
+   "src": "Shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ian Ruschel",
+    "Johnnie Walker",
+    "Atacama"
+   ],
+   "sum": "Jovens presos cada um num vagão de trem atravessam o deserto do Atacama até romper a caixa, rodado em três dias no Chile.",
+   "onde": "",
+   "ts": 1798733336613,
+   "img": "https://images.slatecdn.net/wiIMOU4PaC4z_ikWXHdXHyVvrJmytE9ftkZYsMohavQ/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9tZWRp/YS91cGxvYWRzL3Rl/bXBfSldfZXNjY2Fw/ZS5qcGc?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-closing-day-1231",
+   "title": "ChatGPT, Closing Day, Megaforce",
+   "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
+   "src": "YouTube",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "ChatGPT",
+    "Drew Daniels",
+    "35mm"
+   ],
+   "sum": "Funcionários de uma loja de esquina decidem comprar o negócio que o dono vai fechar, num único dia montado no ritmo de trailer, em 35mm e locações reais com fotografia de Drew Daniels.",
+   "onde": "YouTube",
+   "ts": 1798733336612,
+   "img": "https://i.ytimg.com/vi/v7i4x1S1PqQ/hqdefault.jpg"
+  },
+  {
+   "id": "garimpo-super-nature-1231",
+   "title": "Super Nature, Ed Sayers",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/super-nature/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ed Sayers",
+    "Super 8",
+    "natureza"
+   ],
+   "sum": "Carta de amor à natureza montada com imagens em Super 8 filmadas por pessoas em vários cantos do mundo.",
+   "onde": "Trailer no YouTube",
+   "ts": 1798733336611,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/07/Super-Nature-3.jpg"
+  },
+  {
+   "id": "garimpo-siege-of-paradise-1231",
+   "title": "The Siege of Paradise, Gar O'Rourke",
+   "url": "https://directorslibrary.com/2026/latest/film-tv/documentary/the-siege-of-paradise/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Gar O'Rourke",
+    "Cinque Terre",
+    "Lukas Gut",
+    "turismo"
+   ],
+   "sum": "Moradores de Cinque Terre entre a rotina das vilas e a avalanche de turistas e influenciadores filmando tudo; fotografia de Lukas Gut.",
+   "onde": "Trailer no YouTube",
+   "ts": 1798733336610,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/11/The-Siege-of-Paradise-2.jpg"
+  },
+  {
+   "id": "garimpo-a-personal-appeal-1231",
+   "title": "Alzheimer's Society, A Personal Appeal, Eugen Merher",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/a-personal-appeal-alzheimers-society/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Eugen Merher",
+    "Alzheimer's Society",
+    "Olan Collardy",
+    "rosto"
+   ],
+   "sum": "Uma mulher recém-diagnosticada com demência precoce pede ajuda olhando para a câmera, cercada pela família que vai dividir o peso com ela; fotografia de Olan Collardy.",
+   "onde": "Vimeo",
+   "ts": 1798733336609,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/09/A-Personal-Appeal-Alzheimers-Society-2.jpg"
+  },
+  {
+   "id": "garimpo-sense-paraules-1231",
+   "title": "Turismo da Catalunha, Sense Paraules, Max Larruy",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/sense-paraules-act/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Max Larruy",
+    "Catalunha",
+    "Super 16"
+   ],
+   "sum": "Paisagem, tradição, música e arte catalãs costuradas sem palavras, rodado em Super 16 por Artur-Pol Camprubí.",
+   "onde": "Vimeo",
+   "ts": 1798733336608,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/08/Sense-Paraules-ACT-2.jpg"
+  },
+  {
+   "id": "garimpo-el-panuelo-1231",
+   "title": "Romeo Santos e Rosalía, El Pañuelo, Roger Guàrdia",
+   "url": "https://www.youtube.com/watch?v=sWGJd26kUOY",
+   "src": "YouTube",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Roger Guàrdia",
+    "Rosalía",
+    "bachata",
+    "Park Pictures"
+   ],
+   "sum": "Um casal de dançarinos de bachata encena devoção e desgaste em volta dos dois cantores, rodado em Miami com fotografia de Daniel Fernández Abelló.",
+   "onde": "YouTube",
+   "ts": 1798733336607,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/260635089604-romeo-santos-el-panuelo_music_video_ov.jpg?v=2"
+  },
+  {
+   "id": "garimpo-defyer-1231",
+   "title": "Wilson, Defyer, Roger Guàrdia",
+   "url": "https://directorslibrary.com/2026/latest/campaigns/defyer-wilson/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Roger Guàrdia",
+    "Wilson",
+    "tênis",
+    "Serial Pictures"
+   ],
+   "sum": "Filme sobre o instante mais sublime de uma partida de tênis, com fotografia de Paul Özgür e Pepe Gay.",
+   "onde": "Vimeo",
+   "ts": 1798733336606,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/08/Defyer-Wilson-1.jpg"
+  },
+  {
+   "id": "garimpo-knock-me-off-my-feet-1231",
+   "title": "SOAK, Knock Me Off My Feet, Jak Payne",
+   "url": "https://www.promonews.tv/videos/2019/01/15/soak-knock-me-my-feet-jak-payne/56816",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jak Payne",
+    "SOAK",
+    "stock car",
+    "noite"
+   ],
+   "sum": "Uma noite de corrida de stock car no Arlington Raceway, vista da arquibancada, da pista e de dentro dos carros, até SOAK entrar na disputa ao volante.",
+   "onde": "",
+   "ts": 1798733336605,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/SOAK%20%27Knock%20Me%20Off%20My%20Feet%27%20by%20Jak%20Payne.jpg?itok=utrF_SlA"
+  },
+  {
+   "id": "garimpo-hannahs-story-1231",
+   "title": "Google Pixel, Your Life with Pixel: Hannah's Story, Stefanie Soho",
+   "url": "https://vimeo.com/776232576",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Stefanie Soho",
+    "Google Pixel",
+    "Christophe Colette",
+    "naturalismo"
+   ],
+   "sum": "Câmera próxima e registro naturalista acompanham Hannah, 24 anos, num namoro novo com Lucia em que as duas falam línguas diferentes e a família ainda não sabe; fotografia de Christophe Colette.",
+   "onde": "Vimeo",
+   "ts": 1798733336604,
+   "img": "https://i.vimeocdn.com/video/1557614439-47b252062fad5be37c786902f9d04f57e2ccdabc2d1023349ac3bca49eda50f6-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-boy-of-wood-1231",
+   "title": "Boy of Wood (Jongen van hout), Eva Oosterveld",
+   "url": "https://directorslibrary.com/2026/latest/shorts/documentary-short/boy-of-wood",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "16mm",
+    "infância",
+    "família",
+    "retrato"
+   ],
+   "sum": "Curta holandês de Eva Oosterveld, em 16mm e 1.66 com fotografia de Wietger Mosch: Stijn, 14 anos, é expulso da escola, perde contato com a mãe e tenta achar o caminho de volta. Serve de referência para retrato de adolescência em película, com o rosto do menino carregando o filme.",
+   "onde": "Vimeo (https://vimeo.com/731284456) e Directors' Library",
+   "ts": 1798732619687,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/06/Boy-of-Wood-4.jpg"
+  },
+  {
+   "id": "garimpo-coda-dpat-1231",
+   "title": "Dpat, Coda, Adrian Villagomez",
+   "url": "https://directorslibrary.com/2026/latest/music-videos/coda-dpat/",
+   "src": "Directors' Library",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "35mm",
+    "4:3",
+    "estrada",
+    "luto"
+   ],
+   "sum": "Clipe de Adrian Villagomez pela Fela, rodado em 35mm e 4:3 no Peru com fotografia de Ariel Méthot: um casal sai de uma cidade pequena nas montanhas em busca de algo maior, a viagem termina em tragédia e um deles lembra a última vez juntos. Referência de memória como estrutura e de paisagem andina em película com janela quadrada.",
+   "onde": "YouTube (https://www.youtube.com/watch?v=qsh2di5c-nI) e Directors' Library",
+   "ts": 1798732619686,
+   "img": "https://directorslibrary.com/wp-content/uploads/2026/10/Coda-Dpat-Frames-7.jpg"
+  },
+  {
+   "id": "orelsan-yoroi-deronzier-2026-12-31",
+   "title": "Orelsan ft. Thomas Bangalter, Yoroï, Quentin Deronzier",
+   "url": "https://www.promonews.tv/videos/2026/12/21/orelsan-ft-thomas-bangalter-yoro%C3%AF-quentin-deronzier/97320",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "clipe",
+    "plano único",
+    "coreografia"
+   ],
+   "sum": "Clipe de Quentin Deronzier pela La Pac, em plano único com cerca de cem dublês reais e quase nada de efeito. A câmera começa parada e depois se solta para dentro da briga, e a luta vira dança aos poucos: vale como estudo de regra formal que sustenta o filme inteiro, mais do que pelo tom de autoparódia.",
+   "onde": "YouTube (canal oficial do Orelsan) e Promonews",
+   "ts": 1798732619685,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/%20Orelsan%20ft%20Thomas%20Bangalter%20%27YoroI%CC%88%27%20by%20Quentin%20Deronzier.png?itok=bSZY3bMl"
+  },
   {
    "id": "historia-freyre-modos-de-homem-2026-12-30",
    "title": "Gilberto Freyre, Modos de Homem & Modas de Mulher",
