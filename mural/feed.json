@@ -1,6 +1,838 @@
 {
- "updated": "31/12 13:51",
+ "updated": "01/01 13:55",
  "items": [
+  {
+   "id": "garimpo-camisaria-rocha-sp-2027-01-01",
+   "title": "Camisaria Rocha: camisa sob medida em São Paulo desde 1914",
+   "url": "https://saopaulosecreto.com/camisaria-rocha-sao-paulo/",
+   "src": "São Paulo Secreto",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "garimpo",
+    "camisaria",
+    "sob medida",
+    "são paulo"
+   ],
+   "sum": "Fundada em 1914 pelo português Joaquim Rocha na Avenida São João, passou pelo Largo do Arouche e desde 1999 está nos Jardins, hoje com o bisneto Eduardo Rocha. Guarda o catálogo antigo e modelos de colarinho de todas as décadas desde 1914: dá para mandar fazer a camisa com colarinho e manga certos para o braço longo, em vez de caçar comprimento em arara.",
+   "onde": "Camisaria Rocha, Jardins, São Paulo (a matéria, de 2022, não traz o endereço exato)",
+   "ts": 1798822196379
+  },
+  {
+   "id": "historia-santos-dumont-estilo-volpi-2027-01-01",
+   "title": "O estilo de Santos Dumont, lido por Maria Cristina Volpi (UFRJ)",
+   "url": "https://costume.mini.icom.museum/wp-content/uploads/sites/10/2020/02/Maria-Cristina-Volpi-Santos-Dumonts-style.pdf",
+   "src": "ICOM Costume / Maria Cristina Volpi",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "história",
+    "santos dumont",
+    "dandismo",
+    "ensaio"
+   ],
+   "sum": "A professora da Escola de Belas Artes da UFRJ lê a roupa de Santos Dumont como mito: o colarinho duro de mais de 8 cm que virou \"colarinho Santos-Dumont\" e se vendia no Rio em 1908, o panamá amassado depois de apagar o fogo no dirigível nº 9, as calças estreitadas para não prender nos pedais e o Cartier feito para cronometrar voos. Serve direto para vídeo: um brasileiro de 1,57 m que antecipou o homem esportivo de negócios e redefiniu o dândi do fim do século.",
+   "onde": "PDF no site do comitê de figurino do ICOM; peças no acervo do Museu Paulista (USP)",
+   "ts": 1798822196378
+  },
+  {
+   "id": "garimpo-natalino-londres-2027-01-01",
+   "title": "Natalino: paletó napolitano e calça de pregas a preço de usar todo dia",
+   "url": "https://www.permanentstyle.com/?p=97025",
+   "src": "Permanent Style",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "garimpo",
+    "nápoles",
+    "calça de pregas",
+    "londres"
+   ],
+   "sum": "Marca londrina criada por um ex-bancário, com paletós feitos em Nápoles (ombro spalla camicia, cava alta, meia entretela) entre £450 e £525 e calças feitas em Portugal. A calça de pregas tem cintura alta, coxa folgada e vem com a barra sem acabamento, o que resolve o comprimento para quem tem 1,89 m; a de linho cacau da Lanificio Angelico sai a US$ 258.",
+   "onde": "Loja na 46 Mortimer Street, Londres, e natalino.co",
+   "ts": 1798822196377,
+   "img": "https://www.permanentstyle.com/wp-content/uploads/2024/10/Natalino-london-400x534.jpeg"
+  },
+  {
+   "id": "look-j-press-outono-2026-tweed-cotele-2027-01-01",
+   "title": "J. Press outono 2026: tweed por cima, veludo cotelê marrom por baixo",
+   "url": "https://www.thefashionisto.com/?p=1524097",
+   "src": "The Fashionisto",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "tweed",
+    "veludo cotelê",
+    "ivy"
+   ],
+   "sum": "A casa Ivy de New Haven em paletós esportivos de tweed em espinha de peixe, pied-de-poule e xadrez glen, terno de tweed Donegal, flanela risca de giz, calças de veludo cotelê marrom e ferrugem, tricô Fair Isle e Aran e camisa oxford. Observe como a calça marrom segura qualquer padrão de paletó por cima, e os modelos grisalhos: é roupa pensada para envelhecer junto.",
+   "onde": "Site da J. Press (jpressonline.com) e lojas da marca nos EUA",
+   "ts": 1798822196376,
+   "img": "https://www.thefashionisto.com/wp-content/uploads/2026/09/jpress-fall-winter-2026-thumbnail.jpg"
+  },
+  {
+   "id": "look-delon-o-sol-por-testemunha-seda-2027-01-01",
+   "title": "Alain Delon em O Sol por Testemunha (1960): o terno de seda marfim em Roma",
+   "url": "https://bamfstyle.com/2019/05/28/purple-noon-7-white-suit",
+   "src": "BAMF Style",
+   "ch": "moda",
+   "tipo": "achado",
+   "tags": [
+    "look",
+    "cinema",
+    "seda",
+    "calça de pregas"
+   ],
+   "sum": "Tom Ripley diante do Excelsior, em Roma: paletó de seda dupioni marfim, três botões com a lapela rolando até o do meio, calça de cintura alta com duas pregas invertidas e barra italiana, camisa branca, gravata azul-marinho lisa e mocassim branco. Observe a cintura da calça chegando à altura do botão do paletó: é ela que alonga a perna de quem é alto e tira do terno claro o ar de escritório.",
+   "onde": "BAMF Style; filme O Sol por Testemunha (Plein Soleil, René Clément, 1960)",
+   "ts": 1798822196375,
+   "img": "https://bamfstyle.com/wp-content/uploads/2019/05/pnoon7white-main2b.jpg"
+  },
+  {
+   "id": "a-bola-preta-los-javis-lorca-0101",
+   "title": "A Bola Preta, de Los Javis, inspirado na peça inacabada de Lorca, estreia no Brasil em janeiro",
+   "url": "https://www.omelete.com.br/filmes/elsinore-la-bola-negra-estreia-adiantada-brasil",
+   "src": "Omelete",
+   "ch": "cultura",
+   "tipo": "noticia",
+   "tags": [
+    "cinema",
+    "lançamento",
+    "literatura"
+   ],
+   "sum": "Javier Calvo e Javier Ambrossi partem de La bola negra, peça que García Lorca deixou inacabada, e da peça La piedra oscura, de Alberto Conejero, para cruzar três homens em 1932, 1937 e 2017; Alberto Cortés faz o próprio Lorca. Prêmio de direção em Cannes 2026 e escolha da Espanha para o Oscar.",
+   "onde": "Nos cinemas brasileiros a partir de quinta, 14/1/2027, distribuição Paris Filmes (data da lista de estreias de janeiro da Ingresso.com; a Omelete registrou a antecipação, que antes era 21/1). Salas de São Paulo ainda não divulgadas. Nos EUA e Canadá já está na Netflix.",
+   "ts": 1798821176887,
+   "img": "https://cdn.ome.lt/eQEq4B4jACcjvkFC6oNUyvOYbmo=/1200x630/smart/filters:format(webp)/extras/conteudos/1792340747452754.webp"
+  },
+  {
+   "id": "german-lorca-chuva-na-janela-0101",
+   "title": "German Lorca, Chuva na janela (1950)",
+   "url": "https://masp.org.br/acervo/obra/chuva-na-janela",
+   "src": "MASP",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "fotografia",
+    "preto e branco",
+    "são paulo",
+    "melancolia"
+   ],
+   "sum": "Um dos pioneiros da fotografia moderna paulistana, do Foto Cine Clube Bandeirante: a cidade fica desfocada ao fundo e o foco vai para as gotas no vidro. Olhe como a chuva fragmenta o prédio e transforma a janela em tela, melancolia de São Paulo em preto e branco.",
+   "onde": "Acervo do MASP, Av. Paulista, 1578 (inventário C.00093), em comodato do Foto Cine Clube Bandeirante; a página não indica que esteja exposta agora, a obra pode ser vista na coleção online do museu.",
+   "ts": 1798821176887
+  },
+  {
+   "id": "judd-marfa-aluminio-0101",
+   "title": "Donald Judd, 100 untitled works in mill aluminum, Marfa (1982-1986)",
+   "url": "https://chinati.org/collection/donald-judd/",
+   "src": "Chinati Foundation",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "arquitetura",
+    "luz natural",
+    "matéria"
+   ],
+   "sum": "Cem caixas de alumínio com a mesma medida externa e o interior sempre diferente, em dois galpões militares onde Judd trocou as portas por janelas. Olhe como a luz do deserto entra de lado e muda cada peça ao longo do dia: o trabalho é a luz sobre a matéria.",
+   "onde": "Chinati Foundation, 1 Cavalry Row, Marfa, Texas, EUA, em dois antigos galpões de artilharia; coleção permanente, com visitas guiadas (horários no site da fundação). Ao lado, os 15 blocos de concreto (1980-1984) ao ar livre.",
+   "ts": 1798821176887,
+   "img": "https://chinati.org/wp-content/uploads/2019/06/9330_Chinati_FO_073lowres-e1562403123176.jpg"
+  },
+  {
+   "id": "kurosawa-dersu-uzala-0101",
+   "title": "Dersu Uzala, Akira Kurosawa (1975)",
+   "url": "https://www.criterion.com/current/posts/880-dersu-uzala",
+   "src": "The Criterion Collection (ensaio de Donald Richie)",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "cinema",
+    "paisagem",
+    "amizade",
+    "deslocamento"
+   ],
+   "sum": "Kurosawa filmado na taìiga soviética, em 70 mm: a amizade entre um topógrafo russo e um caçador nanai que vive dentro da natureza. Olhe a câmera sempre na altura do olho e o homem pequeno na paisagem, e o plano em que os dois veem o sol nascer e a lua se pôr no mesmo quadro.",
+   "onde": "No Criterion Channel (serviço dos EUA e Canadá), com o ensaio de Donald Richie no site da Criterion. Não confirmei streaming no Brasil.",
+   "ts": 1798821176887,
+   "img": "https://images.criterion.com/editorial_content_posts/hero/880-/xfYgvzW45liMi5VSygOLS2AMfjz3qx_original.jpg"
+  },
+  {
+   "id": "piranesi-carceri-torre-redonda-0101",
+   "title": "Piranesi, A Torre Redonda, das Carceri d'invenzione (c. 1749-50)",
+   "url": "https://www.metmuseum.org/art/collection/search/337725",
+   "src": "The Metropolitan Museum of Art",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "gravura",
+    "arquitetura",
+    "melancolia",
+    "preto e branco"
+   ],
+   "sum": "Prisões que não existem, gravadas em água-forte: escadas que não levam a lugar nenhum, pontes suspensas, figuras minúsculas diante de uma arquitetura sem fim. Olhe como o preto profundo da gravura faz a pedra parecer névoa, e a escala esmagar o homem.",
+   "onde": "Coleção do Metropolitan Museum, Nova York (nº 37.45.3(27)), primeiro estado de quatro; não está exposta, a imagem em alta resolução fica na coleção online do museu.",
+   "ts": 1798821176887,
+   "img": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/337725/779129/main-image"
+  },
+  {
+   "id": "tanizaki-sombras-larb-0101",
+   "title": "What We Cannot See: Em Louvor da Sombra, de Tanizaki, por Colin Marshall",
+   "url": "https://lareviewofbooks.org/article/junichiro-tanizaki-shadows-translations-cronin-starr-seidensticker-harper/",
+   "src": "Los Angeles Review of Books",
+   "ch": "cultura",
+   "tipo": "achado",
+   "tags": [
+    "leitura",
+    "sugestão",
+    "ensaio",
+    "japão"
+   ],
+   "sum": "Ensaio sobre as traduções do texto de 1933 em que Tanizaki defende a beleza que só existe na penumbra, contra a luz elétrica e a pressa de modernizar. Para quem pensa luz natural, sombra e matéria em cena, e para quem gostou dos textos de Han na lista.",
+   "onde": "Los Angeles Review of Books, publicado em 7/11/2026, leitura gratuita no site.",
+   "ts": 1798821176887,
+   "img": "https://cdn.lareviewofbooks.org/unsafe/fit-in/1200x0/filters:format(jpeg):quality(75)/https%3A%2F%2Fassets.lareviewofbooks.org%2Fuploads%2FIn%20Praise%20of%20Shadows%20Tanizaki%20Cronin.jpg"
+  },
+  {
+   "id": "garimpo-facebook-survive-0101",
+   "title": "Facebook, Survive, Miles Jay (fotografia de Bradford Young)",
+   "url": "https://lbbonline.com/news/miles-jay-paints-the-loving-portrait-of-hope-of-small-businesses-for-facebook",
+   "src": "LBB Online",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Miles Jay",
+    "Bradford Young",
+    "Facebook"
+   ],
+   "sum": "Pete Walsh, 73 anos, fecha o bar Coogan's em Washington Heights na pandemia; corrida noturna, canhão de luz de mão nas lembranças do bar vazio e cover de I Will Survive por Lykke Li.",
+   "onde": "",
+   "ts": 1798820552972,
+   "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/Bars.png"
+  },
+  {
+   "id": "garimpo-bleu-de-chanel-scorsese-0101",
+   "title": "Chanel, Bleu de Chanel com Timothée Chalamet, Martin Scorsese",
+   "url": "https://wallpaper.com/fashion-beauty/timothee-chalamet-x-martin-scorsese-chanel",
+   "src": "Wallpaper*",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Martin Scorsese",
+    "Chanel",
+    "preto e branco"
+   ],
+   "sum": "Em preto e branco por Nova York, Chalamet passa por um set de talk show e pelo metrô, com lampejos de azul elétrico nas janelas e nas telas, ao som de Rockit de Herbie Hancock.",
+   "onde": "YouTube",
+   "ts": 1798820552971,
+   "img": "https://cdn.mos.cms.futurecdn.net/SUTuQ4R7PZJd9zCPHrsdoX-1539-80.jpg"
+  },
+  {
+   "id": "garimpo-lady-winter-0101",
+   "title": "The O'Pears, Lady Winter, Vincent René-Lortie",
+   "url": "https://directorsnotes.com/2019/02/12/vincent-rene-lortie-lady-winter/",
+   "src": "Director's Notes",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Vincent René-Lortie",
+    "Alexandre Nour",
+    "4:3"
+   ],
+   "sum": "Em quadro 4:3 e movimentos lentos e contínuos, um homem arruma a casa para partir enquanto uma mulher, espírito da montanha, se aproxima dançando como gelo que racha.",
+   "onde": "Vimeo",
+   "ts": 1798820552970,
+   "img": "https://directorsnotes.com/wp-content/uploads/2019/02/lady_winter_b11.jpg"
+  },
+  {
+   "id": "garimpo-take-me-back-0101",
+   "title": "Charlotte Cardin, Take Me Back, Vincent René-Lortie",
+   "url": "https://www.onepointfour.co/2026/08/23/charlotte-cardin-take-me-back/",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Vincent René-Lortie",
+    "Charlotte Cardin",
+    "Alex Nour",
+    "película"
+   ],
+   "sum": "Rodado em película na Sicília, com dezesseis bailarinos, figurino de Superyaya e St. Agni e um fecho em mangá desenhado à mão; fotografia de Alex Nour.",
+   "onde": "",
+   "ts": 1798820552969,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2026/08/CArdin-sand.jpg"
+  },
+  {
+   "id": "garimpo-barry-show-must-go-on-0101",
+   "title": "Barry, The Show Must Go On, Probably? (T2, ep. 1), Hiro Murai",
+   "url": "https://www.tvmaze.com/episodes/1613748/barry-2x01-the-show-must-go-on-probably/crew",
+   "src": "TVmaze",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Paula Huidobro",
+    "HBO"
+   ],
+   "sum": "Abertura da segunda temporada: um serviço fracassado em Cleveland, e em Los Angeles Barry assume a peça da turma de teatro e conta uma história do Afeganistão; fotografia de Paula Huidobro.",
+   "onde": "HBO Max",
+   "ts": 1798820552968
+  },
+  {
+   "id": "garimpo-kokoroko-rapt-0101",
+   "title": "Kokoroko, RAPT, Akinola Davies Jr",
+   "url": "https://onepointfour.co/entries/akinola-davies-jr-kokoroko-rapt",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Akinola Davies Jr",
+    "Kokoroko",
+    "35mm",
+    "Lagos"
+   ],
+   "sum": "Filmado em 35mm em Makoko, vila sobre a água em Lagos, acompanha o dia a dia dos moradores em três histórias ligadas, com abordagem documental.",
+   "onde": "",
+   "ts": 1798820552967,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2024/03/KOKOROKO-RAPT_Akinola-Davies-Jr-scaled.jpg"
+  },
+  {
+   "id": "garimpo-my-love-mine-all-mine-0101",
+   "title": "Mitski, My Love Mine All Mine, AG Rojas",
+   "url": "https://promonews.tv/videos/2023/09/21/mitski-my-love-mine-all-mine-ag-rojas/83282",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "AG Rojas",
+    "Mitski",
+    "Evan Prosofsky"
+   ],
+   "sum": "Num galpão industrial vazio, Mitski empilha cadeiras numa torre alta, põe um ovo sob a cadeira de baixo e sobe nela; fotografia de Evan Prosofsky.",
+   "onde": "",
+   "ts": 1798820552966
+  },
+  {
+   "id": "garimpo-sky-full-of-song-0101",
+   "title": "Florence + The Machine, Sky Full of Song, AG Rojas",
+   "url": "https://www.promonews.tv/videos/2018/04/17/florence-machine-sky-full-song-ag-rojas/52707",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "AG Rojas",
+    "Evan Prosofsky",
+    "preto e branco"
+   ],
+   "sum": "Florence Welch contida, posando com objetos sobre um piso de madeira como numa sessão de fotos antiga, num preto e branco luminoso fotografado por Evan Prosofsky.",
+   "onde": "",
+   "ts": 1798820552965,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Screen%20Shot%202018-04-16%20at%209.55.12%20AM.png?itok=rLALF82I"
+  },
+  {
+   "id": "garimpo-she-wolf-0101",
+   "title": "David Guetta com Sia, She Wolf (Falling to Pieces), Hiro Murai",
+   "url": "https://imvdb.com/video/david-guetta/she-wolf-falling-to-pieces",
+   "src": "IMVDb",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hiro Murai",
+    "Larkin Seiple",
+    "Islândia"
+   ],
+   "sum": "Rodado na Islândia, acompanha um caçador (Sölvi Fannar) pela paisagem aberta, com fotografia de Larkin Seiple.",
+   "onde": "YouTube",
+   "ts": 1798820552964,
+   "img": "https://s3.amazonaws.com/images.imvdb.com/video/242157477302-david-guetta-she-wolf-falling-to-pieces_music_video_ov.jpg"
+  },
+  {
+   "id": "garimpo-bruce-smear-pick-roll-0101",
+   "title": "Bruce Smear, Pick & Roll, Anton Tammi",
+   "url": "https://promonews.tv/videos/2015/09/22/bruce-smear-pick-roll-anton-tammi/36912",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Anton Tammi",
+    "Bruce Smear",
+    "tabletop"
+   ],
+   "sum": "Tabletop filmado no Brooklyn com dois caranguejos, um escorpião e metal líquido, fotografia de Tuukka Koski e montagem cinética que cita a capa de The Fat of the Land.",
+   "onde": "",
+   "ts": 1798820552963
+  },
+  {
+   "id": "garimpo-zara-zilverstein-0101",
+   "title": "El ascenso y caída de Zara Zilverstein (trailer), Brian Kazez",
+   "url": "https://vimeo.com/1054561665",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Brian Kazez",
+    "Pantera",
+    "35mm"
+   ],
+   "sum": "Trailer do curta em 35mm sobre uma vendedora apática de loja de eletrônicos que vira celebridade depois de um incidente com um ator famoso; produção de Pantera e Anonymous Content, melhor curta em Mar del Plata 2025.",
+   "onde": "Vimeo",
+   "ts": 1798820552962,
+   "img": "https://i.vimeocdn.com/video/1979952819-295ed7dffe0c750915f68df1f70f933cd2b20829f5211a10a2e3244218934f37-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-aloe-cuando-sera-0101",
+   "title": "Aloe, Cuándo Será, Hernán Kacew (Pantera & Co)",
+   "url": "https://tv.booooooom.com/?p=25119",
+   "src": "Booooooom TV",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Hernán Kacew",
+    "Pantera & Co",
+    "Aloe",
+    "deslocamento"
+   ],
+   "sum": "Uma mulher (Margarita Molfino) atravessa um lugar desconhecido de habitantes desconhecidos, com objetos e personagens levemente deslocados da realidade e transformações do corpo contadas em gestos pequenos.",
+   "onde": "",
+   "ts": 1798820552961,
+   "img": "https://tv.booooooom.com/wp-content/uploads/2018/12/premiere.jpg"
+  },
+  {
+   "id": "garimpo-barrio-triste-0101",
+   "title": "Barrio Triste, Stillz",
+   "url": "https://www.labiennale.org/en/cinema/2025/orizzonti/barrio-triste",
+   "src": "La Biennale di Venezia",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Stillz",
+    "Medellín",
+    "vídeo lo-fi"
+   ],
+   "sum": "Longa de estreia de Stillz na Orizzonti de Veneza: na periferia de Medellín no fim dos anos 1980, adolescentes roubam a câmera de um repórter e passam a filmar a própria vida, com imagem de vídeo lo-fi e câmera que vaga pelo bairro atrás de pequenos detalhes.",
+   "onde": "Apple TV, MUBI",
+   "ts": 1798820222903,
+   "img": "https://static.labiennale.org/cdn/ff/0jeh2sI5UCFMcARk91mOW3NgepnK9MqwWpqsTCKNVM0/1797467074/public/styles/seo_thumbnail/public/cinema/2025/Schede_film/970x647/Orizzonti/barrio_triste.jpg?itok=pxqc3i3s"
+  },
+  {
+   "id": "garimpo-usyk-vs-fury-reignited-0101",
+   "title": "Usyk vs Fury Reignited, Megaforce",
+   "url": "https://www.promonews.tv/videos/2024/12/10/fury-vs-usyk-reignited-megaforce/89315",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Megaforce",
+    "boxe",
+    "rostos"
+   ],
+   "sum": "Antes da revanche em Riad, Fury e Usyk passam a ver o rosto do rival em pessoas, objetos e lugares comuns, num crescendo que vai do reflexo estranho ao horror corporal, tudo sobre o refrão de Can't Get You Out Of My Head.",
+   "onde": "",
+   "ts": 1798820222902,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Sequence%2004.00_01_59_24.Still095.jpg?itok=AeqgLbgY"
+  },
+  {
+   "id": "garimpo-north-state-crowns-0101",
+   "title": "North State, Crowns, Nur Casadevall (CANADA)",
+   "url": "https://www.promonews.tv/videos/2019/06/07/north-state-crowns-nur-casadevall/59085",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Nur Casadevall",
+    "CANADA",
+    "dança",
+    "cor"
+   ],
+   "sum": "Clipe de dança de Nur Casadevall produzido pela CANADA, com corpos em movimento e blocos de cor saturada ocupando o quadro.",
+   "onde": "",
+   "ts": 1798820222901,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Crowns%20Still.jpg?itok=nPeGZ8mH"
+  },
+  {
+   "id": "garimpo-parrots-hinds-davey-crockett-0101",
+   "title": "The Parrots e Hinds, Davey Crockett + All My Loving, Marc Oller (CANADA)",
+   "url": "https://www.promonews.tv/videos/2015/10/02/parrots-hinds-davey-crockett-all-my-loving-marc-oller/37129",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Marc Oller",
+    "CANADA",
+    "Hinds",
+    "amizade"
+   ],
+   "sum": "Clipe duplo de sete minutos que acompanha uma turma de amigos numa noite em Barcelona até a volta para casa de manhã cedo, com as meninas fazendo parkour pela cidade e os meninos brincando com a equipe.",
+   "onde": "",
+   "ts": 1798820222900,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Captura%20de%20pantalla%202015-09-13%20a%20las%208.40.52.jpg?itok=_zt3lKI3"
+  },
+  {
+   "id": "garimpo-jr-jr-gone-0101",
+   "title": "JR JR, Gone, Los Pérez",
+   "url": "https://vimeo.com/136337308",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Los Pérez",
+    "JR JR",
+    "coreografia"
+   ],
+   "sum": "Personagens presos em situações que vão do tédio ao perigo têm as pernas tomadas pela vontade de sair, se soltam juntos e saem correndo e dançando do jeito que querem; fotografia de Íñigo Zubicaray.",
+   "onde": "",
+   "ts": 1798820222899,
+   "img": "https://i.vimeocdn.com/video/532735982-088da0861efb0def30023466bf070870e69a2305f7cd80eb4fc563b614b927c1-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-running-red-lights-0101",
+   "title": "The Avalanches com Rivers Cuomo e Pink Siifu, Running Red Lights, Greg Brunkalla",
+   "url": "https://promonews.tv/videos/2020/03/15/avalanches-ft-rivers-cuomo-pink-siifu-running-red-lights-greg-brunkalla/64180",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Greg Brunkalla",
+    "The Avalanches",
+    "dança",
+    "Los Angeles"
+   ],
+   "sum": "O bailarino e coreógrafo Erik Cavanaugh dança sozinho pelas ruas de Los Angeles à noite, sob a luz dos postes, com uma aparição de Angelyne; fotografia de David Feeney-Mosier.",
+   "onde": "",
+   "ts": 1798820222898
+  },
+  {
+   "id": "garimpo-bored-to-death-abertura-0101",
+   "title": "Bored to Death, abertura, Tom Barham",
+   "url": "https://vimeo.com/7479172",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Tom Barham",
+    "HBO",
+    "tipografia"
+   ],
+   "sum": "Abertura da série da HBO, premiada no Emmy de design de títulos, em que as personagens são montadas com palavras e a passagem entre cenas vira virada de página, como num romance policial de Nova York.",
+   "onde": "",
+   "ts": 1798820222897,
+   "img": "https://i.vimeocdn.com/video/43798969-c53819691d8369562f0fe79242a870d27f6219c028c5e606cdaf4a9ccd508219-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-zi-ji-0101",
+   "title": "Zì Jǐ, Corinne Langmuir e Erin Lum",
+   "url": "https://vimeo.com/457042549",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Corinne Langmuir",
+    "Erin Lum",
+    "dança",
+    "solidão"
+   ],
+   "sum": "Curta de dança encomendado pelo festival F-O-R-M em que uma mulher entorpecida e parada vai transformando solidão em recolhimento pelo corpo; fotografia de Belén Garcia.",
+   "onde": "",
+   "ts": 1798820222896,
+   "img": "https://i.vimeocdn.com/video/1512084670-c64303916a15ee5566446dbaaaeda25a124b1784b9d92aaea96b7feaa4832119-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-cut-flamenco-0101",
+   "title": "CUT, Jesper Tønnes",
+   "url": "https://vimeo.com/860313165",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Jesper Tønnes",
+    "flamenco",
+    "película",
+    "Kodak"
+   ],
+   "sum": "A bailaora Selene Muñoz dança uma coreografia de flamenco filmada ao mesmo tempo por quatro câmeras, em Super 8, Super 16, 35mm e 65mm, e o filme alterna os grãos e as texturas de cada bitola; fotografia de Kristoffer Engholm Aabo.",
+   "onde": "",
+   "ts": 1798820222895,
+   "img": "https://i.vimeocdn.com/video/2131118032-bddf2b3e8c9170c2440160efc81a09fcf27dff75bb1c071b69e268a853f7511d-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-icaria-0101",
+   "title": "NOWNESS, Icaria, Fx Goby",
+   "url": "https://vimeo.com/348390372",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Fx Goby",
+    "NOWNESS",
+    "dança",
+    "silhueta"
+   ],
+   "sum": "Filme de dança que reconta o mito de Ícaro com um único bailarino, Yandass, que vira uma silhueta mutante sobre trilha eletrônica de Clément Chassaing, feito com NOWNESS e o Manchester International Festival.",
+   "onde": "",
+   "ts": 1798820222894,
+   "img": "https://i.vimeocdn.com/video/807758397-3eafcd72d9df91852593ff2c50c4fba347b4782d03d67bf51e40404a7d44cfd9-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-lucha-0101",
+   "title": "Lucha, Ilan Lampl",
+   "url": "https://wepresent.wetransfer.com/stories/ilan-lampl-film-lucha",
+   "src": "WePresent",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Ilan Lampl",
+    "luta canária",
+    "16mm"
+   ],
+   "sum": "Seis minutos em 16mm com jovens lutadores de luta canária em Fuerteventura: peitos arfando, mãos tensas e ombros suados em close, corridas pela paisagem vulcânica em plano aberto, a arena circular azul e branca e neblina nos morros ao anoitecer.",
+   "onde": "",
+   "ts": 1798820222893,
+   "img": "https://images.ctfassets.net/adaoj5ok2j3t/5fqMNiWFK9KCL33ntKBJYX/e4b9594db78189fc83d78736d8d4467c/LUCHA_FINAL.00_03_31_18.Still214_copy.jpg?w=1200&fm=jpg"
+  },
+  {
+   "id": "garimpo-how-to-tell-gunshots-from-fireworks-0101",
+   "title": "How to Tell Gunshots from Fireworks, Philipp Groth e Tsellot Melesse",
+   "url": "https://shortoftheweek.com/2022/08/17/tell-gunshots-fireworks",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Philipp Groth",
+    "Anton Beliaev",
+    "corrida",
+    "pôr do sol"
+   ],
+   "sum": "Documentário sobre a corredora Melat Kejeta num campo de treino nas colinas de Ngong, no Quênia, filmado com Alexa Mini, lentes antigas e Easy Rig, em cores de fim de tarde que descem para um azul profundo de noite, longe do b-roll esportivo.",
+   "onde": "Shortverse",
+   "ts": 1798820222892,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2022/08/HTTGFF_Still14.jpeg"
+  },
+  {
+   "id": "garimpo-el-affaire-miu-miu-0101",
+   "title": "Miu Miu Women's Tales #28, El Affaire Miu Miu, Laura Citarella",
+   "url": "https://www.miumiu.com/at/en/miumiu-club/womens-tales/womens-tales-28.html",
+   "src": "Miu Miu",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Laura Citarella",
+    "Miu Miu",
+    "Pampa"
+   ],
+   "sum": "Depois de um ensaio de moda no Pampa argentino uma modelo italiana desaparece, e três detetives mulheres da cidade seguem pistas nas roupas descartadas e na paisagem.",
+   "onde": "",
+   "ts": 1798819632514
+  },
+  {
+   "id": "garimpo-autobiografia-di-una-borsetta-0101",
+   "title": "Miu Miu Women's Tales #29, Autobiografia di una Borsetta, Joanna Hogg",
+   "url": "https://www.miumiu.com/at/en/miumiu-club/womens-tales/womens-tales-29.html",
+   "src": "Miu Miu",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Joanna Hogg",
+    "Miu Miu",
+    "iPhone",
+    "grande-angular"
+   ],
+   "sum": "Uma bolsa Wander branca e gasta, sozinha numa pedra sobre a paisagem toscana, vai da fábrica à velhice por uma villa e pela periferia, filmada pela própria Hogg com quatro iPhones e lente grande-angular em planos abertos e longos sob luz natural.",
+   "onde": "MUBI",
+   "ts": 1798819632513
+  },
+  {
+   "id": "garimpo-stane-0101",
+   "title": "Miu Miu Women's Tales #26, Stane, Antoneta Alamat Kusijanović",
+   "url": "https://vimeo.com/848119231",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Antoneta Alamat Kusijanović",
+    "Miu Miu",
+    "canteiro de obras"
+   ],
+   "sum": "Stane comanda um canteiro de obras e vai herdar a empresa do pai enquanto enfrenta um casamento ameaçado e o que se espera de uma esposa, entre escritório, festa de fim de ano e mesa de jantar em família.",
+   "onde": "",
+   "ts": 1798819632512,
+   "img": "https://i.vimeocdn.com/video/1701672266-10817451b72b8b153dd92c09ffb9f73f1fbf8eaf03926bc131990e0718df1649-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-obey-0101",
+   "title": "Obey, Jamie Jones (fotografia de Albert Salas)",
+   "url": "https://www.tribecafilm.com/films/obey-2018",
+   "src": "Tribeca",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Albert Salas",
+    "Jamie Jones",
+    "Londres 2011"
+   ],
+   "sum": "Leon, 19 anos, volta para cuidar da mãe alcoólatra e encontra saída no boxe e em Twiggy, que vive em casas ocupadas, enquanto os distúrbios de 2011 tomam Londres, em fotografia de estreia premiada em Camerimage e Tribeca.",
+   "onde": "",
+   "ts": 1798819632511,
+   "img": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/3567/medium_Obey__Albert_Sala__1.jpg"
+  },
+  {
+   "id": "garimpo-brandan-josh-renaitre-0101",
+   "title": "Brandan Josh, Renaître, Daniel Hager (fotografia de Jens Wirtzfeld)",
+   "url": "https://vimeo.com/1069493271",
+   "src": "Vimeo",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Daniel Hager",
+    "Brandan Josh",
+    "Jens Wirtzfeld",
+    "natureza"
+   ],
+   "sum": "Filme abstrato que aproxima roupa e natureza, com a peça que floresce, murcha e renasce como uma flor para falar de reaproveitamento.",
+   "onde": "",
+   "ts": 1798819632510,
+   "img": "https://i.vimeocdn.com/video/2075153488-d21d44632ee8532be1d5a49abf304d49018bf98dc18b2556a44c9e792d1fcedd-d?f=webp&region=us"
+  },
+  {
+   "id": "garimpo-cat-burns-girls-0101",
+   "title": "Cat Burns, GIRLS!, AB/CD/CD",
+   "url": "https://www.promonews.tv/videos/2025/02/06/cat-burns-girls-abcdcd/89987",
+   "src": "Promonews",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "AB/CD/CD",
+    "Cat Burns",
+    "16mm",
+    "coreografia"
+   ],
+   "sum": "Num estúdio mínimo, Cat Burns apresenta mulheres que admira em 16mm de câmera próxima, com cortes por correspondência de forma e coreografia de grupo solta que acena a Busby Berkeley.",
+   "onde": "",
+   "ts": 1798819632509,
+   "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Screenshot%202025-01-31%20at%2014.18.41.jpg?itok=SC7c9XZo"
+  },
+  {
+   "id": "garimpo-freak-0101",
+   "title": "Freak, R.J. Sanchez",
+   "url": "https://www.onepointfour.co/entries/r-j-sanchez-freak/",
+   "src": "1.4",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "R.J. Sanchez",
+    "Somesuch",
+    "adolescência"
+   ],
+   "sum": "Curta ambientado em 2006 que volta às festas de escola e à dança freak para olhar o namoro adolescente, com trilha das músicas dos anos de colégio do diretor.",
+   "onde": "",
+   "ts": 1798819632508,
+   "img": "https://www.onepointfour.co/wp-content/uploads/2026/03/VS-YouTube-Freak-208.jpg"
+  },
+  {
+   "id": "garimpo-praeis-0101",
+   "title": "Praeis (It'll Pass), Dovydas Drakšas",
+   "url": "https://www.shortoftheweek.com/2026/03/26/praeis-itll-pass/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Dovydas Drakšas",
+    "drama",
+    "câmera observadora"
+   ],
+   "sum": "Drama de ritmo contemplativo em que a câmera observa os personagens à distância em vez de segui-los de perto.",
+   "onde": "",
+   "ts": 1798819632507,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2026/03/PRAEIS-short-film-02.jpg"
+  },
+  {
+   "id": "garimpo-suo-jiang-0101",
+   "title": "Suo Jiang, Chien-Yu Lin",
+   "url": "https://www.shortoftheweek.com/2026/09/01/suo-jiang/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Chien-Yu Lin",
+    "Taipei",
+    "noturno"
+   ],
+   "sum": "Taipei à noite, interiores acesos contra ruas escuras, a oficina abarrotada de um chaveiro contra as casas impecáveis dos clientes e uma porta azul como motivo, em ritmo lento e onírico.",
+   "onde": "",
+   "ts": 1798819632506,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2026/09/suo_jiang_short_film_08.jpg"
+  },
+  {
+   "id": "garimpo-telia-legend-apprentice-0101",
+   "title": "Telia, The Legend and the Apprentice, Marcus Ibanez (fotografia de Joao de Botelho)",
+   "url": "https://shots.net/news/view/zlatans-the-mane-event",
+   "src": "Shots",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Marcus Ibanez",
+    "Telia",
+    "Zlatan",
+    "Joao de Botelho"
+   ],
+   "sum": "Zlatan Ibrahimović empurra um jovem jogador a treinar mais e nunca desistir se quiser chegar à Champions League, num filme de mestre e aprendiz em torno da frase leões nunca dormem.",
+   "onde": "",
+   "ts": 1798819632505,
+   "img": "https://images.slatecdn.net/Xge77YfZeBuZVOIRHRpFxNhm_sIOhzoT4ebVgMpjwzg/rs:fill:1200:630:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/c2hvdHNtYWcvcHJv/ZHVjdGlvbi9jbGlw/cy8yZGNhMTNlMS00/ZjcwLTRhNTctOTNi/Ny0zYWM2M2QxMWEz/ZTIvemxhdGFuLmpw/Zw?v=1&quality=70&format=jpeg"
+  },
+  {
+   "id": "garimpo-heinz-it-has-to-be-heinz-0101",
+   "title": "Heinz, It Has to Be Heinz, Camille Summers-Valli",
+   "url": "https://musebyclios.com/advertising/heinz-celebrates-its-deep-cultural-ties-in-global-campaign/",
+   "src": "Muse by Clios",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "Camille Summers-Valli",
+    "Heinz",
+    "gente comum"
+   ],
+   "sum": "Série de filmes com gente comum e seus rituais com a marca, da mala cheia de Heinz Beanz ao sachê de ketchup levado escondido para o bistrô chique e às tatuagens, conduzida pelo piano de It's Love, de Chris Knox.",
+   "onde": "",
+   "ts": 1798819632504,
+   "img": "https://cdn.musebyclios.com/wp-content/uploads/2024/06/11202407/HEINZ-2_0.jpg"
+  },
+  {
+   "id": "badlands-malick-2027-01-01",
+   "title": "Badlands, Terrence Malick (1973)",
+   "url": "https://www.criterion.com/films/28406-badlands",
+   "src": "The Criterion Collection",
+   "ch": "cinema",
+   "tipo": "achado",
+   "tags": [
+    "paisagem",
+    "hora mágica",
+    "fuga",
+    "35mm"
+   ],
+   "sum": "Estreia de Malick, com Martin Sheen e Sissy Spacek como um casal adolescente em fuga pelas planícies americanas, a partir do caso Starkweather. Referência de narração em off que desloca a violência para o devaneio e de paisagem filmada na hora mágica (fotografia de Tak Fujimoto, Brian Probyn e Stevan Larner): a semente do registro que ele buscaria depois em Days of Heaven.",
+   "onde": "Blu-ray e streaming da Criterion (criterion.com); disponível também em VOD",
+   "ts": 1798818911879,
+   "img": "https://images.criterion.com/films/a54f64b1b0ef213b885f58bb6bd0a52c/mIKKJYC8m5eLi8ybTuoSZOyyCtoukK_original.jpg"
+  },
+  {
+   "id": "jazz-infernal-niava-2027-01-01",
+   "title": "Jazz Infernal, Will Niava",
+   "url": "https://www.shortoftheweek.com/2026/12/31/jazz-infernal/",
+   "src": "Short of the Week",
+   "ch": "cinema",
+   "tipo": "noticia",
+   "tags": [
+    "deslocamento",
+    "imigração",
+    "jazz",
+    "noite"
+   ],
+   "sum": "Curta canadense de 17 minutos dirigido por Will Niava: um jovem trompetista da Costa do Marfim, retido na imigração em Montreal, atravessa a cidade e acaba entre os garçons de um clube de jazz. A referência é a câmera de Harley Francis, que persegue o personagem em travellings improvisados, e a trilha original do trompetista Hichem Khalfa guiando a montagem.",
+   "onde": "Shortverse (https://www.shortverse.com/films/32245), destacado no Short of the Week",
+   "ts": 1798818904204,
+   "img": "https://www.shortoftheweek.com/wp-content/uploads/2026/11/sw6-1-1280-1024x648.jpeg"
+  },
   {
    "id": "goeldi-chuva-1231",
    "title": "Oswaldo Goeldi, Chuva (1953), xilogravura",
